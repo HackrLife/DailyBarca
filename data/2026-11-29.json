@@ -1,1 +1,24 @@
-PLACEHOLDER
+{
+  "date": "2026-11-29",
+  "number": 323,
+  "label": "29 November 2026",
+  "title": "Yamal, Rodri and Christensen return for Deportivo; Balde and Bernal out",
+  "deck": "Hansi Flick confirmed Lamine Yamal, Rodri and Andreas Christensen will travel and can play at Riazor. Alejandro Balde and Marc Bernal are ruled out. Fermín López serves the first of his two-match ban.",
+  "stories": [
+    {
+      "kicker": "Team news",
+      "headline": "Yamal, Rodri and Christensen travel for Deportivo; Balde and Bernal ruled out",
+      "summary": "Hansi Flick confirmed on Saturday that Lamine Yamal, Rodri and Andreas Christensen will travel to A Coruña and are available for selection against Deportivo. Alejandro Balde is out with a mild right ankle sprain. Marc Bernal will miss the game and is also a doubt for Atlético on Wednesday. The match is at Riazor at 16:15.",
+      "body": "The official medical update published on Saturday afternoon cleared Rodrigo Hernández and Andreas Christensen after both completed training with the group. Yamal, who missed the midweek trip to Baku with mild right-ankle discomfort, trained normally on Friday and Saturday and is expected to start. Balde left the Sabah match in the 65th minute after assisting Adeyemi and has not trained since. Flick told reporters: \"Marc Bernal is out, and so is Balde. However, Rodrigo and Christensen have trained, they are travelling with us and could play, just like Lamine Yamal.\" Bernal’s issue is described as minor, but the club has already ruled him out of the next two matches. Barça sit top of La Liga on 36 points. The next fixture after Riazor is Atlético Madrid at Spotify Camp Nou on 2 December.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona"},
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004256539/entrenamiento-barcelona-deportivo-coruna.html"},
+        {"label": "Goal", "url": "https://www.goal.com/en/news/barcelona-injury-news-lamine-yamal-rodri-return-deportivo-la-liga/bltf224cc5705a19ee7"}
+      ],
+      "tweets": [
+        {"id": "2126649823705305536", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "❝ Marc Bernal is out, and so is Balde. However, Rodrigo and Christensen have trained, they are travelling with us and could play, just like Lamine Yamal. ❞ Hansi Flick ahead of #DeporBarça"},
+        {"id": "2126722457222394014", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "MEDICAL UPDATE First-team players Rodrigo Hernández and Andreas Christensen have been medically cleared and will be available for selection by Hansi Flick for Sunday’s match against Deportivo de A Coruña."}
+      ]
+    }
+  ]
+}
