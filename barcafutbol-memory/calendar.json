@@ -242,9 +242,9 @@
     "round": 14,
     "home": "Deportivo de A Coruña",
     "away": "FC Barcelona",
-    "score": null,
-    "status": "notstarted",
-    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
+    "score": "1-5",
+    "status": "finished",
+    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming); result from teamDetails 2817 run Ka9H0qGCeEaA5wDwT, dataset qUpptGT5zVHj7ftfV, 2026-11-29T23:36Z"
   },
   {
     "eventId": 16462558,
