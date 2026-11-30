@@ -1,1 +1,108 @@
-PLACEHOLDER
+{
+  "date": "2026-12-01",
+  "number": 324,
+  "label": "1 December 2026",
+  "title": "De Jong out until 2027 with soleus injury; Balde returns to training",
+  "deck": "Medical tests confirm Frenkie de Jong will miss around five weeks with a left soleus injury suffered at Deportivo. He will not play again in 2026. Alejandro Balde trained with the group ahead of Wednesday’s Atlético visit.",
+  "stories": [
+    {
+      "kicker": "Injury",
+      "headline": "De Jong ruled out for five weeks with soleus injury, return in 2027",
+      "summary": "Medical tests on Monday confirmed Frenkie de Jong has a left soleus muscle injury and will be out for approximately five weeks. The 29-year-old midfielder will miss the rest of 2026, including Wednesday’s home match against Atlético Madrid, the Celta game, Manchester City in the Champions League, Málaga in the Copa and Real Sociedad. SPORT, Mundo Deportivo and TV3 all reported the timeline.",
+      "body": "De Jong asked to be substituted on 65 minutes at Riazor after feeling a pinch in his left soleus while controlling a ball. He had started in midfield alongside Pedri. Flick said after the match that he believed the Dutchman was injured and tests the next morning confirmed it. The absence removes one of the few players who can cover midfield, centre-back and full-back roles just as the calendar tightens. Rodri, who returned in the same match, is expected to take more minutes. De Jong has already missed large parts of the season after a medial ligament tear sustained at the World Cup and a later hip issue. His next possible appearance is after the winter break, with the 3 January derby against Espanyol the earliest realistic date.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/frenkie-jong-estara-mes-baja-137009916"},
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257384/frenkie-baja-2027.html"},
+        {"label": "El País", "url": "https://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.html"},
+        {"label": "MARCA", "url": "https://www.marca.com/futbol/barcelona/2026/11/30/jong-pierde-resta-ano.html"}
+      ],
+      "tweets": [
+        {"id": "2127428239085932967", "handle": "mundodeportivo", "name": "Mundo Deportivo", "text": "❌ Frenkie, baja hasta 2027"},
+        {"id": "2127425790987972724", "handle": "BarcaTimes", "name": "BarçaTimes", "text": "🚨🎖️| 𝐉𝐔𝐒𝐓 𝐈𝐍: Frenkie de Jong will be OUT for 1 month. [@sport]"}
+      ]
+    },
+    {
+      "kicker": "Team news",
+      "headline": "Balde returns to group training ahead of Atlético",
+      "summary": "Alejandro Balde trained with part of the squad on Monday after missing the Deportivo trip with a mild right ankle sprain suffered against Sabah. SPORT and the club’s official site reported he is available for selection against Atlético Madrid on Wednesday at Spotify Camp Nou. Andreas Christensen also completed the session normally.",
+      "body": "Balde had not travelled to Riazor because the ankle issue from the Champions League game in Baku had not settled in time. Monday’s recovery session at Ciutat Esportiva saw him rejoin the group for part of the work while players who played the bulk of Sunday’s match did gym recovery. Campos and Goren from Barça Atlètic also trained with the first team. The return gives Flick an option at left-back alongside Cancelo for the advanced jornada against second-placed Atlético. The club noted that the first 15 minutes of Tuesday’s session will be open to the media, followed by Flick’s pre-match press conference at 13:00 CET.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico"},
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/flick-recupera-balde-respira-christensen-137014372"},
+        {"label": "Barça Blaugranes", "url": "https://www.barcablaugranes.com/barcelona-team-news/139459/alejandro-balde-returns-training-ahead-of-atletico-madrid-clash"}
+      ],
+      "tweets": [
+        {"id": "2127360743742095382", "handle": "sport", "name": "Diario SPORT", "text": "✅ Flick recupera a Balde y respira con Christensen"}
+      ]
+    },
+    {
+      "kicker": "Midfield",
+      "headline": "Rodri expected to start against Atlético after limited minutes",
+      "summary": "SPORT reported that Rodri is Flick’s first option in midfield for Wednesday despite playing only half an hour in the last month. The Spanish international returned against Deportivo and is now set to fill the gap left by De Jong’s injury. Fermín remains suspended for the Atlético match.",
+      "body": "Rodri came on for Olmo on 57 minutes at Riazor, his first appearance since a hamstring issue. With De Jong out and Bernal still training separately, the 30-year-old becomes the most experienced pivot available. Pedri has partnered both De Jong and Rodri this season; SPORT’s Alex Delmas noted that Pedri’s best chemistry has historically been with De Jong, but the current timeline forces the change. Flick has managed minutes carefully with Rodri since his return. A win on Wednesday would open an eight-point gap over Atlético; a defeat would cut it to two. The match is an advanced fixture moved because both clubs will play in the Supercopa de España later in the season.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/plan-rodri-llega-tiempo-137029870"}
+      ],
+      "tweets": [
+        {"id": "2127490347047538787", "handle": "sport", "name": "Diario SPORT", "text": "🔑 El plan Rodri llega a tiempo"}
+      ]
+    },
+    {
+      "kicker": "Schedule",
+      "headline": "Squad to get a week off after Real Sociedad on 19 December",
+      "summary": "SPORT reported that Flick will give the players a week’s holiday after the Real Sociedad match on 19 December. They will return to training on 28 December. The break comes after a run that includes Atlético, Celta, Manchester City, Málaga and Sociedad.",
+      "body": "The festive period is the only clear window before the January restart. De Jong’s five-week absence means he will almost certainly miss the entire sequence and use the break for the final stages of his recovery. Several other players have carried minor issues through November. The club has not confirmed the dates officially, but the report from Ferran Correas in SPORT matches the usual pattern of a short winter pause after the last league match before Christmas. Training on 28 December would leave a short preparation period for the first fixture of 2027.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/jugadores-barca-tendran-semana-vacaciones-137016539"}
+      ],
+      "tweets": [
+        {"id": "2127407300360982589", "handle": "sport", "name": "Diario SPORT", "text": "🎄 Los jugadores del Barça tendrán una semana de vacaciones en Navidad"}
+      ]
+    },
+    {
+      "kicker": "Records",
+      "headline": "Raphinha on 22 goals in 17 games this season",
+      "summary": "Raphinha has scored 22 goals in 17 matches across all competitions, six more than he managed in the whole of last season. SPORT noted that Flick asked him why he always runs like that. The Brazilian remains clear in the Pichichi race after his hat-trick at Deportivo.",
+      "body": "The three goals at Riazor took him to 18 in La Liga alone. He has scored with both feet and his head in recent weeks and has been used as a forward under Flick. The club and SPORT both highlighted the volume of his contribution. With De Jong out and Fermín suspended, attacking options remain strong through Raphinha, Yamal, Olmo and Gordon. The next test is Atlético’s organised defence on Wednesday. Raphinha is also available for Brazil after his red card against Japan was served.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/raphinha-record-sorprende-flick-le-137015444"}
+      ],
+      "tweets": [
+        {"id": "2127392201244025228", "handle": "sport", "name": "Diario SPORT", "text": "🔥 Un Raphinha de récord sorprende hasta a Flick: \"Le pregunté por qué siempre corre así\""}
+      ]
+    },
+    {
+      "kicker": "Match",
+      "headline": "Atlético visit Spotify Camp Nou on Wednesday at 21:00",
+      "summary": "The advanced jornada 23 fixture against second-placed Atlético Madrid is set for 21:00 on 2 December at Spotify Camp Nou. Barça lead by five points. The club posted the viewing guide on Monday evening. Fermín is suspended; De Jong is out; Balde is available.",
+      "body": "The match was brought forward from February because both clubs are involved in the Supercopa de España. A home win would open an eight-point gap over Diego Simeone’s side. Atlético arrive after a solid run and will look to exploit any spaces left by the absence of De Jong’s covering ability. Flick’s press conference is scheduled for 13:00 CET on Tuesday. Official channels have already shared the broadcast information. The result will also shape the narrative heading into the Champions League meeting with Manchester City on 8 December.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico"}
+      ],
+      "tweets": [
+        {"id": "2127492864175141040", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "When and where to watch FC Barcelona v Atlético Madrid 🌍"}
+      ]
+    },
+    {
+      "kicker": "Training",
+      "headline": "Recovery session at Ciutat Esportiva with Balde and Christensen present",
+      "summary": "The squad held a recovery session on Monday after the 5-1 win at Deportivo. Players who featured most of the match worked in the gym; Balde joined part of the outdoor session. Campos and Orian Goren from the B team trained with the first team.",
+      "body": "The club’s official update confirmed the focus has already shifted to Atlético. Christensen completed the session without restrictions despite finishing the Riazor match with elbow discomfort. De Jong was not present and is following an individual recovery programme for the soleus. Tuesday’s session will be partially open to the media before Flick speaks. The return of Balde and the confirmation of De Jong’s absence are the two main team-news items heading into the midweek fixture. Bernal continues separate work.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico"},
+        {"label": "MARCA", "url": "https://www.marca.com/futbol/barcelona/2026/11/30/jong-pierde-resta-ano.html"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Context",
+      "headline": "Five points clear heading into the Atlético test",
+      "summary": "Barça sit on 39 points from 14 games after the 5-1 win at Deportivo. Atlético are second on 34 points, Real Madrid third on 33. The Wednesday result will either stretch the lead to eight or cut it to two.",
+      "body": "The gap is the largest the leaders have held this season. Real Madrid’s home defeat to Alavés and Atlético’s result at Elche opened the space. Flick’s side have scored 56 league goals. The advanced fixture means the table can shift significantly before the next full weekend of action. With De Jong missing and Fermín banned, the midfield will be thinner than it was for the Deportivo match, but the returns of Rodri, Christensen and now Balde give Flick more defensive options than he had a week ago. The club has not issued an official medical bulletin on De Jong; the timeline comes from SPORT, Mundo Deportivo and TV3.",
+      "sources": [
+        {"label": "El País", "url": "https://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.html"}
+      ],
+      "tweets": []
+    }
+  ]
+}
