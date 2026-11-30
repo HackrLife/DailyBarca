@@ -1,9 +1,9 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T15:34:33.894395+00:00",
+  "generated_at": "2026-11-30T20:12:47.907309+00:00",
   "source_pool": 50,
-  "articles_kept": 237,
-  "clusters": 198,
+  "articles_kept": 242,
+  "clusters": 196,
   "failed_sources": [
     "UEFA – Barcelona",
     "LaLiga – Barcelona",
@@ -11,7 +11,7 @@
     "Associated Press",
     "ESPN",
     "Sky Sports",
-    "FOX Sports",
+    "CBS Sports",
     "The Independent",
     "Goal",
     "Football España",
@@ -38,6 +38,69 @@
     "Opta Analyst"
   ],
   "stories": [
+    {
+      "headline": "Hansi Flick Confirms Critical Barcelona Injury Blow Just Days Before Atletico Clash",
+      "summary": "Hansi Flick Confirms Critical Barcelona Injury Blow Just Days Before Atletico Clash",
+      "source_count": 3,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "tier": "major"
+        },
+        {
+          "name": "FOX Sports",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Hansi Flick Confirms Critical Barcelona Injury Blow Just Days Before Atletico Clash",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 12,
+          "source": "FOX Sports",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Hansi Flick Confirms Critical Barcelona Injury Blow Just Days Before Atletico Clash The suspended Fermín López is not the only big name set to miss the vital La Liga bout.",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Hansi Flick Confirms Critical Barcelona Injury Blow Just Days Before Atletico Clash",
+          "url": "https://www.si.com/soccer/hansi-flick-critical-barcelona-injury-blow-days-before-atletico-clash",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
     {
       "headline": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Sabah—Champions League",
       "summary": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Sabah—Champions League",
@@ -102,6 +165,117 @@
       ]
     },
     {
+      "headline": "La tribuna de prensa del Spotify Camp Nou llevará el nombre de Joaquim Maria Puyal La tribuna de prensa del Spotify Camp Nou llevará el nombre de Joaquim Maria Puyal",
+      "summary": "El FC Barcelona dará el nombre de ' Tribuna Puyal ' a la futura tribuna de prensa del Spotify Camp Nou en reconocimiento a Joaquim Maria Puyal i Ortiga , según anunció el club barcelonista en un comunicado. Con sus retransmisiones de los partidos del Barça, Puyal retomó una tradición de periodismo deportivo en catalán interrumpida por la Guerra Civil. Contribuyó de manera decisiva a recuperar, nor",
+      "source_count": 3,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
+          "tier": "local"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697228/zona-prensa-spotify-camp-nou-llamara-tribuna-puyal-homenaje-periodista.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697228/zona-prensa-spotify-camp-nou-llamara-tribuna-puyal-homenaje-periodista.html",
+          "tier": "national"
+        },
+        {
+          "name": "Culemanía",
+          "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261130/spotify-camp-nou-barca-joaquim-maria-puyal/1003742816524_0.html",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "La tribuna de prensa del Spotify Camp Nou llevará el nombre de Joaquim Maria Puyal La tribuna de prensa del Spotify Camp Nou llevará el nombre de Joaquim Maria Puyal",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
+          "summary": "El FC Barcelona dará el nombre de ' Tribuna Puyal ' a la futura tribuna de prensa del Spotify Camp Nou en reconocimiento a Joaquim Maria Puyal i Ortiga , según anunció el club barcelonista en un comunicado. Con sus retransmisiones de los partidos del Barça, Puyal retomó una tradición de periodismo deportivo en catalán interrumpida por la Guerra Civil. Contribuyó de manera decisiva a recuperar, nor",
+          "published": "30 Nov 2026 15:19:37 +010030 Nov 2026 15:19:37 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "La zona de prensa del Spotify Camp Nou se llamará 'Tribuna Puyal' en homenaje al periodista La zona de prensa del Spotify Camp Nou se llamará 'Tribuna Puyal' en homenaje al periodista",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697228/zona-prensa-spotify-camp-nou-llamara-tribuna-puyal-homenaje-periodista.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697228/zona-prensa-spotify-camp-nou-llamara-tribuna-puyal-homenaje-periodista.html",
+          "summary": "El club azulgrana recoge el guante de la propuesta del periodista Josep Maria Deu El club azulgrana recoge el guante de la propuesta del periodista Josep Maria Deu",
+          "published": "30 Nov 2026 16:11:19 +010030 Nov 2026 16:11:19 +0100"
+        },
+        {
+          "source_id": 39,
+          "source": "Culemanía",
+          "tier": "specialist",
+          "lang": [
+            "es"
+          ],
+          "title": "La última novedad en el Spotify Camp Nou: el Barça bautiza las cabinas de prensa con el nombre de Joaquim Maria Puyal",
+          "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261130/spotify-camp-nou-barca-joaquim-maria-puyal/1003742816524_0.html",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona vs. Atletico Madrid Predicted Lineups: Alvarez Looks to Outshine Raphinha",
+      "summary": "Barcelona vs. Atletico Madrid Predicted Lineups: Alvarez Looks to Outshine Raphinha",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/barcelona-vs-atletico-madrid-predicted-lineups-12-2-26",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-vs-atletico-madrid-predicted-lineups-12-2-26",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs. Atletico Madrid Predicted Lineups: Alvarez Looks to Outshine Raphinha",
+          "url": "https://www.si.com/soccer/barcelona-vs-atletico-madrid-predicted-lineups-12-2-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs. Atletico Madrid Predicted Lineups: Alvarez Looks to Outshine Raphinha",
+          "url": "https://www.si.com/soccer/barcelona-vs-atletico-madrid-predicted-lineups-12-2-26",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
       "headline": "The Familiar Formula Liverpool Could Use to Sign Alejandro Balde—And Why It’s Legal",
       "summary": "The Familiar Formula Liverpool Could Use to Sign Alejandro Balde—And Why It’s Legal",
       "source_count": 2,
@@ -142,52 +316,6 @@
           ],
           "title": "The Familiar Formula Liverpool Could Use to Sign Alejandro Balde—And Why It’s Legal",
           "url": "https://www.si.com/soccer/familiar-formula-liverpool-use-sign-alejandro-balde-why-legal",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
-      "summary": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
-      "source_count": 2,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
-          "tier": "major"
-        },
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 10,
-          "source": "Sports Illustrated",
-          "tier": "major",
-          "lang": [
-            "en"
-          ],
-          "title": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
-          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
-          "summary": "",
-          "published": ""
-        },
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
-          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
           "summary": "",
           "published": ""
         }
@@ -240,8 +368,8 @@
       ]
     },
     {
-      "headline": "Bleacher Report Frenkie de Jong's latest calf setback couldn't have hit Hansi Flick at a worse time before Atletico Madrid everythingbarca.com 42m",
-      "summary": "Bleacher Report Frenkie de Jong's latest calf setback couldn't have hit Hansi Flick at a worse time before Atletico Madrid everythingbarca.com 42m",
+      "headline": "Bleacher Report Vitor Roque wins Copa Libertadores, earning Barcelona €1 million in the process everythingbarca.com 28m",
+      "summary": "Bleacher Report Vitor Roque wins Copa Libertadores, earning Barcelona €1 million in the process everythingbarca.com 28m",
       "source_count": 2,
       "languages": [
         "en"
@@ -249,12 +377,12 @@
       "sources": [
         {
           "name": "Bleacher Report",
-          "url": "https://everythingbarca.com/frenkie-de-jong-calf-injury-hansi-flick-midfield-barcelona-atletico-madrid?utm_source=bleacherreport&amp;utm_medium=referral",
+          "url": "https://everythingbarca.com/barcelona-get-a-surprise-1-million-boost-thanks-to-vitor-roque-s-copa-libertadores-win?utm_source=bleacherreport&amp;utm_medium=referral",
           "tier": "volume"
         },
         {
           "name": "Everything Barça",
-          "url": "https://everythingbarca.com/frenkie-de-jong-calf-injury-hansi-flick-midfield-barcelona-atletico-madrid",
+          "url": "https://everythingbarca.com/barcelona-get-a-surprise-1-million-boost-thanks-to-vitor-roque-s-copa-libertadores-win",
           "tier": "specialist"
         }
       ],
@@ -266,8 +394,8 @@
           "lang": [
             "en"
           ],
-          "title": "Bleacher Report Frenkie de Jong's latest calf setback couldn't have hit Hansi Flick at a worse time before Atletico Madrid everythingbarca.com 42m",
-          "url": "https://everythingbarca.com/frenkie-de-jong-calf-injury-hansi-flick-midfield-barcelona-atletico-madrid?utm_source=bleacherreport&amp;utm_medium=referral",
+          "title": "Bleacher Report Vitor Roque wins Copa Libertadores, earning Barcelona €1 million in the process everythingbarca.com 28m",
+          "url": "https://everythingbarca.com/barcelona-get-a-surprise-1-million-boost-thanks-to-vitor-roque-s-copa-libertadores-win?utm_source=bleacherreport&amp;utm_medium=referral",
           "summary": "",
           "published": ""
         },
@@ -278,16 +406,154 @@
           "lang": [
             "en"
           ],
-          "title": "Frenkie de Jong's latest calf setback couldn't have hit Hansi Flick at a worse time before Atletico Madrid",
-          "url": "https://everythingbarca.com/frenkie-de-jong-calf-injury-hansi-flick-midfield-barcelona-atletico-madrid",
+          "title": "Barcelona get a surprise €1 million boost thanks to Vitor Roque’s Copa Libertadores win",
+          "url": "https://everythingbarca.com/barcelona-get-a-surprise-1-million-boost-thanks-to-vitor-roque-s-copa-libertadores-win",
           "summary": "",
           "published": ""
         }
       ]
     },
     {
-      "headline": "www.barcablaugranes.com • 3h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
-      "summary": "www.barcablaugranes.com • 3h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
+      "headline": "Bleacher Report Barcelona prodigy’s potential return to former club deemed ‘impossible’ by Belgian coach barcauniversal.com 1h",
+      "summary": "Bleacher Report Barcelona prodigy’s potential return to former club deemed ‘impossible’ by Belgian coach barcauniversal.com 1h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://barcauniversal.com/barcelona-prodigys-potential-return-to-former-club-deemed-impossible-by-belgian-coach/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/barcelona-prodigys-potential-return-to-former-club-deemed-impossible-by-belgian-coach/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Barcelona prodigy’s potential return to former club deemed ‘impossible’ by Belgian coach barcauniversal.com 1h",
+          "url": "https://barcauniversal.com/barcelona-prodigys-potential-return-to-former-club-deemed-impossible-by-belgian-coach/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona prodigy’s potential return to former club deemed ‘impossible’ by Belgian coach",
+          "url": "https://barcauniversal.com/barcelona-prodigys-potential-return-to-former-club-deemed-impossible-by-belgian-coach/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 2h Barcelona star Ebrima Tunkara at the double as Spain’s Under-17s reach last 16 of World Cup Another impressive showing from the youngster.",
+      "summary": "www.barcablaugranes.com • 2h Barcelona star Ebrima Tunkara at the double as Spain’s Under-17s reach last 16 of World Cup Another impressive showing from the youngster.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-internationals/139479/ebrima-tunkara-double-spain-under-17-world-cup-uzbekistan?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-internationals/139479/ebrima-tunkara-double-spain-under-17-world-cup-uzbekistan",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 2h Barcelona star Ebrima Tunkara at the double as Spain’s Under-17s reach last 16 of World Cup Another impressive showing from the youngster.",
+          "url": "https://www.barcablaugranes.com/barcelona-internationals/139479/ebrima-tunkara-double-spain-under-17-world-cup-uzbekistan?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona star Ebrima Tunkara at the double as Spain’s Under-17s reach last 16 of World CupBarcelona star Ebrima Tunkara at the double as Spain’s Under-17s reach last 16 of World Cup",
+          "url": "https://www.barcablaugranes.com/barcelona-internationals/139479/ebrima-tunkara-double-spain-under-17-world-cup-uzbekistan",
+          "summary": "Ebrima Tunkara can’t stop scoring at the Under-17 World Cup and was at it again on Monday as Spain took on Uzbekistan in the Round of 32. The Barcelona youngster was named in the starting XI for the match alongside club-mates Jordi Pesquer, Îu Martinez and Sergi Mayans. Pesquer, who is also enjoying an impressive […]Ebrima Tunkara can’t stop scoring at the Under-17 World Cup and was at it again on",
+          "published": "2026-11-30T12:27:41-05:002026-11-30T12:27:41-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 4h Gossip: PSG eye loan move for Barcelona’s Karim Adeyemi amid injury crisis Luis Enrique’s side want reinforcements.",
+      "summary": "www.barcablaugranes.com • 4h Gossip: PSG eye loan move for Barcelona’s Karim Adeyemi amid injury crisis Luis Enrique’s side want reinforcements.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/139464/gossip-psg-loan-move-karim-adeyemi-amid-injury?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/139464/gossip-psg-loan-move-karim-adeyemi-amid-injury",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 4h Gossip: PSG eye loan move for Barcelona’s Karim Adeyemi amid injury crisis Luis Enrique’s side want reinforcements.",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/139464/gossip-psg-loan-move-karim-adeyemi-amid-injury?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Gossip: PSG eye loan move for Barcelona’s Karim Adeyemi amid injury crisisGossip: PSG eye loan move for Barcelona’s Karim Adeyemi amid injury crisis",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/139464/gossip-psg-loan-move-karim-adeyemi-amid-injury",
+          "summary": "Karim Adeyemi may have only been at Barcelona for a matter of months but the rumor mill is already claiming he could be on his way out of the club in the January transfer window. Paris Saint-Germain are on the look-out for attacking reinforcements after losing Desire Doue and Khvicha Kvaratskhelia to serious injuries and […]Karim Adeyemi may have only been at Barcelona for a matter of months but t",
+          "published": "2026-11-30T10:35:35-05:002026-11-30T10:35:35-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 8h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
+      "summary": "www.barcablaugranes.com • 8h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
       "source_count": 2,
       "languages": [
         "en"
@@ -312,7 +578,7 @@
           "lang": [
             "en"
           ],
-          "title": "www.barcablaugranes.com • 3h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
+          "title": "www.barcablaugranes.com • 8h Alejandro Balde returns to Barcelona training ahead of Atletico Madrid clash The defender has shaken off an ankle issue.",
           "url": "https://www.barcablaugranes.com/barcelona-team-news/139459/alejandro-balde-returns-training-ahead-of-atletico-madrid-clash?utm_source=bleacherreport&amp;utm_medium=referral",
           "summary": "",
           "published": ""
@@ -332,8 +598,8 @@
       ]
     },
     {
-      "headline": "www.barcablaugranes.com • 7h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
-      "summary": "www.barcablaugranes.com • 7h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
+      "headline": "www.barcablaugranes.com • 11h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
+      "summary": "www.barcablaugranes.com • 11h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
       "source_count": 2,
       "languages": [
         "en"
@@ -358,7 +624,7 @@
           "lang": [
             "en"
           ],
-          "title": "www.barcablaugranes.com • 7h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
+          "title": "www.barcablaugranes.com • 11h ‘Anything can happen’ - Raphinha sends warning to Barcelona ahead of Atletico Madrid test There’s still a long way to go.",
           "url": "https://www.barcablaugranes.com/barcelona-la-liga/139388/anything-can-happen-raphinha-sends-warning-to-barcelona-ahead-of-atletico-madrid-test?utm_source=bleacherreport&amp;utm_medium=referral",
           "summary": "",
           "published": ""
@@ -374,52 +640,6 @@
           "url": "https://www.barcablaugranes.com/barcelona-la-liga/139388/anything-can-happen-raphinha-sends-warning-to-barcelona-ahead-of-atletico-madrid-test",
           "summary": "Barcelona captain Raphinha has urged his team not to get carried away after Sunday’s 5-1 win over Deportivo in La Liga. The Catalans took full advantage of Real Madrid’s slip-up to move six points ahead of Los Blancos. They are also five clear of Atletico ahead of Wednesday’s clash with Diego Simeone’s side. Victory in […]Barcelona captain Raphinha has urged his team not to get carried away after ",
           "published": "2026-11-30T03:00:00-05:002026-11-30T03:00:00-05:00"
-        }
-      ]
-    },
-    {
-      "headline": "Three talking points ahead of Deportivo de A Coruna vs Barcelona | La Liga MD 14",
-      "summary": "Three talking points ahead of Deportivo de A Coruna vs Barcelona | La Liga MD 14",
-      "source_count": 2,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "Barça Universal",
-          "url": "https://barcauniversal.com/three-talking-points-ahead-of-deportivo-vs-barcelona-la-liga-md-14/",
-          "tier": "specialist"
-        },
-        {
-          "name": "Barça Blaugranes",
-          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/139293/four-talking-points-deportivo-raphinha",
-          "tier": "specialist"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 20,
-          "source": "Barça Universal",
-          "tier": "specialist",
-          "lang": [
-            "en"
-          ],
-          "title": "Three talking points ahead of Deportivo de A Coruna vs Barcelona | La Liga MD 14",
-          "url": "https://barcauniversal.com/three-talking-points-ahead-of-deportivo-vs-barcelona-la-liga-md-14/",
-          "summary": "",
-          "published": ""
-        },
-        {
-          "source_id": 21,
-          "source": "Barça Blaugranes",
-          "tier": "specialist",
-          "lang": [
-            "en"
-          ],
-          "title": "Four talking points from Deportivo 1-5 Barcelona as Raphinha & Lamine Yamal starFour talking points from Deportivo 1-5 Barcelona as Raphinha & Lamine Yamal star",
-          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/139293/four-talking-points-deportivo-raphinha",
-          "summary": "Barcelona headed to Riazor for the first time since 2018, looking for yet another three points to keep them at the top of La Liga. Hansi Flick’s side duly delivered with Raphinha bagging a hat-trick and Lamine Yamal and Dani Olmo also on target in another emphatic win. Dani Olmo shows his best side It’s […]Barcelona headed to Riazor for the first time since 2018, looking for yet another three poin",
-          "published": "2026-11-29T13:45:00-05:002026-11-29T13:45:00-05:00"
         }
       ]
     },
@@ -466,52 +686,6 @@
           "url": "https://barcablog.com/2026/11/raphinha-hat-trick-and-lamine-yamal-into-the-top-50-5-headlines-for-barcelona-vs-deportivo.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-hat-trick-and-lamine-yamal-into-the-top-50-5-headlines-for-barcelona-vs-deportivohttps://barcablog.com/2026/11/raphinha-hat-trick-and-lamine-yamal-into-the-top-50-5-headlines-for-barcelona-vs-deportivo.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-hat-trick-and-lamine-yamal-into-the-top-50-5-headlines-for-barcelona-vs-deportivo",
           "summary": "On episode 877, Barcelona celebrated its 127th birthday by demolishing Deportivo 5-1 behind Lamine Yamal, Dani Olmo, and Raphinha. Pierre-Emerick Aubameyang reminded Culers how fun he can be at the expense of Pau Cubarsi, but Barça turned up the heat and never looked back. Check out the Hristo Stoichkov profile on Patreon! New Store! – […] The post Raphinha Hat-Trick and Lamine Yamal into the Top ",
           "published": "Mon, 30 Nov 2026 05:06:33 +0000Mon, 30 Nov 2026 05:06:33 +0000"
-        }
-      ]
-    },
-    {
-      "headline": "La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal",
-      "summary": "El FC Barcelona dará el nombre de ' Tribuna Puyal ' a la futura tribuna de prensa del Spotify Camp Nou en reconocimiento a Joaquim Maria Puyal i Ortiga , según anunció el club barcelonista en un comunicado. Con sus retransmisiones de los partidos del Barça, Puyal retomó una tradición de periodismo deportivo en catalán interrumpida por la Guerra Civil. Contribuyó de manera decisiva a recuperar, nor",
-      "source_count": 2,
-      "languages": [
-        "es"
-      ],
-      "sources": [
-        {
-          "name": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
-          "tier": "local"
-        },
-        {
-          "name": "Culemanía",
-          "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261130/spotify-camp-nou-barca-joaquim-maria-puyal/1003742816524_0.html",
-          "tier": "specialist"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 26,
-          "source": "Mundo Deportivo",
-          "tier": "local",
-          "lang": [
-            "es"
-          ],
-          "title": "La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal La tribuna de prensa del Spotify Camp Nou se llamará Tribuna Joaquim Maria Puyal",
-          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261130/1004257408/tribuna-prensa-spotify-camp-nou-llamara-tribuna-joaquim-maria-puyal.html",
-          "summary": "El FC Barcelona dará el nombre de ' Tribuna Puyal ' a la futura tribuna de prensa del Spotify Camp Nou en reconocimiento a Joaquim Maria Puyal i Ortiga , según anunció el club barcelonista en un comunicado. Con sus retransmisiones de los partidos del Barça, Puyal retomó una tradición de periodismo deportivo en catalán interrumpida por la Guerra Civil. Contribuyó de manera decisiva a recuperar, nor",
-          "published": "30 Nov 2026 15:19:37 +010030 Nov 2026 15:19:37 +0100"
-        },
-        {
-          "source_id": 39,
-          "source": "Culemanía",
-          "tier": "specialist",
-          "lang": [
-            "es"
-          ],
-          "title": "La última novedad en el Spotify Camp Nou: el Barça bautiza las cabinas de prensa con el nombre de Joaquim Maria Puyal",
-          "url": "https://cronicaglobal.elespanol.com/culemania/palco/20261130/spotify-camp-nou-barca-joaquim-maria-puyal/1003742816524_0.html",
-          "summary": "",
-          "published": ""
         }
       ]
     },
@@ -608,6 +782,54 @@
           "url": "https://www.lavanguardia.com/deportes/futbol/20261129/11696407/preocupacion-barca-jong-lesionado-riazor-partido-barca-deportivo-soleo.htmlhttps://www.lavanguardia.com/deportes/futbol/20261129/11696407/preocupacion-barca-jong-lesionado-riazor-partido-barca-deportivo-soleo.html",
           "summary": "El futbolista neerlandés pide el cambio con dolor en el sóleo de la pierna izquierda El futbolista neerlandés pide el cambio con dolor en el sóleo de la pierna izquierda",
           "published": "29 Nov 2026 20:38:42 +010029 Nov 2026 20:38:42 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "El Barcelona pierde a De Jong hasta 2027 y Flick tendrá que recomponer otra vez el centro del campoEl Barcelona pierde a De Jong hasta 2027 y Flick tendrá que recomponer otra vez el centro del campo",
+      "summary": "El centrocampista, que había recuperado la confianza del técnico tras un verano de recelos con los servicios médicos, se perderá el duelo ante el Atlético. Su vuelta no se espera hasta 2027El centrocampista, que había recuperado la confianza del técnico tras un verano de recelos con los servicios médicos, se perderá el duelo ante el Atlético. Su vuelta no se espera hasta 2027",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.htmlhttps://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.html",
+          "tier": "national"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 30,
+          "source": "El País",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "El Barcelona pierde a De Jong hasta 2027 y Flick tendrá que recomponer otra vez el centro del campoEl Barcelona pierde a De Jong hasta 2027 y Flick tendrá que recomponer otra vez el centro del campo",
+          "url": "https://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.htmlhttps://elpais.com/deportes/futbol/2026-11-30/el-barcelona-pierde-a-de-jong-durante-un-mes-y-flick-tendra-que-recomponer-otra-vez-el-centro-del-campo.html",
+          "summary": "El centrocampista, que había recuperado la confianza del técnico tras un verano de recelos con los servicios médicos, se perderá el duelo ante el Atlético. Su vuelta no se espera hasta 2027El centrocampista, que había recuperado la confianza del técnico tras un verano de recelos con los servicios médicos, se perderá el duelo ante el Atlético. Su vuelta no se espera hasta 2027",
+          "published": "Mon, 30 Nov 2026 18:03:58 GMTMon, 30 Nov 2026 18:03:58 GMT"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Flick pierde a De Jong hasta 2027 por una lesión muscular Flick pierde a De Jong hasta 2027 por una lesión muscular",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261130/11697141/flick-pierde-jong-2027-lesion-muscular.html",
+          "summary": "El holandés estará entre cinco y seis semanas de baja por sus problemas en el gemelo interno de la pierna izquierda El holandés estará entre cinco y seis semanas de baja por sus problemas en el gemelo interno de la pierna izquierda",
+          "published": "30 Nov 2026 18:16:54 +010030 Nov 2026 18:16:54 +0100"
         }
       ]
     },
@@ -790,59 +1012,6 @@
       ]
     },
     {
-      "headline": "Barça Universal 27m 📲 Gavi via IG. View on X",
-      "summary": "Barça Universal 27m 📲 Gavi via IG. View on X",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "Bleacher Report",
-          "url": "https://twitter.com/BarcaUniversal/status/2127418942860009584",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 16,
-          "source": "Bleacher Report",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Barça Universal 27m 📲 Gavi via IG. View on X",
-          "url": "https://twitter.com/BarcaUniversal/status/2127418942860009584",
-          "summary": "",
-          "published": ""
-        },
-        {
-          "source_id": 16,
-          "source": "Bleacher Report",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Barça Universal 28m 📲 Pedri’s girlfriend via IG. View on X",
-          "url": "https://twitter.com/BarcaUniversal/status/2127418697728078000",
-          "summary": "",
-          "published": ""
-        },
-        {
-          "source_id": 16,
-          "source": "Bleacher Report",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Barça Universal 28m 📲 Pedri’s girlfriend via IG. ❤️ View on X",
-          "url": "https://twitter.com/BarcaUniversal/status/2127418812257722815",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
       "headline": "Deportivo vs Barcelona: La Liga preview, predictions, team news and TV info",
       "summary": "Deportivo vs Barcelona: La Liga preview, predictions, team news and TV info",
       "source_count": 1,
@@ -896,41 +1065,82 @@
       ]
     },
     {
-      "headline": "Barcelona President Joan Laporta Takes Fresh Swipe at Real Madrid Counterpart",
-      "summary": "Barcelona President Joan Laporta Takes Fresh Swipe at Real Madrid Counterpart",
+      "headline": "Bleacher Report Barcelona star ruled out until 2027 with injury - Get Spanish Football News getfootballnewsspain.com 11m",
+      "summary": "Bleacher Report Barcelona star ruled out until 2027 with injury - Get Spanish Football News getfootballnewsspain.com 11m",
       "source_count": 1,
       "languages": [
         "en"
       ],
       "sources": [
         {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/barcelona-president-joan-laporta-fresh-swipe-real-madrid-counterpart",
+          "name": "Bleacher Report",
+          "url": "https://getfootballnewsspain.com/barcelona-star-ruled-out-until-2027-with-injury/?utm_source=bleacherreport&amp;utm_medium=referral",
           "tier": "volume"
         }
       ],
       "articles": [
         {
-          "source_id": 15,
-          "source": "90min",
+          "source_id": 16,
+          "source": "Bleacher Report",
           "tier": "volume",
           "lang": [
             "en"
           ],
-          "title": "Barcelona President Joan Laporta Takes Fresh Swipe at Real Madrid Counterpart",
-          "url": "https://www.si.com/soccer/barcelona-president-joan-laporta-fresh-swipe-real-madrid-counterpart",
+          "title": "Bleacher Report Barcelona star ruled out until 2027 with injury - Get Spanish Football News getfootballnewsspain.com 11m",
+          "url": "https://getfootballnewsspain.com/barcelona-star-ruled-out-until-2027-with-injury/?utm_source=bleacherreport&amp;utm_medium=referral",
           "summary": "",
           "published": ""
         },
         {
-          "source_id": 15,
-          "source": "90min",
+          "source_id": 16,
+          "source": "Bleacher Report",
           "tier": "volume",
           "lang": [
             "en"
           ],
-          "title": "La Liga President Takes Wild Swipe at Real Madrid Amid Fresh Barcelona Controversy",
-          "url": "https://www.si.com/soccer/la-liga-president-swipe-real-madrid-amid-barcelona-controversy",
+          "title": "Bleacher Report Barcelona name asking price for Alejandro Balde - Get Spanish Football News getfootballnewsspain.com 11m",
+          "url": "https://getfootballnewsspain.com/barcelona-name-asking-price-for-alejandro-balde/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "ESPN FC 1d @ESPNFC THE INCREDIBLE SCORING MACHINE, RAPHINHA 🔥 View on X",
+      "summary": "ESPN FC 1d @ESPNFC THE INCREDIBLE SCORING MACHINE, RAPHINHA 🔥 View on X",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://twitter.com/ESPNFC/status/2127085989730361356",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "ESPN FC 1d @ESPNFC THE INCREDIBLE SCORING MACHINE, RAPHINHA 🔥 View on X",
+          "url": "https://twitter.com/ESPNFC/status/2127085989730361356",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "ESPN FC 1d @ESPNFC Another glorious Barcelona goal! Lamine hangs it in the air for Raphinha 🔥 View on X",
+          "url": "https://twitter.com/ESPNFC/status/2127077657405739278",
           "summary": "",
           "published": ""
         }
@@ -1019,6 +1229,47 @@
       ]
     },
     {
+      "headline": "Barcelona playmaker to start against Atletico Madrid after seizing his opportunity vs Deportivo",
+      "summary": "Barcelona playmaker to start against Atletico Madrid after seizing his opportunity vs Deportivo",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/barcelona-playmaker-to-start-against-atletico-madrid-after-seizing-his-opportunity-vs-deportivo/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona playmaker to start against Atletico Madrid after seizing his opportunity vs Deportivo",
+          "url": "https://barcauniversal.com/barcelona-playmaker-to-start-against-atletico-madrid-after-seizing-his-opportunity-vs-deportivo/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona heavyweight set to start against Atletico Madrid after recent return from injury",
+          "url": "https://barcauniversal.com/barcelona-heavyweight-set-to-start-against-atletico-madrid-after-recent-return-from-injury/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
       "headline": "Lamine, Raphinha start in a 4-2-3-1: How Barcelona can line up against Deportivo de A Coruna",
       "summary": "Lamine, Raphinha start in a 4-2-3-1: How Barcelona can line up against Deportivo de A Coruna",
       "source_count": 1,
@@ -1056,6 +1307,47 @@
           "url": "https://barcauniversal.com/gavi-balde-start-in-a-4-2-3-1-how-barcelona-could-line-up-against-sabah/",
           "summary": "",
           "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona rule Frenkie de Jong out for a month with calf injuryBarcelona rule Frenkie de Jong out for a month with calf injury",
+      "summary": "Barcelona midfielder Frenkie de Jong has undergone tests on a calf injury sustained against Deportivo on Sunday and will be out for around a month. The midfielder had to come off in the second half of the 5-1 victory at the Riazor Stadium and is now set for more time on the sidelines. Barcelona are […]Barcelona midfielder Frenkie de Jong has undergone tests on a calf injury sustained against Depor",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/139454/frenkie-de-jong-calf-injury-update-deportivo",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona rule Frenkie de Jong out for a month with calf injuryBarcelona rule Frenkie de Jong out for a month with calf injury",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/139454/frenkie-de-jong-calf-injury-update-deportivo",
+          "summary": "Barcelona midfielder Frenkie de Jong has undergone tests on a calf injury sustained against Deportivo on Sunday and will be out for around a month. The midfielder had to come off in the second half of the 5-1 victory at the Riazor Stadium and is now set for more time on the sidelines. Barcelona are […]Barcelona midfielder Frenkie de Jong has undergone tests on a calf injury sustained against Depor",
+          "published": "2026-11-30T10:47:14-05:002026-11-30T10:47:14-05:00"
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona fear Frenkie de Jong out for rest of 2026 after picking up injury vs DeportivoBarcelona fear Frenkie de Jong out for rest of 2026 after picking up injury vs Deportivo",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/139415/fear-frenkie-de-jong-out-for-rest-2026-injury",
+          "summary": "Barcelona fear that Frenkie de Jong will not play again this year after picking up an injury during Sunday’s win over Deportivo. The Dutchman had to go off in the second half of the match, with Hansi Flick confirming afterwards he had suffered a calf problem. According to Catalunya Radio, the “first scans” carried out […]Barcelona fear that Frenkie de Jong will not play again this year after picki",
+          "published": "2026-11-29T19:00:00-05:002026-11-29T19:00:00-05:00"
         }
       ]
     },
@@ -1734,35 +2026,6 @@
       ]
     },
     {
-      "headline": "Deportivo vs. Barcelona: La Liga Match Highlights (11/29) - Scoreline",
-      "summary": "Deportivo vs. Barcelona: La Liga Match Highlights (11/29) - Scoreline",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/watch/soccer/video/deportivo-vs-barcelona-la-liga-match-highlights-1129-scoreline?ftag=CBS-16-10aci9g",
-          "tier": "major"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 11,
-          "source": "CBS Sports",
-          "tier": "major",
-          "lang": [
-            "en"
-          ],
-          "title": "Deportivo vs. Barcelona: La Liga Match Highlights (11/29) - Scoreline",
-          "url": "https://www.cbssports.com/watch/soccer/video/deportivo-vs-barcelona-la-liga-match-highlights-1129-scoreline?ftag=CBS-16-10aci9g",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
       "headline": "Lamine Yamal Makes Barcelona History, Matches Incredible Kylian Mbappe Record",
       "summary": "Lamine Yamal Makes Barcelona History, Matches Incredible Kylian Mbappe Record",
       "source_count": 1,
@@ -1850,8 +2113,8 @@
       ]
     },
     {
-      "headline": "Hansi Flick ‘Dismisses’ Serial Title Winner in Barcelona’s Center Back Search",
-      "summary": "Hansi Flick ‘Dismisses’ Serial Title Winner in Barcelona’s Center Back Search",
+      "headline": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
+      "summary": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
       "source_count": 1,
       "languages": [
         "en"
@@ -1859,7 +2122,7 @@
       "sources": [
         {
           "name": "90min",
-          "url": "https://www.si.com/soccer/hansi-flick-serial-title-winner-barcelona-center-back",
+          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
           "tier": "volume"
         }
       ],
@@ -1871,153 +2134,8 @@
           "lang": [
             "en"
           ],
-          "title": "Hansi Flick ‘Dismisses’ Serial Title Winner in Barcelona’s Center Back Search",
-          "url": "https://www.si.com/soccer/hansi-flick-serial-title-winner-barcelona-center-back",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "Barcelona Player Ratings vs. Sabah: Gordon’s Landmark Achievement Steals the Show",
-      "summary": "Barcelona Player Ratings vs. Sabah: Gordon’s Landmark Achievement Steals the Show",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-sabah-11-25-26",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Barcelona Player Ratings vs. Sabah: Gordon’s Landmark Achievement Steals the Show",
-          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-sabah-11-25-26",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "Fermin Lopez’s Suspension Verdict Leaves Barcelona Reeling Ahead of Atletico Clash",
-      "summary": "Fermin Lopez’s Suspension Verdict Leaves Barcelona Reeling Ahead of Atletico Clash",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/fermin-lopez-suspension-leaves-barcelona-reeling",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Fermin Lopez’s Suspension Verdict Leaves Barcelona Reeling Ahead of Atletico Clash",
-          "url": "https://www.si.com/soccer/fermin-lopez-suspension-leaves-barcelona-reeling",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "Sabah vs. Barcelona Predictions: La Blaugrana Chase Big Win Even Without Star Man",
-      "summary": "Sabah vs. Barcelona Predictions: La Blaugrana Chase Big Win Even Without Star Man",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/sabah-vs-barcelona-predictions-la-blaugrana-big-win-without-star-11-25-26",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Sabah vs. Barcelona Predictions: La Blaugrana Chase Big Win Even Without Star Man",
-          "url": "https://www.si.com/soccer/sabah-vs-barcelona-predictions-la-blaugrana-big-win-without-star-11-25-26",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "Champions League Predictions 11/25: Pochettino’s Man Utd in Portugal, Barcelona Eye Goal Glut",
-      "summary": "Champions League Predictions 11/25: Pochettino’s Man Utd in Portugal, Barcelona Eye Goal Glut",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/champions-league-predictions-11-25-26-man-utd-barcelona",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "Champions League Predictions 11/25: Pochettino’s Man Utd in Portugal, Barcelona Eye Goal Glut",
-          "url": "https://www.si.com/soccer/champions-league-predictions-11-25-26-man-utd-barcelona",
-          "summary": "",
-          "published": ""
-        }
-      ]
-    },
-    {
-      "headline": "The 30 Best Barcelona Players of All Time—Ranked",
-      "summary": "The 30 Best Barcelona Players of All Time—Ranked",
-      "source_count": 1,
-      "languages": [
-        "en"
-      ],
-      "sources": [
-        {
-          "name": "90min",
-          "url": "https://www.si.com/soccer/best-barcelona-players-of-all-time-ranked",
-          "tier": "volume"
-        }
-      ],
-      "articles": [
-        {
-          "source_id": 15,
-          "source": "90min",
-          "tier": "volume",
-          "lang": [
-            "en"
-          ],
-          "title": "The 30 Best Barcelona Players of All Time—Ranked",
-          "url": "https://www.si.com/soccer/best-barcelona-players-of-all-time-ranked",
+          "title": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
+          "url": "https://www.si.com/soccer/transfer-rumors-rashford-man-utd-escape-arsenal-back-alvarez",
           "summary": "",
           "published": ""
         }
