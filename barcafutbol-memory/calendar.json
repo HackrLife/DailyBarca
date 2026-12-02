@@ -255,9 +255,9 @@
     "round": 23,
     "home": "FC Barcelona",
     "away": "Atlético Madrid",
-    "score": null,
-    "status": "notstarted",
-    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
+    "score": "2-1",
+    "status": "finished",
+    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming); result from teamDetails 2817 run jaY2wSicU7fb1i1IX, dataset 1zu6nKQVJBkE05VZB, 2026-12-02T23:36Z"
   },
   {
     "eventId": 16462494,
