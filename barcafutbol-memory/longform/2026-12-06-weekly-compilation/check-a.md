@@ -1,6 +1,6 @@
-# Check A (data), ROUND 2: weekly compilation, 6 Dec 2026
+# Check A (data), ROUND 3: weekly compilation, 6 Dec 2026
 
-This is a re-run on the revised draft.md and notes.md (after fixes.md). All raw values were re-extracted in Python; the quotes were re-checked against the pages fetched with apify/web-fetch on 5 Dec at about 23:44 UTC. Rows from round 1 whose draft text is unchanged were re-confirmed. Rows whose text changed are listed in the ROUND-2 section below and override the round-1 rows.
+This is a full re-run on the current draft.md (md5 07be9251…) and notes.md (md5 3722a4c3…). I re-read every line of the trace-stripped text and re-checked every number against the raw files. Rows R13 and R17 are now superseded by R31 and R32. All raw values were re-extracted in Python; the quotes were re-checked against the pages fetched with apify/web-fetch on 5 Dec at about 23:44 UTC. Rows from round 1 whose draft text is unchanged were re-confirmed. Rows whose text changed are listed in the ROUND-2 section below and override the round-1 rows.
 
 Checker A, independent of the writer. Every figure was taken from raw/*.json with my own Python (`python3 -I`), not from notes.md or the src comments. Every article was opened with apify/web-fetch on 5 Dec 2026 at about 23:44 UTC. WebFetch could not reach any of the five hosts. draft.md was not edited.
 
@@ -161,11 +161,11 @@ Checker A, independent of the writer. Every figure was taken from raw/*.json wit
 | R10 | "mostly closed"; "never arrived, at least not as a completed through ball" | g2 i2 accurateThroughBall away | 0 | PASS |
 | R11 | Martín numbers (6/4 duels, 2/2 tackles, 5 clearances, 4/0 long balls, 6.7) | home[4] | unchanged | PASS |
 | R12 | Thirty-one clearances (team) | g5 i4 totalClearance homeValue | 31 | PASS |
-| R13 | "Thirty-one clearances is not how this team usually defends" | none: no season or average Barça clearance figure in raw/ (runs.md says the Barça team dataset was not read) | untraced comparison | **FAIL (E-A1)** |
+| R13 | (superseded by R31) | | | n/a |
 | R14 | "It had the ball and the better chances" | g0 ballPossession; g0 expectedGoals; g0 bigChanceCreated | 57% vs 43%; xG 2.56 vs 0.57; big chances 6 vs 1 | PASS |
 | R15 | Ara date 2 December 2026 | Ara datePublished | 2026-12-02 23:32 CET | PASS |
 | R16 | Ara: "differential talent" of Lamine Yamal | Ara page | "not having the differential talent of Lamine Yamal to truly threaten Joan Garcia" | PASS |
-| R17 | "Atlético pressed better after the break but never truly threatened Joan García" | Ara page; atleti_statistics | Ara's line covers only the spell after the restart, before the 2-0. Atlético scored in the 88th minute (Jonathan David, The Athletic and El Debate), had xGOT 0.87 and forced 4 saves. Stated without qualification, the sentence is false for the match as a whole. | **FAIL (E-A2)** |
+| R17 | (superseded by R32) | | | n/a |
 | R18 | "one of their own promising attacks ended with Barça's second goal" | Ara page | "from an action that promised danger for the blue and garnet goalkeeper, the 2-0 was born" | PASS |
 | R19 | Ara translation caveat kept once | Ara page | "Unverified translation" | PASS |
 | R20 | Pedri 12.24 km, more ground than any other Barça player | km for all home players | Pedri 12.24, then Eric García 10.67, Raphinha 10.25 | PASS |
@@ -180,13 +180,21 @@ Checker A, independent of the writer. Every figure was taken from raw/*.json wit
 | R29 | notes.md title options use "Barça" | notes | yes | PASS |
 | R30 | Sofascore and the three banned handles absent from draft.md | grep | 0 hits | PASS |
 
-## Count (round 2)
+## ROUND 3: changed items
 
-Checked: 131 rows (101 round-1 rows, re-confirmed or overridden by a round-2 row, plus 30 round-2 rows). Passed: 129. Failed: 2.
+| # | Claim | Source | Raw value | Result |
+|---|---|---|---|---|
+| R31 | "Thirty-one clearances, more than twice Atlético's 14, says how Barça chose to defend." | atleti_statistics g5 i4 totalClearance home/away | 31 / 14; 31/14 = 2.21 (recomputed), which is more than twice; like-for-like stat | PASS |
+| R32 | "Atlético pressed better after the break but, until the 2-0, never truly threatened Joan García" | Ara page | "After the restart ... came out sharper in their pressing, but ... not having the differential talent of Lamine Yamal to truly threaten Joan Garcia"; the 2-0 followed, and David scored in the 88th | PASS |
+| R33 | Ara caveat: "(Ara's English edition, which Ara labels an unverified translation of the Catalan.)" | Ara page | "Unverified translation" label, CAT/CAST originals | PASS |
+| R34 | "And Adeyemi ran at Marcos Alonso all first half." | celta_lineups away[3].minutesPlayed; La Vanguardia | Alonso 45 min (replaced by Galán, min. 46); Adeyemi "un avión al lado del veterano Marcos Alonso" | PASS |
+| R35 | Full re-scan of every other number, name, date and quote in the current draft.md and notes.md | raw/*.json, the 5 pages, calendar.json | all values match the R1-R30 and round-1 rows | PASS |
+| R36 | Sofascore and the banned handles absent from draft.md | grep | 0 hits | PASS |
 
-## Open errors (exact fixes)
+## Count (round 3)
 
-- **E-A1 (El Debate section, untraced comparison):** "Thirty-one clearances is not how this team usually defends." No raw file holds a baseline. Fix: replace it with "Thirty-one clearances against Atlético's 14." (atleti_statistics g5 i4: home 31, away 14). Alternatively, delete the clause, or read the Barça team dataset and trace a season average.
-- **E-A2 (Ara section, overstatement):** "Atlético pressed better after the break but never truly threatened Joan García". Fix: "Atlético pressed better after the break but, until the 2-0, never truly threatened Joan García". This matches Ara's context and leaves room for David's 88th-minute goal.
+Checked: 135 rows (101 round-1 rows, 28 live round-2 rows, 6 round-3 rows; R13 and R17 are superseded). Passed: 135. Failed: 0.
 
-The round-1 advisories are resolved: the typo is fixed and the Ara date is now 2 Dec.
+## Open errors
+
+None. E-A1 and E-A2 are closed.
