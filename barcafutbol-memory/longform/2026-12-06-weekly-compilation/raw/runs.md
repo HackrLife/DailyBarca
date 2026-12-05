@@ -18,3 +18,6 @@ Not read this run: Barça team dataset zX75BGWkPEIcc3FH7 (run ddiz90nIpLUSsPE9S)
 
 Derived figures (computed in code from the raw files):
 - Rodri pass accuracy vs Atlético = accuratePass / totalPass = 76 / 80 = 95%.
+
+## Checker B fixes (6 Dec)
+No new raw reads were needed. The new numbers (Atlético woodwork 2, Eric García 10.67 km, Raphinha 34 minutes, Lamine 1 goal, the 31 clearances spelled out) all trace to files already in raw/. Checker B's own re-pull is in checkb/ (run zIkEQWbilE39Xg3SJ, dataset 7GakPeH4lz0rt1mcI) and matched 43 of 43 values.
