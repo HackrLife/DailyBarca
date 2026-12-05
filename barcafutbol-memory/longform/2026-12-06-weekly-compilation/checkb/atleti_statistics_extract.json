@@ -1,0 +1,7 @@
+{"note":"Extract of get-dataset-items fields=id,statistics limit=1 offset=1 (event 16462558), period ALL. Full response was returned inline (not spilled to disk); items used by the draft copied verbatim plus context items.","datasetId":"7GakPeH4lz0rt1mcI","runId":"zIkEQWbilE39Xg3SJ","period":"ALL","items":{
+"Match overview":{"ballPossession":[57,43],"expectedGoals":[2.56,0.57],"bigChanceCreated":[6,1],"totalShotsOnGoal":[13,10],"passes":[620,458]},
+"Shots":{"shotsOnGoal":[7,5],"expectedGoalsOnTarget":[2.32,0.87],"hitWoodwork":[0,2]},
+"Attack (groups[2])":{"statisticsItems[2] accurateThroughBall":[4,0]},
+"Passes (groups[3])":{"statisticsItems[5] accurateCross":{"home":"1/6","away":"3/13","awayValue":3,"awayTotal":13}},
+"Defending (groups[5])":{"statisticsItems[4] totalClearance":[31,14]},
+"halves":{"1ST":{"clearances":[14,9],"xG":[1.18,0.28]},"2ND":{"clearances":[17,5],"xG":[1.37,0.29]}}}}
