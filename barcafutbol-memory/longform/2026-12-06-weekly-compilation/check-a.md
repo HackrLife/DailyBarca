@@ -1,4 +1,6 @@
-# Check A (data): weekly compilation, 6 Dec 2026
+# Check A (data), ROUND 2: weekly compilation, 6 Dec 2026
+
+This is a re-run on the revised draft.md and notes.md (after fixes.md). All raw values were re-extracted in Python; the quotes were re-checked against the pages fetched with apify/web-fetch on 5 Dec at about 23:44 UTC. Rows from round 1 whose draft text is unchanged were re-confirmed. Rows whose text changed are listed in the ROUND-2 section below and override the round-1 rows.
 
 Checker A, independent of the writer. Every figure was taken from raw/*.json with my own Python (`python3 -I`), not from notes.md or the src comments. Every article was opened with apify/web-fetch on 5 Dec 2026 at about 23:44 UTC. WebFetch could not reach any of the five hosts. draft.md was not edited.
 
@@ -143,16 +145,48 @@ Checker A, independent of the writer. Every figure was taken from raw/*.json wit
 | 100 | Sofascore not named in draft.md (body, headline, standfirst, comments) | grep | 0 hits (notes.md only, in the internal flags for Dev) | PASS |
 | 101 | No @DKostanjsak, @NealGardner_ or @RobyPoto | grep draft.md and notes.md | 0 hits | PASS |
 
-## Count
+## ROUND 2: new and changed items
 
-Checked: 101. Passed: 101. Failed: 0.
+| # | Claim (revised draft) | Source | Raw value | Result |
+|---|---|---|---|---|
+| R1 | Headline now reads "Barça" | draft | consistent with the body | PASS |
+| R2 | Intro: "post-match press conference", "twenty minutes" | The Athletic page | "Simeone said in his post-match press conference"; "like 20 minutes" | PASS |
+| R3 | Intro: "a December without him" | The Athletic page | "out until after the Christmas break" / "out until 2027" | PASS |
+| R4 | All "(VERIFIED)" tags removed; all quotes re-checked word for word (Flick EN, Simeone, Ballús closing line, "una especie de agujero negro", Flick ES on Martín, "Better to stop now than later.", baton/broom, "Huérfano de Lamine Yamal") | 5 pages | all exact | PASS |
+| R5 | Lamine scored the second goal | atleti_lineups home[7].goals; The Athletic | 1; "his second goal put Barcelona in the clear", "curling into the far corner in the 50th minute" | PASS |
+| R6 | "the curler for the second goal" | The Athletic | "curling into the far corner" | PASS |
+| R7 | Lamine 8.2 is the match's top rating | details + all ratings | 8.2, next highest 7.5 | PASS |
+| R8 | SPORT: most goals came from the one move, nearly all of those down Barça's left | SPORT page | 11 of 18; 9 of the 11 down Barça's left | PASS |
+| R9 | Atlético hit the woodwork twice | atleti_statistics g1 i4 hitWoodwork awayValue | 2 | PASS |
+| R10 | "mostly closed"; "never arrived, at least not as a completed through ball" | g2 i2 accurateThroughBall away | 0 | PASS |
+| R11 | Martín numbers (6/4 duels, 2/2 tackles, 5 clearances, 4/0 long balls, 6.7) | home[4] | unchanged | PASS |
+| R12 | Thirty-one clearances (team) | g5 i4 totalClearance homeValue | 31 | PASS |
+| R13 | "Thirty-one clearances is not how this team usually defends" | none: no season or average Barça clearance figure in raw/ (runs.md says the Barça team dataset was not read) | untraced comparison | **FAIL (E-A1)** |
+| R14 | "It had the ball and the better chances" | g0 ballPossession; g0 expectedGoals; g0 bigChanceCreated | 57% vs 43%; xG 2.56 vs 0.57; big chances 6 vs 1 | PASS |
+| R15 | Ara date 2 December 2026 | Ara datePublished | 2026-12-02 23:32 CET | PASS |
+| R16 | Ara: "differential talent" of Lamine Yamal | Ara page | "not having the differential talent of Lamine Yamal to truly threaten Joan Garcia" | PASS |
+| R17 | "Atlético pressed better after the break but never truly threatened Joan García" | Ara page; atleti_statistics | Ara's line covers only the spell after the restart, before the 2-0. Atlético scored in the 88th minute (Jonathan David, The Athletic and El Debate), had xGOT 0.87 and forced 4 saves. Stated without qualification, the sentence is false for the match as a whole. | **FAIL (E-A2)** |
+| R18 | "one of their own promising attacks ended with Barça's second goal" | Ara page | "from an action that promised danger for the blue and garnet goalkeeper, the 2-0 was born" | PASS |
+| R19 | Ara translation caveat kept once | Ara page | "Unverified translation" | PASS |
+| R20 | Pedri 12.24 km, more ground than any other Barça player | km for all home players | Pedri 12.24, then Eric García 10.67, Raphinha 10.25 | PASS |
+| R21 | Eric García 10.67 km | home[3].kilometersCovered | 10.67 | PASS |
+| R22 | Touches comparison removed | draft | not present | PASS |
+| R23 | Gordon "wasteful again in the first half" | La Vanguardia | missed a gift from Adeyemi in the first half; "incapaz de acertar" | PASS |
+| R24 | Adeyemi "ran at Marcos Alonso all first half" | celta_lineups away[3] minutesPlayed; La Vanguardia | Alonso played 45 minutes (off at half-time) | PASS |
+| R25 | Raphinha on for 34 minutes | celta home[12].minutesPlayed | 34 | PASS |
+| R26 | Raphinha had the match's top rating, 8.4 | details POTM; all Celta-match ratings | 8.4; next Gavi 8.0, Gordon 7.9 | PASS |
+| R27 | Adeyemi 7.4, 6 key passes, 2 big chances created, 1 assist, 4 shots, 1.13 xG, 0 goals | celta home[8] | unchanged | PASS |
+| R28 | notes.md: Ara 2 Dec 23:32 CET; "publication dates in Spanish time" | pages | Athletic 06:12 CET on 3 Dec, SPORT 1 Dec, El Debate 5 Dec 04:30, LV 5 Dec 23:08 | PASS |
+| R29 | notes.md title options use "Barça" | notes | yes | PASS |
+| R30 | Sofascore and the three banned handles absent from draft.md | grep | 0 hits | PASS |
 
-## Open errors
+## Count (round 2)
 
-None on data, attribution or quotes.
+Checked: 131 rows (101 round-1 rows, re-confirmed or overridden by a round-2 row, plus 30 round-2 rows). Passed: 129. Failed: 2.
 
-## Advisories (not data errors; the editor decides)
+## Open errors (exact fixes)
 
-- **A1, copy typo:** Section 1 reads "It it earned him the match's top rating". Fix: change it to "It earned him the match's top rating".
-- **A2, Ara date:** the page byline shows 03/12/2026 00:10, which is the update time. Ara's datePublished is 2 Dec 2026 23:32 CET. "3 December 2026" matches what readers see on the page. If the house rule is the original publication time, change it to "2 December 2026".
-- **A3, Lamine finishing:** "The finishing made the difference" is supported by the numbers (0.23 xG, 0.64 xGOT, 1 goal). Note that the penalty he won was scored by Raphinha, so the 0.23 xG covers only Lamine's own 3 shots, which is correct.
+- **E-A1 (El Debate section, untraced comparison):** "Thirty-one clearances is not how this team usually defends." No raw file holds a baseline. Fix: replace it with "Thirty-one clearances against Atlético's 14." (atleti_statistics g5 i4: home 31, away 14). Alternatively, delete the clause, or read the Barça team dataset and trace a season average.
+- **E-A2 (Ara section, overstatement):** "Atlético pressed better after the break but never truly threatened Joan García". Fix: "Atlético pressed better after the break but, until the 2-0, never truly threatened Joan García". This matches Ara's context and leaves room for David's 88th-minute goal.
+
+The round-1 advisories are resolved: the typo is fixed and the Ara date is now 2 Dec.
