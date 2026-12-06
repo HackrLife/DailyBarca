@@ -1,120 +1,84 @@
-# Check B: Barcelona 4-1 Celta Vigo (16462494), analysis, visuals, structure, prose
+# Check B, round 2: Barcelona 4-1 Celta Vigo (16462494)
 
-Checker B, 6 Dec 2026. Independent of the writer and of checker A. No edits made to draft, thread or charts. Nothing committed.
+Checker B, 6 Dec 2026. This is a full pass on the files as they stand after `fixes-r1.md`. Nothing was edited and nothing was committed.
 
-## 1. Independent re-pull and diff
+## 1. Data
 
-- Run 9taa3Frn8VClPBLCG (zen-studio/sofascore-scraper), dataset 4uJmFkLdcgSmezyvy, input `{"matchIds":["16462494"],"maxItems":1,"matchSections":[details,statistics,lineups,incidents,shotmap,momentum,averagePositions,bestPlayers]}`, maxTotalChargeUsd 1.00. Status SUCCEEDED in 15 s.
-- Reads: the meta fields inline, then `statistics,lineups`, `incidents,shotmap,lineups` and `meta+momentum,bestPlayers,averagePositions,lineups`. The tool saved each of these to disk and they were copied unchanged to `checkb/`.
-- Diff: a deep recursive comparison of values against `raw/*.json` items[0].
-  - meta (id, teams, score 4-1, HT 1-0, date 2026-12-05): **0 differences**
-  - statistics: **0** · incidents: **0** · shotmap: **0** · momentum: **0** · averagePositions: **0** · bestPlayers: **0** · lineups: **0**
-- **Result: the re-pull matches the scraper's raw files exactly.**
+- **checkb/ re-pull:** run 9taa3Frn8VClPBLCG, dataset 4uJmFkLdcgSmezyvy. It is still identical to raw/ on all 7 sections (0 value differences).
+- **New or changed numbers:** each was diffed against the checkb/ values.
+
+| Number | Recomputed from checkb/ | Result |
+|---|---|---|
+| Shots against average 7.3 | 116/16 = 7.25 | OK |
+| Goals against average 1.13 | 18/16 = 1.125 | OK |
+| Rodri key passes per 90: 1.3 | 1/72 × 90 = 1.25 | OK |
+| Raphinha tap-in "under two metres" | 1.68 m | OK |
+| Gavi xG to xGOT, 0.06 to 0.49 | 0.0588 / 0.4943 | OK |
+| Gordon xG to xGOT, 0.03 to 0.69 | 0.0318 / 0.6949 | OK |
+| xGOT 2.74 vs xG 3.33 | statistics ALL | OK |
+| 14 of 21 shots off target | statistics ALL | OK |
+| Radu goals prevented -1.26 | -1.2554 | OK |
+| Custom excerpt (184 characters) | — | OK |
+
+- All other numbers in the draft are unchanged since round 1, when they were verified against raw.
 
 ## 2. Analysis
 
-About 120 numbers in the draft were checked by recomputing them from raw: player lines, team stats by half, shotmap ranks, the momentum split (39 of 46), season averages (62/16, 51.78/16, 328/16, 94/16, 116/16, 18/16, 68.625), standings (45 pts from 16, 15 wins, Real Madrid 36 from 15), fixtures (City Tue 8 Dec, Málaga Sat 12 Dec) and sub timings (56, 56, 72, 72, 80; Celta 46 x3, 58, 73). **All of them match.**
+- All four round-1 analysis fixes are in the draft.
+  - A1: "second string" and "from the bench" now occur 0 times.
+  - A2: the xG/xGOT audit is consistent with the numbers.
+  - A3: the sub-cause claim is hedged.
+  - A4: "in far fewer minutes" is in the article.
+- The 4' VAR line still matches the data, and minutes are stated wherever raw totals are used. No overreach found.
 
-- **VAR 4':** incident `varDecision`, class `penaltyAwarded`, `confirmed:false`, Adeyemi. No penalty situation appears among the 29 shots. The draft says exactly that. OK.
-- **Raphinha's 34 minutes:** the minutes are stated wherever the numbers are raw totals, and the pizza is labelled "raw match totals, not per 90". The per-90 matrix flags Pedri (34') and Olmo (18') as small samples. OK.
-- **Sub claims:** timings are supported (2-0 one minute after the 56' double change, built by starters, per footballPassingNetworkAction). Press accounts are not used as data (the one press reference, line 63, is labelled as press). OK.
-
-### Open errors (analysis)
-
-**A1. Overreach: "second string" / "built from the bench".** The XI kept Joan García, Koundé, Cubarsí, Rodri, Fermín and Gavi. Only Pedri and Raphinha were rested and Lamine was injured, and the notes say "five changes" could not be verified.
-- Standfirst (and notes custom_excerpt): `Flick's second string made the chances` -> `Flick's rotated XI made the chances`
-- Line 55: `A side built from the bench was doing the hard part` -> `A rotated side was doing the hard part`
-
-**A2. xG audit reasoning contradicts itself (line 193).** xGOT 2.74 < xG 3.33 means placement across the 21 shots cost Barça about 0.59. The +0.67 over xG is therefore Radu's -1.26 netted against that. It does not come from "most" being Gavi and Gordon's placement.
-- `which sounds like finishing luck until you notice their xGOT, 2.74, was lower than their xG. Most of the over-performance is Gavi's and Gordon's placement on two low-value shots against Radu's minus 1.26.` -> `but their xGOT, 2.74, was lower than their xG: across 21 shots, 14 of them off target, the placement cost them. Gavi and Gordon placed two low-value shots superbly (0.06 to 0.49, 0.03 to 0.69); the rest of the gap is Radu's minus 1.26.`
-- Thread post 6: `→ Goals minus xG +0.67, built on Gavi and Gordon placing two low-xG shots` -> `→ Goals minus xG +0.67, despite xGOT (2.74) below xG: Radu finished on -1.26 goals prevented`
-
-**A3. Sub cause claim not isolated (line 169).** The half split cannot separate Giráldez's changes from game state (2-0 at 57', 3-0 at 68').
-- `His three half-time changes did change the game's geography.` -> `After his three half-time changes the game's geography did shift.`
-- `That trade was the night's tactical hinge, and Celta lost it.` -> `Whether the changes or the scoreline opened that space, Celta paid for it.`
-
-**A4. Like for like (line 121).** `Every other substitute produced less than the starter he replaced.` -> `Every other substitute produced less than the starter he replaced, in far fewer minutes.`
-
-## 3. Visuals (26 PNGs opened: 22 charts + 4 X renders)
+## 3. Visuals (all 26 PNGs opened: 22 charts and 4 X renders)
 
 **Passes on all 26:**
-- The subtitle reads "Barcelona 4-1 Celta Vigo · LaLiga 26/27 · 5 Dec 2026".
-- The credit reads exactly "Dev Das · BarcaFutbol · @HackrLife". No "HackrLife Media LLC", no "StatsDex".
-- "Data: Sofascore" sits bottom-left, small and dark grey.
+- The subtitle names the match exactly.
+- The credit reads "Dev Das · BarcaFutbol · @HackrLife".
+- "Data: Sofascore" is small and dark grey.
 - Sofascore does not appear in any title, subtitle or legend.
-- Barça are crimson and Celta are blue throughout.
-- Pitch sides check against the coordinates:
-  - Adeyemi right and Gordon left (avg y 28.8 / 80.2).
-  - Barça's heat is deep left and Celta's is high on their right.
-  - Gavi's shot is right of centre (y 39.7).
-  - The 81' build-up is on the left (y 78).
-  - Rueda is on Celta's right in chart 19.
-- Every value printed on the charts was spot-checked against raw (per-90 matrix, radar 92.2/77.2, season bars, bench pairs). OK.
+- Team colours and pitch sides are correct.
 
-### Open errors (visuals)
+**Round-1 visual fixes:**
 
-- **V1. 08-goal-raphinha-2 contradicts the prose.** Card text: `found Raphinha a metre from the line` -> `found Raphinha about two metres out`. The prose and the chart's own "shot from 2 m" both use 1.7 m.
-- **V2. 17-shot-map and x-17 have overlapping labels.**
-  - "Raphinha 81'" is overlapped by shot circles, most badly in x-17.
-  - "Gordon 57'" sits between two goal markers and reads as the label for the 68' marker.
-  - Fix: offset the labels with leader lines. Put Gordon 57' above its own marker and Raphinha 81' below the six-yard box.
-- **V3. 01-average-positions:** Celta #3 (M. Alonso) and #5 (Carreira) markers overlap and the "5" is hidden. Fix: jitter or offset one marker and keep its label.
-- **V4. 09-raphinha-pizza:** the legend shows a "50-69th percentile" swatch in bright blue (Celta-like) that no segment uses. Fix: drop the unused legend entry.
-- **V5. 15-team-radar:** the title is Title Case while every other chart is caps. `Team Performance Radar` -> `TEAM PERFORMANCE RADAR`.
-- **V6 (minor). Line clutter:**
-  - 06: the "Anthony Gordon" label overlaps the carry line and "carried 14 m".
-  - 19: the "Joan García" label is crossed by the shot line, and "carried 25 m" is crossed by the carry line.
-  - Fix: nudge the labels clear of the lines.
-- **V7 (minor). 22 / x-22:** the date appears twice (subtitle and venue line). `Spotify Camp Nou | 5 December 2026 | Half-time 1–0` -> `Spotify Camp Nou | Half-time 1–0`
+| Fix | Chart | Result |
+|---|---|---|
+| V2 | 17 and x-17 | Boxed labels with leader lines; no overlap. Confirmed |
+| V3 | 01 | #3 and #5 nudged apart; note added. Confirmed |
+| V4 | 09 | Legend shows only the tiers used. Confirmed |
+| V5 | 15 | Title is now caps. Confirmed |
+| V6 | 04, 06, 07, 19 | Label boxes; lines pass underneath. Confirmed |
+| V7 | 22 and x-22 | Duplicate date removed. Confirmed |
+| E2, E3 | 16, 21, 20 | Values 7.3, 1.13 and 1.3 confirmed; chart 16 title is TEAM HEATMAPS |
+| V1 / E4 | 08 | **Not applied** |
 
 ## 4. House rules and structure
 
-- **Sofascore in article text:** 0 mentions in prose, captions, alt text, standfirst or thread. "the chart shows": 0.
-- **Headings:** all specific to the match. OK.
-- **THE QUESTION:**
-  - The question is asked plainly (para 2).
-  - Sections answer it in evidence order.
-  - The answer is one paragraph (line 231).
-  - The coach's prescription and the Málaga line come after it. This is acceptable but not strictly "closes with the answer". Advisory only.
-- **Rotation:**
-  - THE QUESTION is not among the last four structures (THREE ACTS, BAGGAGE, UNSUNG, CALLBACK). OK.
-  - The opening (reader's question) differs from the previous one (the Metropolitano callback). OK.
-  - The first chart is average positions. OK.
-- **Chart intros:**
-  - No two consecutive intros are the same (22 checked). The prose does what each comment says, except 08.
-  - **R1. Intro 08 "consequence first":** the prose is a chronological build-up. `The fourth goal is a stranger thing, and the data is good to it.` -> `The fourth goal was a tap-in from two metres, and almost all of it was made by someone else.`
-- **R2. Walking the reader through a chart:**
-  - Line 143: `Put creation and finishing on the same axes and two Barça players separate from everyone else on the pitch.` -> `Two Barça players stand apart from everyone else on the pitch, one as creator and finisher, one as pure finisher.`
-  - Line 149: `The two Celta men nearest them are Rueda and Moriba` -> `Celta's most dangerous men were Rueda and Moriba`
-  - Line 187: `Zoom in on the goalkeepers and the night looks different again.` -> `The goalkeepers tell a different story again.`
-  - Line 187: `Scale that up to the two teams.` -> `The same audit runs across both teams.`
-- **Word count** (excluding comments):
-
-  | What is counted | Words | In range? |
-  |---|---|---|
-  | Body after the standfirst, alt text excluded | 2,849 | Yes |
-  | Including alt text | 3,529 | No |
-  | Excluding alt text and captions | 2,482 | No |
-
-  This passes if alt text is not counted, which is the usual convention. Flagged so the editor can confirm.
-- **Spelling and accents:** Raphinha, Fermín, Koundé, Cubarsí, Giráldez, Gavi, Adeyemi, Gordon, Swedberg, Núñez, Fariñas, Gerard Martín, Ionuț Radu are all correct.
-- **Grammar and voice:** fine. Optional clarity fix at line 133: `It is the right number for the wrong reason. He is the reason this was comfortable.` -> `The number is fair; the way he earned it is the story.` The original overclaims against the piece's own answer, which credits the whole rotated XI.
+- **Sofascore in the text:** 0 mentions. "the chart shows" and other chart walk-throughs: 0. The R2 rewrites are in place.
+- **Headings:** specific to the match.
+- **THE QUESTION:** the opening asks the question plainly, the sections answer it in evidence order, and the answer is one paragraph.
+- **Rotation:** the structure and opening differ from the last reviews, and the first chart is average positions. OK.
+- **Chart intros:** 22 checked, no two consecutive the same, and the prose matches each comment. R1 is fixed: 08 now opens with the consequence.
+- **Word count:** the body, excluding comments and alt text, is **2,866**, inside 2,500–3,000. With the H1 and standfirst it is 2,919.
+- **Spelling, accents and voice:** OK.
 
 ## 5. Thread
 
-- **Posts:** 7. Character counts (Python len): 251, 256, 258, 302, 266, 305, 278. All are 500 or under.
-- 🧵 is on the opener. Emoji total: 1.
-- No we/us, no "!", and no "Data: Sofascore".
-- 3 hashtags, all in the last post.
-- All numbers match the article and raw. The only open item is A2 (post 6).
+- **Posts:** 7. Character counts: 251, 256, 258, 302, 266, 324, 278.
+- 🧵 is on the opener and it is the only emoji.
+- No we/us, no "!", no "Data: Sofascore". 3 hashtags, all in the last post.
+- Post 6 (the A2 fix) is correct.
 
-## Summary of open errors
+## Open errors (2)
 
-| Area | Errors |
-|---|---|
-| Analysis | 4 (A1–A4) |
-| Visuals | 5 (V1–V5), plus 2 minor (V6–V7) |
-| Structure and prose | 2 (R1, R2) |
-| Thread | 1 (shares fix A2) |
+**1. Chart 08 card text still reads "a metre from the line".**
+- The PNG, `chart-lib/build_charts.py:245` and `chart-data/08.json:86` all still have the old wording.
+- `fixes-r1.md` E4/V1 claims this was applied. It was not.
+- It contradicts the body and alt text ("under two metres", 1.68 m) and the chart's own "shot from 2 m".
+- Fix in build_charts.py line 245 (and in chart-data/08.json "fact"): `his shot across goal found Raphinha a metre from the line.` -> `his shot across goal found Raphinha under two metres from the line.`
+- Then re-render chart 08.
 
-The re-pull diff is clean.
+**2. Thread post 4 was not given the A4 like-for-like qualifier that the article received.**
+- `Every other substitute produced less xG + xA than the starter he replaced.` -> `Every other substitute produced less xG + xA than the starter he replaced, in far fewer minutes.`
+- The post becomes 324 characters.

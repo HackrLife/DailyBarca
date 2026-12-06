@@ -1,4 +1,6 @@
-# Check A (data): Barcelona 4-1 Celta Vigo, event 16462494
+# Check A (data), round 2: Barcelona 4-1 Celta Vigo, event 16462494
+
+Round 2 re-run after fixes-r1.md. The whole pass was repeated on the current draft.md, thread.md, notes.md, all 22 chart-data files (scripted against raw again) and all 26 PNGs (all reopened). Round-1 errors E1, E2, E3 and E5 are fixed and verified. E4 is still open: the chart 08 PNG and chart-data were not changed. One new error, N1, comes from the rewritten line 193.
 
 Checker A, independent of the writer. Every value was recomputed in python from `raw/*.json` (items[0]); data.json and the writer's chart-data were not used as sources. Chart-data was checked against raw by script (`chk.py` in the session scratchpad: 22 files, every stored value compared, 5 mismatches, explained below). All 22 PNGs in charts/ and all 4 in charts-x/ were opened and the numbers printed on them were read against raw.
 
