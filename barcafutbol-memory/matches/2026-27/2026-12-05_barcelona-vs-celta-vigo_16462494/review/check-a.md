@@ -1,8 +1,10 @@
-# Check A (data), round 2: Barcelona 4-1 Celta Vigo, event 16462494
+# Check A (data), round 3: Barcelona 4-1 Celta Vigo, event 16462494
 
-I re-ran the full pass after review/fixes-r1.md. It covers the current draft.md, thread.md and notes.md, all 22 chart-data files (compared value by value with raw again) and all 26 PNGs (22 in charts/, 4 in charts-x/, every one reopened). Every value was recomputed in python from `raw/*.json` (items[0]); data.json was not used. I did not edit or commit anything.
+This is the third full pass. It covers the current draft.md, thread.md and notes.md, all 22 chart-data files (compared value by value with raw again) and all 26 PNGs. Every value was recomputed in python from `raw/*.json`. I did not edit or commit anything.
 
-**Round-1 status:** E1, E2, E3 and E5 are fixed and verified. **E4 is still open.** fixes-r1.md says it was fixed, but chart-data/08.json and the chart 08 PNG still read "a metre from the line", and so does build_charts.py line 245. Round 2 also adds **one new error, N1**, from the rewritten line 193.
+**Round-3 scope, checked with git diff 6f93193~1..6f93193:** the round-3 changes touched draft.md line 193, thread.md posts 4 and 6, and chart 08 (its PNG, chart-data/08.json and build_charts.py line 245). Every other file is byte-identical to what I verified in round 2. The changed items were all rechecked against raw, and every unchanged item was re-confirmed.
+
+**Status:** E1-E5 from round 1 and N1 from round 2 are all fixed and verified. No open errors.
 
 Abbreviations: ST = raw/statistics.json; LU = raw/lineups.json; SM = raw/shotmap.json; INC = raw/incidents.json; AP = raw/averagePositions.json; MOM = raw/momentum.json; SEA = raw/team-2817-standings+seasonStatistics+squad.json; NXT = raw/team-2817-lastMatches+nextMatches+squad.json.
 
@@ -68,7 +70,7 @@ Abbreviations: ST = raw/statistics.json; LU = raw/lineups.json; SM = raw/shotmap
 | 44 | Joan García 4 saves, +0.07; Radu 2, -1.26, 5.8 | LU | match | PASS |
 | 45 | Line 193: +0.67 over xG; xGOT 2.74 < xG; 21 shots, 14 off target | ST shotsOffGoal home | 4-3.33; 2.74; 21, 14 | PASS |
 | 46 | Line 193: Gavi 0.06 -> 0.49, Gordon 0.03 -> 0.69 | SM | match | PASS |
-| 47 | Line 193: "the rest of the gap is Radu's minus 1.26" | ST/LU | goals - xG = 0.67 = (xGOT - xG = -0.59) + (goals - xGOT = 1.26). Radu's 1.26 is larger than the whole gap, not "the rest" of it once Gavi and Gordon are counted (they add +1.10 on their own) | **FAIL (N1)** |
+| 47 | Line 193: placement "cost them about 0.59"; "over-performance belongs to the goalkeeper: Barça scored 4 from 2.74 xGOT, and Radu finished on minus 1.26" | ST ALL xG/xGOT home; meta homeScore; LU Radu goalsPrevented | 3.33-2.74 = 0.59 (3.3333-2.7446 = 0.589); 4; 2.74; 4-2.7446 = 1.2554 = -GP | PASS (N1 fixed) |
 | 48 | Big chances missed 3 each; Barça made two more; 2nd half 2.37 v 0.52 | ST | match | PASS |
 | 49 | At 4-0 in 89th, Celta scored; move Javi Rodríguez, Moriba, Swedberg carry, Rueda saved, rebound; 0.10; none of 3 big chances scored | INC; SM; ST | 9 actions; 0.0954; bigChanceScored 0 | PASS |
 | 50 | Swedberg 45 min, 2 BCC, best Celta rating 7.5 | LU | match | PASS |
@@ -87,11 +89,11 @@ Abbreviations: ST = raw/statistics.json; LU = raw/lineups.json; SM = raw/shotmap
 | 1 | 4-1; Lamine out; Pedri, Raphinha bench; City Tuesday; 34 minutes | PASS |
 | 2 | xG 3.33 v 1.03; 21 v 8 (14 in box); big chances 5 v 3, three missed each; 64%; box touches 39 v 12; tackles 23 v 10; 56% duels | PASS |
 | 3 | 42' Gavi ~22 m 0.06; 57' Gordon (Cancelo) 0.03, no sub involved; 68' Raphinha (Fermín) 0.15; 81' Raphinha (Adeyemi) 0.997; 89' Swedberg rebound 0.10 | PASS |
-| 4 | Subs at 56'; from 57' 7 shots 2.23 xG; Raphinha 3, 1.19; every other sub less xG+xA | PASS |
+| 4 (changed) | Subs at 56'; from 57' 7 shots 2.23 xG; Raphinha 3, 1.19; every other sub less xG+xA "in far fewer minutes" (34/18/18/10 v 56/72/72/80) | PASS |
 | 5 | Raphinha 34/17/2/8.4; Adeyemi 6/2/0.48/1.13/0 on target; Rodri 63/65 in 72; Swedberg 45 min, goal, 2 BCC, 7.5 | PASS |
-| 6 (changed) | 51 v 38 (34 v 16); Pedri no KP, deeper than Rodri; last momentum Celta's strongest; G-xG +0.67, xGOT 2.74 below xG, Radu -1.26 GP | PASS (ST xGOT 2.74; LU Radu -1.2554) |
+| 6 (changed) | 51 v 38 (34 v 16); Pedri no KP, deeper than Rodri; last momentum Celta's strongest; G-xG +0.67; finishing cost about 0.59 (xGOT 2.74 v xG 3.33); over-performance Radu's, -1.26 GP | PASS (ST 2.74/3.33; LU Radu -1.2554) |
 | 7 | 45 from 16, nine clear of RM (36, one game fewer); City Tue 8 Dec UCL; Málaga Sat 12 Dec LaLiga | PASS |
-| meta | lengths 251/256/258/302/266/324/278 recomputed | PASS |
+| meta | lengths 251/256/258/324/266/367/278, recomputed and matching the headers (posts 1, 4, 6 and 7 are over 280 characters: a format point for the editor, not a data point) | PASS |
 
 ## notes.md
 
@@ -118,7 +120,7 @@ Abbreviations: ST = raw/statistics.json; LU = raw/lineups.json; SM = raw/shotmap
 | 05 timeline | 5 goals, 10 subs | PASS |
 | 06 Gordon | 7 actions, carry 14.1, shot 18.1 m, 0.03/0.69, +0.66, 2-0 | PASS |
 | 07 Raphinha 68 | 3 actions, 14.6 m, 0.15/0.27, +0.13, 3-0 | PASS |
-| 08 Raphinha 81 | numbers: 7 actions, carry 19.4, shot 1.68 m ("shot from 2 m"), 1.00/1.00, -0.002, 4-0 PASS; card text "found Raphinha a metre from the line" | **FAIL (E4 open)** |
+| 08 Raphinha 81 (re-rendered 00:18) | 7 actions, carry 19.4, shot 1.68 m ("shot from 2 m"), 1.00/1.00, -0.002, 4-0; card text and chart-data fact now "under two metres from the line" | PASS (E4 fixed) |
 | 09 pizza | 15 x 9 values; percentiles 97/97/97/93/97/93/17/20/27; legend now two used tiers | PASS |
 | 10 + x-10 bench | 5 pairs; 0.22/0.00, 0.10/1.19, 0.69/0.01, 0.24/0.00, 0.02/0.00 | PASS |
 | 11 Adeyemi | 10 metrics, next-best (outfield only, as footer says) | PASS |
@@ -141,15 +143,12 @@ There are 0 case-insensitive hits for "Sofascore" in draft.md, thread.md and not
 
 ## Counts
 
-- Items checked: 7 identity + 57 draft + 8 thread + 9 notes + 23 chart rows + 1 source-name = **105**. Behind the chart rows, every stored chart-data value (about 1,100) was compared with raw by script. The only mismatches are by design (the chart 11 outfield filter) or come from my own 66.7 threshold, which differs from the documented 200/3 (chart 16).
-- Passed: **103**. Failed: **2**.
+- Items checked: 7 identity + 57 draft + 8 thread + 9 notes + 23 chart rows + 1 source-name = **105**. Behind the chart rows, a script compared every stored chart-data value (about 1,100) with raw again. Only two kinds of difference remain, and both are explained: chart 11 deliberately compares outfield players only, which leaves out Joan García's big chance created, and on chart 16 my script used a 66.7 threshold where the writer documents 200/3.
+- Passed: **105**. Failed: **0**.
 - Not verifiable from raw: none of the published claims.
 
-## Open errors and fixes
+## Open errors
 
-**E4 (round 1, not applied to the chart).** The shot was 1.68 m out. The draft now says "under two metres", but the chart 08 card still says "a metre".
-- chart-lib/build_charts.py line 245 and chart-data/08.json `fact`: `...his shot across goal found Raphinha a metre from the line.` -> `...his shot across goal found Raphinha under two metres from the line.` Then re-render chart 08.
+None.
 
-**N1 (new, draft.md line 193).** The decomposition is wrong. Goals minus xG (+0.67) = finishing (xGOT minus xG = -0.59) + goalkeeping (goals minus xGOT = +1.26). Radu's -1.26 covers more than the whole over-performance, so it is not "the rest of the gap".
-- old: `; the rest of the gap is Radu's minus 1.26<!-- src: raw/lineups.json:away.Ionuț Radu.goalsPrevented -->.`
-- new: `. The over-performance belongs to the goalkeeper: Barça scored 4 from 2.74<!-- src: raw/statistics.json:statistics[ALL].expectedGoalsOnTarget.home --> xGOT, and Radu finished on minus 1.26<!-- src: raw/lineups.json:away.Ionuț Radu.goalsPrevented; 4 - 2.7446 = 1.2554 -->.`
+Note, outside data scope: the review folder has git commits by the writer (65d90bf, 93eeb11, 6f93193). Checker A made none.
