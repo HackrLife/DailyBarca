@@ -242,7 +242,7 @@ if run("07"):
 if run("08"):
     card("08", "goal-raphinha-2", ("Raphinha", 81), "GOAL 4 · RAPHINHA 81'", "Adeyemi gets beyond Radu, Raphinha is on the line",
          "81'", "4-0", "Right foot · assisted by Karim Adeyemi",
-         "Pedri, Fariñas, Cubarsí, Gerard Martín's long pass to Adeyemi on the left. Radu came out; Adeyemi carried past him and his shot across goal found Raphinha a metre from the line.",
+         "Pedri, Fariñas, Cubarsí, Gerard Martín's long pass to Adeyemi on the left. Radu came out; Adeyemi carried past him and his shot across goal found Raphinha under two metres from the line.",
          "The xG of 0.997 belongs to Raphinha. The goal mostly belongs to Adeyemi.")
 
 if run("19"):

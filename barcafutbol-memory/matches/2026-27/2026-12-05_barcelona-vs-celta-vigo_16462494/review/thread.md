@@ -34,13 +34,13 @@ The goals:
 → 81' Raphinha (Adeyemi), xG 0.997
 → 89' Swedberg, rebound, xG 0.10
 
-## Post 4/7 · 302 chars · image: charts-x/x-10-bench-impact.png
+## Post 4/7 · 324 chars · image: charts-x/x-10-bench-impact.png
 
 The rest, measured.
 
 Pedri and Raphinha came on at 56'. From the 57th minute Barça had 7 shots worth 2.23 xG. Raphinha took 3 of them, worth 1.19.
 
-Every other substitute produced less xG + xA than the starter he replaced.
+Every other substitute produced less xG + xA than the starter he replaced, in far fewer minutes.
 
 The rest bought legs ≠ the rest bought goals. Raphinha supplied the finishing.
 
@@ -53,14 +53,14 @@ The players:
 → Rodri: 63 of 65 passes in 72 min
 → Celta's Swedberg: 45 min, the goal, 2 big chances created, 7.5
 
-## Post 6/7 · 324 chars · no image
+## Post 6/7 · 367 chars · no image
 
 What the 4-1 hides:
 
 → Celta entered the final third more often, 51 v 38 (34 v 16 after the break)
 → Pedri's 34 min: no key passes, average position deeper than Rodri's
 → The last momentum reading of the night was Celta's strongest
-→ Goals minus xG +0.67, despite xGOT (2.74) below xG: Radu finished on -1.26 goals prevented
+→ Goals minus xG +0.67, but the finishing cost about 0.59 (xGOT 2.74 v xG 3.33). The over-performance was Radu's: -1.26 goals prevented
 
 ## Post 7/7 · 278 chars · no image
 

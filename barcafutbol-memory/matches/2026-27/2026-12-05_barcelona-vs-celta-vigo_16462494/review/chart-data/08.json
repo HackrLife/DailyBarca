@@ -83,7 +83,7 @@
   "scorer": "Raphinha",
   "score": "4-0",
   "how": "Right foot · assisted by Karim Adeyemi",
-  "fact": "Pedri, Fariñas, Cubarsí, Gerard Martín's long pass to Adeyemi on the left. Radu came out; Adeyemi carried past him and his shot across goal found Raphinha a metre from the line.",
+  "fact": "Pedri, Fariñas, Cubarsí, Gerard Martín's long pass to Adeyemi on the left. Radu came out; Adeyemi carried past him and his shot across goal found Raphinha under two metres from the line.",
   "edit": "The xG of 0.997 belongs to Raphinha. The goal mostly belongs to Adeyemi.",
   "gk_label": "Radu",
   "source": "raw/incidents.json:incidents[incidentType=goal,time=81].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Raphinha,time=81]",

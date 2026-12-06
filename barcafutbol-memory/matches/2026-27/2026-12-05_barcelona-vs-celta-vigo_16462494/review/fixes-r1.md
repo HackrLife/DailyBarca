@@ -35,3 +35,17 @@ All charts were re-rendered from raw with chart-lib/build_charts.py. Charts 01-2
 - "Sofascore" appears 0 times in draft/thread/notes text.
 - Thread lengths (Python len): 251 / 256 / 258 / 302 / 266 / 324 / 278. Emoji 1, hashtags 3 on the last post, no we/us, no "!".
 - Nothing committed.
+
+# Round 2
+
+1. **Chart 08** (round 1 claimed this, but the source string had not changed): build_charts.py line 245, card fact "found Raphinha a metre from the line." -> "found Raphinha under two metres from the line." Re-rendered 08 (there is no charts-x version). chart-data/08.json is regenerated with the new text, and the PNG was opened to confirm it.
+2. **draft.md line 193:**
+   - "; the rest of the gap is Radu's minus 1.26." -> ". The over-performance belongs to the goalkeeper: Barça scored 4 from 2.74 xGOT, and Radu finished on minus 1.26." Traced: homeScore; expectedGoalsOnTarget.home; Radu goalsPrevented -1.2554 = 4 - 2.7446.
+   - For consistent framing, "the placement cost them." -> "the placement cost them about 0.59." (traced: xGOT 2.74 - xG 3.33).
+   - No other sentence in the draft attributes the over-performance to placement.
+3. **Thread:**
+   - Post 4: "...than the starter he replaced." -> "...than the starter he replaced, in far fewer minutes."
+   - Post 6, same framing: "→ Goals minus xG +0.67, but the finishing cost about 0.59 (xGOT 2.74 v xG 3.33). The over-performance was Radu's: -1.26 goals prevented"
+   - Lengths (Python len): 251 / 256 / 258 / 324 / 266 / 367 / 278.
+
+Nothing committed.
