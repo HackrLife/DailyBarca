@@ -12,7 +12,7 @@ On the surface, the scoreboard says yes: 4-1, with a goal from Gavi, a goal from
 
 ## Three Days Before City, Flick Picks A Team To Survive Celta
 
-Start with Rodri, because the evening started with him. With Pedri watching from the dugout, the responsibility of giving Barça's possession teeth fell to the man anchoring a midfield three flanked by Gavi and Fermín López. In his 72 minutes, Rodri completed 63 of 65 passes, 31 of 32 inside Celta's half, and 7 of 8 long balls. That is not a deputy keeping a seat warm; that is a master pivot running the entire circulation.
+Start with Rodri, because the evening started with him. With Pedri watching from the dugout, the responsibility of giving Barça's possession teeth fell to the man anchoring a midfield three flanked by Gavi and Fermín López. In his 72 minutes, Rodri completed 63 of 65 passes, 31 of 32 inside Celta's half, and 7 of 8 long balls. That is not a deputy keeping a seat warm; that is a pivot running the circulation.
 
 Around him, the listed 4-3-3 took on a very different attacking profile. Karim Adeyemi manned Lamine's right touchline, while Gabriel Jesus led the line in Raphinha's absence with Gordon stationed wide on the left. João Cancelo started at left-back, Eric García and Pau Cubarsí paired up in the middle, and Jules Koundé patrolled the right. Across the pitch, Claudio Giráldez sent Celta out in a listed 3-4-3, pushing Javier Rueda high up their right flank and putting Ilaix Moriba in the middle of everything.
 
@@ -66,7 +66,7 @@ That ball travelled about 43 metres forward. Gordon carried it 14 metres, cut in
 
 The finish raised it to 0.69 xGOT. Trite to say a winger made something from nothing. Sure. But that is what the numbers say he did, twenty-eight minutes after missing the chance the model liked best in the first half. Gordon finished on a 7.9 rating with 10 progressive carries.
 
-That settles the first half of our pre-match question: the rotated XI built a 2-0 lead entirely on its own terms.
+That settles the first part of our pre-match question: the rotated XI built a 2-0 lead entirely on its own terms.
 
 ## Thirty-Four Minutes, Seventeen Touches, Two Goals
 
@@ -139,7 +139,7 @@ Where does the chasm between physical steel and the scoreboard come from?
 
 It came from what each side did once it got forward. Celta actually entered the final third more often, 51 times to 38, and in the second half the gap was 34 to 16. But they arrived by long ball, completing 13 of 44, and they touched the ball in Barça's box 12 times. Barça touched it in Celta's 39 times. Entries are a measure of territory. Touches in the box are a measure of threat.
 
-Still, give Giráldez his due. His three half-time changes altered the geography of the contest, lifting Celta's share of possession from 31 per cent to 41 and nudging their shot count from 3 to 5. What stubbornly refused to budge was the quality of their looks: 0.51 xG before the interval, 0.52 after it. More of the ball bought the exact same threat, while leaving acres of green grass behind them for Adeyemi and Gordon to exploit. Whether those spaces were cracked open by the substitutions or the scoreline, Celta paid the price. We have watched Barça sides get punished for leaving transition lanes ajar; not on this night.
+Still, give Giráldez his due. After his three half-time changes the geography of the contest shifted: Celta's share of possession rose from 31 per cent to 41 and their shot count from 3 to 5. What stubbornly refused to budge was the quality of their looks: 0.51 xG before the interval, 0.52 after it. More of the ball bought the exact same threat, while leaving acres of green grass behind them for Adeyemi and Gordon to exploit. Whether those spaces were cracked open by the substitutions or the scoreline, Celta paid the price. We have watched Barça sides get punished for leaving transition lanes ajar; not on this night.
 
 Normally, a lineup rotated ahead of a Champions League midweek plays conservatively, funnelling passes safely through the middle and saving the high-wire gambles for Tuesday. Not this group.
 
