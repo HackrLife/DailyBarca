@@ -1,0 +1,202 @@
+{
+  "chart": "Midfield per-90 matrix",
+  "source": "raw/lineups.json:lineups.home.players[].statistics",
+  "formula": "per90 = raw * 90 / minutesPlayed (pass accuracy is raw accuratePass/totalPass)",
+  "players": {
+    "Rodri": {
+      "minutes": 72,
+      "Passes p90": {
+        "raw": 65,
+        "value": 81.25
+      },
+      "Pass acc. %": {
+        "raw": 96.92307692307692,
+        "value": 96.923
+      },
+      "Opp-half passes p90": {
+        "raw": 32,
+        "value": 40.0
+      },
+      "Progression m p90": {
+        "raw": 145.56947137031,
+        "value": 181.962
+      },
+      "Recoveries p90": {
+        "raw": 6,
+        "value": 7.5
+      },
+      "Tackles p90": {
+        "raw": 3,
+        "value": 3.75
+      },
+      "Duels won p90": {
+        "raw": 4,
+        "value": 5.0
+      },
+      "Key passes p90": {
+        "raw": 1,
+        "value": 1.25
+      },
+      "xA p90": {
+        "raw": 0.16201,
+        "value": 0.203
+      }
+    },
+    "Gavi": {
+      "minutes": 56,
+      "Passes p90": {
+        "raw": 31,
+        "value": 49.821
+      },
+      "Pass acc. %": {
+        "raw": 87.09677419354838,
+        "value": 87.097
+      },
+      "Opp-half passes p90": {
+        "raw": 26,
+        "value": 41.786
+      },
+      "Progression m p90": {
+        "raw": 53.064603105594,
+        "value": 85.282
+      },
+      "Recoveries p90": {
+        "raw": 2,
+        "value": 3.214
+      },
+      "Tackles p90": {
+        "raw": 1,
+        "value": 1.607
+      },
+      "Duels won p90": {
+        "raw": 3,
+        "value": 4.821
+      },
+      "Key passes p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.0268266,
+        "value": 0.043
+      }
+    },
+    "Fermín López": {
+      "minutes": 90,
+      "Passes p90": {
+        "raw": 50,
+        "value": 50.0
+      },
+      "Pass acc. %": {
+        "raw": 94.0,
+        "value": 94.0
+      },
+      "Opp-half passes p90": {
+        "raw": 30,
+        "value": 30.0
+      },
+      "Progression m p90": {
+        "raw": 151.2330931162,
+        "value": 151.233
+      },
+      "Recoveries p90": {
+        "raw": 1,
+        "value": 1.0
+      },
+      "Tackles p90": {
+        "raw": 3,
+        "value": 3.0
+      },
+      "Duels won p90": {
+        "raw": 6,
+        "value": 6.0
+      },
+      "Key passes p90": {
+        "raw": 3,
+        "value": 3.0
+      },
+      "xA p90": {
+        "raw": 0.258925,
+        "value": 0.259
+      }
+    },
+    "Pedri": {
+      "minutes": 34,
+      "Passes p90": {
+        "raw": 28,
+        "value": 74.118
+      },
+      "Pass acc. %": {
+        "raw": 92.85714285714286,
+        "value": 92.857
+      },
+      "Opp-half passes p90": {
+        "raw": 6,
+        "value": 15.882
+      },
+      "Progression m p90": {
+        "raw": -20.745901983125,
+        "value": -54.916
+      },
+      "Recoveries p90": {
+        "raw": 6,
+        "value": 15.882
+      },
+      "Tackles p90": {
+        "raw": 1,
+        "value": 2.647
+      },
+      "Duels won p90": {
+        "raw": 1,
+        "value": 2.647
+      },
+      "Key passes p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.00368902,
+        "value": 0.01
+      }
+    },
+    "Dani Olmo": {
+      "minutes": 18,
+      "Passes p90": {
+        "raw": 13,
+        "value": 65.0
+      },
+      "Pass acc. %": {
+        "raw": 92.3076923076923,
+        "value": 92.308
+      },
+      "Opp-half passes p90": {
+        "raw": 5,
+        "value": 25.0
+      },
+      "Progression m p90": {
+        "raw": 9.6703114016488,
+        "value": 48.352
+      },
+      "Recoveries p90": {
+        "raw": 2,
+        "value": 10.0
+      },
+      "Tackles p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Duels won p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Key passes p90": {
+        "raw": 1,
+        "value": 5.0
+      },
+      "xA p90": {
+        "raw": 0.0111002,
+        "value": 0.056
+      }
+    }
+  }
+}

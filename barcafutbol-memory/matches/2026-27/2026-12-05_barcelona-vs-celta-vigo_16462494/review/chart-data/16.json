@@ -1,0 +1,11 @@
+{
+  "chart": "Team heatmaps",
+  "source": "raw/teamHeatmaps.json:items[0].{homeTeamHeatmap,awayTeamHeatmap}.playerPoints[]",
+  "home_points": 910,
+  "away_points": 574,
+  "home_final_third_pct": 22.9,
+  "away_final_third_pct": 25.1,
+  "home_own_third_pct": 34.1,
+  "away_own_third_pct": 32.1,
+  "formula": "share of playerPoints with x > 66.7 (final third) / x < 33.3 (own third)"
+}

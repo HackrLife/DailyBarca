@@ -1,0 +1,299 @@
+{
+  "chart": "Shot map",
+  "source": "raw/shotmap.json:shotmap[].playerCoordinates, xg, shotType, isHome",
+  "transform": "home: X=(100-x)*1.05, Y=(100-y)*0.68 ; away: X=x*1.05, Y=y*0.68 (Barcelona attack right)",
+  "shots": [
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 90,
+      "X": 93.66,
+      "Y": 36.92,
+      "xg": 0.58163976669312,
+      "goal": false,
+      "label": "Adeyemi 90'"
+    },
+    {
+      "team": "away",
+      "player": "Williot Swedberg",
+      "minute": 89,
+      "X": 9.66,
+      "Y": 46.44,
+      "xg": 0.095397844910622,
+      "goal": true,
+      "label": "Swedberg 89'"
+    },
+    {
+      "team": "away",
+      "player": "Javier Rueda",
+      "minute": 89,
+      "X": 6.41,
+      "Y": 43.11,
+      "xg": 0.15117076039314,
+      "goal": false,
+      "label": "Rueda 89'"
+    },
+    {
+      "team": "away",
+      "player": "Ilaix Moriba",
+      "minute": 88,
+      "X": 22.57,
+      "Y": 33.8,
+      "xg": 0.039049580693245,
+      "goal": false,
+      "label": "Moriba 88'"
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 81,
+      "X": 103.32,
+      "Y": 34.0,
+      "xg": 0.99710696935654,
+      "goal": true,
+      "label": "Raphinha 81'"
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 81,
+      "X": 92.92,
+      "Y": 56.24,
+      "xg": 0.36394453048706,
+      "goal": false,
+      "label": "Adeyemi 81'"
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 79,
+      "X": 92.92,
+      "Y": 44.4,
+      "xg": 0.04226890578866,
+      "goal": false,
+      "label": "Raphinha 79'"
+    },
+    {
+      "team": "away",
+      "player": "Javier Rueda",
+      "minute": 74,
+      "X": 26.57,
+      "Y": 42.98,
+      "xg": 0.057944148778915,
+      "goal": false,
+      "label": "Rueda 74'"
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 72,
+      "X": 88.73,
+      "Y": 26.04,
+      "xg": 0.06292137503624,
+      "goal": false,
+      "label": "López 72'"
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 68,
+      "X": 90.61,
+      "Y": 36.58,
+      "xg": 0.14567977190018,
+      "goal": true,
+      "label": "Raphinha 68'"
+    },
+    {
+      "team": "away",
+      "player": "Pablo Durán",
+      "minute": 62,
+      "X": 15.23,
+      "Y": 29.1,
+      "xg": 0.19271720945835,
+      "goal": false,
+      "label": "Durán 62'"
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 57,
+      "X": 90.51,
+      "Y": 44.88,
+      "xg": 0.031824562698603,
+      "goal": true,
+      "label": "Gordon 57'"
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 56,
+      "X": 86.31,
+      "Y": 32.16,
+      "xg": 0.068742237985134,
+      "goal": false,
+      "label": "López 56'"
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 54,
+      "X": 90.2,
+      "Y": 21.42,
+      "xg": 0.023040886968374,
+      "goal": false,
+      "label": "Adeyemi 54'"
+    },
+    {
+      "team": "home",
+      "player": "Rodri",
+      "minute": 52,
+      "X": 92.4,
+      "Y": 27.0,
+      "xg": 0.053069151937962,
+      "goal": false,
+      "label": "Rodri 52'"
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 45,
+      "X": 78.96,
+      "Y": 27.61,
+      "xg": 0.0088705467060208,
+      "goal": false,
+      "label": "López 45'"
+    },
+    {
+      "team": "home",
+      "player": "João Cancelo",
+      "minute": 44,
+      "X": 82.22,
+      "Y": 47.4,
+      "xg": 0.030125726014376,
+      "goal": false,
+      "label": "Cancelo 44'"
+    },
+    {
+      "team": "home",
+      "player": "Gavi",
+      "minute": 42,
+      "X": 83.9,
+      "Y": 27.0,
+      "xg": 0.058826960623264,
+      "goal": true,
+      "label": "Gavi 42'"
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 39,
+      "X": 99.75,
+      "Y": 28.42,
+      "xg": 0.15705125033855,
+      "goal": false,
+      "label": "Adeyemi 39'"
+    },
+    {
+      "team": "away",
+      "player": "Ilaix Moriba",
+      "minute": 37,
+      "X": 8.4,
+      "Y": 24.07,
+      "xg": 0.31652966141701,
+      "goal": false,
+      "label": "Moriba 37'"
+    },
+    {
+      "team": "home",
+      "player": "Gabriel Jesus",
+      "minute": 33,
+      "X": 94.61,
+      "Y": 45.76,
+      "xg": 0.086064495146275,
+      "goal": false,
+      "label": "Jesus 33'"
+    },
+    {
+      "team": "home",
+      "player": "Gavi",
+      "minute": 31,
+      "X": 89.56,
+      "Y": 34.14,
+      "xg": 0.13002975285053,
+      "goal": false,
+      "label": "Gavi 31'"
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 30,
+      "X": 90.61,
+      "Y": 48.48,
+      "xg": 0.031001562252641,
+      "goal": false,
+      "label": "Gordon 30'"
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 29,
+      "X": 99.33,
+      "Y": 38.22,
+      "xg": 0.39299982786179,
+      "goal": false,
+      "label": "Gordon 29'"
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 27,
+      "X": 94.71,
+      "Y": 48.35,
+      "xg": 0.018935222178698,
+      "goal": false,
+      "label": "Gordon 27'"
+    },
+    {
+      "team": "away",
+      "player": "Javier Rueda",
+      "minute": 24,
+      "X": 8.09,
+      "Y": 44.4,
+      "xg": 0.15878595411777,
+      "goal": false,
+      "label": "Rueda 24'"
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 22,
+      "X": 79.8,
+      "Y": 41.0,
+      "xg": 0.024907348677516,
+      "goal": false,
+      "label": "López 22'"
+    },
+    {
+      "team": "away",
+      "player": "Andrés Antañón",
+      "minute": 19,
+      "X": 22.37,
+      "Y": 38.49,
+      "xg": 0.029731586575508,
+      "goal": false,
+      "label": "Antañón 19'"
+    },
+    {
+      "team": "home",
+      "player": "Rodri",
+      "minute": 13,
+      "X": 80.22,
+      "Y": 30.46,
+      "xg": 0.024279380217195,
+      "goal": false,
+      "label": "Rodri 13'"
+    }
+  ],
+  "home_shots": 21,
+  "away_shots": 8
+}

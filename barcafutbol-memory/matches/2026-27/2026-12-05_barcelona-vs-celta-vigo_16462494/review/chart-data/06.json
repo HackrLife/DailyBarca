@@ -1,0 +1,91 @@
+{
+  "actions": [
+    [
+      "pass",
+      22.5,
+      34.7,
+      14.3,
+      48.3,
+      "Pau Cubarsí",
+      false
+    ],
+    [
+      "pass",
+      13.4,
+      50.5,
+      20.6,
+      63.6,
+      "Joan García",
+      false
+    ],
+    [
+      "pass",
+      24.1,
+      65,
+      31.9,
+      85.5,
+      "Rodri",
+      false
+    ],
+    [
+      "pass",
+      35.5,
+      88.1,
+      39.8,
+      95.6,
+      "Eric García",
+      false
+    ],
+    [
+      "pass",
+      39.8,
+      95.6,
+      81.2,
+      85.3,
+      "João Cancelo",
+      true
+    ],
+    [
+      "carry",
+      81.2,
+      85.3,
+      86.2,
+      66,
+      "Anthony Gordon",
+      14.1
+    ]
+  ],
+  "shot": [
+    86.2,
+    66
+  ],
+  "gk": [
+    98.8,
+    53.4
+  ],
+  "shot_m": 18.120002759381688,
+  "carry_m": 14.135129146916203,
+  "xg": 0.031824562698603,
+  "xgot": 0.69487750530243,
+  "goal_mouth": [
+    6.3811895910780665,
+    1.1956
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 46,
+    "z": 19.6
+  },
+  "n_actions": 7,
+  "minute_label": "57'",
+  "scorer": "Anthony Gordon",
+  "score": "2-0",
+  "how": "Right foot · assisted by João Cancelo",
+  "fact": "Cubarsí to Joan García, García to Rodri, Rodri to Eric García, then Cancelo's long ball down the left for Gordon to run onto, cut in and finish.",
+  "edit": "A goal built entirely by the rotated XI, one minute after the stars came on.",
+  "gk_label": "Radu",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=57].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Anthony Gordon,time=57]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; carry = straight-line distance between the carrier's ball-movement point and his next action"
+}

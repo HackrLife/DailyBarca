@@ -1,0 +1,64 @@
+{
+  "chart": "xG card",
+  "rows": [
+    {
+      "label": "xG",
+      "home": 3.33,
+      "away": 1.03
+    },
+    {
+      "label": "xG on target",
+      "home": 2.74,
+      "away": 1.07
+    },
+    {
+      "label": "Big chances",
+      "home": 5,
+      "away": 3
+    },
+    {
+      "label": "Big chances missed",
+      "home": 3,
+      "away": 3
+    },
+    {
+      "label": "Shots",
+      "home": 21,
+      "away": 8
+    },
+    {
+      "label": "Shots on target",
+      "home": 6,
+      "away": 5
+    },
+    {
+      "label": "Shots inside box",
+      "home": 14,
+      "away": 5
+    },
+    {
+      "label": "Touches in box",
+      "home": 39,
+      "away": 12
+    }
+  ],
+  "halves": [
+    [
+      "xG first half",
+      "0.96",
+      "0.51"
+    ],
+    [
+      "xG second half",
+      "2.37",
+      "0.52"
+    ],
+    [
+      "Goals minus xG",
+      "+0.67",
+      "-0.03"
+    ]
+  ],
+  "source": "raw/statistics.json periods ALL/1ST/2ND keys expectedGoals, expectedGoalsOnTarget, bigChanceCreated, bigChanceMissed, totalShotsOnGoal, shotsOnGoal, totalShotsInsideBox, touchesInOppBox; goals from raw/meta.json homeScore/awayScore",
+  "formula": "goals minus xG = score - expectedGoals"
+}

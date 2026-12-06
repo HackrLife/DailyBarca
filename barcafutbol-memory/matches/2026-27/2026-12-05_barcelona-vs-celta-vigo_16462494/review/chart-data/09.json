@@ -1,0 +1,197 @@
+{
+  "chart": "Raphinha pizza",
+  "set": "Barcelona outfield players who played (n=15), raw match totals, not per 90",
+  "percentile_formula": "(players below + 0.5*players equal, including Raphinha) / n * 100",
+  "source": "raw/lineups.json:lineups.home.players[].statistics.{goals,expectedGoals,onTargetScoringAttempt,rating,accuratePass,totalPass,touches,keyPass,minutesPlayed}; xGOT summed from raw/shotmap.json:shotmap[isHome].xgot",
+  "metrics": {
+    "Goals": {
+      "raphinha": 2,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "João Cancelo": 0,
+        "Fermín López": 0,
+        "Rodri": 0,
+        "Gavi": 1,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "Anthony Gordon": 1,
+        "Pedri": 0,
+        "Raphinha": 2,
+        "Gerard Martín": 0,
+        "Dani Olmo": 0,
+        "Brian Fariñas": 0
+      }
+    },
+    "xG": {
+      "raphinha": 1.1851,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "João Cancelo": 0.0301,
+        "Fermín López": 0.1654,
+        "Rodri": 0.0773,
+        "Gavi": 0.1889,
+        "Karim Adeyemi": 1.1257,
+        "Gabriel Jesus": 0.0861,
+        "Anthony Gordon": 0.4748,
+        "Pedri": 0,
+        "Raphinha": 1.1851,
+        "Gerard Martín": 0,
+        "Dani Olmo": 0,
+        "Brian Fariñas": 0
+      }
+    },
+    "xG on target": {
+      "raphinha": 1.26891750097275,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "João Cancelo": 0,
+        "Fermín López": 0.047340571880341,
+        "Rodri": 0,
+        "Gavi": 0.73350350558758,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "Anthony Gordon": 0.69487750530243,
+        "Pedri": 0,
+        "Raphinha": 1.26891750097275,
+        "Gerard Martín": 0,
+        "Dani Olmo": 0,
+        "Brian Fariñas": 0
+      }
+    },
+    "Shots on target": {
+      "raphinha": 2,
+      "percentile": 93,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "João Cancelo": 0,
+        "Fermín López": 1,
+        "Rodri": 0,
+        "Gavi": 2,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "Anthony Gordon": 1,
+        "Pedri": 0,
+        "Raphinha": 2,
+        "Gerard Martín": 0,
+        "Dani Olmo": 0,
+        "Brian Fariñas": 0
+      }
+    },
+    "Match rating": {
+      "raphinha": 8.4,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 6.2,
+        "Pau Cubarsí": 6.9,
+        "Eric García": 7.3,
+        "João Cancelo": 6.2,
+        "Fermín López": 7.6,
+        "Rodri": 7.6,
+        "Gavi": 8,
+        "Karim Adeyemi": 7.4,
+        "Gabriel Jesus": 6.1,
+        "Anthony Gordon": 7.9,
+        "Pedri": 6.5,
+        "Raphinha": 8.4,
+        "Gerard Martín": 6.6,
+        "Dani Olmo": 6.7,
+        "Brian Fariñas": 6.5
+      }
+    },
+    "Pass accuracy %": {
+      "raphinha": 100.0,
+      "percentile": 93,
+      "squad_values": {
+        "Jules Koundé": 89.41176470588235,
+        "Pau Cubarsí": 97.91666666666667,
+        "Eric García": 90.2439024390244,
+        "João Cancelo": 87.32394366197182,
+        "Fermín López": 94.0,
+        "Rodri": 96.92307692307692,
+        "Gavi": 87.09677419354838,
+        "Karim Adeyemi": 91.89189189189189,
+        "Gabriel Jesus": 75.0,
+        "Anthony Gordon": 84.61538461538461,
+        "Pedri": 92.85714285714286,
+        "Raphinha": 100.0,
+        "Gerard Martín": 94.11764705882354,
+        "Dani Olmo": 92.3076923076923,
+        "Brian Fariñas": 100.0
+      }
+    },
+    "Touches": {
+      "raphinha": 17,
+      "percentile": 17,
+      "squad_values": {
+        "Jules Koundé": 96,
+        "Pau Cubarsí": 100,
+        "Eric García": 98,
+        "João Cancelo": 98,
+        "Fermín López": 75,
+        "Rodri": 74,
+        "Gavi": 40,
+        "Karim Adeyemi": 69,
+        "Gabriel Jesus": 18,
+        "Anthony Gordon": 40,
+        "Pedri": 34,
+        "Raphinha": 17,
+        "Gerard Martín": 22,
+        "Dani Olmo": 15,
+        "Brian Fariñas": 10
+      }
+    },
+    "Key passes": {
+      "raphinha": 0,
+      "percentile": 20,
+      "squad_values": {
+        "Jules Koundé": 1,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "João Cancelo": 1,
+        "Fermín López": 3,
+        "Rodri": 1,
+        "Gavi": 0,
+        "Karim Adeyemi": 6,
+        "Gabriel Jesus": 1,
+        "Anthony Gordon": 2,
+        "Pedri": 0,
+        "Raphinha": 0,
+        "Gerard Martín": 2,
+        "Dani Olmo": 1,
+        "Brian Fariñas": 0
+      }
+    },
+    "Minutes": {
+      "raphinha": 34,
+      "percentile": 27,
+      "squad_values": {
+        "Jules Koundé": 90,
+        "Pau Cubarsí": 90,
+        "Eric García": 80,
+        "João Cancelo": 90,
+        "Fermín López": 90,
+        "Rodri": 72,
+        "Gavi": 56,
+        "Karim Adeyemi": 90,
+        "Gabriel Jesus": 56,
+        "Anthony Gordon": 72,
+        "Pedri": 34,
+        "Raphinha": 34,
+        "Gerard Martín": 18,
+        "Dani Olmo": 18,
+        "Brian Fariñas": 10
+      }
+    }
+  }
+}

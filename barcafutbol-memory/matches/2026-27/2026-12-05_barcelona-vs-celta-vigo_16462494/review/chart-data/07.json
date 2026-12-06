@@ -1,0 +1,55 @@
+{
+  "actions": [
+    [
+      "pass",
+      68,
+      29.2,
+      76,
+      23.9,
+      "Raphinha",
+      false
+    ],
+    [
+      "pass",
+      88.8,
+      28.9,
+      84.5,
+      51.2,
+      "Fermín López",
+      true
+    ]
+  ],
+  "shot": [
+    86.3,
+    53.8
+  ],
+  "gk": [
+    98.1,
+    50.7
+  ],
+  "shot_m": 14.615241393832676,
+  "carry_m": 0,
+  "xg": 0.14567977190018,
+  "xgot": 0.27357906103134,
+  "goal_mouth": [
+    2.843643122676579,
+    1.7751000000000001
+  ],
+  "body": "left-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 51.2,
+    "z": 29.1
+  },
+  "n_actions": 3,
+  "minute_label": "68'",
+  "scorer": "Raphinha",
+  "score": "3-0",
+  "how": "Left foot · assisted by Fermín López",
+  "fact": "Raphinha's pass into the right channel, Fermín's ball back across the edge of the box, a first-time finish from about 15 metres.",
+  "edit": "Twelve minutes on the pitch. Three touches in the move. One goal.",
+  "gk_label": "Radu",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=68].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Raphinha,time=68]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; carry = straight-line distance between the carrier's ball-movement point and his next action"
+}

@@ -1,0 +1,64 @@
+{
+  "chart": "Season norm",
+  "season_block": "raw/team-2817-standings+seasonStatistics+squad.json: seasonStatistics (LaLiga, matches=16)",
+  "rows": [
+    {
+      "label": "Goals",
+      "match": 4,
+      "season_avg": 3.875
+    },
+    {
+      "label": "xG",
+      "match": 3.33,
+      "season_avg": 3.236
+    },
+    {
+      "label": "Shots",
+      "match": 21,
+      "season_avg": 20.5
+    },
+    {
+      "label": "Big chances",
+      "match": 5,
+      "season_avg": 5.875
+    },
+    {
+      "label": "Possession %",
+      "match": 64,
+      "season_avg": 68.625
+    },
+    {
+      "label": "Pass accuracy %",
+      "match": 92.1921921921922,
+      "season_avg": 90.814
+    },
+    {
+      "label": "Shots against",
+      "match": 8,
+      "season_avg": 7.25
+    },
+    {
+      "label": "Big chances against",
+      "match": 3,
+      "season_avg": 2.438
+    },
+    {
+      "label": "Goals against",
+      "match": 1,
+      "season_avg": 1.125
+    }
+  ],
+  "formula": "season per-match = season total / matches; possession and pass accuracy are season averages as given; match pass accuracy = accuratePasses/passes*100",
+  "season_raw": {
+    "goalsScored": 62,
+    "expectedGoals": 51.7822,
+    "shots": 328,
+    "bigChances": 94,
+    "averageBallPossession": 68.625,
+    "accuratePassesPercentage": 90.814026863788,
+    "shotsAgainst": 116,
+    "bigChancesAgainst": 39,
+    "goalsConceded": 18,
+    "matches": 16
+  }
+}

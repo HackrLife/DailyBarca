@@ -1,0 +1,109 @@
+{
+  "actions": [
+    [
+      "pass",
+      13.700000000000003,
+      41.8,
+      4.200000000000003,
+      46.1,
+      "Javi Rodríguez",
+      false
+    ],
+    [
+      "carry",
+      4.200000000000003,
+      46.1,
+      22.799999999999997,
+      23.400000000000006,
+      "Javi Rodríguez",
+      24.9
+    ],
+    [
+      "pass",
+      22.799999999999997,
+      23.400000000000006,
+      35.3,
+      39.3,
+      "Javi Rodríguez",
+      false
+    ],
+    [
+      "pass",
+      34.7,
+      45.3,
+      49.9,
+      51.8,
+      "Ilaix Moriba",
+      false
+    ],
+    [
+      "carry",
+      49.9,
+      51.8,
+      60,
+      32.400000000000006,
+      "Williot Swedberg",
+      16.9
+    ],
+    [
+      "pass",
+      60,
+      32.400000000000006,
+      78.9,
+      23.400000000000006,
+      "Williot Swedberg",
+      false
+    ],
+    [
+      "carry",
+      78.9,
+      23.400000000000006,
+      93.9,
+      36.6,
+      "Javier Rueda",
+      18.1
+    ],
+    [
+      "save",
+      93.9,
+      36.6,
+      null,
+      null,
+      "Javier Rueda",
+      false
+    ]
+  ],
+  "shot": [
+    90.8,
+    31.700000000000003
+  ],
+  "gk": [
+    95.6,
+    40.8
+  ],
+  "shot_m": 15.75337221041895,
+  "carry_m": 24.893593473020317,
+  "xg": 0.095397844910622,
+  "xgot": 0.29124695062637,
+  "goal_mouth": [
+    4.81650557620818,
+    0.3843
+  ],
+  "body": "right-foot",
+  "situation": "regular",
+  "gm_raw": {
+    "x": 0,
+    "y": 48.3,
+    "z": 6.3
+  },
+  "n_actions": 9,
+  "minute_label": "89'",
+  "scorer": "Williot Swedberg",
+  "score": "4-1",
+  "how": "Right foot · rebound, unassisted",
+  "fact": "Javi Rodríguez and Moriba moved it through midfield, Swedberg carried and released Rueda on the right, Joan García saved, Swedberg followed in.",
+  "edit": "Celta's goal came from a 0.10 xG rebound, not from any of their three big chances.",
+  "gk_label": "Joan García",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=89].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Williot Swedberg,time=89]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; carry = straight-line distance between the carrier's ball-movement point and his next action"
+}

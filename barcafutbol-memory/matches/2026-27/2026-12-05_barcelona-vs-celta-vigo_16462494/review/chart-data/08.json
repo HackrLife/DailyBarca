@@ -1,0 +1,91 @@
+{
+  "actions": [
+    [
+      "pass",
+      46,
+      66.8,
+      38.9,
+      67.3,
+      "Pedri",
+      false
+    ],
+    [
+      "pass",
+      35.5,
+      65.2,
+      32,
+      39.1,
+      "Brian Fariñas",
+      false
+    ],
+    [
+      "pass",
+      32.5,
+      34.8,
+      32,
+      71.5,
+      "Pau Cubarsí",
+      false
+    ],
+    [
+      "pass",
+      35.6,
+      77.6,
+      70.3,
+      78,
+      "Gerard Martín",
+      false
+    ],
+    [
+      "carry",
+      70.3,
+      78,
+      88.5,
+      82.7,
+      "Karim Adeyemi",
+      19.4
+    ],
+    [
+      "pass",
+      88.5,
+      82.7,
+      98.4,
+      50,
+      "Karim Adeyemi (shot)",
+      true
+    ]
+  ],
+  "shot": [
+    98.4,
+    50
+  ],
+  "gk": [
+    78.5,
+    76.4
+  ],
+  "shot_m": 1.6799999999999942,
+  "carry_m": 19.3754100859827,
+  "xg": 0.99710696935654,
+  "xgot": 0.99533843994141,
+  "goal_mouth": [
+    4.544386617100369,
+    0.1952
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 48.7,
+    "z": 3.2
+  },
+  "n_actions": 7,
+  "minute_label": "81'",
+  "scorer": "Raphinha",
+  "score": "4-0",
+  "how": "Right foot · assisted by Karim Adeyemi",
+  "fact": "Pedri, Fariñas, Cubarsí, Gerard Martín's long pass to Adeyemi on the left. Radu came out; Adeyemi carried past him and his shot across goal found Raphinha a metre from the line.",
+  "edit": "The xG of 0.997 belongs to Raphinha. The goal mostly belongs to Adeyemi.",
+  "gk_label": "Radu",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=81].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Raphinha,time=81]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; carry = straight-line distance between the carrier's ball-movement point and his next action"
+}

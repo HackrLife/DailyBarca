@@ -1,0 +1,296 @@
+{
+  "chart": "Average positions",
+  "source": "raw/averagePositions.json:averagePositions.{home,away}[].averageX/averageY/pointsCount; starter flag and shirt from raw/lineups.json",
+  "home": [
+    {
+      "name": "João Cancelo",
+      "label": "Cancelo",
+      "x": 44.066379310345,
+      "y": 87.538793103448,
+      "starter": true,
+      "shirt": 2,
+      "points": 116
+    },
+    {
+      "name": "Gabriel Jesus",
+      "label": "G. Jesus",
+      "x": 67.634782608696,
+      "y": 59.54347826087,
+      "starter": true,
+      "shirt": 9,
+      "points": 23
+    },
+    {
+      "name": "Pedri",
+      "label": "Pedri",
+      "x": 35.536585365854,
+      "y": 42.875609756098,
+      "starter": false,
+      "shirt": 8,
+      "points": 41
+    },
+    {
+      "name": "Raphinha",
+      "label": "Raphinha",
+      "x": 57.805263157895,
+      "y": 40.642105263158,
+      "starter": false,
+      "shirt": 11,
+      "points": 19
+    },
+    {
+      "name": "Gavi",
+      "label": "Gavi",
+      "x": 56.522222222222,
+      "y": 66.966666666667,
+      "starter": true,
+      "shirt": 6,
+      "points": 45
+    },
+    {
+      "name": "Gerard Martín",
+      "label": "G. Martín",
+      "x": 24.8875,
+      "y": 73.283333333333,
+      "starter": false,
+      "shirt": 18,
+      "points": 24
+    },
+    {
+      "name": "Eric García",
+      "label": "Eric García",
+      "x": 37.990476190476,
+      "y": 75.577142857143,
+      "starter": true,
+      "shirt": 24,
+      "points": 105
+    },
+    {
+      "name": "Dani Olmo",
+      "label": "Olmo",
+      "x": 34.083333333333,
+      "y": 47.961111111111,
+      "starter": false,
+      "shirt": 20,
+      "points": 18
+    },
+    {
+      "name": "Brian Fariñas",
+      "label": "Fariñas",
+      "x": 28.29,
+      "y": 61.24,
+      "starter": false,
+      "shirt": 4,
+      "points": 10
+    },
+    {
+      "name": "Fermín López",
+      "label": "Fermín",
+      "x": 54.320454545455,
+      "y": 48.968181818182,
+      "starter": true,
+      "shirt": 7,
+      "points": 88
+    },
+    {
+      "name": "Jules Koundé",
+      "label": "Koundé",
+      "x": 41.276635514019,
+      "y": 17.892523364486,
+      "starter": true,
+      "shirt": 23,
+      "points": 107
+    },
+    {
+      "name": "Pau Cubarsí",
+      "label": "Cubarsí",
+      "x": 35.320560747664,
+      "y": 37.241121495327,
+      "starter": true,
+      "shirt": 5,
+      "points": 107
+    },
+    {
+      "name": "Karim Adeyemi",
+      "label": "Adeyemi",
+      "x": 63.790789473684,
+      "y": 28.777631578947,
+      "starter": true,
+      "shirt": 14,
+      "points": 76
+    },
+    {
+      "name": "Joan García",
+      "label": "Joan García",
+      "x": 12.575342465753,
+      "y": 52.082191780822,
+      "starter": true,
+      "shirt": 1,
+      "points": 73
+    },
+    {
+      "name": "Rodri",
+      "label": "Rodri",
+      "x": 47.656626506024,
+      "y": 49.225301204819,
+      "starter": true,
+      "shirt": 16,
+      "points": 83
+    },
+    {
+      "name": "Anthony Gordon",
+      "label": "Gordon",
+      "x": 69.08125,
+      "y": 80.158333333333,
+      "starter": true,
+      "shirt": 17,
+      "points": 48
+    }
+  ],
+  "away": [
+    {
+      "name": "Sergio Carreira",
+      "label": "Carreira",
+      "x": 34.113333333333,
+      "y": 71.415555555556,
+      "starter": true,
+      "shirt": 5,
+      "points": 45
+    },
+    {
+      "name": "Iago Aspas",
+      "label": "Aspas",
+      "x": 72.630769230769,
+      "y": 47.515384615385,
+      "starter": false,
+      "shirt": 10,
+      "points": 13
+    },
+    {
+      "name": "Pablo Durán",
+      "label": "Durán",
+      "x": 57.62,
+      "y": 46.605,
+      "starter": true,
+      "shirt": 11,
+      "points": 20
+    },
+    {
+      "name": "Couhaib Driouech",
+      "label": "Driouech",
+      "x": 42.708695652174,
+      "y": 76.021739130435,
+      "starter": true,
+      "shirt": 24,
+      "points": 23
+    },
+    {
+      "name": "Javi Galán",
+      "label": "Galán",
+      "x": 51.972727272727,
+      "y": 82.738636363636,
+      "starter": false,
+      "shirt": 22,
+      "points": 44
+    },
+    {
+      "name": "Hugo Álvarez",
+      "label": "H. Álvarez",
+      "x": 57.502857142857,
+      "y": 26.482857142857,
+      "starter": false,
+      "shirt": 23,
+      "points": 35
+    },
+    {
+      "name": "Hugo Burcio",
+      "label": "Burcio",
+      "x": 55.703703703704,
+      "y": 40.637037037037,
+      "starter": false,
+      "shirt": 30,
+      "points": 27
+    },
+    {
+      "name": "Álvaro Núñez",
+      "label": "Á. Núñez",
+      "x": 46.228571428571,
+      "y": 20.622857142857,
+      "starter": true,
+      "shirt": 15,
+      "points": 35
+    },
+    {
+      "name": "Williot Swedberg",
+      "label": "Swedberg",
+      "x": 60.992,
+      "y": 68.892,
+      "starter": false,
+      "shirt": 19,
+      "points": 25
+    },
+    {
+      "name": "Andrés Antañón",
+      "label": "Antañón",
+      "x": 48.538461538462,
+      "y": 37.457692307692,
+      "starter": true,
+      "shirt": 28,
+      "points": 26
+    },
+    {
+      "name": "Marcos Alonso",
+      "label": "M. Alonso",
+      "x": 35.917142857143,
+      "y": 70.557142857143,
+      "starter": true,
+      "shirt": 3,
+      "points": 35
+    },
+    {
+      "name": "Ionuț Radu",
+      "label": "Radu",
+      "x": 9.7071428571429,
+      "y": 47.95,
+      "starter": true,
+      "shirt": 13,
+      "points": 70
+    },
+    {
+      "name": "Sebastián Cáceres",
+      "label": "Cáceres",
+      "x": 29.020754716981,
+      "y": 37.560377358491,
+      "starter": true,
+      "shirt": 21,
+      "points": 53
+    },
+    {
+      "name": "Ilaix Moriba",
+      "label": "Moriba",
+      "x": 53.127419354839,
+      "y": 52.08064516129,
+      "starter": true,
+      "shirt": 6,
+      "points": 62
+    },
+    {
+      "name": "Javier Rueda",
+      "label": "Rueda",
+      "x": 63.461764705882,
+      "y": 15.798529411765,
+      "starter": true,
+      "shirt": 17,
+      "points": 68
+    },
+    {
+      "name": "Javi Rodríguez",
+      "label": "J. Rodríguez",
+      "x": 36.042857142857,
+      "y": 22.838095238095,
+      "starter": true,
+      "shirt": 20,
+      "points": 63
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "chart": "Match statistics",
+  "rows": [
+    {
+      "label": "Possession %",
+      "home": 64,
+      "away": 36,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=ballPossession].homeValue/awayValue"
+    },
+    {
+      "label": "xG",
+      "home": 3.33,
+      "away": 1.03,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=expectedGoals].homeValue/awayValue"
+    },
+    {
+      "label": "Big Chances",
+      "home": 5,
+      "away": 3,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=bigChanceCreated].homeValue/awayValue"
+    },
+    {
+      "label": "Total Shots",
+      "home": 21,
+      "away": 8,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=totalShotsOnGoal].homeValue/awayValue"
+    },
+    {
+      "label": "Shots on Target",
+      "home": 6,
+      "away": 5,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=shotsOnGoal].homeValue/awayValue"
+    },
+    {
+      "label": "GK Saves",
+      "home": 4,
+      "away": 2,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=goalkeeperSaves].homeValue/awayValue"
+    },
+    {
+      "label": "Corners",
+      "home": 2,
+      "away": 3,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=cornerKicks].homeValue/awayValue"
+    },
+    {
+      "label": "Fouls",
+      "home": 14,
+      "away": 14,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=fouls].homeValue/awayValue"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "actions": [],
+  "shot": [
+    79.9,
+    39.7
+  ],
+  "gk": [
+    98.8,
+    50
+  ],
+  "shot_m": 22.236839726004227,
+  "carry_m": 0,
+  "xg": 0.058826960623264,
+  "xgot": 0.49431648850441,
+  "goal_mouth": [
+    6.313159851301113,
+    0.2318
+  ],
+  "body": "right-foot",
+  "situation": "regular",
+  "gm_raw": {
+    "x": 0,
+    "y": 46.1,
+    "z": 3.8
+  },
+  "n_actions": 1,
+  "minute_label": "42'",
+  "scorer": "Gavi",
+  "score": "1-0",
+  "how": "Right foot · open play, unassisted",
+  "fact": "The move data holds a single action: Gavi's shot from about 22 metres. Álvaro Núñez is charged with an error leading to a goal, and this was the only goal of his 45 minutes.",
+  "edit": "Forty-one minutes of patient circulation, settled by the least patient player on the pitch.",
+  "gk_label": "Radu",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=42].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates from raw/shotmap.json:shotmap[player=Gavi,time=42]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; carry = straight-line distance between the carrier's ball-movement point and his next action"
+}

@@ -1,0 +1,109 @@
+{
+  "chart": "Adeyemi vs next best",
+  "source": "raw/lineups.json:lineups.home.players[].statistics",
+  "rows": [
+    {
+      "metric": "Key passes",
+      "key": "keyPass",
+      "adeyemi": 6,
+      "next_best": 3,
+      "next_best_players": [
+        "Fermín López"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.keyPass"
+    },
+    {
+      "metric": "Big chances created",
+      "key": "bigChanceCreated",
+      "adeyemi": 2,
+      "next_best": 1,
+      "next_best_players": [
+        "Fermín López",
+        "Gerard Martín"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.bigChanceCreated"
+    },
+    {
+      "metric": "Expected assists (xA)",
+      "key": "expectedAssists",
+      "adeyemi": 0.482533,
+      "next_best": 0.258925,
+      "next_best_players": [
+        "Fermín López"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.expectedAssists"
+    },
+    {
+      "metric": "Expected goals (xG)",
+      "key": "expectedGoals",
+      "adeyemi": 1.1257,
+      "next_best": 1.1851,
+      "next_best_players": [
+        "Raphinha"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.expectedGoals"
+    },
+    {
+      "metric": "Shots",
+      "key": "totalShots",
+      "adeyemi": 4,
+      "next_best": 4,
+      "next_best_players": [
+        "Fermín López",
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.totalShots"
+    },
+    {
+      "metric": "Progressive carries",
+      "key": "progressiveBallCarriesCount",
+      "adeyemi": 10,
+      "next_best": 10,
+      "next_best_players": [
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.progressiveBallCarriesCount"
+    },
+    {
+      "metric": "Carry distance (m)",
+      "key": "totalBallCarriesDistance",
+      "adeyemi": 387.38110189359,
+      "next_best": 297.56945261102,
+      "next_best_players": [
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.totalBallCarriesDistance"
+    },
+    {
+      "metric": "Dribbles completed",
+      "key": "wonContest",
+      "adeyemi": 3,
+      "next_best": 1,
+      "next_best_players": [
+        "Fermín López",
+        "Gavi"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.wonContest"
+    },
+    {
+      "metric": "Big chances missed",
+      "key": "bigChanceMissed",
+      "adeyemi": 2,
+      "next_best": 1,
+      "next_best_players": [
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.bigChanceMissed"
+    },
+    {
+      "metric": "Possession lost",
+      "key": "possessionLostCtrl",
+      "adeyemi": 19,
+      "next_best": 19,
+      "next_best_players": [
+        "João Cancelo"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.possessionLostCtrl"
+    }
+  ]
+}

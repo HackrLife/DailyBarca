@@ -1,0 +1,249 @@
+{
+  "chart": "Cumulative xG race",
+  "source": "raw/shotmap.json:shotmap[].timeSeconds, .xg, .shotType, .isHome",
+  "home": [
+    {
+      "t": 12.42,
+      "xg": 0.024279380217195,
+      "goal": false,
+      "player": "Rodri",
+      "minute": 13,
+      "addedTime": null
+    },
+    {
+      "t": 21.63,
+      "xg": 0.024907348677516,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 22,
+      "addedTime": null
+    },
+    {
+      "t": 26.58,
+      "xg": 0.018935222178698,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 27,
+      "addedTime": null
+    },
+    {
+      "t": 28.0,
+      "xg": 0.39299982786179,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 29,
+      "addedTime": null
+    },
+    {
+      "t": 29.1,
+      "xg": 0.031001562252641,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 30,
+      "addedTime": null
+    },
+    {
+      "t": 30.58,
+      "xg": 0.13002975285053,
+      "goal": false,
+      "player": "Gavi",
+      "minute": 31,
+      "addedTime": null
+    },
+    {
+      "t": 32.93,
+      "xg": 0.086064495146275,
+      "goal": false,
+      "player": "Gabriel Jesus",
+      "minute": 33,
+      "addedTime": null
+    },
+    {
+      "t": 38.32,
+      "xg": 0.15705125033855,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 39,
+      "addedTime": null
+    },
+    {
+      "t": 41.18,
+      "xg": 0.058826960623264,
+      "goal": true,
+      "player": "Gavi",
+      "minute": 42,
+      "addedTime": null
+    },
+    {
+      "t": 43.3,
+      "xg": 0.030125726014376,
+      "goal": false,
+      "player": "João Cancelo",
+      "minute": 44,
+      "addedTime": null
+    },
+    {
+      "t": 47.18,
+      "xg": 0.0088705467060208,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 45,
+      "addedTime": 3
+    },
+    {
+      "t": 51.13,
+      "xg": 0.053069151937962,
+      "goal": false,
+      "player": "Rodri",
+      "minute": 52,
+      "addedTime": null
+    },
+    {
+      "t": 53.67,
+      "xg": 0.023040886968374,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 54,
+      "addedTime": null
+    },
+    {
+      "t": 55.92,
+      "xg": 0.068742237985134,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 56,
+      "addedTime": null
+    },
+    {
+      "t": 56.75,
+      "xg": 0.031824562698603,
+      "goal": true,
+      "player": "Anthony Gordon",
+      "minute": 57,
+      "addedTime": null
+    },
+    {
+      "t": 67.43,
+      "xg": 0.14567977190018,
+      "goal": true,
+      "player": "Raphinha",
+      "minute": 68,
+      "addedTime": null
+    },
+    {
+      "t": 71.17,
+      "xg": 0.06292137503624,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 72,
+      "addedTime": null
+    },
+    {
+      "t": 78.92,
+      "xg": 0.04226890578866,
+      "goal": false,
+      "player": "Raphinha",
+      "minute": 79,
+      "addedTime": null
+    },
+    {
+      "t": 80.82,
+      "xg": 0.36394453048706,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 81,
+      "addedTime": null
+    },
+    {
+      "t": 80.85,
+      "xg": 0.99710696935654,
+      "goal": true,
+      "player": "Raphinha",
+      "minute": 81,
+      "addedTime": null
+    },
+    {
+      "t": 93.07,
+      "xg": 0.58163976669312,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 90,
+      "addedTime": 4
+    }
+  ],
+  "away": [
+    {
+      "t": 18.93,
+      "xg": 0.029731586575508,
+      "goal": false,
+      "player": "Andrés Antañón",
+      "minute": 19,
+      "addedTime": null
+    },
+    {
+      "t": 23.63,
+      "xg": 0.15878595411777,
+      "goal": false,
+      "player": "Javier Rueda",
+      "minute": 24,
+      "addedTime": null
+    },
+    {
+      "t": 36.43,
+      "xg": 0.31652966141701,
+      "goal": false,
+      "player": "Ilaix Moriba",
+      "minute": 37,
+      "addedTime": null
+    },
+    {
+      "t": 61.7,
+      "xg": 0.19271720945835,
+      "goal": false,
+      "player": "Pablo Durán",
+      "minute": 62,
+      "addedTime": null
+    },
+    {
+      "t": 73.73,
+      "xg": 0.057944148778915,
+      "goal": false,
+      "player": "Javier Rueda",
+      "minute": 74,
+      "addedTime": null
+    },
+    {
+      "t": 87.1,
+      "xg": 0.039049580693245,
+      "goal": false,
+      "player": "Ilaix Moriba",
+      "minute": 88,
+      "addedTime": null
+    },
+    {
+      "t": 88.45,
+      "xg": 0.15117076039314,
+      "goal": false,
+      "player": "Javier Rueda",
+      "minute": 89,
+      "addedTime": null
+    },
+    {
+      "t": 88.48,
+      "xg": 0.095397844910622,
+      "goal": true,
+      "player": "Williot Swedberg",
+      "minute": 89,
+      "addedTime": null
+    }
+  ],
+  "home_total": 3.3333,
+  "away_total": 1.0413,
+  "home_first_half": 0.9631,
+  "away_first_half": 0.505,
+  "end_labels_official": [
+    3.33,
+    1.03
+  ],
+  "end_labels_src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=expectedGoals].homeValue/awayValue"
+}

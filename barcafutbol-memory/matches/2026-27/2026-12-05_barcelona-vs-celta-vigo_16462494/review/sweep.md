@@ -169,3 +169,9 @@ Excluded sources: @DKostanjsak, @NealGardner_ and @RobyPoto (none surfaced). Bet
 6. **Rested players:** most say Pedri and Raphinha. Flashscore adds Gerard Martín. "Five changes" (ElNacional) is not confirmed elsewhere.
 7. **Games played:** matchday 15 (Okdiario, Giráldez coverage) vs "45 points from 16 games" (AFP). Check whether Barça have played a rescheduled game.
 8. **Timing of the Pedri/Raphinha change:** "about ten minutes into the second half" vs a specific 55'.
+
+---
+
+## Quote verification attempt (reviewer-writer, 6 Dec 2026)
+- Tried WebFetch on https://socblaugrana.com/rueda-de-prensa/rueda-de-prensa-postpartido-vs-celta-de-vigo/ and https://www.beloud.com/news/150987869: both failed DNS (host not allowed in this session). Stopped, per the session rule.
+- Result: **no quote VERIFIED**. The match review and thread use **no quotes**. All entries above remain SNIPPET.

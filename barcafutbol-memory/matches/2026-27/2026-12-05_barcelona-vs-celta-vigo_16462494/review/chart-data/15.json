@@ -1,0 +1,41 @@
+{
+  "chart": "Team radar",
+  "axes": [
+    {
+      "label": "Possession %",
+      "home": 64,
+      "away": 36
+    },
+    {
+      "label": "Shots on Target",
+      "home": 6,
+      "away": 5
+    },
+    {
+      "label": "xG",
+      "home": 3.33,
+      "away": 1.03
+    },
+    {
+      "label": "Final Third Entries",
+      "home": 38,
+      "away": 51
+    },
+    {
+      "label": "Tackles",
+      "home": 10,
+      "away": 23
+    },
+    {
+      "label": "Duel Win %",
+      "home": 44,
+      "away": 56
+    },
+    {
+      "label": "Pass Accuracy %",
+      "home": 92.2,
+      "away": 77.2
+    }
+  ],
+  "source": "raw/statistics.json ALL: ballPossession, shotsOnGoal, expectedGoals, finalThirdEntries, totalTackle, duelWonPercent; pass accuracy = accuratePasses/passes*100"
+}

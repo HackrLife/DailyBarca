@@ -1,0 +1,93 @@
+{
+  "chart": "Goal timeline",
+  "source": "raw/incidents.json:incidents[incidentType=goal|substitution].time,isHome,player/playerIn/playerOut",
+  "goals": [
+    {
+      "minute": 42,
+      "team": "home",
+      "scorer": "Gavi"
+    },
+    {
+      "minute": 57,
+      "team": "home",
+      "scorer": "Anthony Gordon"
+    },
+    {
+      "minute": 68,
+      "team": "home",
+      "scorer": "Raphinha"
+    },
+    {
+      "minute": 81,
+      "team": "home",
+      "scorer": "Raphinha"
+    },
+    {
+      "minute": 89,
+      "team": "away",
+      "scorer": "Williot Swedberg"
+    }
+  ],
+  "subs": [
+    {
+      "minute": 46,
+      "team": "away",
+      "on": "Williot Swedberg",
+      "off": "Álvaro Núñez"
+    },
+    {
+      "minute": 46,
+      "team": "away",
+      "on": "Hugo Álvarez",
+      "off": "Couhaib Driouech"
+    },
+    {
+      "minute": 46,
+      "team": "away",
+      "on": "Javi Galán",
+      "off": "Marcos Alonso"
+    },
+    {
+      "minute": 56,
+      "team": "home",
+      "on": "Pedri",
+      "off": "Gavi"
+    },
+    {
+      "minute": 56,
+      "team": "home",
+      "on": "Raphinha",
+      "off": "Gabriel Jesus"
+    },
+    {
+      "minute": 58,
+      "team": "away",
+      "on": "Hugo Burcio",
+      "off": "Andrés Antañón"
+    },
+    {
+      "minute": 72,
+      "team": "home",
+      "on": "Dani Olmo",
+      "off": "Anthony Gordon"
+    },
+    {
+      "minute": 72,
+      "team": "home",
+      "on": "Gerard Martín",
+      "off": "Rodri"
+    },
+    {
+      "minute": 73,
+      "team": "away",
+      "on": "Iago Aspas",
+      "off": "Pablo Durán"
+    },
+    {
+      "minute": 80,
+      "team": "home",
+      "on": "Brian Fariñas",
+      "off": "Eric García"
+    }
+  ]
+}

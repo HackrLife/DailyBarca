@@ -1,0 +1,42 @@
+{
+  "chart": "Creators",
+  "source": "raw/lineups.json:lineups.home.players[].statistics.{expectedAssists,keyPass,bigChanceCreated}",
+  "rule": "players with a key pass, a big chance created, or xA >= 0.10",
+  "xA": {
+    "Karim Adeyemi": 0.482533,
+    "Fermín López": 0.258925,
+    "Anthony Gordon": 0.217683,
+    "Rodri": 0.16201,
+    "Joan García": 0.0390499,
+    "Jules Koundé": 0.0338917,
+    "João Cancelo": 0.018847,
+    "Gabriel Jesus": 0.0142616,
+    "Dani Olmo": 0.0111002,
+    "Gerard Martín": 0.00087791
+  },
+  "keyPasses": {
+    "Karim Adeyemi": 6,
+    "Fermín López": 3,
+    "Anthony Gordon": 2,
+    "Rodri": 1,
+    "Joan García": 1,
+    "Jules Koundé": 1,
+    "João Cancelo": 1,
+    "Gabriel Jesus": 1,
+    "Dani Olmo": 1,
+    "Gerard Martín": 2
+  },
+  "bigChancesCreated": {
+    "Karim Adeyemi": 2,
+    "Fermín López": 1,
+    "Anthony Gordon": 0,
+    "Rodri": 0,
+    "Joan García": 1,
+    "Jules Koundé": 0,
+    "João Cancelo": 0,
+    "Gabriel Jesus": 0,
+    "Dani Olmo": 0,
+    "Gerard Martín": 1
+  },
+  "team_bigChanceCreated_sum": 5
+}

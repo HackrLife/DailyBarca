@@ -1,0 +1,216 @@
+{
+  "chart": "Creator vs finisher",
+  "source": "raw/lineups.json:lineups.{home,away}.players[].statistics.{expectedAssists,expectedGoals}",
+  "players": [
+    {
+      "name": "Jules Koundé",
+      "team": "home",
+      "xa": 0.0338917,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Pau Cubarsí",
+      "team": "home",
+      "xa": 0.0156882,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Eric García",
+      "team": "home",
+      "xa": 0.015675,
+      "xg": 0,
+      "mins": 80
+    },
+    {
+      "name": "João Cancelo",
+      "team": "home",
+      "xa": 0.018847,
+      "xg": 0.0301,
+      "mins": 90
+    },
+    {
+      "name": "Fermín López",
+      "team": "home",
+      "xa": 0.258925,
+      "xg": 0.1654,
+      "mins": 90
+    },
+    {
+      "name": "Rodri",
+      "team": "home",
+      "xa": 0.16201,
+      "xg": 0.0773,
+      "mins": 72
+    },
+    {
+      "name": "Gavi",
+      "team": "home",
+      "xa": 0.0268266,
+      "xg": 0.1889,
+      "mins": 56
+    },
+    {
+      "name": "Karim Adeyemi",
+      "team": "home",
+      "xa": 0.482533,
+      "xg": 1.1257,
+      "mins": 90
+    },
+    {
+      "name": "Gabriel Jesus",
+      "team": "home",
+      "xa": 0.0142616,
+      "xg": 0.0861,
+      "mins": 56
+    },
+    {
+      "name": "Anthony Gordon",
+      "team": "home",
+      "xa": 0.217683,
+      "xg": 0.4748,
+      "mins": 72
+    },
+    {
+      "name": "Pedri",
+      "team": "home",
+      "xa": 0.00368902,
+      "xg": 0,
+      "mins": 34
+    },
+    {
+      "name": "Raphinha",
+      "team": "home",
+      "xa": 0.00228777,
+      "xg": 1.1851,
+      "mins": 34
+    },
+    {
+      "name": "Gerard Martín",
+      "team": "home",
+      "xa": 0.00087791,
+      "xg": 0,
+      "mins": 18
+    },
+    {
+      "name": "Dani Olmo",
+      "team": "home",
+      "xa": 0.0111002,
+      "xg": 0,
+      "mins": 18
+    },
+    {
+      "name": "Brian Fariñas",
+      "team": "home",
+      "xa": 3.471e-05,
+      "xg": 0,
+      "mins": 10
+    },
+    {
+      "name": "Javi Rodríguez",
+      "team": "away",
+      "xa": 0.00930848,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Sebastián Cáceres",
+      "team": "away",
+      "xa": 0.0017205,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Marcos Alonso",
+      "team": "away",
+      "xa": 0.0038248,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Álvaro Núñez",
+      "team": "away",
+      "xa": 0.00637412,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Andrés Antañón",
+      "team": "away",
+      "xa": 0.00289792,
+      "xg": 0.0297,
+      "mins": 58
+    },
+    {
+      "name": "Ilaix Moriba",
+      "team": "away",
+      "xa": 0.0219705,
+      "xg": 0.3556,
+      "mins": 90
+    },
+    {
+      "name": "Sergio Carreira",
+      "team": "away",
+      "xa": 0.150256,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Javier Rueda",
+      "team": "away",
+      "xa": 0.0199978,
+      "xg": 0.3679,
+      "mins": 90
+    },
+    {
+      "name": "Pablo Durán",
+      "team": "away",
+      "xa": 0.0146498,
+      "xg": 0.1927,
+      "mins": 73
+    },
+    {
+      "name": "Couhaib Driouech",
+      "team": "away",
+      "xa": 0.0173067,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Javi Galán",
+      "team": "away",
+      "xa": 0.00898952,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Hugo Álvarez",
+      "team": "away",
+      "xa": 0.030342,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Williot Swedberg",
+      "team": "away",
+      "xa": 0.190915,
+      "xg": 0.0954,
+      "mins": 45
+    },
+    {
+      "name": "Hugo Burcio",
+      "team": "away",
+      "xa": 0.0250288,
+      "xg": 0,
+      "mins": 32
+    },
+    {
+      "name": "Iago Aspas",
+      "team": "away",
+      "xa": 0.0300514,
+      "xg": 0,
+      "mins": 17
+    }
+  ]
+}

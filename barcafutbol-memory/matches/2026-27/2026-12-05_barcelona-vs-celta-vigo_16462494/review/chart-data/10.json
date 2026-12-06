@@ -1,0 +1,82 @@
+{
+  "chart": "Bench impact",
+  "source": "subs from raw/incidents.json:incidents[incidentType=substitution,isHome=true]; minutes/xG/xA from raw/lineups.json:lineups.home.players[].statistics.{minutesPlayed,expectedGoals,expectedAssists}",
+  "formula": "value = expectedGoals + expectedAssists (missing = 0)",
+  "pairs": [
+    {
+      "minute": 56,
+      "off": "Gavi",
+      "off_mins": 56,
+      "off_xg": 0.1889,
+      "off_xa": 0.0268266,
+      "off_goals": 1,
+      "off_assists": 0,
+      "on": "Pedri",
+      "on_mins": 34,
+      "on_xg": 0,
+      "on_xa": 0.00368902,
+      "on_goals": 0,
+      "on_assists": 0
+    },
+    {
+      "minute": 56,
+      "off": "Gabriel Jesus",
+      "off_mins": 56,
+      "off_xg": 0.0861,
+      "off_xa": 0.0142616,
+      "off_goals": 0,
+      "off_assists": 0,
+      "on": "Raphinha",
+      "on_mins": 34,
+      "on_xg": 1.1851,
+      "on_xa": 0.00228777,
+      "on_goals": 2,
+      "on_assists": 0
+    },
+    {
+      "minute": 72,
+      "off": "Anthony Gordon",
+      "off_mins": 72,
+      "off_xg": 0.4748,
+      "off_xa": 0.217683,
+      "off_goals": 1,
+      "off_assists": 0,
+      "on": "Dani Olmo",
+      "on_mins": 18,
+      "on_xg": 0,
+      "on_xa": 0.0111002,
+      "on_goals": 0,
+      "on_assists": 0
+    },
+    {
+      "minute": 72,
+      "off": "Rodri",
+      "off_mins": 72,
+      "off_xg": 0.0773,
+      "off_xa": 0.16201,
+      "off_goals": 0,
+      "off_assists": 0,
+      "on": "Gerard Martín",
+      "on_mins": 18,
+      "on_xg": 0,
+      "on_xa": 0.00087791,
+      "on_goals": 0,
+      "on_assists": 0
+    },
+    {
+      "minute": 80,
+      "off": "Eric García",
+      "off_mins": 80,
+      "off_xg": 0,
+      "off_xa": 0.015675,
+      "off_goals": 0,
+      "off_assists": 0,
+      "on": "Brian Fariñas",
+      "on_mins": 10,
+      "on_xg": 0,
+      "on_xa": 3.471e-05,
+      "on_goals": 0,
+      "on_assists": 0
+    }
+  ]
+}
