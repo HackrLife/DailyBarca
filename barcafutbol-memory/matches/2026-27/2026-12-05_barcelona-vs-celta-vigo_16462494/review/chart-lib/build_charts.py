@@ -298,7 +298,7 @@ if run("09"):
         vals = [fn(n) for n in BARCA_OUT]
         v = fn("Raphinha")
         p = pct(vals, v)
-        rows.append((lbl, fmt.format(v), p))
+        rows.append((lbl, cc.hu(fmt, v), p))
         table[lbl.replace("\n", " ")] = {"raphinha": v, "percentile": p, "squad_values": dict(zip(BARCA_OUT, vals))}
     png, dj = P("09", "raphinha-pizza")
     data = {"chart": "Raphinha pizza", "set": f"Barcelona outfield players who played (n={len(BARCA_OUT)}), raw match totals, not per 90",
@@ -398,7 +398,7 @@ if run("15"):
             ("Final Third\nEntries", *SV("finalThirdEntries")), ("Tackles", *SV("totalTackle")), ("Duel Win %", *SV("duelWonPercent")),
             ("Pass\nAccuracy %", pa_h, pa_a)]
     png, dj = P("15", "team-radar")
-    cc.team_radar(axes, png, "Team Performance Radar", "Barça owned the ball; Celta won the fights and the entries",
+    cc.team_radar(axes, png, "TEAM PERFORMANCE RADAR", "Barça owned the ball; Celta won the fights and the entries",
                   data={"chart": "Team radar", "axes": [dict(label=a[0].replace("\n", " "), home=a[1], away=a[2]) for a in axes],
                         "source": "raw/statistics.json ALL: ballPossession, shotsOnGoal, expectedGoals, finalThirdEntries, totalTackle, duelWonPercent; pass accuracy = accuratePasses/passes*100"},
                   data_path=dj)
@@ -409,14 +409,19 @@ if run("16"):
     fin = lambda pts: round(100 * sum(1 for p in pts if p["x"] > 200 / 3) / len(pts), 1)
     own = lambda pts: round(100 * sum(1 for p in pts if p["x"] < 100 / 3) / len(pts), 1)
     png, dj = P("16", "team-heatmaps")
-    cc.team_heatmaps(hp, ap, png, "TEAM TOUCH MAPS", "Barça lived down their left; Celta came down their right",
+    cc.team_heatmaps(hp, ap, png, "TEAM HEATMAPS", "Barça lived down their left; Celta came down their right",
                      data={"chart": "Team heatmaps", "source": "raw/teamHeatmaps.json:items[0].{homeTeamHeatmap,awayTeamHeatmap}.playerPoints[]",
                            "home_points": len(hp), "away_points": len(ap), "home_final_third_pct": fin(hp), "away_final_third_pct": fin(ap),
                            "home_own_third_pct": own(hp), "away_own_third_pct": own(ap),
-                           "formula": "share of playerPoints with x > 66.7 (final third) / x < 33.3 (own third)"},
+                           "formula": "share of playerPoints with x > 200/3 (final third) / x < 100/3 (own third)"},
                      data_path=dj)
 
 # ── 17 shot map ──────────────────────────────────────────────────────────────
+# label offsets (metres) for goal labels, with leader lines: keeps each label beside its own marker
+LABEL_OFF = {("Anthony Gordon", 57): (-6, 9), ("Raphinha", 68): (-18, 3), ("Raphinha", 81): (-2, -14),
+             ("Gavi", 42): (-3, -10), ("Williot Swedberg", 89): (8, 7)}
+
+
 def shotmap_inputs():
     out = []
     for s in shots:
@@ -431,7 +436,8 @@ def shotmap_inputs():
             X, Y = x * 1.05, y * 0.68
         nm = s["player"]["name"]
         out.append(dict(team="home" if s["isHome"] else "away", player=nm, minute=s["time"], X=round(X, 2), Y=round(Y, 2), xg=s["xg"],
-                        goal=s["shotType"] == "goal", label=f"{nm.split(' ')[-1] if nm != 'Raphinha' else nm} {s['time']}'"))
+                        goal=s["shotType"] == "goal", label=f"{nm.split(' ')[-1] if nm != 'Raphinha' else nm} {s['time']}'",
+                        off=LABEL_OFF.get((nm, s["time"])) if s["shotType"] == "goal" else None))
     return out
 
 
@@ -454,8 +460,8 @@ if run("18"):
     h1, a1 = SV("expectedGoals", "1ST"); h2, a2 = SV("expectedGoals", "2ND")
     gh, ga = 4, 1
     xh, xa = SV("expectedGoals")
-    halves = [("xG first half", f"{h1:.2f}", f"{a1:.2f}"), ("xG second half", f"{h2:.2f}", f"{a2:.2f}"),
-              ("Goals minus xG", f"{gh - xh:+.2f}", f"{ga - xa:+.2f}")]
+    halves = [("xG first half", cc.hu("{:.2f}", h1), cc.hu("{:.2f}", a1)), ("xG second half", cc.hu("{:.2f}", h2), cc.hu("{:.2f}", a2)),
+              ("Goals minus xG", cc.hu("{:+.2f}", gh - xh), cc.hu("{:+.2f}", ga - xa))]
     png, dj = P("18", "xg-card")
     cc.xg_card({"rows": rows, "halves": halves}, png, "xG COMPARISON", "Three big chances each side missed; Barça made two more and scored two",
                data={"chart": "xG card", "rows": [dict(label=r[0], home=r[1], away=r[2]) for r in rows], "halves": halves,
@@ -478,7 +484,7 @@ if run("20"):
         rec[n] = {"minutes": m}
         for lbl, fn, fmt, per90 in cols:
             v = fn(n) * 90 / m if per90 else fn(n)
-            row.append(v); drow.append(fmt.format(v))
+            row.append(v); drow.append(cc.hu(fmt, v))
             rec[n][lbl.replace("\n", " ")] = {"raw": fn(n), "value": round(v, 3)}
         vals.append(row); disp.append(drow)
     png, dj = P("20", "midfield-matrix")
@@ -530,9 +536,9 @@ if run("22"):
     meta = item("meta.json")
     xh = S("expectedGoals")["homeValue"]
     d = {"title": "BARCELONA 4–1 CELTA VIGO", "line2": "Pedri and Raphinha on the bench, Lamine out, four goals anyway",
-         "venue_line": f"{meta['venue']}  |  5 December 2026  |  Half-time {meta['homeScoreHalftime']}–{meta['awayScoreHalftime']}",
+         "venue_line": f"{meta['venue']}  |  Half-time {meta['homeScoreHalftime']}–{meta['awayScoreHalftime']}",
          "score": f"{meta['homeScore']} – {meta['awayScore']}",
-         "stats": [(f"{xh:.2f}", "Barcelona xG"), (str(S('totalShotsOnGoal')['homeValue']), "Shots"),
+         "stats": [(cc.hu("{:.2f}", xh), "Barcelona xG"), (str(S('totalShotsOnGoal')['homeValue']), "Shots"),
                    (str(S('bigChanceCreated')['homeValue']), "Big chances"), (str(S('cornerKicks')['homeValue']), "Corners")]}
     png, dj = P("22", "score-card")
     data = dict(d, source="raw/meta.json (score, half-time, venue); raw/statistics.json ALL expectedGoals, totalShotsOnGoal, bigChanceCreated, cornerKicks (home)")

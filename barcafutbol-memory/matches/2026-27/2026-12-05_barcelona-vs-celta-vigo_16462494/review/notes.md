@@ -1,6 +1,6 @@
 # Notes: Barcelona 4-1 Celta Vigo (LaLiga 26/27, round 15, 5 Dec 2026, event 16462494)
 
-- **custom_excerpt** (187 chars, = standfirst): Lamine out, Pedri and Raphinha on the bench, Manchester City on Tuesday. Flick's second string made the chances and a 2-0 lead; Raphinha needed 34 minutes and 17 touches to finish the job
+- **custom_excerpt** (184 chars, = standfirst): Lamine out, Pedri and Raphinha on the bench, Manchester City on Tuesday. Flick's rotated XI made the chances and a 2-0 lead; Raphinha needed 34 minutes and 17 touches to finish the job
 - **meta_title** (57 chars): Barça vs Celta: rotated XI built it, Raphinha finished it
 - **meta_description** (162 chars): Barcelona 4-1 Celta Vigo match review: how Flick's rotated XI built a 2-0 and 3.33 xG without Pedri, Raphinha or Lamine, and how Raphinha's 34 minutes settled it.
 - **slug:** barcelona-4-1-celta-vigo-match-review

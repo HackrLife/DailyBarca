@@ -53,14 +53,14 @@ The players:
 → Rodri: 63 of 65 passes in 72 min
 → Celta's Swedberg: 45 min, the goal, 2 big chances created, 7.5
 
-## Post 6/7 · 305 chars · no image
+## Post 6/7 · 324 chars · no image
 
 What the 4-1 hides:
 
 → Celta entered the final third more often, 51 v 38 (34 v 16 after the break)
 → Pedri's 34 min: no key passes, average position deeper than Rodri's
 → The last momentum reading of the night was Celta's strongest
-→ Goals minus xG +0.67, built on Gavi and Gordon placing two low-xG shots
+→ Goals minus xG +0.67, despite xGOT (2.74) below xG: Radu finished on -1.26 goals prevented
 
 ## Post 7/7 · 278 chars · no image
 
@@ -74,5 +74,5 @@ Keep Adeyemi on the right. Raphinha will be needed for a lot longer than 34 minu
 
 ---
 
-Trace (every number is in review/draft.md with its raw source; derived: 2.23 = sum of raw/shotmap.json xg for Barça shots with time>=57; +0.67 = 4 - 3.33; 'nine clear' = 45-36 from standings).
+Trace (every number is in review/draft.md with its raw source; derived: post 6 xGOT 2.74 and Radu -1.26 from raw statistics/lineups; 2.23 = sum of raw/shotmap.json xg for Barça shots with time>=57; +0.67 = 4 - 3.33; 'nine clear' = 45-36 from standings).
 Hashtags: 3, last post only. Emoji: 1 (🧵). No exclamation marks, no we/us (checked in code).

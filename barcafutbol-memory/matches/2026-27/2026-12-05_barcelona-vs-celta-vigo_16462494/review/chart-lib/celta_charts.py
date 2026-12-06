@@ -18,6 +18,7 @@ import math
 import os
 import sys
 import textwrap
+import re
 
 import matplotlib
 matplotlib.use("Agg")
@@ -47,6 +48,21 @@ ASSIST = "#5aa0e0"
 PITCH_LINE = "#2f3d52"
 DATA_GREY = "#3a3a3a"
 BARCA_FILL = "#220e1c"
+
+def hu(fmt, v):
+    """Format with ROUND_HALF_UP (Python's format rounds half-to-even on exact
+    binary halves, e.g. 7.25 -> 7.2). fmt: '{:.Nf}', '{:+.Nf}' or '{:g}'."""
+    from decimal import Decimal, ROUND_HALF_UP
+    m = re.match(r"\{:(\+?)\.(\d)f\}", fmt)
+    if m:
+        q = Decimal(1).scaleb(-int(m.group(2)))
+        d = Decimal(repr(float(v))).quantize(q, rounding=ROUND_HALF_UP)
+        out = f"{d:.{int(m.group(2))}f}"
+        if m.group(1) and d >= 0:
+            out = "+" + out
+        return out
+    return fmt.format(v)
+
 
 SUB = "Barcelona 4-1 Celta Vigo · LaLiga 26/27 · 5 Dec 2026"
 CREDIT = "Dev Das · BarcaFutbol · @HackrLife"
@@ -182,7 +198,7 @@ def pitch_v(ax, half=False, lc=PITCH_LINE, lw=1.2, pad=2.5):
 
 
 def place_labels(ax, items, fontsize=8.5, offsets=None, color=TEXT, weight="bold",
-                 avoid=(), avoid_pts=(), r_px=None):
+                 avoid=(), avoid_pts=(), r_px=None, bg=None):
     """items: [(x, y, text)] in data coords. Tries offsets until the label clears
     every label already placed (window-extent test)."""
     fig = ax.figure
@@ -204,7 +220,8 @@ def place_labels(ax, items, fontsize=8.5, offsets=None, color=TEXT, weight="bold
             ha = "center" if dx == 0 else ("left" if dx > 0 else "right")
             va = "top" if dy < 0 else ("bottom" if dy > 0 else "center")
             txt = ax.text(x + dx, y + dy, t, ha=ha, va=va, fontsize=fontsize,
-                          fontweight=weight, color=col, zorder=12)
+                          fontweight=weight, color=col, zorder=12,
+                          bbox=dict(boxstyle="round,pad=0.18", fc=bg, ec="none", alpha=0.9) if bg else None)
             b = txt.get_window_extent(r)
             if all(_ov(b, p) == 0 for p in placed):
                 best = txt
@@ -256,8 +273,8 @@ def paired_bars(rows, path, line1, line2, labels=("Barcelona", "Celta Vigo"),
         m = max(a, b) or 1
         ax.barh(y + .19, a / m * 100, height=.34, color=colors[0])
         ax.barh(y - .19, b / m * 100, height=.34, color=colors[1])
-        ax.text(a / m * 100 + 1.5, y + .19, fmt.format(a), va="center", fontsize=11, fontweight="bold", color=vcols[0])
-        ax.text(b / m * 100 + 1.5, y - .19, fmt.format(b), va="center", fontsize=11, fontweight="bold", color=vcols[1])
+        ax.text(a / m * 100 + 1.5, y + .19, hu(fmt, a), va="center", fontsize=11, fontweight="bold", color=vcols[0])
+        ax.text(b / m * 100 + 1.5, y - .19, hu(fmt, b), va="center", fontsize=11, fontweight="bold", color=vcols[1])
         ax.text(-2.5, y, lbl, ha="right", va="center", fontsize=11, color=DIM)
     ax.set_xlim(0, 118)
     ax.set_ylim(0.35, n + 1.15)
@@ -304,8 +321,13 @@ def avg_positions(home, away, path, line1, line2, data=None, data_path=None):
         ax.set_facecolor(BG_A)
         pitch_v(ax, pad=4)
         items = []
+        placed_xy = []
         for p in pts:
             X, Y = (100 - p["y"]) * W / 100, p["x"] * L / 100
+            for (qx, qy) in placed_xy:
+                if abs(X - qx) < 3.2 and abs(Y - qy) < 3.2:   # markers would overlap: nudge sideways
+                    X = qx + (3.4 if X >= qx else -3.4)
+            placed_xy.append((X, Y))
             if p["starter"]:
                 ax.scatter([X], [Y], s=420, color=col, edgecolor="white", lw=1.3, zorder=8)
             else:
@@ -318,7 +340,7 @@ def avg_positions(home, away, path, line1, line2, data=None, data_path=None):
                               (5, -3.5), (-5, -3.5), (5, 3.5), (-5, 3.5), (0, -8.5), (0, 8.5)])
         ax.text(W / 2, L + 5.2, ttl, ha="center", va="bottom", fontsize=11.5, fontweight="bold", color=col if col != BARCA else BARCA_TXT)
         ax.set_ylim(-4, L + 11)
-    fig.text(0.5, 0.045, "Average positions from each player's touches · filled = starter, ring = substitute · both teams attack upward",
+    fig.text(0.5, 0.045, "Average positions from each player's touches · filled = starter, ring = substitute · overlapping markers nudged apart · both teams attack upward",
              ha="center", fontsize=9, color=DIM)
     footer(fig)
     return save(fig, path, data, data_path)
@@ -372,7 +394,7 @@ def xg_race(home_shots, away_shots, path, line1, line2, size=(12, 6.4), data=Non
             if s["goal"]:
                 ax.scatter([s["t"]], [cy], s=95, color=GOLD, edgecolor="white", lw=1, zorder=6)
         ev = end_labels[0 if col == BARCA else 1] if end_labels else cum[-1]
-        ax.text(95.6, cum[-1], f"{ev:.2f}", va="center", fontsize=11, fontweight="bold",
+        ax.text(95.6, cum[-1], hu("{:.2f}", ev), va="center", fontsize=11, fontweight="bold",
                 color=BARCA_TXT if col == BARCA else col)
     for txt, (x, y) in annotate:
         ax.text(x, y, txt, fontsize=8.6, color=DIM, ha="left", va="center")
@@ -459,7 +481,13 @@ def shot_map(shots, path, line1, line2, size=(12, 8.6), data=None, data_path=Non
         sz = 60 + s["xg"] * 1300
         if s["goal"]:
             ax.scatter([s["X"]], [s["Y"]], s=sz, color=col, edgecolor=GOLD, lw=2.2, zorder=6, alpha=.95)
-            if label_goals:
+            if label_goals and s.get("off"):
+                dx, dy = s["off"]
+                ax.annotate(s["label"], (s["X"], s["Y"]), xytext=(s["X"] + dx, s["Y"] + dy), ha="center",
+                            va="bottom" if dy > 0 else "top", fontsize=8.4, fontweight="bold", color=GOLD, zorder=13,
+                            bbox=dict(boxstyle="round,pad=0.22", fc=BG_A, ec=GOLD, lw=0.8),
+                            arrowprops=dict(arrowstyle="-", color=GOLD, lw=0.9, shrinkA=0, shrinkB=4))
+            elif label_goals:
                 items.append((s["X"], s["Y"], s["label"], GOLD))
         else:
             ax.scatter([s["X"]], [s["Y"]], s=sz, facecolor="none", edgecolor=col, lw=1.6, zorder=5,
@@ -496,8 +524,8 @@ def xg_card(d, path, line1, line2, data=None, data_path=None):
         ax.barh(y, -a / m * 0.9, left=-0.21, height=0.5, color=BARCA)
         ax.barh(y, b / m * 0.9, left=0.21, height=0.5, color=OPP)
         ax.text(0, y, lbl, ha="center", va="center", fontsize=9, color=DIM)
-        ax.text(-0.21 - a / m * 0.9 - 0.03, y, fmt.format(a), ha="right", va="center", fontsize=11.5, fontweight="bold", color=BARCA_TXT)
-        ax.text(0.21 + b / m * 0.9 + 0.03, y, fmt.format(b), ha="left", va="center", fontsize=11.5, fontweight="bold", color=OPP)
+        ax.text(-0.21 - a / m * 0.9 - 0.03, y, hu(fmt, a), ha="right", va="center", fontsize=11.5, fontweight="bold", color=BARCA_TXT)
+        ax.text(0.21 + b / m * 0.9 + 0.03, y, hu(fmt, b), ha="left", va="center", fontsize=11.5, fontweight="bold", color=OPP)
     # by-half panel
     bx = fig.add_axes([0.08, 0.075, 0.84, 0.17])
     bx.set_facecolor(BG_A)
@@ -619,7 +647,7 @@ def goal_card(g, path, line1, line2, data=None, data_path=None, team_col=BARCA):
             a1 = P(x1, y1)
             pax.plot([a0[0], a1[0]], [a0[1], a1[1]], color="#9aa7b6", lw=1.5, ls=(0, (4, 3)), zorder=6)
             mx, my = (a0[0] + a1[0]) / 2, (a0[1] + a1[1]) / 2
-            labels.append((mx, my, f"carried {is_ast:.0f} m" if not isinstance(is_ast, bool) else f"carried {g['carry_m']:.0f} m", "#9aa7b6"))
+            labels.append((mx, my, "carried " + hu("{:.0f}", is_ast if not isinstance(is_ast, bool) else g['carry_m']) + " m", "#9aa7b6"))
         elif kind == "save":
             pax.scatter([a0[0]], [a0[1]], s=60, marker="X", color=DIM, zorder=7)
             labels.append((a0[0], a0[1], f"{name} shot saved", DIM))
@@ -632,8 +660,8 @@ def goal_card(g, path, line1, line2, data=None, data_path=None, team_col=BARCA):
         kx, ky = P(*g["gk"])
         pax.scatter([kx], [ky], s=70, marker="s", color="#cfd6de", edgecolor=CARD_ALT, zorder=8)
         labels.append((kx, ky, g["gk_label"], "#cfd6de"))
-    sft = pax.text(W - 0.8, y0 - 0.6, f"shot from {g['shot_m']:.0f} m", ha="right", va="bottom", fontsize=8, color=FAINT, zorder=10)
-    place_labels(pax, labels, fontsize=7.8, avoid=(sft,), avoid_pts=[(l[0], l[1]) for l in labels if not str(l[2]).startswith("carried")], r_px=fig.dpi * 0.07,
+    sft = pax.text(W - 0.8, y0 - 0.6, "shot from " + hu("{:.0f}", g['shot_m']) + " m", ha="right", va="bottom", fontsize=8, color=FAINT, zorder=10)
+    place_labels(pax, labels, fontsize=7.8, avoid=(sft,), avoid_pts=[(l[0], l[1]) for l in labels if not str(l[2]).startswith("carried")], r_px=fig.dpi * 0.07, bg=CARD_ALT,
                  offsets=[(0, -2.0), (0, 2.0), (2.5, 0), (-2.5, 0), (0, -4.2), (0, 4.2), (3, -2.5), (-3, -2.5), (3, 2.5), (-3, 2.5)])
     # rail
     rail = fig.add_axes([0.10, 0.065, 0.80, 0.05])
@@ -645,10 +673,10 @@ def goal_card(g, path, line1, line2, data=None, data_path=None, team_col=BARCA):
     rail.scatter([xg], [0], s=70, color="#9aa7b6", zorder=4)
     rail.scatter([xgot], [0], s=90, color=GOLD, zorder=5)
     left, right = (xg, xgot) if xg <= xgot else (xgot, xg)
-    rail.text(xg, -0.45, f"xG {xg:.2f}", ha="center", va="top", fontsize=8.5, color=DIM)
-    rail.text(xgot, 0.42, f"xGOT {xgot:.2f}", ha="center", va="bottom", fontsize=9, fontweight="bold", color=GOLD)
+    rail.text(xg, -0.45, "xG " + hu("{:.2f}", xg), ha="center", va="top", fontsize=8.5, color=DIM)
+    rail.text(xgot, 0.42, "xGOT " + hu("{:.2f}", xgot), ha="center", va="bottom", fontsize=9, fontweight="bold", color=GOLD)
     dlt = xgot - xg
-    rail.text(1.17, 0, f"{dlt:+.3f}" if abs(dlt) < 0.005 else f"{dlt:+.2f}", ha="right", va="center", fontsize=10, fontweight="bold", color=GOLD,
+    rail.text(1.17, 0, hu("{:+.3f}", dlt) if abs(dlt) < 0.005 else hu("{:+.2f}", dlt), ha="right", va="center", fontsize=10, fontweight="bold", color=GOLD,
               bbox=dict(boxstyle="round,pad=0.3", fc="#3a2e08", ec=GOLD, lw=.8))
     footer(fig)
     return save(fig, path, data, data_path)
@@ -671,7 +699,7 @@ def hbar_groups(groups, path, line1, line2, size=(12, 8), data=None, data_path=N
         m = max(v) or 1
         ax.barh(ys, v, color=[BARCA if x == m else "#6d2343" for x in v], height=0.62)
         for yy, x in zip(ys, v):
-            ax.text(x + m * 0.03, yy, fmt.format(x), va="center", fontsize=9.5, fontweight="bold",
+            ax.text(x + m * 0.03, yy, hu(fmt, x), va="center", fontsize=9.5, fontweight="bold",
                     color=BARCA_TXT if x == m else DIM)
         ax.set_xlim(0, m * 1.35)
         ax.set_ylim(-0.6, len(order) - 0.4)
@@ -740,8 +768,10 @@ def pizza(metrics, path, line1, line2, data=None, data_path=None, centre="", not
     ax.set_yticks([]); ax.grid(False); ax.spines["polar"].set_visible(False)
     ax.text(0, 0, centre, ha="center", va="center", fontsize=12, fontweight="bold", color=GOLD)
     lg = fig.add_axes([0.02, 0.055, 0.96, 0.03]); lg.axis("off")
-    legend(lg, [("Top 30% of the squad", BARCA), ("50-69th percentile", "#0057B8"), ("Below 50th", "#55606e")],
-           loc="center", ncol=3, fontsize=8.5)
+    tiers = [("70th percentile and above", BARCA, lambda p: p >= 70), ("50-69th percentile", "#0057B8", lambda p: 50 <= p < 70),
+             ("Below 50th", "#55606e", lambda p: p < 50)]
+    used = [(l, c) for l, c, f in tiers if any(f(m[2]) for m in metrics)]
+    legend(lg, used, loc="center", ncol=len(used), fontsize=8.5)
     if note:
         fig.text(0.5, 0.095, note, ha="center", fontsize=8.6, color=DIM)
     footer(fig)
@@ -760,8 +790,8 @@ def versus_bars(rows, path, line1, line2, subject, data=None, data_path=None, si
         m = max(a, b) or 1
         ax.barh(y + .18, a / m * 100, height=.32, color=BARCA)
         ax.barh(y - .18, b / m * 100, height=.32, color="#55606e")
-        ax.text(a / m * 100 + 1.2, y + .18, fmt.format(a), va="center", fontsize=10.5, fontweight="bold", color=BARCA_TXT)
-        ax.text(b / m * 100 + 1.2, y - .18, f"{fmt.format(b)}  {bn}", va="center", fontsize=9.5, color=DIM)
+        ax.text(a / m * 100 + 1.2, y + .18, hu(fmt, a), va="center", fontsize=10.5, fontweight="bold", color=BARCA_TXT)
+        ax.text(b / m * 100 + 1.2, y - .18, f"{hu(fmt, b)}  {bn}", va="center", fontsize=9.5, color=DIM)
         ax.text(-2, y, lbl, ha="right", va="center", fontsize=10.5, color=TEXT)
     ax.set_xlim(0, 135); ax.set_ylim(0.35, n + 1.7)
     ax.set_yticks([]); ax.set_xticks([])
@@ -817,8 +847,8 @@ def bench_impact(pairs, path, line1, line2, size=(12, 7.6), data=None, data_path
         y = (n - i) * 1.25
         ax.barh(y + .22, sv, height=.38, color="#6d2343")
         ax.barh(y - .22, bv, height=.38, color=GOLD)
-        ax.text(sv + m * .015, y + .22, f"{sv:.2f}", va="center", fontsize=9.5, color=DIM, fontweight="bold")
-        ax.text(bv + m * .015, y - .22, f"{bv:.2f}", va="center", fontsize=9.5, color=GOLD, fontweight="bold")
+        ax.text(sv + m * .015, y + .22, hu("{:.2f}", sv), va="center", fontsize=9.5, color=DIM, fontweight="bold")
+        ax.text(bv + m * .015, y - .22, hu("{:.2f}", bv), va="center", fontsize=9.5, color=GOLD, fontweight="bold")
         ax.text(-m * .02, y + .22, sl, ha="right", va="center", fontsize=9.5, color=DIM)
         ax.text(-m * .02, y - .22, bl, ha="right", va="center", fontsize=10, color=TEXT, fontweight="bold")
     ax.set_xlim(0, m * 1.18)
