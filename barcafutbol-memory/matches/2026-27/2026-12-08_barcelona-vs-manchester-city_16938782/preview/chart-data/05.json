@@ -1,0 +1,56 @@
+{
+  "chart": "City's last three matches: xG for and against",
+  "source": "raw/city-match-<id>-statistics-incidents-shotmap-momentum.json:items[0].statistics[period=ALL].groups[].statisticsItems[key=expectedGoals|ballPossession|bigChanceCreated].homeValue/awayValue; scores and venue from raw/city-matches-details.json",
+  "games": [
+    {
+      "eventId": 16363664,
+      "date": "2026-11-29",
+      "opp": "Arsenal",
+      "venue": "A",
+      "city_xg": 1.04,
+      "opp_xg": 1.95,
+      "city_poss": 44,
+      "opp_poss": 56,
+      "city_big": 1,
+      "opp_big": 6,
+      "score": "2-2",
+      "label": "at Arsenal, 29 Nov\nCity 2-2 · possession 44%\nbig chances 1 v 6"
+    },
+    {
+      "eventId": 16363689,
+      "date": "2026-12-02",
+      "opp": "Leeds United",
+      "venue": "H",
+      "city_xg": 1.03,
+      "opp_xg": 0.49,
+      "city_poss": 51,
+      "opp_poss": 49,
+      "city_big": 2,
+      "opp_big": 1,
+      "score": "2-0",
+      "label": "v Leeds, 2 Dec\nCity 2-0 · possession 51%\nbig chances 2 v 1"
+    },
+    {
+      "eventId": 16363700,
+      "date": "2026-12-05",
+      "opp": "Brentford",
+      "venue": "A",
+      "city_xg": 2.37,
+      "opp_xg": 2.22,
+      "city_poss": 46,
+      "opp_poss": 54,
+      "city_big": 2,
+      "opp_big": 1,
+      "score": "1-1",
+      "label": "at Brentford, 5 Dec\nCity 1-1 · possession 46%\nbig chances 2 v 1"
+    }
+  ],
+  "totals": {
+    "city_xg": 4.44,
+    "opp_xg": 4.66,
+    "city_big": 5,
+    "opp_big": 8,
+    "mean_poss": 47.0
+  },
+  "formula": "totals = sums over the three games; mean_poss = mean of City possession"
+}

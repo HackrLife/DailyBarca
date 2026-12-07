@@ -1,0 +1,90 @@
+{
+  "chart": "Haaland per 90, Premier League v Champions League 26/27",
+  "minutes": {
+    "pl": 1250,
+    "ucl": 360
+  },
+  "formula": "per90 = raw season total / minutesPlayed * 90",
+  "rows": [
+    {
+      "label": "Goals",
+      "key": "goals",
+      "pl_raw": 12,
+      "ucl_raw": 5,
+      "pl_p90": 0.8639999999999999,
+      "ucl_p90": 1.25,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.goals",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.goals"
+    },
+    {
+      "label": "xG",
+      "key": "expectedGoals",
+      "pl_raw": 9.8253,
+      "ucl_raw": 3.3346,
+      "pl_p90": 0.7074216000000001,
+      "ucl_p90": 0.83365,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.expectedGoals",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.expectedGoals"
+    },
+    {
+      "label": "Shots",
+      "key": "totalShots",
+      "pl_raw": 48,
+      "ucl_raw": 18,
+      "pl_p90": 3.4559999999999995,
+      "ucl_p90": 4.5,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.totalShots",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.totalShots"
+    },
+    {
+      "label": "Shots on target",
+      "key": "shotsOnTarget",
+      "pl_raw": 23,
+      "ucl_raw": 11,
+      "pl_p90": 1.656,
+      "ucl_p90": 2.75,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.shotsOnTarget",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.shotsOnTarget"
+    },
+    {
+      "label": "Touches in the box",
+      "key": "touchesInOppBox",
+      "pl_raw": 74,
+      "ucl_raw": 28,
+      "pl_p90": 5.328,
+      "ucl_p90": 7.0,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.touchesInOppBox",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.touchesInOppBox"
+    },
+    {
+      "label": "Big chances missed",
+      "key": "bigChancesMissed",
+      "pl_raw": 8,
+      "ucl_raw": 7,
+      "pl_p90": 0.5760000000000001,
+      "ucl_p90": 1.75,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.bigChancesMissed",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.bigChancesMissed"
+    },
+    {
+      "label": "Aerial duels won",
+      "key": "aerialDuelsWon",
+      "pl_raw": 31,
+      "ucl_raw": 8,
+      "pl_p90": 2.2319999999999998,
+      "ucl_p90": 2.0,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.aerialDuelsWon",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.aerialDuelsWon"
+    },
+    {
+      "label": "Passes completed",
+      "key": "accuratePasses",
+      "pl_raw": 130,
+      "ucl_raw": 33,
+      "pl_p90": 9.36,
+      "ucl_p90": 8.25,
+      "src_pl": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.accuratePasses",
+      "src_ucl": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956].seasonStatistics.statistics.accuratePasses"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "chart": "City attackers: xG per 90 v xA per 90",
+  "formula": "per90 = season total / minutesPlayed * 90",
+  "players": [
+    {
+      "name": "Erling Haaland",
+      "mins": 1250,
+      "xg90": 0.7074216000000001,
+      "xa90": 0.07127456472,
+      "goals": 12,
+      "assists": 0,
+      "xg": 9.8253,
+      "xa": 0.98992451,
+      "label": "Erling Haaland (1250')",
+      "src_xg": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.expectedGoals",
+      "src_xa": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=839956].seasonStatistics.statistics.expectedAssists"
+    },
+    {
+      "name": "Enzo Fernández",
+      "mins": 849,
+      "xg90": 0.2633427561837456,
+      "xa90": 0.16737282508833923,
+      "goals": 3,
+      "assists": 0,
+      "xg": 2.4842,
+      "xa": 1.57888365,
+      "label": "Enzo Fernández (849')",
+      "src_xg": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=974505].seasonStatistics.statistics.expectedGoals",
+      "src_xa": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=974505].seasonStatistics.statistics.expectedAssists"
+    },
+    {
+      "name": "Jérémy Doku",
+      "mins": 659,
+      "xg90": 0.13543702579666161,
+      "xa90": 0.3005528476479515,
+      "goals": 1,
+      "assists": 2,
+      "xg": 0.9917,
+      "xa": 2.20071474,
+      "label": "Jérémy Doku (659')",
+      "src_xg": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=934386].seasonStatistics.statistics.expectedGoals",
+      "src_xa": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=934386].seasonStatistics.statistics.expectedAssists"
+    },
+    {
+      "name": "Iliman Ndiaye",
+      "mins": 1043,
+      "xg90": 0.180457334611697,
+      "xa90": 0.1714229171620326,
+      "goals": 0,
+      "assists": 4,
+      "xg": 2.0913,
+      "xa": 1.98660114,
+      "label": "Iliman Ndiaye (1043')",
+      "src_xg": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=914309].seasonStatistics.statistics.expectedGoals",
+      "src_xa": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=914309].seasonStatistics.statistics.expectedAssists"
+    },
+    {
+      "name": "Antoine Semenyo",
+      "mins": 647,
+      "xg90": 0.11193663060278206,
+      "xa90": 0.2162194775888717,
+      "goals": 2,
+      "assists": 3,
+      "xg": 0.8047,
+      "xa": 1.5543778,
+      "label": "Antoine Semenyo (647')",
+      "src_xg": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=934354].seasonStatistics.statistics.expectedGoals",
+      "src_xa": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=934354].seasonStatistics.statistics.expectedAssists"
+    }
+  ]
+}

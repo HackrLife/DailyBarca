@@ -1,0 +1,83 @@
+{
+  "chart": "Fermín López v Enzo Fernández per 90, Champions League 26/27",
+  "minutes": {
+    "fermin": 324,
+    "enzo": 397
+  },
+  "source": "raw/players-seasonStatistics-ucl-96518.json:items[id=1153270] and items[id=974505].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90",
+  "rows": [
+    {
+      "label": "Key passes",
+      "key": "keyPasses",
+      "fermin_raw": 9,
+      "enzo_raw": 13,
+      "fermin_p90": 2.5,
+      "enzo_p90": 2.947103274559194
+    },
+    {
+      "label": "xA",
+      "key": "expectedAssists",
+      "fermin_raw": 0.8165251,
+      "enzo_raw": 1.6327253,
+      "fermin_p90": 0.22681252777777777,
+      "enzo_p90": 0.3701392367758186
+    },
+    {
+      "label": "xG",
+      "key": "expectedGoals",
+      "fermin_raw": 1.7963,
+      "enzo_raw": 0.9803,
+      "fermin_p90": 0.4989722222222222,
+      "enzo_p90": 0.22223425692695215
+    },
+    {
+      "label": "Shots",
+      "key": "totalShots",
+      "fermin_raw": 13,
+      "enzo_raw": 10,
+      "fermin_p90": 3.6111111111111107,
+      "enzo_p90": 2.2670025188916876
+    },
+    {
+      "label": "Box touches",
+      "key": "touchesInOppBox",
+      "fermin_raw": 20,
+      "enzo_raw": 14,
+      "fermin_p90": 5.555555555555555,
+      "enzo_p90": 3.1738035264483626
+    },
+    {
+      "label": "Final-third passes",
+      "key": "accurateFinalThirdPasses",
+      "fermin_raw": 41,
+      "enzo_raw": 95,
+      "fermin_p90": 11.38888888888889,
+      "enzo_p90": 21.536523929471034
+    },
+    {
+      "label": "Recoveries",
+      "key": "ballRecovery",
+      "fermin_raw": 12,
+      "enzo_raw": 17,
+      "fermin_p90": 3.333333333333333,
+      "enzo_p90": 3.8539042821158693
+    },
+    {
+      "label": "Tackles",
+      "key": "tackles",
+      "fermin_raw": 7,
+      "enzo_raw": 3,
+      "fermin_p90": 1.9444444444444444,
+      "enzo_p90": 0.6801007556675063
+    },
+    {
+      "label": "Possession lost",
+      "key": "possessionLost",
+      "fermin_raw": 46,
+      "enzo_raw": 62,
+      "fermin_p90": 12.777777777777777,
+      "enzo_p90": 14.055415617128464
+    }
+  ]
+}

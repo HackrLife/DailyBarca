@@ -1,0 +1,168 @@
+{
+  "chart": "City average positions at Brentford",
+  "eventId": 16363700,
+  "formation": "4-2-3-1",
+  "source": "raw/city-match-16363700-lineups-averagePositions.json:items[0].averagePositions.away[] (averageX, averageY, pointsCount); substitute/shirtNumber from items[0].lineups.away.players[]",
+  "players": [
+    {
+      "name": "Erling Haaland",
+      "label": "Haaland",
+      "x": 56.937931034483,
+      "y": 50.186206896552,
+      "starter": true,
+      "shirt": 9,
+      "points": 29,
+      "minutes": 90
+    },
+    {
+      "name": "Ayyoub Bouaddi",
+      "label": "Bouaddi",
+      "x": 49.216,
+      "y": 53.796,
+      "starter": false,
+      "shirt": 32,
+      "points": 25,
+      "minutes": 35
+    },
+    {
+      "name": "Mateo Kovačić",
+      "label": "Kovačić",
+      "x": 50.718,
+      "y": 63.94,
+      "starter": true,
+      "shirt": 8,
+      "points": 50,
+      "minutes": 55
+    },
+    {
+      "name": "Joško Gvardiol",
+      "label": "Gvardiol",
+      "x": 43.388235294118,
+      "y": 80.541176470588,
+      "starter": false,
+      "shirt": 24,
+      "points": 17,
+      "minutes": 24
+    },
+    {
+      "name": "Rayan Cherki",
+      "label": "Cherki",
+      "x": 61.916666666667,
+      "y": 35.394444444444,
+      "starter": false,
+      "shirt": 10,
+      "points": 18,
+      "minutes": 13
+    },
+    {
+      "name": "Jérémy Doku",
+      "label": "Doku",
+      "x": 49.95,
+      "y": 66.06875,
+      "starter": false,
+      "shirt": 11,
+      "points": 16,
+      "minutes": 24
+    },
+    {
+      "name": "Nico O'Reilly",
+      "label": "O'Reilly",
+      "x": 49.194827586207,
+      "y": 73.996551724138,
+      "starter": true,
+      "shirt": 33,
+      "points": 58,
+      "minutes": 77
+    },
+    {
+      "name": "Antoine Semenyo",
+      "label": "Semenyo",
+      "x": 56.004,
+      "y": 77.438,
+      "starter": true,
+      "shirt": 42,
+      "points": 50,
+      "minutes": 66
+    },
+    {
+      "name": "Phil Foden",
+      "label": "Foden",
+      "x": 65.765517241379,
+      "y": 21.572413793103,
+      "starter": false,
+      "shirt": 47,
+      "points": 29,
+      "minutes": 35
+    },
+    {
+      "name": "Enzo Fernández",
+      "label": "E. Fernández",
+      "x": 66.492727272727,
+      "y": 37.832727272727,
+      "starter": true,
+      "shirt": 17,
+      "points": 55,
+      "minutes": 66
+    },
+    {
+      "name": "Marc Guéhi",
+      "label": "Guéhi",
+      "x": 38.133870967742,
+      "y": 72.748387096774,
+      "starter": true,
+      "shirt": 6,
+      "points": 62,
+      "minutes": 90
+    },
+    {
+      "name": "Rúben Dias",
+      "label": "Dias",
+      "x": 32.725,
+      "y": 45.25,
+      "starter": true,
+      "shirt": 3,
+      "points": 68,
+      "minutes": 90
+    },
+    {
+      "name": "Elliot Anderson",
+      "label": "Anderson",
+      "x": 48.19746835443,
+      "y": 47.078481012658,
+      "starter": true,
+      "shirt": 5,
+      "points": 79,
+      "minutes": 90
+    },
+    {
+      "name": "Gianluigi Donnarumma",
+      "label": "Donnarumma",
+      "x": 8.6415094339623,
+      "y": 51.811320754717,
+      "starter": true,
+      "shirt": 1,
+      "points": 53,
+      "minutes": 90
+    },
+    {
+      "name": "Iliman Ndiaye",
+      "label": "Ndiaye",
+      "x": 57.289743589744,
+      "y": 23.025641025641,
+      "starter": true,
+      "shirt": 7,
+      "points": 39,
+      "minutes": 55
+    },
+    {
+      "name": "Matheus Nunes",
+      "label": "Nunes",
+      "x": 36.828,
+      "y": 21.313333333333,
+      "starter": true,
+      "shirt": 27,
+      "points": 75,
+      "minutes": 90
+    }
+  ]
+}

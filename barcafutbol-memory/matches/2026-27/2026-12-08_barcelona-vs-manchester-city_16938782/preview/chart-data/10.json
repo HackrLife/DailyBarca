@@ -1,0 +1,86 @@
+{
+  "chart": "Barça key players per 90, LaLiga 26/27",
+  "formula": "per90 = season total / minutesPlayed * 90; pass accuracy as given",
+  "rows": [
+    {
+      "player": "Raphinha",
+      "minutes": 1117,
+      "values": {
+        "goals": 1.6920322291853178,
+        "expectedGoals": 1.2447555953446732,
+        "expectedAssists": 0.21830712381378695,
+        "keyPasses": 2.2560429722470903,
+        "touchesInOppBox": 6.445837063563115,
+        "accurateFinalThirdPasses": 9.265890778871979,
+        "ballRecovery": 1.4503133393017011,
+        "defensiveContributions": 1.1280214861235451,
+        "accuratePassesPercentage": 85.479452054795
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=831005].seasonStatistics.statistics"
+    },
+    {
+      "player": "Fermín López",
+      "minutes": 934,
+      "values": {
+        "goals": 0.7708779443254818,
+        "expectedGoals": 0.4447098501070664,
+        "expectedAssists": 0.24688193897216276,
+        "keyPasses": 2.5053533190578157,
+        "touchesInOppBox": 5.299785867237688,
+        "accurateFinalThirdPasses": 13.972162740899359,
+        "ballRecovery": 2.7944325481798713,
+        "defensiveContributions": 2.21627408993576,
+        "accuratePassesPercentage": 85.828343313373
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=1153270].seasonStatistics.statistics"
+    },
+    {
+      "player": "Anthony Gordon",
+      "minutes": 947,
+      "values": {
+        "goals": 0.28511087645195354,
+        "expectedGoals": 0.3997729672650475,
+        "expectedAssists": 0.1841653463569166,
+        "keyPasses": 2.0908130939809926,
+        "touchesInOppBox": 8.078141499472018,
+        "accurateFinalThirdPasses": 14.160506863780359,
+        "ballRecovery": 2.7560718057022173,
+        "defensiveContributions": 1.7106652587117213,
+        "accuratePassesPercentage": 87.037037037037
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=914902].seasonStatistics.statistics"
+    },
+    {
+      "player": "Rodri",
+      "minutes": 882,
+      "values": {
+        "goals": 0.10204081632653061,
+        "expectedGoals": 0.11028571428571429,
+        "expectedAssists": 0.14239272551020407,
+        "keyPasses": 1.3265306122448979,
+        "touchesInOppBox": 1.6326530612244898,
+        "accurateFinalThirdPasses": 24.69387755102041,
+        "ballRecovery": 6.224489795918367,
+        "defensiveContributions": 5.918367346938775,
+        "accuratePassesPercentage": 94.897959183673
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=827606].seasonStatistics.statistics"
+    },
+    {
+      "player": "Pau Cubarsí",
+      "minutes": 1052,
+      "values": {
+        "goals": 0.0,
+        "expectedGoals": 0.05516349809885932,
+        "expectedAssists": 0.0707829108365019,
+        "keyPasses": 0.2566539923954373,
+        "touchesInOppBox": 0.42775665399239543,
+        "accurateFinalThirdPasses": 7.870722433460076,
+        "ballRecovery": 3.079847908745247,
+        "defensiveContributions": 7.015209125475285,
+        "accuratePassesPercentage": 95.399305555556
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics.json:items[id=1402913].seasonStatistics.statistics"
+    }
+  ]
+}

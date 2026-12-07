@@ -1,0 +1,81 @@
+{
+  "chart": "Goals scored and conceded by 15-minute block, domestic league",
+  "source": "raw/team-2817-seasonStatistics.json:items[0].seasonStatistics.goalDistributions[0]; raw/team-17-seasonStatistics.json:items[0].seasonStatistics.goalDistributions[0]",
+  "barcelona_laliga": [
+    {
+      "minutes": "1-15",
+      "scored": 8,
+      "conceded": 5
+    },
+    {
+      "minutes": "16-30",
+      "scored": 10,
+      "conceded": 3
+    },
+    {
+      "minutes": "31-45",
+      "scored": 9,
+      "conceded": 1
+    },
+    {
+      "minutes": "46-60",
+      "scored": 9,
+      "conceded": 2
+    },
+    {
+      "minutes": "61-75",
+      "scored": 13,
+      "conceded": 1
+    },
+    {
+      "minutes": "76-90",
+      "scored": 13,
+      "conceded": 6
+    }
+  ],
+  "man_city_pl": [
+    {
+      "minutes": "1-15",
+      "scored": 1,
+      "conceded": 4
+    },
+    {
+      "minutes": "16-30",
+      "scored": 5,
+      "conceded": 4
+    },
+    {
+      "minutes": "31-45",
+      "scored": 5,
+      "conceded": 2
+    },
+    {
+      "minutes": "46-60",
+      "scored": 8,
+      "conceded": 3
+    },
+    {
+      "minutes": "61-75",
+      "scored": 3,
+      "conceded": 1
+    },
+    {
+      "minutes": "76-90",
+      "scored": 5,
+      "conceded": 3
+    }
+  ],
+  "derived": {
+    "barca_first30_scored_conceded": [
+      18,
+      8
+    ],
+    "city_first30_scored_conceded": [
+      6,
+      8
+    ],
+    "barca_last15_conceded": 6,
+    "barca_first_half_scored": 27,
+    "formula": "sums of the listed blocks"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "chart": "Head to head",
+  "source": "raw/headToHeadMatches.json:items[0].headToHeadMatches[1:] (index 0 is this fixture); totals raw/headToHead.json:items[0].headToHead.teamDuel",
+  "games": [
+    {
+      "eventId": 4803788,
+      "date": "18 Feb 2014",
+      "home": "Man City",
+      "away": "Barça",
+      "score": "0-2",
+      "res": "Barça",
+      "friendly": false,
+      "comp": "UCL last 16",
+      "barca_goals": 2,
+      "city_goals": 0
+    },
+    {
+      "eventId": 4803804,
+      "date": "12 Mar 2014",
+      "home": "Barça",
+      "away": "Man City",
+      "score": "2-1",
+      "res": "Barça",
+      "friendly": false,
+      "comp": "UCL last 16",
+      "barca_goals": 2,
+      "city_goals": 1
+    },
+    {
+      "eventId": 6558269,
+      "date": "24 Feb 2015",
+      "home": "Man City",
+      "away": "Barça",
+      "score": "1-2",
+      "res": "Barça",
+      "friendly": false,
+      "comp": "UCL last 16",
+      "barca_goals": 2,
+      "city_goals": 1
+    },
+    {
+      "eventId": 6558335,
+      "date": "18 Mar 2015",
+      "home": "Barça",
+      "away": "Man City",
+      "score": "1-0",
+      "res": "Barça",
+      "friendly": false,
+      "comp": "UCL last 16",
+      "barca_goals": 1,
+      "city_goals": 0
+    },
+    {
+      "eventId": 7191426,
+      "date": "19 Oct 2016",
+      "home": "Barça",
+      "away": "Man City",
+      "score": "4-0",
+      "res": "Barça",
+      "friendly": false,
+      "comp": "UCL group",
+      "barca_goals": 4,
+      "city_goals": 0
+    },
+    {
+      "eventId": 7191438,
+      "date": "1 Nov 2016",
+      "home": "Man City",
+      "away": "Barça",
+      "score": "3-1",
+      "res": "City",
+      "friendly": false,
+      "comp": "UCL group",
+      "barca_goals": 1,
+      "city_goals": 3
+    },
+    {
+      "eventId": 10591846,
+      "date": "24 Aug 2022",
+      "home": "Barça",
+      "away": "Man City",
+      "score": "3-3",
+      "res": "Draw",
+      "friendly": true,
+      "comp": "Friendly",
+      "barca_goals": 3,
+      "city_goals": 3
+    },
+    {
+      "eventId": 12327445,
+      "date": "30 Jul 2024",
+      "home": "Man City",
+      "away": "Barça",
+      "score": "2-2\n(1-4 pens)",
+      "res": "Barça",
+      "friendly": true,
+      "comp": "Friendly",
+      "barca_goals": 2,
+      "city_goals": 2
+    }
+  ],
+  "teamDuel_all": {
+    "homeWins": 6,
+    "awayWins": 1,
+    "draws": 1
+  },
+  "ucl_only": {
+    "barca_wins": 5,
+    "draws": 0,
+    "city_wins": 1,
+    "barca_goals": 12,
+    "city_goals": 5
+  },
+  "formula": "UCL-only counts and goal sums over the six non-friendly meetings (display scores)",
+  "note": "teamDuel counts the 2024 friendly (2-2, Barça won on penalties) as a Barça win"
+}

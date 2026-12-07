@@ -1,0 +1,83 @@
+{
+  "chart": "Haaland and Cubarsí, each in his own role, Champions League 26/27",
+  "minutes": {
+    "haaland": 360,
+    "cubarsi": 360
+  },
+  "haaland": [
+    {
+      "label": "Shots p90",
+      "value": 4.5
+    },
+    {
+      "label": "Box touches p90",
+      "value": 7.0
+    },
+    {
+      "label": "Aerials won p90",
+      "value": 2.0
+    },
+    {
+      "label": "Goals p90",
+      "value": 1.25
+    },
+    {
+      "label": "Big chances missed p90",
+      "value": 1.75
+    },
+    {
+      "label": "Aerial win % (8/10)",
+      "value": 80
+    }
+  ],
+  "cubarsi": [
+    {
+      "label": "Def. contributions p90",
+      "value": 6.25
+    },
+    {
+      "label": "Clearances p90",
+      "value": 4.25
+    },
+    {
+      "label": "Recoveries p90",
+      "value": 2.75
+    },
+    {
+      "label": "Aerials won p90",
+      "value": 1.75
+    },
+    {
+      "label": "Tackles + interceptions p90",
+      "value": 1.75
+    },
+    {
+      "label": "Aerial win % (7/13)",
+      "value": 53.846153846154
+    }
+  ],
+  "raw": {
+    "haaland": {
+      "totalShots": 18,
+      "touchesInOppBox": 28,
+      "aerialDuelsWon": 8,
+      "aerialLost": 2,
+      "aerialDuelsWonPercentage": 80,
+      "goals": 5,
+      "bigChancesMissed": 7,
+      "headedGoals": 2
+    },
+    "cubarsi": {
+      "defensiveContributions": 25,
+      "clearances": 17,
+      "ballRecovery": 11,
+      "aerialDuelsWon": 7,
+      "aerialLost": 6,
+      "aerialDuelsWonPercentage": 53.846153846154,
+      "tackles": 4,
+      "interceptions": 3
+    }
+  },
+  "source": "raw/players-seasonStatistics-ucl-96518.json:items[id=839956] and items[id=1402913].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90; aerial win % as given (aerialDuelsWonPercentage)"
+}

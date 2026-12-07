@@ -1,0 +1,246 @@
+{
+  "chart": "Last 10 finished matches, all competitions, oldest to newest",
+  "source": "raw/teams-standings-lastMatches-nextMatches.json:items[id].lastMatches[] (statusType=finished, sorted by startTimestamp, last 10); score = homeScoreDetail/awayScoreDetail.display (excludes shoot-out); result from winnerCode",
+  "barcelona": [
+    {
+      "eventId": 16938793,
+      "date": "20 Oct",
+      "res": "L",
+      "score": "2-4",
+      "opp": "at PSG",
+      "comp": "Champions League",
+      "mine": 2,
+      "theirs": 4,
+      "pens": false
+    },
+    {
+      "eventId": 16421080,
+      "date": "25 Oct",
+      "res": "L",
+      "score": "1-2",
+      "opp": "v Real Madrid",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 16421091,
+      "date": "31 Oct",
+      "res": "W",
+      "score": "6-1",
+      "opp": "v Alavés",
+      "comp": "LaLiga",
+      "mine": 6,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16938783,
+      "date": "3 Nov",
+      "res": "W",
+      "score": "3-0",
+      "opp": "v Aston Villa",
+      "comp": "Champions League",
+      "mine": 3,
+      "theirs": 0,
+      "pens": false
+    },
+    {
+      "eventId": 16421101,
+      "date": "8 Nov",
+      "res": "W",
+      "score": "2-1",
+      "opp": "at Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16421113,
+      "date": "22 Nov",
+      "res": "W",
+      "score": "3-2",
+      "opp": "v Villarreal",
+      "comp": "LaLiga",
+      "mine": 3,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 16939014,
+      "date": "25 Nov",
+      "res": "W",
+      "score": "4-1",
+      "opp": "at Sabah FK",
+      "comp": "Champions League",
+      "mine": 4,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16421123,
+      "date": "29 Nov",
+      "res": "W",
+      "score": "5-1",
+      "opp": "at Deportivo",
+      "comp": "LaLiga",
+      "mine": 5,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16462558,
+      "date": "2 Dec",
+      "res": "W",
+      "score": "2-1",
+      "opp": "v Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16462494,
+      "date": "5 Dec",
+      "res": "W",
+      "score": "4-1",
+      "opp": "v Celta Vigo",
+      "comp": "LaLiga",
+      "mine": 4,
+      "theirs": 1,
+      "pens": false
+    }
+  ],
+  "man_city": [
+    {
+      "eventId": 16363892,
+      "date": "24 Oct",
+      "res": "L",
+      "score": "1-2",
+      "opp": "at Aston Villa",
+      "comp": "Premier League",
+      "mine": 1,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 17124624,
+      "date": "28 Oct",
+      "res": "W",
+      "score": "2-2 (4-3p)",
+      "opp": "v Brighton",
+      "comp": "EFL Cup",
+      "mine": 2,
+      "theirs": 2,
+      "pens": true
+    },
+    {
+      "eventId": 16363908,
+      "date": "31 Oct",
+      "res": "L",
+      "score": "0-1",
+      "opp": "v Brighton",
+      "comp": "Premier League",
+      "mine": 0,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16938938,
+      "date": "4 Nov",
+      "res": "W",
+      "score": "3-2",
+      "opp": "at RB Leipzig",
+      "comp": "Champions League",
+      "mine": 3,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 16363919,
+      "date": "7 Nov",
+      "res": "L",
+      "score": "1-3",
+      "opp": "at Nott'm Forest",
+      "comp": "Premier League",
+      "mine": 1,
+      "theirs": 3,
+      "pens": false
+    },
+    {
+      "eventId": 16363661,
+      "date": "21 Nov",
+      "res": "D",
+      "score": "1-1",
+      "opp": "v Fulham",
+      "comp": "Premier League",
+      "mine": 1,
+      "theirs": 1,
+      "pens": false
+    },
+    {
+      "eventId": 16938774,
+      "date": "24 Nov",
+      "res": "D",
+      "score": "2-2",
+      "opp": "v Napoli",
+      "comp": "Champions League",
+      "mine": 2,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 16363664,
+      "date": "29 Nov",
+      "res": "D",
+      "score": "2-2",
+      "opp": "at Arsenal",
+      "comp": "Premier League",
+      "mine": 2,
+      "theirs": 2,
+      "pens": false
+    },
+    {
+      "eventId": 16363689,
+      "date": "2 Dec",
+      "res": "W",
+      "score": "2-0",
+      "opp": "v Leeds",
+      "comp": "Premier League",
+      "mine": 2,
+      "theirs": 0,
+      "pens": false
+    },
+    {
+      "eventId": 16363700,
+      "date": "5 Dec",
+      "res": "D",
+      "score": "1-1",
+      "opp": "at Brentford",
+      "comp": "Premier League",
+      "mine": 1,
+      "theirs": 1,
+      "pens": false
+    }
+  ],
+  "derived": {
+    "barcelona_WDL_GF_GA": [
+      8,
+      0,
+      2,
+      32,
+      14
+    ],
+    "man_city_WDL_GF_GA": [
+      3,
+      4,
+      3,
+      15,
+      16
+    ],
+    "formula": "counts of res over the 10 games; GF/GA = sum of display scores (shoot-outs excluded)",
+    "note": "City's EFL Cup tie v Brighton was 2-2 after 90 minutes, won 4-3 on penalties; counted as W by winnerCode"
+  }
+}

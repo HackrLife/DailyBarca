@@ -1,0 +1,568 @@
+{
+  "chart": "City shots, last three Premier League matches",
+  "source": "raw/city-match-<id>-statistics-incidents-shotmap-momentum.json:items[0].shotmap[] (City side: isHome matches City's venue); X = y*0.68, Y = 105 - x*1.05 (attacking up)",
+  "shots": [
+    {
+      "eventId": 16363664,
+      "player": "Joško Gvardiol",
+      "minute": 90,
+      "xg": 0.12854644656181,
+      "goal": false,
+      "situation": "corner",
+      "X": 30.74,
+      "Y": 99.22,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Erling Haaland",
+      "minute": 90,
+      "xg": 0.089394964277744,
+      "goal": false,
+      "situation": "assisted",
+      "X": 43.93,
+      "Y": 94.71,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Elliot Anderson",
+      "minute": 90,
+      "xg": 0.035784356296062,
+      "goal": false,
+      "situation": "free-kick",
+      "X": 19.65,
+      "Y": 79.69,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Ayyoub Bouaddi",
+      "minute": 74,
+      "xg": 0.015734385699034,
+      "goal": false,
+      "situation": "set-piece",
+      "X": 47.4,
+      "Y": 82.63,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Iliman Ndiaye",
+      "minute": 54,
+      "xg": 0.091799587011337,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 46.65,
+      "Y": 88.52,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Enzo Fernández",
+      "minute": 52,
+      "xg": 0.028359277173877,
+      "goal": false,
+      "situation": "assisted",
+      "X": 41.62,
+      "Y": 77.91,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Elliot Anderson",
+      "minute": 51,
+      "xg": 0.027275027707219,
+      "goal": false,
+      "situation": "assisted",
+      "X": 44.2,
+      "Y": 78.64,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Enzo Fernández",
+      "minute": 48,
+      "xg": 0.18164889514446,
+      "goal": true,
+      "situation": "fast-break",
+      "X": 25.64,
+      "Y": 97.44,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Joško Gvardiol",
+      "minute": 45,
+      "xg": 0.023632641881704,
+      "goal": false,
+      "situation": "set-piece",
+      "X": 27.06,
+      "Y": 95.55,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Erling Haaland",
+      "minute": 44,
+      "xg": 0.035637672990561,
+      "goal": false,
+      "situation": "regular",
+      "X": 27.54,
+      "Y": 81.38,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Erling Haaland",
+      "minute": 34,
+      "xg": 0.21654480695724,
+      "goal": true,
+      "situation": "assisted",
+      "X": 29.58,
+      "Y": 93.87,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Joško Gvardiol",
+      "minute": 32,
+      "xg": 0.035703249275684,
+      "goal": false,
+      "situation": "corner",
+      "X": 38.35,
+      "Y": 95.03,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Enzo Fernández",
+      "minute": 32,
+      "xg": 0.065190024673939,
+      "goal": false,
+      "situation": "regular",
+      "X": 47.33,
+      "Y": 93.03,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Jérémy Doku",
+      "minute": 31,
+      "xg": 0.039218060672283,
+      "goal": false,
+      "situation": "assisted",
+      "X": 21.08,
+      "Y": 89.78,
+      "group": "other"
+    },
+    {
+      "eventId": 16363664,
+      "player": "Erling Haaland",
+      "minute": 27,
+      "xg": 0.029997667297721,
+      "goal": false,
+      "situation": "assisted",
+      "X": 37.6,
+      "Y": 92.61,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Antoine Semenyo",
+      "minute": 90,
+      "xg": 0.02876671589911,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 20.06,
+      "Y": 94.29,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Antoine Semenyo",
+      "minute": 85,
+      "xg": 0.021243266761303,
+      "goal": false,
+      "situation": "assisted",
+      "X": 20.2,
+      "Y": 95.13,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Iliman Ndiaye",
+      "minute": 59,
+      "xg": 0.020211402326822,
+      "goal": false,
+      "situation": "assisted",
+      "X": 48.96,
+      "Y": 92.19,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Abdukodir Khusanov",
+      "minute": 47,
+      "xg": 0.071880482137203,
+      "goal": false,
+      "situation": "corner",
+      "X": 27.61,
+      "Y": 101.64,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Iliman Ndiaye",
+      "minute": 45,
+      "xg": 0.033382069319487,
+      "goal": false,
+      "situation": "set-piece",
+      "X": 44.34,
+      "Y": 95.55,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Jérémy Doku",
+      "minute": 44,
+      "xg": 0.061425060033798,
+      "goal": false,
+      "situation": "assisted",
+      "X": 25.7,
+      "Y": 89.04,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Erling Haaland",
+      "minute": 40,
+      "xg": 0.57223892211914,
+      "goal": true,
+      "situation": "assisted",
+      "X": 33.93,
+      "Y": 91.45,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Iliman Ndiaye",
+      "minute": 40,
+      "xg": 0.03874433785677,
+      "goal": false,
+      "situation": "regular",
+      "X": 21.62,
+      "Y": 90.51,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Elliot Anderson",
+      "minute": 33,
+      "xg": 0.053161330521107,
+      "goal": false,
+      "situation": "regular",
+      "X": 44.06,
+      "Y": 86.31,
+      "group": "other"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Enzo Fernández",
+      "minute": 28,
+      "xg": 0.10587011277676,
+      "goal": true,
+      "situation": "assisted",
+      "X": 29.44,
+      "Y": 95.97,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363689,
+      "player": "Ayyoub Bouaddi",
+      "minute": 9,
+      "xg": 0.027672888711095,
+      "goal": false,
+      "situation": "set-piece",
+      "X": 25.7,
+      "Y": 84.63,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Phil Foden",
+      "minute": 90,
+      "xg": 0.019460592418909,
+      "goal": false,
+      "situation": "set-piece",
+      "X": 45.15,
+      "Y": 88.83,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Rayan Cherki",
+      "minute": 83,
+      "xg": 0.067863069474697,
+      "goal": false,
+      "situation": "assisted",
+      "X": 40.73,
+      "Y": 103.95,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Enzo Fernández",
+      "minute": 64,
+      "xg": 0.041598107665777,
+      "goal": false,
+      "situation": "assisted",
+      "X": 44.61,
+      "Y": 93.77,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Phil Foden",
+      "minute": 63,
+      "xg": 0.123729608953,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 33.52,
+      "Y": 89.25,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Antoine Semenyo",
+      "minute": 57,
+      "xg": 0.06118106469512,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 21.83,
+      "Y": 92.72,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Iliman Ndiaye",
+      "minute": 49,
+      "xg": 0.065746210515499,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 43.11,
+      "Y": 82.63,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Erling Haaland",
+      "minute": 45,
+      "xg": 0.7884,
+      "goal": true,
+      "situation": "penalty",
+      "X": 34.0,
+      "Y": 92.92,
+      "group": "haaland"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Antoine Semenyo",
+      "minute": 31,
+      "xg": 0.046734645962715,
+      "goal": false,
+      "situation": "corner",
+      "X": 29.04,
+      "Y": 86.2,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Enzo Fernández",
+      "minute": 30,
+      "xg": 0.093597568571568,
+      "goal": false,
+      "situation": "assisted",
+      "X": 34.75,
+      "Y": 96.18,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Mateo Kovačić",
+      "minute": 26,
+      "xg": 0.048812691122293,
+      "goal": false,
+      "situation": "assisted",
+      "X": 20.88,
+      "Y": 89.56,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Nico O'Reilly",
+      "minute": 23,
+      "xg": 0.036482483148575,
+      "goal": false,
+      "situation": "assisted",
+      "X": 23.8,
+      "Y": 80.64,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Antoine Semenyo",
+      "minute": 16,
+      "xg": 0.034694608300924,
+      "goal": false,
+      "situation": "regular",
+      "X": 25.57,
+      "Y": 82.74,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Iliman Ndiaye",
+      "minute": 14,
+      "xg": 0.095513209700584,
+      "goal": false,
+      "situation": "assisted",
+      "X": 39.58,
+      "Y": 90.09,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Antoine Semenyo",
+      "minute": 6,
+      "xg": 0.22878018021584,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 30.74,
+      "Y": 94.92,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Mateo Kovačić",
+      "minute": 6,
+      "xg": 0.19148506224155,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 32.23,
+      "Y": 94.92,
+      "group": "other"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Enzo Fernández",
+      "minute": 6,
+      "xg": 0.40619879961014,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 32.23,
+      "Y": 99.02,
+      "group": "enzo"
+    },
+    {
+      "eventId": 16363700,
+      "player": "Antoine Semenyo",
+      "minute": 6,
+      "xg": 0.035046588629484,
+      "goal": false,
+      "situation": "fast-break",
+      "X": 21.28,
+      "Y": 96.18,
+      "group": "other"
+    }
+  ],
+  "per_player": {
+    "Joško Gvardiol": {
+      "shots": 3,
+      "xg": 0.1879,
+      "goals": 0,
+      "xg_share_pct": 4.2
+    },
+    "Erling Haaland": {
+      "shots": 6,
+      "xg": 1.7322,
+      "goals": 3,
+      "xg_share_pct": 38.8
+    },
+    "Elliot Anderson": {
+      "shots": 3,
+      "xg": 0.1162,
+      "goals": 0,
+      "xg_share_pct": 2.6
+    },
+    "Ayyoub Bouaddi": {
+      "shots": 2,
+      "xg": 0.0434,
+      "goals": 0,
+      "xg_share_pct": 1.0
+    },
+    "Iliman Ndiaye": {
+      "shots": 6,
+      "xg": 0.3454,
+      "goals": 0,
+      "xg_share_pct": 7.7
+    },
+    "Enzo Fernández": {
+      "shots": 7,
+      "xg": 0.9225,
+      "goals": 2,
+      "xg_share_pct": 20.7
+    },
+    "Jérémy Doku": {
+      "shots": 2,
+      "xg": 0.1006,
+      "goals": 0,
+      "xg_share_pct": 2.3
+    },
+    "Antoine Semenyo": {
+      "shots": 7,
+      "xg": 0.4564,
+      "goals": 0,
+      "xg_share_pct": 10.2
+    },
+    "Abdukodir Khusanov": {
+      "shots": 1,
+      "xg": 0.0719,
+      "goals": 0,
+      "xg_share_pct": 1.6
+    },
+    "Phil Foden": {
+      "shots": 2,
+      "xg": 0.1432,
+      "goals": 0,
+      "xg_share_pct": 3.2
+    },
+    "Rayan Cherki": {
+      "shots": 1,
+      "xg": 0.0679,
+      "goals": 0,
+      "xg_share_pct": 1.5
+    },
+    "Mateo Kovačić": {
+      "shots": 2,
+      "xg": 0.2403,
+      "goals": 0,
+      "xg_share_pct": 5.4
+    },
+    "Nico O'Reilly": {
+      "shots": 1,
+      "xg": 0.0365,
+      "goals": 0,
+      "xg_share_pct": 0.8
+    }
+  },
+  "total_shots": 43,
+  "total_xg_sum": 4.4644,
+  "derived": {
+    "haaland_enzo_shots": 13,
+    "haaland_enzo_xg": 2.6547,
+    "haaland_enzo_xg_share_pct": 59.5,
+    "formula": "(Haaland xG sum + Enzo Fernández xG sum) / all City shot xG sum * 100"
+  },
+  "formula": "xg_share_pct = player xG sum / all City shot xG sum * 100 (shot-level xG sums; match totals in 05 are the official rounded figures)"
+}
