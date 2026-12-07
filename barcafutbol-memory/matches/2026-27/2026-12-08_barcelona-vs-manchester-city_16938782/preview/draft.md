@@ -78,7 +78,7 @@ City sat deep at Brentford. Haaland's average position was barely past halfway. 
 
 ## Haaland, Enzo Fernández And The Men Who Feed Them
 
-Stop two players and most of City's threat goes with them.
+Across those three games, two players carried most of City's threat.
 
 ![City's 43 shots from their last three league games on a half pitch: Haaland's six shots in gold, almost all central and inside the box, Enzo Fernández's seven in light blue, two of them goals](charts/07-city-shotmap.png)
 *City's shots, last three Premier League matches (Arsenal, Leeds, Brentford). Circle area is the xG of the shot; filled circles are goals.* <!-- src: chart-data/07.json -->
@@ -101,7 +101,7 @@ Haaland is the pure finisher: 0.71 xG per 90, 0.07 xA. <!-- src: chart-data/09.j
 
 ## Barça Without Lamine, Pedri And De Jong
 
-The absence list is long. The latest injury data for the match has Lamine Yamal, Pedri and João Cancelo out with muscle injuries, De Jong with a calf injury, Hamza Abdelkarim with a thigh problem, Xavi Espart with an ankle injury, and Jordi Pesquer away with his national team. <!-- src: raw/fresh-match-lineups.json:items[0].lineups.home.missingPlayers[type=missing] --> Andreas Christensen and Marc Bernal are doubtful, both with physical discomfort, <!-- src: raw/fresh-match-lineups.json:items[0].lineups.home.missingPlayers[type=doubtful] --> and Roony Bardghji remains out with his cruciate ligament injury. <!-- src: raw/teams-squad.json:items[id=2817].squad[player.id=1162107].player.injury -->
+The absence list is long. The latest injury list for the match has Lamine Yamal, Pedri and João Cancelo out with muscle injuries, De Jong with a calf injury, Hamza Abdelkarim with a thigh problem, Xavi Espart with an ankle injury, and Jordi Pesquer away with his national team. <!-- src: raw/fresh-match-lineups.json:items[0].lineups.home.missingPlayers[type=missing] --> Andreas Christensen and Marc Bernal are doubtful, both with physical discomfort, <!-- src: raw/fresh-match-lineups.json:items[0].lineups.home.missingPlayers[type=doubtful] --> and Roony Bardghji remains out with his cruciate ligament injury. <!-- src: raw/teams-squad.json:items[id=2817].squad[player.id=1162107].player.injury -->
 
 The press adds detail. The club described Pedri's problem as a mild right groin injury picked up against Celta, as relayed by [Goal](https://www.goal.com/en/news/how-long-will-he-be-out-barcelona-issue-official-statement-on-pedri-injury/blt0f5e9d2b29c280c1). Lamine's is a mild right hamstring injury and the club expects him back in training after the Christmas break, according to the statement quoted by [Goal](https://goal.com/es-mx/noticias/lamine-yamal-de-baja-hasta-enero-el-barcelona-confirma-una-lesion-leve-en-los-isquiotibiales-derechos/blt0d25634a0e478c1e). [beIN Sports](https://www.beinsports.com/es-us/football/uefa-champions-league/articles/el-manchester-city-podr%C3%ADa-llegar-mermado-al-camp-nou-2026-12-06) reports Bernal back in training, which fits his move from out to doubtful in the latest injury data.
 

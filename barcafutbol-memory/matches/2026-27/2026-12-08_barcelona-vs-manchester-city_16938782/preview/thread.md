@@ -10,7 +10,7 @@ Fourth against eighth in the Champions League table. Barça on 12 points; City o
 
 No Lamine, no Pedri, no De Jong. City unbeaten in five but winners of one.
 
-The first half hour decides it.
+Barça have to win the first half hour.
 
 ## Post 2/5 · 285 chars · image: charts-x/x-05-city-last3-xg.png
 
