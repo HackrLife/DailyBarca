@@ -1,6 +1,6 @@
 # PREVIEW THREAD - FC Barcelona v Manchester City (Champions League, 8 Dec 2026)
 
-Draft only: not posted, not in Typefully. Character counts computed in code (Python len). Charts are 16:9, 3600x2025 at 300 dpi, in preview/charts-x/. Every number appears in draft.md.
+Saved to Typefully as undated draft 12463780 (https://typefully.com/?d=12463780&a=123445); not posted. Character counts computed in code (Python len). Charts are 16:9, 3600x2025 at 300 dpi, in preview/charts-x/. Every number appears in draft.md.
 
 ## Post 1/5 · 291 chars · image: charts-x/x-01-ucl-table.png
 

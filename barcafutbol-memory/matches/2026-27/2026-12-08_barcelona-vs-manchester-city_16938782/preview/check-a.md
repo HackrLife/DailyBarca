@@ -156,3 +156,43 @@ Summary: 1 factual alt-text error, 3 low-severity wording or label errors.
 OPEN ERRORS (round 1): 4
 
 OPEN ERRORS: 0
+
+---
+
+# Final copy re-check (final.md and thread.md)
+
+## Method
+- Ran preview/checka/c5_final.py, a copy of c4_round2.py pointed at final.md, against raw. All 35 checks pass.
+- Re-ran c1_city3.py and c2_players.py against raw. Same values as before: xG 4.44 and 4.66, big chances 5 and 8, and every player figure.
+- Compared final.md with draft.md in code, with the trace comments removed from both:
+  - The sorted list of every number is identical.
+  - Quoted strings are identical.
+  - Links are identical.
+  - Trace comments are identical.
+  - Only five lines differ, and they hold the six wording polishes listed in reconcile.md: lines 21, 123, 130 (two polishes), 134 and 163.
+  - The only capitalised words not in draft.md are "Still" and "Statistically". No name was added.
+
+## The six polishes
+None of them adds a claim. In detail:
+- "yet winners of just one of those five" says the same as before: one win in the last five.
+- "historical record ... albeit with an asterisk" changes wording only.
+- "Still, history ..." and "The coaches matter far more, and in the dugout Maresca leads Flick 1-0" keep the claim. raw/headToHead.json managerDuel still shows awayWins 1.
+- "Statistically, it is a bad one ... completely different jobs ... that is where the worry starts" changes wording only. The aerial figures that follow are unchanged and correct.
+- "Put yourself in Flick's shoes ... and De Jong is out too" matches raw: De Jong is listed missing with a calf injury.
+
+## thread.md
+- Post 1 now ends "Barça have to win the first half hour." That is the draft's thesis, with no new figure.
+- Character counts recomputed with len(): 291, 285, 262, 292 and 342. All match the headers.
+- Every number in the thread still matches raw, as checked in round 2.
+
+## Naming
+- Sofascore is not named in final.md or thread.md.
+- StatsDex and "HackrLife Media LLC" do not appear either.
+
+## Result
+No errors. The round-2 notes still stand:
+- Bernal: the match injury list has him doubtful, but the squad file has him out.
+- The format wording ("round 6 of 8", top 8 straight to the round of 16) is not stated in raw.
+- The press items are still snippet-only, and the ESPN line still traces to the Maresca sweep.
+
+OPEN ERRORS: 0
