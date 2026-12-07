@@ -1,0 +1,17 @@
+{
+ "runs": {
+  "match": {"runId": "Pu6ijH5ZWQERaYtS5", "datasetId": "ZKTNrVYMCvVsVHNYI", "input": "matchIds [16938782], maxItems 1, matchSections [details,headToHead,pregameForm,managers,lineups]"},
+  "team_a": {"runId": "8vanv8RHUFriF4wE6", "datasetId": "PcQXCOKItHy59mcow", "input": "teamIds [2817,17], teamSections [standings,lastMatches,squad,seasonStatistics] (no teamMatches)"},
+  "team_b_retry": {"runId": "CjHwAECaQmzgXfgwH", "datasetId": "PVgN7Y7o9WjFuDrSb", "input": "same + teamMatches none (redundant; not read)"}
+ },
+ "match_identity": {"id": 16938782, "date": "2026-12-08", "startTimestamp": 1796760000, "home": "FC Barcelona (2817)", "away": "Manchester City (17)", "tournament": "UEFA Champions League 26/27", "seasonId": 96518, "round": 6, "venue": "Spotify Camp Nou", "homeManager": "Hans-Dieter Flick", "awayManager": "Enzo Maresca", "referee": "Clement Turpin", "lineupsConfirmed": false, "homePregamePosition": 4, "awayPregamePosition": 8},
+ "pregameForm": {"home": {"position": 4, "pts": "12", "form": ["W","W","L","W","W"]}, "away": {"position": 8, "pts": "10", "form": ["W","L","W","W","D"]}},
+ "headToHead": {"teamDuel": {"homeWins": 6, "awayWins": 1, "draws": 1}, "managerDuel": {"homeWins": 0, "awayWins": 1, "draws": 0}},
+ "headToHeadMatches": "identical 8 past meetings to raw (ids 12327445,10591846,7191438,7191426,6558335,6558269,4803804,4803788)",
+ "missingPlayers_home": [["Jordi Pesquer","missing","national_team"],["Frenkie de Jong","missing","Calf Injury"],["Hamza Abdelkarim","missing","Thigh Injury"],["João Cancelo","missing","Muscle Injury"],["Lamine Yamal","missing","Muscle Injury"],["Pedri","missing","Muscle Injury"],["Xavi Espart","missing","Ankle Injury"],["Andreas Christensen","doubtful","Physical Discomfort"],["Marc Bernal","doubtful","Physical Discomfort, expectedEnd 2026-12-12"]],
+ "missingPlayers_away": [],
+ "standings_domestic": {"Barca_LaLiga": "1st, 45 pts, 16 played, 62-18; Real Madrid 2nd 37 (16)", "City_PL": "2nd, 27 pts, 14 played, 27-17; Arsenal 1st 31 (14)"},
+ "lastMatches_last10": {"Barca": "L PSG 2-4, L RMA 1-2, W ALA 6-1, W AVL 3-0, W ATM 2-1, W VIL 3-2, W Sabah 4-1, W Depor 5-1, W ATM 2-1, W Celta 4-1 => 8W 2L 32-14", "City": "L Villa 1-2, W(pens) Brighton EFL 2-2, L Brighton 0-1, W Leipzig 3-2, L Forest 1-3, D Fulham 1-1, D Napoli 2-2, D Arsenal 2-2, W Leeds 2-0, D Brentford 1-1 => 3W 4D 3L 15-16"},
+ "seasonStatistics": {"City_PL": {"matches": 14, "goalsScored": 27, "goalsConceded": 17, "xG": 26.399, "possession": 61, "possRank": 2, "accuratePassesRank": 1, "sprintsPerGame": 104.07, "sprintsRank": 18, "shotsAgainst": 147, "defContribRank": 20, "goalDist_conceded": [4,4,2,3,1,3], "goalDist_scored": [1,5,5,8,3,5]}, "Barca_LaLiga": {"matches": 16, "goalsScored": 62, "goalsConceded": 18, "xG": 52.13, "sprintsPerGame": 141.375, "sprintsRank": 1, "shotsAgainst": 116, "defContribRank": 20, "goalDist_scored": [8,10,9,9,13,13], "goalDist_conceded": [5,3,1,2,1,6]}},
+ "squad_injuries": "Barça and City squad injury lists identical to raw/teams-squad.json (Bardghji cruciate, out; City none)"
+}
