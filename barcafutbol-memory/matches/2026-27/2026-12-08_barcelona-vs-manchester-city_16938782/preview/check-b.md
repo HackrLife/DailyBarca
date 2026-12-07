@@ -1,3 +1,82 @@
+# CHECK B, ROUND 2 (analysis and visuals): FC Barcelona v Manchester City, UCL 26/27 R6, event 16938782
+
+Re-run of steps 2-4 in full on the current draft.md, thread.md and all 18 PNGs (14 in charts/, 4 in charts-x/, each opened). Fixes log read: preview/fixes-r1.md. No new pull: the facts that changed (referee Turpin, Bernal doubtful) were pulled about an hour earlier, and kick-off is still more than a day away. The next pull should happen just before publishing. Draft, charts and git untouched.
+
+## What was checked (round 2)
+
+| Step | Scope | Count |
+|---|---|---|
+| 2 Analysis | Every numeric claim re-traced, including the new ones: Semenyo started only at Brentford (16363689 sub, absent from the 16363664 lineup, started 16363700); Anderson off injured 75' v Leeds and 90' at Brentford; 6 of 18 = a third; City 8 scored 46-60 and 5 scored 76-90; referee Turpin in raw/fresh-match-meta-referee.json; Bernal doubtful in raw/fresh-match-lineups.json. New headline, standfirst and thesis checked against chart 04 and the goal distributions | about 80 claims; 1 open error |
+| 3 Visuals | 18 images: sides of the pitch, who is where, highlights, scales, labels, competition and season subtitles, clipping, credit and source lines | 18 images; 0 open errors |
+| 4 House rules and prose | Sofascore naming, 14 chart intros, 7 H2s, spelling and grammar, thread rules (in code), word count | 14 intros, 7 headings, 5 posts; 1 open error |
+
+Mechanical results (in code):
+- **Body length:** 2,094 words without H2s and 2,166 with them, inside 2,000-2,500.
+- **Charts:** 14, in article order 01-14.
+- **House terms:** "Sofascore", "StatsDex" and "HackrLife Media" never appear in article text. Neither do "the chart"/"this chart", "!" or betting words ("bet", "odds").
+- **Thread:** 5 posts of 284, 285, 262, 292 and 342 characters (Python len). No "!", one emoji, no we/us/our. Hashtags only in post 5 (3). No "Data: Sofascore".
+
+Round-1 errors now resolved (17 of 17):
+- **1-2 (team news):** the referee is named (L152) and Bernal is listed as doubtful (L104, L106).
+- **3 (headline and standfirst):** both are rebuilt on City's form and first-half-hour concessions, and both are supported: 1 win in 5; 8 of 17 conceded in minutes 1-30.
+- **4-7 (analysis):**
+  - The H2 is now "A Six-Pointer On The Top-Eight Line", and L27 says round 6 of 8 decides nothing on its own.
+  - L169 calls 16 games a small sample.
+  - "bet" is removed.
+  - L72 and the chart 06 subtitle now say Enzo was "ahead of Haaland".
+- **8-12 (charts):**
+  - Chart 03 subtitle now reads "Both keep the ball".
+  - Chart 10 alt text gives pass accuracy to Cubarsí.
+  - Chart 12 and x-12 are redrawn: aerials won p90 appears on both sides, the win rates are text, and the footnote names two shared measures.
+  - Chart 07 legend now sits below the pitch.
+  - On chart 14 the GK labels are off the goal lines. They still cross the penalty-box line, but stay readable.
+- **13-14 (chart introductions):**
+  - Charts 05 and 10 now follow a stated point (L65, L110).
+  - L134 no longer walks the reader into chart 12.
+- **15 (grammar):** L108 fixed.
+- **16-17 (thread):** post 4 is relabelled "LaLiga 26/27"; post 1 has City eighth, above Sporting and Dortmund on goal difference.
+- **To confirm (round 1):** "Barca" is now "Barça" in the title and H1 (the tag keeps "Barca", which is fine). The chart 10 subtitle now reads "this is who is left".
+
+## Open errors (round 2)
+
+1. **draft.md L81 (intro to chart 07), "Stop two players and most of City's threat goes with them."**
+   - This rests on three league games: Haaland and Enzo had 59.5% of shot xG across Arsenal, Leeds and Brentford.
+   - It is stated as a general truth with no sample caveat, which is the "3 games as a pattern" case.
+   - Fix: scope it, for example "Across those three games, two players carried most of City's threat."
+2. **thread.md Post 1, "The first half hour decides it."**
+   - This states the outcome as fact, a near-prediction that is stronger than the draft.
+   - The draft only says Barça "has to win the first half hour". City's first-half-hour concessions are 8 goals in 14 league games, and Barça concede 6 of 18 after the 75th minute, which the draft itself stresses.
+   - Fix: match the draft, for example "Barça have to win the first half hour."
+
+## Notes (not errors)
+- **L72, before chart 06:** the line describes the average positions in words (Anderson and Kovačić deep, wide men, Enzo ahead of Haaland). It reads as tactical description, not "the chart shows", so it is acceptable. If an editor wants it trimmed, keep the point ("The shape is stable... Enzo Fernández pushed up ahead of Haaland") and cut the inventory.
+- **Chart intros:** no two consecutive intros work the same way. In order:
+  1. imperative ("Start with the table")
+  2. "But form..." claim
+  3. contrast ("It is legs")
+  4. "The number I trust more"
+  5. stat-led verdict
+  6. tactical description
+  7. claim
+  8. "something odd" claim
+  9. "splits by role" claim
+  10. "Five players carry" claim
+  11. "with an asterisk"
+  12. "aerial duels... the worrying part"
+  13. "the closest thing to like-for-like"
+  14. "These are predictions."
+- **Visual checks:**
+  - Credit line and a small, low-contrast "Data: Sofascore" are on all 18 images. Charts 14 and x-14 add "· Predicted XI: Sports Mole" on the source line, which is fine.
+  - No Sofascore name in any title, subtitle or legend.
+  - Pitch sides are correct on charts 06, 14 and x-14 (City attacking upward in 06; Barça left-to-right in 14).
+- **Unverifiable items from round 1 still stand:** all external sources (Sports Mole XIs, the beIN Maresca quote, Goal, ESPN and the rest) are search snippets only.
+
+OPEN ERRORS: 2
+
+---
+
+# ROUND 1 (kept for the record)
+
 # CHECK B (analysis and visuals): FC Barcelona v Manchester City, UCL 26/27 R6, event 16938782
 
 Checker B, independent of the writer and checker A. Run date 2026-12-07. Draft, charts and git untouched.
@@ -116,4 +195,8 @@ Not re-pulled, outside the requested sections:
 - **L54 and L169 comparisons:** per-game sprint and shots-faced figures are compared across LaLiga and the Premier League. This is stated in the caption and subtitle, but tracking methods may differ by league. Acceptable as disclosed.
 - **The UCL full table (chart 01, positions 1-12):** not re-pulled. Only Barça's and City's positions and points were re-confirmed.
 
-OPEN ERRORS: 17
+OPEN ERRORS (round 1, superseded): 17
+
+---
+
+Current status (round 2): OPEN ERRORS: 2

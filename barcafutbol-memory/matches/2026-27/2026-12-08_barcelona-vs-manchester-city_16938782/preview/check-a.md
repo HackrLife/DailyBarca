@@ -1,3 +1,93 @@
+# CHECK A (data), ROUND 2: FC Barcelona v Manchester City, UCL 26/27 MD6, event 16938782
+
+I re-ran the whole check on the current draft.md and thread.md and on all 18 PNGs (14 in charts/, 4 in charts-x/). Raw files were the only authority, read in my own code: `preview/checka/c1_city3.py`, `c2_players.py`, `c3_misc.py` and the new `c4_round2.py` (35 automated assertions, all pass). I opened every changed PNG again: 03, 06, 07, 10, 12, 14, x-12 and x-14. The unchanged PNGs (01, 02, 04, 05, 08, 09, 11, 13, x-01, x-05) have file times from before my round-1 viewing, and their figures still match raw. The writer's fixes-r1.md was read for context only.
+
+## Items checked: ~880
+
+That is the round-1 set of about 854, re-run on the current text and images, plus 26 new or changed items:
+- the referee
+- the Bernal status change
+- the fresh missing-player lists, home and away
+- the fresh squad injuries for both teams
+- Anderson's 75th-minute injury exit at Leeds and his 90 minutes at Brentford
+- Semenyo starting only at Brentford of the three games
+- Enzo ahead of Haaland in prose, chart 06 subtitle and alt text
+- "a third of the total" (6 of 18)
+- City's 8 goals between 46 and 60 minutes and 5 after 75
+- the new title, H1, standfirst, excerpt and meta_title
+- the new H2
+- chart 03 subtitle
+- chart 10 subtitle and alt text
+- chart 12 and x-12: new layout, 2-decimal values, aerials 2.00 and 1.75 per 90, the "8 of 10 (80.0%)" and "7 of 13 (53.8%)" lines, and the footnote
+- prose aerials per 90 (two and 1.75)
+- chart 07 legend
+- chart 14 and x-14: goalkeeper labels and the "Data: Sofascore · Predicted XI: Sports Mole" line
+- thread posts 1, 3 and 4 as rewritten
+- thread character counts: 284, 285, 262, 292 and 342 all match len()
+- the manager duel now given without "from his Chelsea days"
+- the Rodri sentence now carried by the Guardian/AOL link
+- the cut of "Maresca's old club"
+- a check for any trace to the summary file
+
+Fixture identity is confirmed again from raw/meta.json and raw/fresh-match-meta-referee.json:
+- event 16938782
+- startTimestamp 1796760000, which is 2026-12-08 20:00 UTC, a Tuesday
+- FC Barcelona v Manchester City
+- UCL 26/27 round 6
+- Spotify Camp Nou
+- Flick v Maresca
+- referee Clement Turpin (France)
+- lineupsConfirmed false
+
+## Round-1 errors: all 4 fixed and checked
+1. Chart 10 alt text now gives pass accuracy to Cubarsí (95.4 against Rodri's 94.9). Correct.
+2. "Enzo Fernández pushed up ahead of Haaland" in the prose, the chart 06 subtitle and the alt text. Raw averageX is 66.49 for Enzo and 56.94 for Haaland. Correct.
+3. The thread post 4 heading is now "LaLiga 26/27:". The per-90 lines are labelled per 90. Correct.
+4. The chart 03 subtitle is now "Both keep the ball; Barça shoot and sprint far more": possession 68.6 and 61.0, shots 20.5 and 14.9, sprints 141 and 104. Correct.
+
+## New fixes checked against raw
+- **Referee "Clement Turpin":** raw/fresh-match-meta-referee.json items[0].referee (refereeId 52599). Correct. It is spelled as the data spells it, without the accent.
+- **Christensen and Bernal "doubtful, both with physical discomfort":** raw/fresh-match-lineups.json, home missingPlayers type doubtful, description "Physical Discomfort". Correct. The rest of the absence list also matches the fresh lineups: Lamine, Pedri and Cancelo muscle injuries; De Jong calf; Abdelkarim thigh; Espart ankle; Pesquer national team.
+- **"His move from out to doubtful":** Bernal is type "missing" in raw/lineups.json and "doubtful" in raw/fresh-match-lineups.json. Correct, but see note 1.
+- **Bardghji, cruciate ligament injury, out:** raw/teams-squad.json and raw/fresh-team-2817-squad.json. Correct.
+- **"City's injury list shows nobody missing":** away missingPlayers is empty in both lineups files, and no City player in raw/fresh-team-17-squad.json has an injury. Correct.
+- **Anderson went off injured at Leeds in the 75th minute and played all 90 at Brentford:** Leeds incidents show a substitution at 75' with injury=true and playerOut Anderson. The Brentford lineups show Anderson with minutesPlayed 90. Correct.
+- **Semenyo "started at Brentford after not starting at Arsenal or Leeds":** he started at Brentford, came on at Leeds (substitute, 28 minutes) and was not in the Arsenal line-up. Correct.
+- **Goal timing and the late-goals wording:** Barça 6 of 18 conceded after the 75th minute, which is a third. City scored 8 between the 46th and 60th minutes and 5 after the 75th, and conceded 8 of 17 in the first 30 minutes (standfirst and title thesis). Correct.
+- **"City have won one of their last five":** the last five are Fulham D, Napoli D, Arsenal D, Leeds W and Brentford D. Correct.
+- **Aerials:** Haaland 8 of 10, 80.0%, 2.00 per 90. Cubarsí 7 of 13, 53.8%, 1.75 per 90. Chart 12 values are 4.5, 7.0, 1.25, 1.75 and 2.00 for Haaland, and 6.25, 4.25, 2.75, 1.75 and 1.75 for Cubarsí. Correct.
+- **Manager duel "Maresca leads Flick 1-0":** raw/headToHead.json managerDuel awayWins 1. Correct.
+- **Summary file:** no line in the draft, thread or chart-data traces to raw/fresh-fresh-pull-summary.json. The referee and Bernal now trace to the verbatim files. Only preview/notes.md (lines 21 and 56) still cites the summary file. That is a working note, not a deliverable, but the trace there is out of date.
+- **Branding:** no Sofascore in the draft or thread text, headings, captions or alt text. No StatsDex and no "HackrLife Media LLC". All 18 PNGs carry "Dev Das · BarcaFutbol · @HackrLife" and a small low-contrast "Data: Sofascore". Charts 14 and x-14 read "Data: Sofascore · Predicted XI: Sports Mole".
+
+## Errors (round 2)
+None found. No fix broke anything else. I re-checked every figure in the draft, the thread and the PNGs against raw and all of them hold.
+
+## Notes (not counted as errors)
+1. **The Bernal sources disagree.** raw/fresh-match-lineups.json (match-level, 7 Dec) lists him as doubtful. raw/fresh-team-2817-squad.json from the same day's team pull (run 10) still has his squad injury status as "out", with end 2026-12-11. The draft's "move from out to doubtful in the latest injury data" is true of the match-level data. The team-level record has not caught up. The writer may want to say "the match injury list" rather than "the latest injury data".
+2. "Round 6 of 8" and "positions 1 to 8 go straight to the round of 16" describe the competition format. Raw labels the places only as "Playoffs" and "Qualification Playoffs".
+3. The chart 12 alt text lists Haaland's measures in a different order from the chart (aerials before goals). The content matches.
+4. Rounding notes from round 1 still apply: 7.25 is shown as 7.3, and the 59.5% share uses shotmap xG.
+
+## Could not be verified (unchanged from round 1, minus the cut items)
+- **Press quotes and claims:** all of them are still SNIPPET in sweep.md, meaning none has been checked on the source page. They match sweep wording, outlet and URL. They are:
+  - the Maresca quote (beIN)
+  - Pedri's injury against Celta, per the club statement via Goal
+  - the Lamine statement (Goal ES-MX)
+  - Bernal training (beIN ES)
+  - Kovačić and Nunes (beIN)
+  - Flick on the schedule (Goal)
+  - Koundé (Goal FR)
+  - City's preview (mancity.com)
+  - Rodri's "reunion with City, his former club" (Guardian via AOL)
+  - the predicted XIs from Sports Mole, ClaroSports, FútbolFantasy/SPORT and tips.gg
+- **ESPN line:** this still traces to the Maresca longform sweep, item 9, not to this match's sweep.md.
+- **Removed claims:** "from his Chelsea days" and "Maresca's old club" were cut, so they are no longer unverified claims.
+
+---
+
+# ROUND 1 (kept for the record)
+
 # CHECK A (data): FC Barcelona v Manchester City, UCL 26/27 MD6, event 16938782
 
 Checker A, independent of the writer. Authority: `raw/*.json` only, re-read in my own scripts (`preview/checka/c1_city3.py`, `c2_players.py`, `c3_misc.py`, plus inline Python in the session). data.json and chart-data were not used as authority. Every PNG in `charts/` (14) and `charts-x/` (4) was opened and read value by value.
@@ -63,4 +153,6 @@ Summary: 1 factual alt-text error, 3 low-severity wording or label errors.
 - "Lost Pedri doing it" (v Celta, 5 Dec): raw injury startDateTimestamp is 2026-12-06 00:00 UTC; the link to the Celta game is press (sweep item 1).
 - Pedri/Lamine return timelines and Bernal training status: press only.
 
-OPEN ERRORS: 4
+OPEN ERRORS (round 1): 4
+
+OPEN ERRORS: 0
