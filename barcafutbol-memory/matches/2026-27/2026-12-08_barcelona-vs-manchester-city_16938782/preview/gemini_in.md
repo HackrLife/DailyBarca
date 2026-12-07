@@ -138,7 +138,7 @@ No line-ups have been confirmed. Clement Turpin will referee. These are predicti
 
 You are Flick. Lamine and Pedri are injured, De Jong too. What do you do?
 
-You go early. City have conceded eight in the first half hour of league games and gave Arsenal six big chances at the end of November. The press that makes Barça the most sprinting team in Spain is the tool for that. Fermín's tackling goes on Enzo, and Gavi and Rodri make sure Anderson never turns facing forward.
+You go early. City have conceded eight in the first half hour of league games and gave Arsenal six big chances at the end of November. The press that makes Barça the team that sprints most in Spain is the tool for that. Fermín's tackling goes on Enzo, and Gavi and Rodri make sure Anderson never turns facing forward.
 
 You defend the air. Rodri has won 11 of 14 aerial duels in LaLiga; he should be the first body between any long ball and Haaland, with Cubarsí stepping only when he has cover.
 

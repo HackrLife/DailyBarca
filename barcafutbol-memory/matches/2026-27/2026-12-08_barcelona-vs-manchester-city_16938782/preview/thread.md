@@ -2,7 +2,7 @@
 
 Draft only: not posted, not in Typefully. Character counts computed in code (Python len). Charts are 16:9, 3600x2025 at 300 dpi, in preview/charts-x/. Every number appears in draft.md.
 
-## Post 1/5 · 284 chars · image: charts-x/x-01-ucl-table.png
+## Post 1/5 · 291 chars · image: charts-x/x-01-ucl-table.png
 
 Barça v Manchester City preview 🧵
 

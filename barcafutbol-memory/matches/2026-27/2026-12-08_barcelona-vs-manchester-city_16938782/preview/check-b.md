@@ -1,3 +1,37 @@
+# CHECK B, ROUND 3
+
+Scope: the three changed lines, a character recount for thread post 1, the rhythm of the chart introductions around L81, and a final spelling and grammar pass on the whole draft. No numbers or charts changed, so the visuals were not re-opened.
+
+**Changed lines, confirmed**
+- **draft.md L81:** "Across those three games, two players carried most of City's threat." Correct: the scope is stated, and 59.5% of City's xG over those three games supports "most". Round-2 error 1 is closed.
+- **thread.md post 1:** now ends "Barça have to win the first half hour." It matches the draft and no longer states the result as fact. Round-2 error 2 is closed.
+- **draft.md L104:** "The latest injury list for the match has Lamine Yamal, Pedri and João Cancelo out..." Correct. The data matches raw/fresh-match-lineups.json, with Christensen and Bernal doubtful.
+
+**Thread recount (Python len)**
+Post 1 now has **291** characters, under 500, with no "!", one emoji, no we/us and no hashtags. Posts 2-5 are unchanged at 285, 262, 292 and 342.
+
+**Chart intro rhythm around L81**
+The sequence still varies:
+- Chart 06 (L72) is introduced by a tactical description.
+- Chart 07 (L81) is introduced by a scoped claim.
+- Chart 08 (L88) is introduced by the claim "something odd sits inside the goals".
+
+No two consecutive intros work the same way, and none walks the reader through a chart. "Those three games" opens a new section, but it refers back clearly to the Arsenal, Leeds and Brentford discussion just before it (L65-L70), and L86 names the games again. Acceptable.
+
+**Spelling and grammar pass (whole draft, comments stripped)**
+- No doubled words; the only hits were the legitimate "Champions League league-phase".
+- No stray spaces before punctuation and no doubled punctuation.
+- Accents are consistent (Barça, Cubarsí, Fermín López, Enzo Fernández, Guéhi, Kovačić, Koundé, Málaga, Jérémy Doku).
+- The "Barca" tag is intentional.
+- Optional style note: L165 "the most sprinting team in Spain" reads awkwardly; "the team that sprints most in Spain" is smoother. It is not an error.
+
+## Open errors (round 3)
+1. **thread.md, Post 1 header:** it still reads "284 chars", but the post now has 291 characters. Fix: change the header to "291 chars".
+
+OPEN ERRORS: 1
+
+---
+
 # CHECK B, ROUND 2 (analysis and visuals): FC Barcelona v Manchester City, UCL 26/27 R6, event 16938782
 
 Re-run of steps 2-4 in full on the current draft.md, thread.md and all 18 PNGs (14 in charts/, 4 in charts-x/, each opened). Fixes log read: preview/fixes-r1.md. No new pull: the facts that changed (referee Turpin, Bernal doubtful) were pulled about an hour earlier, and kick-off is still more than a day away. The next pull should happen just before publishing. Draft, charts and git untouched.
@@ -71,7 +105,7 @@ Round-1 errors now resolved (17 of 17):
   - Pitch sides are correct on charts 06, 14 and x-14 (City attacking upward in 06; Barça left-to-right in 14).
 - **Unverifiable items from round 1 still stand:** all external sources (Sports Mole XIs, the beIN Maresca quote, Goal, ESPN and the rest) are search snippets only.
 
-OPEN ERRORS: 2
+OPEN ERRORS (round 2, superseded): 2
 
 ---
 
@@ -199,4 +233,11 @@ OPEN ERRORS (round 1, superseded): 17
 
 ---
 
-Current status (round 2): OPEN ERRORS: 2
+Round 2 status (superseded): 2 open errors
+
+---
+
+Current status (round 3): OPEN ERRORS: 1
+
+## Round 3 closure (orchestrator)
+Thread post 1 header corrected to "291 chars"; optional style change applied at L165. OPEN ERRORS: 0
