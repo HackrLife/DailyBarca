@@ -166,7 +166,7 @@ if run("03"):
             "source": "raw/team-2817-seasonStatistics.json:items[0].seasonStatistics.statistics/.ranks (LaLiga 26/27); raw/team-17-seasonStatistics.json:items[0].seasonStatistics.statistics/.ranks (Premier League 26/27)",
             "rows": drows, "caveat": "Different leagues; ranks are within each team's own league of 20"}
     png, dj = P("03", "league-profiles")
-    pc.butterfly(rows, png, "TWO LEAGUE SEASONS, PER GAME", "Barça shoot and sprint more; City keep the ball and run less",
+    pc.butterfly(rows, png, "TWO LEAGUE SEASONS, PER GAME", "Both keep the ball; Barça shoot and sprint far more",
                  f"Barça: LaLiga 26/27, {nb} games · City: Premier League 26/27, {nc} games · different leagues",
                  "BARÇA · LaLiga", "CITY · Premier League", data=data, data_path=dj,
                  note="Small grey text: rank within each team's own 20-team league (Barça · City). Bars normalised to the higher value in each row.")
@@ -260,7 +260,7 @@ if run("06"):
             "source": f"raw/city-match-{mid}-lineups-averagePositions.json:items[0].averagePositions.away[] (averageX, averageY, pointsCount); substitute/shirtNumber from items[0].lineups.away.players[]",
             "players": pts}
     png, dj = P("06", "city-shape")
-    pc.avg_shape(pts, png, "CITY'S SHAPE AT BRENTFORD", f"Listed {L['lineups'][side]['formation']}: two deep, Enzo Fernández pushed up beside Haaland",
+    pc.avg_shape(pts, png, "CITY'S SHAPE AT BRENTFORD", f"Listed {L['lineups'][side]['formation']}: two deep, Enzo Fernández pushed up ahead of Haaland",
                  "Brentford 1-1 Manchester City · Premier League 26/27 · 5 Dec 2026", data=data, data_path=dj,
                  note="Average positions from each player's touches · filled = starter, ring = substitute · overlapping markers nudged apart · attacking upward")
 
@@ -355,7 +355,7 @@ if run("10"):
     data = {"chart": "Barça key players per 90, LaLiga 26/27", "formula": "per90 = season total / minutesPlayed * 90; pass accuracy as given",
             "rows": drows}
     png, dj = P("10", "barca-matrix")
-    pc.matrix(rows, [c[0] for c in cols], vals, disp, png, "BARÇA'S SURVIVORS, PER 90", "With Lamine and Pedri out, this is the spine that is left",
+    pc.matrix(rows, [c[0] for c in cols], vals, disp, png, "BARÇA'S SURVIVORS, PER 90", "With Lamine and Pedri out, this is who is left",
               "LaLiga 26/27 · per 90, minutes in brackets", data=data, data_path=dj,
               note="Shading is per column. Def. contrib. = defensive contributions, the data provider's own count.")
 
@@ -402,26 +402,29 @@ if run("12"):
         return s["aerialDuelsWon"], s["aerialDuelsWon"] + s["aerialLost"], s["aerialDuelsWonPercentage"]
     ha, hn, hp = aer(sh); ca, cn, cp = aer(sc)
     hrows = [("Shots p90", p90(h, "totalShots", "uc"), "{:.1f}"), ("Box touches p90", p90(h, "touchesInOppBox", "uc"), "{:.1f}"),
-             ("Aerials won p90", p90(h, "aerialDuelsWon", "uc"), "{:.1f}"), ("Goals p90", p90(h, "goals", "uc"), "{:.2f}"),
-             ("Big chances missed p90", p90(h, "bigChancesMissed", "uc"), "{:.2f}"), (f"Aerial win % ({ha}/{hn})", hp, "pct")]
-    crows = [("Def. contributions p90", p90(c, "defensiveContributions", "uc"), "{:.1f}"), ("Clearances p90", p90(c, "clearances", "uc"), "{:.1f}"),
-             ("Recoveries p90", p90(c, "ballRecovery", "uc"), "{:.1f}"), ("Aerials won p90", p90(c, "aerialDuelsWon", "uc"), "{:.1f}"),
-             ("Tackles + interceptions p90", (sc["tackles"] + sc["interceptions"]) / sc["minutesPlayed"] * 90, "{:.1f}"),
-             (f"Aerial win % ({ca}/{cn})", cp, "pct")]
+             ("Goals p90", p90(h, "goals", "uc"), "{:.2f}"), ("Big chances missed p90", p90(h, "bigChancesMissed", "uc"), "{:.2f}"),
+             ("Aerials won p90 *", p90(h, "aerialDuelsWon", "uc"), "{:.2f}")]
+    crows = [("Def. contributions p90", p90(c, "defensiveContributions", "uc"), "{:.2f}"), ("Clearances p90", p90(c, "clearances", "uc"), "{:.2f}"),
+             ("Recoveries p90", p90(c, "ballRecovery", "uc"), "{:.2f}"),
+             ("Tackles + interceptions p90", (sc["tackles"] + sc["interceptions"]) / sc["minutesPlayed"] * 90, "{:.2f}"),
+             ("Aerials won p90 *", p90(c, "aerialDuelsWon", "uc"), "{:.2f}")]
+    hpct = f"* Aerial duels won: {ha} of {hn} ({pc.hu('{:.1f}', hp)}%)"
+    cpct = f"* Aerial duels won: {ca} of {cn} ({pc.hu('{:.1f}', cp)}%)"
     data = {"chart": "Haaland and Cubarsí, each in his own role, Champions League 26/27",
             "minutes": {"haaland": sh["minutesPlayed"], "cubarsi": sc["minutesPlayed"]},
-            "haaland": [dict(label=a, value=b) for a, b, _ in hrows], "cubarsi": [dict(label=a, value=b) for a, b, _ in crows],
+            "haaland": [dict(label=a, value=b) for a, b, _ in hrows] + [dict(label="aerial win %", value=hp, won=ha, contested=hn)],
+            "cubarsi": [dict(label=a, value=b) for a, b, _ in crows] + [dict(label="aerial win %", value=cp, won=ca, contested=cn)],
             "raw": {"haaland": {k: sh[k] for k in ("totalShots", "touchesInOppBox", "aerialDuelsWon", "aerialLost", "aerialDuelsWonPercentage", "goals", "bigChancesMissed", "headedGoals")},
                     "cubarsi": {k: sc[k] for k in ("defensiveContributions", "clearances", "ballRecovery", "aerialDuelsWon", "aerialLost", "aerialDuelsWonPercentage", "tackles", "interceptions")}},
             "source": f"{F_UC}:items[id={h}] and items[id={c}].seasonStatistics.statistics",
             "formula": "per90 = total / minutesPlayed * 90; aerial win % as given (aerialDuelsWonPercentage)"}
     png, dj = P("12", "haaland-cubarsi")
-    l1, l2 = "HAALAND v CUBARSÍ: TWO DIFFERENT JOBS", "Each player's own Champions League profile, side by side"
+    l1, l2 = "HAALAND v CUBARSÍ: TWO DIFFERENT JOBS", "Each in his own role; aerial duels are the measure they share"
     sub = f"Champions League 26/27 · per 90 · Haaland {sh['minutesPlayed']} min, Cubarsí {sc['minutesPlayed']} min"
-    note = "Bars scaled within each panel; only aerial win % is the same measure on both sides. Four games each: a small sample."
-    pc.twin_profiles([("ERLING HAALAND · striker", pc.CITY_DK, hrows), ("PAU CUBARSÍ · centre-back", BARCA, crows)],
+    note = "Per-90 bars scaled within each panel. * The two shared measures: aerials won per 90 and aerial win rate (as text). Four games each: a small sample."
+    pc.twin_profiles([("ERLING HAALAND · striker", pc.CITY_DK, hrows, hpct), ("PAU CUBARSÍ · centre-back", BARCA, crows, cpct)],
                      png, l1, l2, sub, data=data, data_path=dj, note=note)
-    pc.twin_profiles([("ERLING HAALAND · striker", pc.CITY_DK, hrows), ("PAU CUBARSÍ · centre-back", BARCA, crows)],
+    pc.twin_profiles([("ERLING HAALAND · striker", pc.CITY_DK, hrows, hpct), ("PAU CUBARSÍ · centre-back", BARCA, crows, cpct)],
                      os.path.join(OUTX, "x-12-haaland-cubarsi.png"), l1, l2, sub, note=note, size=X169)
 
 # ── 13 Fermín v Enzo ─────────────────────────────────────────────────────────
@@ -447,9 +450,9 @@ if run("13"):
 # ── 14 predicted XIs ─────────────────────────────────────────────────────────
 if run("14"):
     # Sports Mole predicted XIs (preview/sweep.md items 10 and 26), drawn 4-2-3-1 in the order listed (right to left across each line)
-    home = [("Joan García", 5, 34), ("Koundé", 21, 9), ("Cubarsí", 21, 25), ("Eric García", 21, 43), ("Balde", 21, 59),
+    home = [("Joan García", 6, 34, "in_r"), ("Koundé", 21, 9), ("Cubarsí", 21, 25), ("Eric García", 21, 43), ("Balde", 21, 59),
             ("Gavi", 30, 24), ("Rodri", 30, 44), ("Adeyemi", 39, 9), ("Fermín", 39, 34), ("Gordon", 39, 59), ("Raphinha", 45, 34, "up")]
-    away = [("Donnarumma", 100, 34), ("Nunes", 84, 59), ("Guéhi", 84, 43), ("Gvardiol", 84, 25), ("O'Reilly", 84, 9),
+    away = [("Donnarumma", 99, 34, "in_l"), ("Nunes", 84, 59), ("Guéhi", 84, 43), ("Gvardiol", 84, 25), ("O'Reilly", 84, 9),
             ("Anderson", 75, 44), ("Bouaddi", 75, 24), ("Semenyo", 66, 59), ("E. Fernández", 66, 34), ("Doku", 66, 9), ("Haaland", 60, 34, "up")]
     data = {"chart": "Predicted XIs, not confirmed", "outlet": "Sports Mole",
             "barca_source": "https://www.sportsmole.co.uk/football/barcelona/champions-league/predicted-lineups/raphinha-cancelo-pedri-decisions-predicted-barcelona-xi-vs-man-city_610627.html (sweep item 10, SNIPPET)",

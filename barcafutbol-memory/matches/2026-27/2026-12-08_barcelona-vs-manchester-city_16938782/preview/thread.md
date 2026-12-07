@@ -2,11 +2,11 @@
 
 Draft only: not posted, not in Typefully. Character counts computed in code (Python len). Charts are 16:9, 3600x2025 at 300 dpi, in preview/charts-x/. Every number appears in draft.md.
 
-## Post 1/5 · 292 chars · image: charts-x/x-01-ucl-table.png
+## Post 1/5 · 284 chars · image: charts-x/x-01-ucl-table.png
 
 Barça v Manchester City preview 🧵
 
-Fourth against eighth in the Champions League table. Barça on 12 points, City on 10, level with Sporting and Dortmund just below the top-eight line.
+Fourth against eighth in the Champions League table. Barça on 12 points; City on 10, eighth, above Sporting and Dortmund on goal difference.
 
 No Lamine, no Pedri, no De Jong. City unbeaten in five but winners of one.
 
@@ -22,17 +22,17 @@ City's last three league games, Arsenal, Leeds, Brentford:
 
 And the timing: 8 of City's 17 league goals against came in the first half hour. They have scored once in the first 15 minutes.
 
-## Post 3/5 · 260 chars · image: charts-x/x-12-haaland-cubarsi.png
+## Post 3/5 · 262 chars · image: charts-x/x-12-haaland-cubarsi.png
 
-Haaland in the Champions League: 5 goals in 360 minutes from 3.33 xG, and 7 big chances missed.
+Haaland in the Champions League: 5 goals in 360 minutes from 3.33 xG. Four games, a small sample.
 
 He has won 8 of 10 aerial duels in Europe. Cubarsí 7 of 13.
 
 Two of Haaland's five European goals were headers. Crosses and early balls into him are City's plan B.
 
-## Post 4/5 · 293 chars · image: no image
+## Post 4/5 · 292 chars · image: no image
 
-Barça's survivors, LaLiga per 90:
+Barça's survivors, LaLiga 26/27:
 
 → Raphinha: 21 goals in 1,117 minutes, from 15.4 xG
 → Fermín López: 8 goals, 6 assists

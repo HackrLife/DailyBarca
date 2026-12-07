@@ -54,3 +54,19 @@ Storage format: every raw/*.json is the whole get-dataset-items response object.
 
 Player item order in od7EhZgpB1mx2hz9Y: 974505, 1402913, 914902, 1153270, 839956, 914309, 827606, 934386, 831005, 934354.
 Per-player data is grouped in multi-player files (one tool response each) rather than player-<id>-* files, because each read returned several players; data.json cites items[id=...].
+
+## Fresh pull by Checker B (7 Dec 2026), copied unchanged from preview/checkb/ with a 'fresh-' prefix
+| # | runId | datasetId | input | file |
+|---|---|---|---|---|
+| 9 | Pu6ijH5ZWQERaYtS5 | ZKTNrVYMCvVsVHNYI | matchIds [16938782], matchSections [details,headToHead,pregameForm,managers,lineups] | raw/fresh-fresh-pull-summary.json (Checker B's summary of the read: match_identity.referee = "Clement Turpin"; missingPlayers_home incl. Marc Bernal "doubtful") |
+| 10 | 8vanv8RHUFriF4wE6 | PcQXCOKItHy59mcow | teamIds [2817,17], teamSections [standings,lastMatches,squad,seasonStatistics] | raw/fresh-team-2817-squad.json, raw/fresh-team-17-squad.json |
+| - | CjHwAECaQmzgXfgwH | PVgN7Y7o9WjFuDrSb | redundant retry, not read | - |
+Note: fresh-fresh-pull-summary.json is a checker-written summary of the dataset read, not a verbatim get-dataset-items response.
+
+## Orchestrator reads of checker B's fresh match pull (2026-12-07, ~00:15Z)
+Run Pu6ijH5ZWQERaYtS5, dataset ZKTNrVYMCvVsVHNYI (matchIds [16938782], sections details,headToHead,pregameForm,managers,lineups; run by checker B).
+| File | fields= |
+|---|---|
+| fresh-match-meta-referee.json | id,slug,date,startTimestamp,homeTeam,awayTeam,statusType,referee,refereeId,refereeCountry,lineupsConfirmed |
+| fresh-match-lineups.json | lineups (missingPlayers: Bernal and Christensen type "doubtful") |
+Both written with the Write tool from the returned text, verbatim. These replace fresh-fresh-pull-summary.json (a checker-made summary, NOT a dataset response) as the trace for the referee and Bernal; that file stays for reference only.

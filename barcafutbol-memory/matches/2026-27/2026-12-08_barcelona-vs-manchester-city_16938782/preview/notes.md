@@ -18,14 +18,14 @@ Only one direct quote used. The Semenyo line (#34) was not used.
 
 - Pedri: mild right groin injury (club statement via Goal) — #1.
 - Lamine: mild right hamstring, back in training after the Christmas break (club statement via Goal ES-MX) — #2. Spanish statement paraphrased in English, not quoted.
-- Bernal back in training (beIN ES) — #7. Conflicts with the injury data, which still lists him missing ("Physical Discomfort"); both stated in the article.
+- Bernal back in training (beIN ES) — #7. Consistent with the fresh pull (raw/fresh-fresh-pull-summary.json), which moves him from missing to doubtful.
 - Kovačić doubt, Nunes knock (beIN) — #21, #22. Kovačić's injury substitution at Brentford is confirmed in raw (injury=true at 55').
 - Koundé warned about late lapses after Celta (Goal FR) — #18. Paraphrase of a snippet summary.
 - Flick on the every-three-days schedule (Goal) — #17. Paraphrase.
 - ESPN: City's slow build-up suffers against man-to-man pressing — Maresca sweep #9, https://www.espn.co.uk/football/story?id=50642037. Paraphrase.
 - City's own preview expects Barça aggressive and on the front foot (mancity.com) — #40. Paraphrase.
 - Rodri reunion framing (The Guardian via AOL) — #50. "The club he left in the summer" rests on this piece.
-- Maresca's head-to-head win came at Chelsea — #51 / Maresca sweep #53. The 1-0 manager record itself is from raw/headToHead.json.
+- Round 1: the Chelsea attribution for Maresca's 1-0 head-to-head was cut; only the 1-0 from raw/headToHead.json remains. "Maresca's old club" for Chelsea also cut.
 - Predicted XIs: Sports Mole for both sides (#10, #26), alternatives ClaroSports (#11), SPORT via FútbolFantasy (#12), tips.gg (#28).
 
 ## Predicted XIs used
@@ -53,7 +53,7 @@ Only one direct quote used. The Semenyo line (#34) was not used.
 - No percentile data: no pizzas. Per-90 comparisons only, minutes and competition on every chart.
 - No Koundé (or other Barça defenders bar Cubarsí) player data scraped: Doku v Koundé kept to one sentence with no numbers.
 - No Anderson/Bouaddi player data: the midfield battle uses Fermín v Enzo Fernández instead.
-- Pre-match press conferences (7 Dec) not held at sweep time; no Flick or Maresca pre-match quotes. Referee not appointed in the data.
+- Pre-match press conferences (7 Dec) not held at sweep time; no Flick or Maresca pre-match quotes. Referee now appointed (Clement Turpin, fresh pull, raw/fresh-fresh-pull-summary.json).
 - Every press item is SNIPPET; the Maresca quote and all linked claims need checking on the page before publishing.
 - Sports Mole, ESPN and mancity.com pages could not be fetched in the sweep.
 
@@ -65,3 +65,6 @@ Only one direct quote used. The Semenyo line (#34) was not used.
 
 - Average positions: across = (100 - averageY), Nunes (RB) and Ndiaye on the right, O'Reilly/Semenyo on the left: consistent with listed roles.
 - Shot map: across = y (shotmap y is mirrored relative to averagePositions; Ndiaye's shots fall on the right, Semenyo's on the left, matching their average positions).
+
+## Round 1 changes
+See fixes-r1.md. Thesis reframed away from Haaland's big-chance misses (small sample) to City's one win in five and early concessions.

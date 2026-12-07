@@ -195,7 +195,7 @@ def avg_shape(pts, path, line1, line2, sub, data=None, data_path=None, note=None
 def shots_half(shots, groups, path, line1, line2, sub, data=None, data_path=None, note=None):
     fig = new_fig(10, 10)
     top = header(fig, line1, line2, sub=sub)
-    ax = fig.add_axes([0.06, 0.13, 0.88, top - 0.16])
+    ax = fig.add_axes([0.06, 0.17, 0.88, top - 0.19])
     ax.set_facecolor(BG_A)
     pitch_v(ax, half=True, pad=3)
     for s in shots:
@@ -209,10 +209,10 @@ def shots_half(shots, groups, path, line1, line2, sub, data=None, data_path=None
     hs = [Line2D([0], [0], marker="o", ls="", markerfacecolor="none", markeredgecolor=c, markeredgewidth=2, markersize=10, label=lbl)
           for g, (c, lbl) in groups.items()]
     hs.append(Line2D([0], [0], marker="o", ls="", markerfacecolor="#888", markeredgecolor="white", markersize=10, label="Filled = goal"))
-    ax.legend(handles=hs, loc="lower center", ncol=2, fontsize=9, facecolor=CARD_BG, edgecolor=BORDER, labelcolor=TEXT,
-              bbox_to_anchor=(0.5, -0.01))
+    fig.legend(handles=hs, loc="lower center", ncol=4, fontsize=9, facecolor=CARD_BG, edgecolor=BORDER, labelcolor=TEXT,
+               bbox_to_anchor=(0.5, 0.085))
     if note:
-        fig.text(0.5, 0.075, note, ha="center", fontsize=9, color=DIM)
+        fig.text(0.5, 0.055, note, ha="center", fontsize=9, color=DIM)
     footer(fig)
     return save(fig, path, data, data_path)
 
@@ -310,27 +310,27 @@ def h2h_strip(games, records, path, line1, line2, sub, data=None, data_path=None
 
 # 12 ─ twin profiles: two players' own per-90 panels
 def twin_profiles(panels, path, line1, line2, sub, data=None, data_path=None, note=None, size=(12.5, 8.2)):
-    """panels: [(title, colour, [(label, value, fmt)])], each bar normalised within its own panel."""
+    """panels: [(title, colour, [(label, value, fmt)], pct_line)]. Per-90 rows are bars scaled to the panel's
+    largest per-90 value; the percentage measure is printed as text under the panel, not drawn on the same scale."""
     w, h = size
     fig = new_fig(w, h)
     top = header(fig, line1, line2, sub=sub)
-    for pi, (ttl, col, rows) in enumerate(panels):
-        ax = fig.add_axes([0.03 + pi * 0.5, 0.14, 0.44, top - 0.22])
+    for pi, (ttl, col, rows, pct_line) in enumerate(panels):
+        ax = fig.add_axes([0.03 + pi * 0.5, 0.16, 0.44, top - 0.24])
         ax.set_facecolor(BG_A); ax.axis("off")
         n = len(rows)
-        ax.set_xlim(0, 1); ax.set_ylim(-0.6, n + 0.4)
-        ax.text(0.5, n - 0.05, ttl, ha="center", va="center", fontsize=12.5, fontweight="bold",
-                color=BARCA_TXT if col == BARCA else CITY)
-        m = max(r[1] for r in rows if r[2] != "pct") or 1
+        ax.set_xlim(0, 1); ax.set_ylim(-1.3, n + 0.4)
+        tc = BARCA_TXT if col == BARCA else CITY
+        ax.text(0.5, n - 0.05, ttl, ha="center", va="center", fontsize=12.5, fontweight="bold", color=tc)
+        m = max(r[1] for r in rows) or 1
         for i, (lbl, v, fmt) in enumerate(rows):
             y = n - 1 - i
-            frac = v / 100 if fmt == "pct" else v / m
             ax.add_patch(Rectangle((0.42, y - 0.24), 0.46, 0.48, fc=CARD_BG, ec="none"))
-            ax.add_patch(Rectangle((0.42, y - 0.24), 0.46 * frac, 0.48, fc=col if col != BARCA else BARCA, ec="none"))
+            ax.add_patch(Rectangle((0.42, y - 0.24), 0.46 * v / m, 0.48, fc=col, ec="none"))
             ax.text(0.40, y, lbl, ha="right", va="center", fontsize=9.6, color=TEXT)
-            disp = (hu("{:.1f}", v) + "%") if fmt == "pct" else hu(fmt, v)
-            ax.text(0.895, y, disp, ha="left", va="center", fontsize=10.5, fontweight="bold",
-                    color=BARCA_TXT if col == BARCA else CITY)
+            ax.text(0.895, y, hu(fmt, v), ha="left", va="center", fontsize=10.5, fontweight="bold", color=tc)
+        ax.plot([0.05, 0.95], [-0.55, -0.55], color=BORDER, lw=1)
+        ax.text(0.5, -1.0, pct_line, ha="center", va="center", fontsize=10.5, fontweight="bold", color=tc)
     if note:
         fig.text(0.5, 0.055, note, ha="center", fontsize=8.8, color=DIM, linespacing=1.4)
     footer(fig)
@@ -350,8 +350,14 @@ def predicted_xis(home, away, path, line1, line2, sub, size=None, data=None, dat
     pitch_h(ax)
     lfs = 7.6 if small else 8.6
     for pts, fc, ec in ((home, BARCA, "white"), (away, CITY_DK, CITY)):
-        for lbl, x, y, *up in pts:
+        for lbl, x, y, *opt in pts:
             ax.scatter([x], [y], s=260 if small else 380, color=fc, edgecolor=ec, lw=1.5, zorder=6)
+            o = opt[0] if opt else "down"
+            if o in ("in_r", "in_l"):
+                ax.text(x + (2.6 if o == "in_r" else -2.6), y, lbl, ha="left" if o == "in_r" else "right", va="center", fontsize=lfs,
+                        fontweight="bold", color=TEXT, zorder=8, bbox=dict(boxstyle="round,pad=0.15", fc=BG_A, ec="none", alpha=0.75))
+                continue
+            up = o == "up"
             ax.text(x, y + 3.4 if up else y - 3.4, lbl, ha="center", va="bottom" if up else "top", fontsize=lfs, fontweight="bold", color=TEXT, zorder=8,
                     bbox=dict(boxstyle="round,pad=0.15", fc=BG_A, ec="none", alpha=0.75))
     ax.text(L * 0.25, W + 2.2, home_label, ha="center", va="bottom", fontsize=10.5, fontweight="bold", color=BARCA_TXT)
@@ -359,5 +365,10 @@ def predicted_xis(home, away, path, line1, line2, sub, size=None, data=None, dat
     ax.set_ylim(-7, W + 7)
     if note:
         fig.text(0.5, 0.05, note, ha="center", fontsize=9, color=DIM)
-    footer(fig)
+    old = pv.ATTRIB
+    pv.ATTRIB = old + " · Predicted XI: Sports Mole"
+    try:
+        footer(fig)
+    finally:
+        pv.ATTRIB = old
     return save(fig, path, data, data_path)

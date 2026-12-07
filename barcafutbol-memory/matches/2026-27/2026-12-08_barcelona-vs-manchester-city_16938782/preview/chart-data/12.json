@@ -14,10 +14,6 @@
       "value": 7.0
     },
     {
-      "label": "Aerials won p90",
-      "value": 2.0
-    },
-    {
       "label": "Goals p90",
       "value": 1.25
     },
@@ -26,8 +22,14 @@
       "value": 1.75
     },
     {
-      "label": "Aerial win % (8/10)",
-      "value": 80
+      "label": "Aerials won p90 *",
+      "value": 2.0
+    },
+    {
+      "label": "aerial win %",
+      "value": 80,
+      "won": 8,
+      "contested": 10
     }
   ],
   "cubarsi": [
@@ -44,16 +46,18 @@
       "value": 2.75
     },
     {
-      "label": "Aerials won p90",
-      "value": 1.75
-    },
-    {
       "label": "Tackles + interceptions p90",
       "value": 1.75
     },
     {
-      "label": "Aerial win % (7/13)",
-      "value": 53.846153846154
+      "label": "Aerials won p90 *",
+      "value": 1.75
+    },
+    {
+      "label": "aerial win %",
+      "value": 53.846153846154,
+      "won": 7,
+      "contested": 13
     }
   ],
   "raw": {
