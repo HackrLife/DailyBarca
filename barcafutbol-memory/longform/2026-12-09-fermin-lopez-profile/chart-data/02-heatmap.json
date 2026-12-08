@@ -1,0 +1,19 @@
+{
+  "chart": "season heatmap",
+  "source": "raw/identity-heatmap-rest.json:items[0].seasonHeatmap.points",
+  "summary": {
+    "matches": 13,
+    "points": 722,
+    "weight": 815,
+    "own_half_x_lt_50": 32.0,
+    "middle_third": 47.4,
+    "final_third_x_ge_66.7": 40.1,
+    "defensive_third": 12.5,
+    "right_lane_y_lt_33.3": 50.4,
+    "central_lane": 31.9,
+    "left_lane_y_ge_66.7": 17.7,
+    "right_half_space_final_third": 15.8,
+    "convention": "x 0-100 own goal to opponent goal; low y = Barcelona's right (checked against a right winger's season heatmap, run FfkgLV2tizWsb5tbY)"
+  },
+  "transform": "X=(100-y)*68/100, Y=x*105/100; gaussian smoothing bw 5 m"
+}

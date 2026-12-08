@@ -1,0 +1,61 @@
+{
+  "chart": "the cost",
+  "source": "raw/barca-squad-season-stats.json",
+  "formula": "per90 = stat/minutes*90",
+  "rows": {
+    "Lamine Yamal": {
+      "possessionLost_per90": 22.627,
+      "passPct": 78.53,
+      "ballRecovery_per90": 2.692,
+      "minutes": 1237
+    },
+    "Karim Adeyemi": {
+      "possessionLost_per90": 15.571,
+      "passPct": 84.31,
+      "ballRecovery_per90": 3.429,
+      "minutes": 630
+    },
+    "Fermín López": {
+      "possessionLost_per90": 13.876,
+      "passPct": 85.83,
+      "ballRecovery_per90": 2.794,
+      "minutes": 934
+    },
+    "Dani Olmo": {
+      "possessionLost_per90": 12.343,
+      "passPct": 92.44,
+      "ballRecovery_per90": 3.429,
+      "minutes": 525
+    },
+    "Anthony Gordon": {
+      "possessionLost_per90": 11.975,
+      "passPct": 87.04,
+      "ballRecovery_per90": 2.756,
+      "minutes": 947
+    },
+    "Pedri": {
+      "possessionLost_per90": 11.035,
+      "passPct": 91.34,
+      "ballRecovery_per90": 7.826,
+      "minutes": 1150
+    },
+    "Raphinha": {
+      "possessionLost_per90": 10.152,
+      "passPct": 85.48,
+      "ballRecovery_per90": 1.45,
+      "minutes": 1117
+    },
+    "Marc Bernal": {
+      "possessionLost_per90": 9.257,
+      "passPct": 88.86,
+      "ballRecovery_per90": 5.314,
+      "minutes": 525
+    },
+    "Rodri": {
+      "possessionLost_per90": 6.939,
+      "passPct": 94.9,
+      "ballRecovery_per90": 6.224,
+      "minutes": 882
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "chart": "attributes",
+  "source": "raw/profile.json:items[0].attributes",
+  "player": [
+    {
+      "id": 136480,
+      "attacking": 75,
+      "technical": 77,
+      "tactical": 51,
+      "defending": 35,
+      "creativity": 83,
+      "position": "M",
+      "yearShift": 0
+    },
+    {
+      "id": 180505,
+      "attacking": 73,
+      "technical": 69,
+      "tactical": 42,
+      "defending": 25,
+      "creativity": 75,
+      "position": "M",
+      "yearShift": 1
+    },
+    {
+      "id": 235369,
+      "attacking": 67,
+      "technical": 57,
+      "tactical": 47,
+      "defending": 33,
+      "creativity": 58,
+      "position": "M",
+      "yearShift": 2
+    }
+  ],
+  "average": {
+    "id": 19811,
+    "attacking": 52,
+    "technical": 55,
+    "tactical": 39,
+    "defending": 41,
+    "creativity": 50,
+    "position": "M",
+    "yearShift": 0
+  }
+}

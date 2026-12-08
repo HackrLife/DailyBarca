@@ -1,0 +1,186 @@
+{
+  "chart": "Alavés actions",
+  "eventId": 16421091,
+  "source": "raw/match-16421091-incidents.json:incidents[].footballPassingNetworkAction (player id 1153270)",
+  "transform": "X=x*105/100, Y=y*68/100 (attack right; low y = right flank = bottom of the drawing)",
+  "actions": [
+    {
+      "minute": "8'",
+      "action": "pass (assist)",
+      "from": {
+        "x": 91.7,
+        "y": 72.6
+      },
+      "to": {
+        "x": 94.2,
+        "y": 48.3
+      }
+    },
+    {
+      "minute": "23'",
+      "action": "goal",
+      "from": {
+        "x": 96.2,
+        "y": 30.4
+      },
+      "to": null
+    },
+    {
+      "minute": "41'",
+      "action": "interception",
+      "from": {
+        "x": 54,
+        "y": 45
+      },
+      "to": null
+    },
+    {
+      "minute": "41'",
+      "action": "pass (assist)",
+      "from": {
+        "x": 64.8,
+        "y": 59.1
+      },
+      "to": {
+        "x": 79.1,
+        "y": 36.7
+      }
+    },
+    {
+      "minute": "45'+1",
+      "action": "pass",
+      "from": {
+        "x": 84,
+        "y": 25.1
+      },
+      "to": {
+        "x": 85.1,
+        "y": 40.6
+      }
+    }
+  ],
+  "goals": [
+    {
+      "minute": 8,
+      "addedTime": null,
+      "scorer": "Raphinha",
+      "assist": "Fermín López",
+      "score": "1-0",
+      "fermin_actions": [
+        {
+          "type": "pass",
+          "isAssist": true,
+          "from": {
+            "x": 91.7,
+            "y": 72.6
+          },
+          "to": {
+            "x": 94.2,
+            "y": 48.3
+          }
+        }
+      ],
+      "shot_xg": 0.5938800573349
+    },
+    {
+      "minute": 23,
+      "addedTime": null,
+      "scorer": "Fermín López",
+      "assist": "Lamine Yamal",
+      "score": "2-0",
+      "fermin_actions": [
+        {
+          "type": "goal",
+          "isAssist": false,
+          "from": {
+            "x": 96.2,
+            "y": 30.4
+          },
+          "to": null
+        }
+      ],
+      "shot_xg": 0.053444530814886
+    },
+    {
+      "minute": 41,
+      "addedTime": null,
+      "scorer": "Raphinha",
+      "assist": "Fermín López",
+      "score": "3-0",
+      "fermin_actions": [
+        {
+          "type": "interception",
+          "isAssist": false,
+          "from": {
+            "x": 54,
+            "y": 45
+          },
+          "to": null
+        },
+        {
+          "type": "pass",
+          "isAssist": true,
+          "from": {
+            "x": 64.8,
+            "y": 59.1
+          },
+          "to": {
+            "x": 79.1,
+            "y": 36.7
+          }
+        }
+      ],
+      "shot_xg": 0.2736679315567
+    },
+    {
+      "minute": 45,
+      "addedTime": 1,
+      "scorer": "Lamine Yamal",
+      "assist": "João Cancelo",
+      "score": "4-0",
+      "fermin_actions": [
+        {
+          "type": "pass",
+          "isAssist": false,
+          "from": {
+            "x": 84,
+            "y": 25.1
+          },
+          "to": {
+            "x": 85.1,
+            "y": 40.6
+          }
+        }
+      ],
+      "shot_xg": 0.026312189176679
+    },
+    {
+      "minute": 64,
+      "addedTime": null,
+      "scorer": "Lamine Yamal",
+      "assist": "Gabriel Jesus",
+      "score": "5-0",
+      "fermin_actions": [],
+      "shot_xg": 0.28862902522087
+    },
+    {
+      "minute": 81,
+      "addedTime": null,
+      "scorer": "Anthony Gordon",
+      "assist": "Rodri",
+      "score": "6-0",
+      "fermin_actions": [],
+      "shot_xg": 0.42555317282677
+    },
+    {
+      "minute": 84,
+      "addedTime": null,
+      "scorer": "Mariano Díaz",
+      "assist": null,
+      "score": "6-1",
+      "fermin_actions": [],
+      "shot_xg": 0.22912707924843
+    }
+  ],
+  "rating": 9.6
+}

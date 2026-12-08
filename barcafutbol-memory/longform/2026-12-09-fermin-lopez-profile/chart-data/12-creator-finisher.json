@@ -1,0 +1,52 @@
+{
+  "chart": "xG v xA per 90",
+  "source": "raw/barca-squad-season-stats.json",
+  "formula": "stat/minutes*90",
+  "points": {
+    "Rodri": {
+      "xG_per90": 0.11,
+      "xA_per90": 0.142,
+      "minutes": 882
+    },
+    "Fermín López": {
+      "xG_per90": 0.445,
+      "xA_per90": 0.247,
+      "minutes": 934
+    },
+    "Anthony Gordon": {
+      "xG_per90": 0.4,
+      "xA_per90": 0.184,
+      "minutes": 947
+    },
+    "Lamine Yamal": {
+      "xG_per90": 0.717,
+      "xA_per90": 0.438,
+      "minutes": 1237
+    },
+    "Marc Bernal": {
+      "xG_per90": 0.154,
+      "xA_per90": 0.073,
+      "minutes": 525
+    },
+    "Dani Olmo": {
+      "xG_per90": 0.316,
+      "xA_per90": 0.43,
+      "minutes": 525
+    },
+    "Karim Adeyemi": {
+      "xG_per90": 0.911,
+      "xA_per90": 0.267,
+      "minutes": 630
+    },
+    "Raphinha": {
+      "xG_per90": 1.245,
+      "xA_per90": 0.218,
+      "minutes": 1117
+    },
+    "Pedri": {
+      "xG_per90": 0.058,
+      "xA_per90": 0.242,
+      "minutes": 1150
+    }
+  }
+}

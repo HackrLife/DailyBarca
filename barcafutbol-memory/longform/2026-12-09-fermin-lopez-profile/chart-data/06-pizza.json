@@ -1,0 +1,149 @@
+{
+  "chart": "pizza",
+  "source": "raw/barca-squad-season-stats.json",
+  "set": {
+    "members": [
+      [
+        "Rodri",
+        882
+      ],
+      [
+        "Fermín López",
+        934
+      ],
+      [
+        "Anthony Gordon",
+        947
+      ],
+      [
+        "Lamine Yamal",
+        1237
+      ],
+      [
+        "Marc Bernal",
+        525
+      ],
+      [
+        "Dani Olmo",
+        525
+      ],
+      [
+        "Karim Adeyemi",
+        630
+      ],
+      [
+        "Raphinha",
+        1117
+      ],
+      [
+        "Pedri",
+        1150
+      ]
+    ],
+    "excluded_under_450": [
+      [
+        "Gavi",
+        261
+      ],
+      [
+        "Frenkie de Jong",
+        298
+      ]
+    ],
+    "n": 9
+  },
+  "formula": "per90 = stat/minutes*90; percentile = (others below + 0.5*ties)/(n-1)*100",
+  "metrics": [
+    {
+      "metric": "Goals",
+      "key": "goals",
+      "per90": 0.77,
+      "percentile": 75.0,
+      "rank": 3
+    },
+    {
+      "metric": "xG",
+      "key": "expectedGoals",
+      "per90": 0.44,
+      "percentile": 62.5,
+      "rank": 4
+    },
+    {
+      "metric": "Assists",
+      "key": "assists",
+      "per90": 0.58,
+      "percentile": 75.0,
+      "rank": 3
+    },
+    {
+      "metric": "xA",
+      "key": "expectedAssists",
+      "per90": 0.25,
+      "percentile": 62.5,
+      "rank": 4
+    },
+    {
+      "metric": "Key passes",
+      "key": "keyPasses",
+      "per90": 2.51,
+      "percentile": 50.0,
+      "rank": 5
+    },
+    {
+      "metric": "Big chances created",
+      "key": "bigChancesCreated",
+      "per90": 0.96,
+      "percentile": 62.5,
+      "rank": 4
+    },
+    {
+      "metric": "Shots",
+      "key": "totalShots",
+      "per90": 2.89,
+      "percentile": 37.5,
+      "rank": 6
+    },
+    {
+      "metric": "Touches in opp. box",
+      "key": "touchesInOppBox",
+      "per90": 5.3,
+      "percentile": 50.0,
+      "rank": 5
+    },
+    {
+      "metric": "Dribbles completed",
+      "key": "successfulDribbles",
+      "per90": 1.54,
+      "percentile": 62.5,
+      "rank": 4
+    },
+    {
+      "metric": "Final-third passes",
+      "key": "accurateFinalThirdPasses",
+      "per90": 13.97,
+      "percentile": 37.5,
+      "rank": 6
+    },
+    {
+      "metric": "Ball recoveries",
+      "key": "ballRecovery",
+      "per90": 2.79,
+      "percentile": 37.5,
+      "rank": 6
+    },
+    {
+      "metric": "Tackles",
+      "key": "tackles",
+      "per90": 1.45,
+      "percentile": 50.0,
+      "rank": 5
+    },
+    {
+      "metric": "Possession won in att. third",
+      "key": "possessionWonAttThird",
+      "per90": 0.87,
+      "percentile": 87.5,
+      "rank": 2
+    }
+  ]
+}

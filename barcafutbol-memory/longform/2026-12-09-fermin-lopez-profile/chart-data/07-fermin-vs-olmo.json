@@ -1,0 +1,57 @@
+{
+  "chart": "Fermín v Olmo per 90",
+  "source": "raw/barca-squad-season-stats.json",
+  "formula": "stat/minutes*90",
+  "rows": [
+    {
+      "metric": "Goals",
+      "fermin": 0.771,
+      "olmo": 0.343
+    },
+    {
+      "metric": "Assists",
+      "fermin": 0.578,
+      "olmo": 0.686
+    },
+    {
+      "metric": "xG",
+      "fermin": 0.445,
+      "olmo": 0.316
+    },
+    {
+      "metric": "xA",
+      "fermin": 0.247,
+      "olmo": 0.43
+    },
+    {
+      "metric": "Shots",
+      "fermin": 2.891,
+      "olmo": 3.6
+    },
+    {
+      "metric": "Key passes",
+      "fermin": 2.505,
+      "olmo": 3.771
+    },
+    {
+      "metric": "Big chances created",
+      "fermin": 0.964,
+      "olmo": 1.543
+    },
+    {
+      "metric": "Touches in opp. box",
+      "fermin": 5.3,
+      "olmo": 4.971
+    },
+    {
+      "metric": "Final-third passes",
+      "fermin": 13.972,
+      "olmo": 26.4
+    },
+    {
+      "metric": "Tackles",
+      "fermin": 1.445,
+      "olmo": 1.543
+    }
+  ]
+}

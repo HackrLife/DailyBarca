@@ -1,0 +1,1276 @@
+{
+ "laliga2627": {
+  "appearances": 13,
+  "matchesStarted": 11,
+  "minutesPlayed": 934,
+  "goals": 8,
+  "assists": 6,
+  "expectedGoals": 4.6151,
+  "expectedAssists": 2.5620859,
+  "goalsAssistsSum": 14,
+  "keyPasses": 26,
+  "bigChancesCreated": 10,
+  "totalShots": 30,
+  "shotsOnTarget": 16,
+  "touchesInOppBox": 55,
+  "successfulDribbles": 16,
+  "possessionLost": 144,
+  "accuratePassesPercentage": 85.828343313373,
+  "rating": 7.6,
+  "totwAppearances": 4,
+  "yellowCards": 4,
+  "directRedCards": 1,
+  "totalDuelsWonPercentage": 44.827586206897,
+  "groundDuelsWonPercentage": 43.269230769231,
+  "fouls": 24,
+  "dispossessed": 17,
+  "goalConversionPercentage": 26.666666666667,
+  "scoringFrequency": 116.75,
+  "tackles": 15,
+  "ballRecovery": 29,
+  "possessionWonAttThird": 9,
+  "bigChancesMissed": 2,
+  "goalsFromInsideTheBox": 8,
+  "leftFootGoals": 4,
+  "rightFootGoals": 4,
+  "accurateFinalThirdPasses": 145,
+  "interceptions": 3,
+  "dribbledPast": 11,
+  "errorLeadToGoal": 1
+ },
+ "laliga2627_per90": {
+  "goals": 0.771,
+  "assists": 0.578,
+  "goalsAssistsSum": 1.349,
+  "expectedGoals": 0.445,
+  "expectedAssists": 0.247,
+  "keyPasses": 2.505,
+  "bigChancesCreated": 0.964,
+  "totalShots": 2.891,
+  "touchesInOppBox": 5.3,
+  "possessionLost": 13.876,
+  "fouls": 2.313,
+  "successfulDribbles": 1.542,
+  "tackles": 1.445,
+  "ballRecovery": 2.794,
+  "xg_plus_xa": 0.692
+ },
+ "laliga2627_minutes_per_app": 71.8,
+ "goals_minus_xg": 3.38,
+ "assists_minus_xa": 3.44,
+ "shots_on_target_share": 53.3,
+ "career": {
+  "26/27|LaLiga|FC Barcelona": {
+   "appearances": 13,
+   "matchesStarted": 11,
+   "minutesPlayed": 934,
+   "goals": 8,
+   "assists": 6,
+   "expectedGoals": 4.6151,
+   "expectedAssists": 2.5620859,
+   "rating": 7.6,
+   "totalShots": 30,
+   "goalConversionPercentage": 26.666666666667,
+   "keyPasses": 26,
+   "bigChancesCreated": 10
+  },
+  "26/27|UEFA Champions League|FC Barcelona": {
+   "appearances": 5,
+   "matchesStarted": 3,
+   "minutesPlayed": 324,
+   "goals": 1,
+   "assists": 2,
+   "expectedGoals": 1.7963,
+   "expectedAssists": 0.8165251,
+   "rating": 7.06,
+   "totalShots": 13,
+   "goalConversionPercentage": 7.6923076923077,
+   "keyPasses": 9,
+   "bigChancesCreated": 3
+  },
+  "26/27|UEFA Nations League|Spain": {
+   "appearances": 5,
+   "matchesStarted": 2,
+   "minutesPlayed": 226,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": 0.8041,
+   "expectedAssists": 0.47535164,
+   "rating": 6.62,
+   "totalShots": 9,
+   "goalConversionPercentage": 0,
+   "keyPasses": 5,
+   "bigChancesCreated": 0
+  },
+  "25/26|LaLiga|FC Barcelona": {
+   "appearances": 30,
+   "matchesStarted": 19,
+   "minutesPlayed": 1797,
+   "goals": 6,
+   "assists": 9,
+   "expectedGoals": 6.9835,
+   "expectedAssists": 4.47029896,
+   "rating": 7.06,
+   "totalShots": 68,
+   "goalConversionPercentage": 8.8235294117647,
+   "keyPasses": 34,
+   "bigChancesCreated": 15
+  },
+  "25/26|UEFA Champions League|FC Barcelona": {
+   "appearances": 11,
+   "matchesStarted": 10,
+   "minutesPlayed": 801,
+   "goals": 6,
+   "assists": 4,
+   "expectedGoals": 2.95,
+   "expectedAssists": 1.108975,
+   "rating": 7.09,
+   "totalShots": 23,
+   "goalConversionPercentage": 26.086956521739,
+   "keyPasses": 10,
+   "bigChancesCreated": 3
+  },
+  "2026|International Friendly Games|Spain": {
+   "appearances": 2,
+   "matchesStarted": 1,
+   "minutesPlayed": 90,
+   "goals": 0,
+   "assists": 1,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.45,
+   "totalShots": 4,
+   "goalConversionPercentage": 0,
+   "keyPasses": 4,
+   "bigChancesCreated": 0
+  },
+  "25/26|Copa del Rey|FC Barcelona": {
+   "appearances": 5,
+   "matchesStarted": 3,
+   "minutesPlayed": 297,
+   "goals": 0,
+   "assists": 1,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 6.92,
+   "totalShots": 15,
+   "goalConversionPercentage": 0,
+   "keyPasses": 5,
+   "bigChancesCreated": 1
+  },
+  "25/26|Supercopa de España|FC Barcelona": {
+   "appearances": 2,
+   "matchesStarted": 2,
+   "minutesPlayed": 156,
+   "goals": 1,
+   "assists": 3,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.55,
+   "totalShots": 6,
+   "goalConversionPercentage": 16.666666666667,
+   "keyPasses": 5,
+   "bigChancesCreated": 1
+  },
+  "25/26|World Cup Qual. UEFA|Spain": {
+   "appearances": 3,
+   "matchesStarted": 0,
+   "minutesPlayed": 66,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 6.63,
+   "totalShots": 1,
+   "goalConversionPercentage": 0,
+   "keyPasses": 0,
+   "bigChancesCreated": 0
+  },
+  "24/25|LaLiga|FC Barcelona": {
+   "appearances": 28,
+   "matchesStarted": 12,
+   "minutesPlayed": 1255,
+   "goals": 6,
+   "assists": 5,
+   "expectedGoals": 5.6664,
+   "expectedAssists": 4.2800434,
+   "rating": 7.02,
+   "totalShots": 41,
+   "goalConversionPercentage": 14.634146341463,
+   "keyPasses": 29,
+   "bigChancesCreated": 8
+  },
+  "24/25|UEFA Champions League|FC Barcelona": {
+   "appearances": 11,
+   "matchesStarted": 4,
+   "minutesPlayed": 450,
+   "goals": 1,
+   "assists": 3,
+   "expectedGoals": 1.8931,
+   "expectedAssists": 0.49963104,
+   "rating": 6.91,
+   "totalShots": 16,
+   "goalConversionPercentage": 6.25,
+   "keyPasses": 6,
+   "bigChancesCreated": 3
+  },
+  "24/25|Copa del Rey|FC Barcelona": {
+   "appearances": 6,
+   "matchesStarted": 3,
+   "minutesPlayed": 316,
+   "goals": 1,
+   "assists": 1,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.03,
+   "totalShots": 7,
+   "goalConversionPercentage": 14.285714285714,
+   "keyPasses": 6,
+   "bigChancesCreated": 4
+  },
+  "24/25|Supercopa de España|FC Barcelona": {
+   "appearances": 1,
+   "matchesStarted": 0,
+   "minutesPlayed": 27,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 6.6,
+   "totalShots": 0,
+   "goalConversionPercentage": 0,
+   "keyPasses": 0,
+   "bigChancesCreated": 0
+  },
+  "2024|Olympic Games|Spain U23": {
+   "appearances": 6,
+   "matchesStarted": 5,
+   "minutesPlayed": 426,
+   "goals": 6,
+   "assists": 1,
+   "expectedGoals": 0.6,
+   "expectedAssists": 0,
+   "rating": 8.02,
+   "totalShots": 16,
+   "goalConversionPercentage": 37.5,
+   "keyPasses": 6,
+   "bigChancesCreated": 2
+  },
+  "2024|EURO|Spain": {
+   "appearances": 1,
+   "matchesStarted": 0,
+   "minutesPlayed": 28,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": 0.0537,
+   "expectedAssists": 0.00464232,
+   "rating": 6.3,
+   "totalShots": 2,
+   "goalConversionPercentage": 0,
+   "keyPasses": 0,
+   "bigChancesCreated": 0
+  },
+  "2024|International Friendly Games|Spain": {
+   "appearances": 1,
+   "matchesStarted": 0,
+   "minutesPlayed": 28,
+   "goals": 0,
+   "assists": 1,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.7,
+   "totalShots": 2,
+   "goalConversionPercentage": 0,
+   "keyPasses": 3,
+   "bigChancesCreated": 2
+  },
+  "23/24|LaLiga|FC Barcelona": {
+   "appearances": 31,
+   "matchesStarted": 14,
+   "minutesPlayed": 1451,
+   "goals": 8,
+   "assists": 0,
+   "expectedGoals": 7.572,
+   "expectedAssists": 1.27308903,
+   "rating": 6.93,
+   "totalShots": 51,
+   "goalConversionPercentage": 15.686274509804,
+   "keyPasses": 18,
+   "bigChancesCreated": 1
+  },
+  "23/24|UEFA Champions League|FC Barcelona": {
+   "appearances": 8,
+   "matchesStarted": 3,
+   "minutesPlayed": 280,
+   "goals": 2,
+   "assists": 0,
+   "expectedGoals": 2.1583,
+   "expectedAssists": 0.37872993,
+   "rating": 6.85,
+   "totalShots": 11,
+   "goalConversionPercentage": 18.181818181818,
+   "keyPasses": 10,
+   "bigChancesCreated": 0
+  },
+  "23/24|U21 Euro Qualification|Spain U21": {
+   "appearances": 3,
+   "matchesStarted": 3,
+   "minutesPlayed": 219,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.13,
+   "totalShots": 8,
+   "goalConversionPercentage": 0,
+   "keyPasses": 3,
+   "bigChancesCreated": 0
+  },
+  "23/24|Copa del Rey|FC Barcelona": {
+   "appearances": 2,
+   "matchesStarted": 2,
+   "minutesPlayed": 151,
+   "goals": 1,
+   "assists": 0,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 7.1,
+   "totalShots": 3,
+   "goalConversionPercentage": 33.333333333333,
+   "keyPasses": 3,
+   "bigChancesCreated": 1
+  },
+  "23/24|Supercopa de España|FC Barcelona": {
+   "appearances": 1,
+   "matchesStarted": 0,
+   "minutesPlayed": 29,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 6.7,
+   "totalShots": 0,
+   "goalConversionPercentage": 0,
+   "keyPasses": 2,
+   "bigChancesCreated": 0
+  },
+  "23/24|Primera Federación|Barcelona Atlètic": {
+   "appearances": 1,
+   "matchesStarted": 1,
+   "minutesPlayed": 47,
+   "goals": 0,
+   "assists": null,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": null,
+   "totalShots": null,
+   "goalConversionPercentage": null,
+   "keyPasses": null,
+   "bigChancesCreated": null
+  },
+  "22/23|Copa del Rey|Linares Deportivo": {
+   "appearances": 1,
+   "matchesStarted": 1,
+   "minutesPlayed": 66,
+   "goals": 0,
+   "assists": null,
+   "expectedGoals": null,
+   "expectedAssists": null,
+   "rating": 6.2,
+   "totalShots": null,
+   "goalConversionPercentage": null,
+   "keyPasses": 1,
+   "bigChancesCreated": null
+  }
+ },
+ "laliga_four_seasons": [
+  {
+   "season": "23/24",
+   "minutes": 1451,
+   "goals": 8,
+   "assists": 0,
+   "xG": 7.572,
+   "xA": 1.27308903,
+   "ga_per90": 0.496,
+   "xgxa_per90": 0.549,
+   "g_minus_xg": 0.43,
+   "a_minus_xa": -1.27,
+   "conversion": 15.7,
+   "shots": 51,
+   "rating": 6.93
+  },
+  {
+   "season": "24/25",
+   "minutes": 1255,
+   "goals": 6,
+   "assists": 5,
+   "xG": 5.6664,
+   "xA": 4.2800434,
+   "ga_per90": 0.789,
+   "xgxa_per90": 0.713,
+   "g_minus_xg": 0.33,
+   "a_minus_xa": 0.72,
+   "conversion": 14.6,
+   "shots": 41,
+   "rating": 7.02
+  },
+  {
+   "season": "25/26",
+   "minutes": 1797,
+   "goals": 6,
+   "assists": 9,
+   "xG": 6.9835,
+   "xA": 4.47029896,
+   "ga_per90": 0.751,
+   "xgxa_per90": 0.574,
+   "g_minus_xg": -0.98,
+   "a_minus_xa": 4.53,
+   "conversion": 8.8,
+   "shots": 68,
+   "rating": 7.06
+  },
+  {
+   "season": "26/27",
+   "minutes": 934,
+   "goals": 8,
+   "assists": 6,
+   "xG": 4.6151,
+   "xA": 2.5620859,
+   "ga_per90": 1.349,
+   "xgxa_per90": 0.692,
+   "g_minus_xg": 3.38,
+   "a_minus_xa": 3.44,
+   "conversion": 26.7,
+   "shots": 30,
+   "rating": 7.6
+  }
+ ],
+ "comps2627": [
+  {
+   "competition": "LaLiga",
+   "team": "FC Barcelona",
+   "appearances": 13,
+   "matchesStarted": 11,
+   "minutesPlayed": 934,
+   "goals": 8,
+   "assists": 6,
+   "expectedGoals": 4.6151,
+   "expectedAssists": 2.5620859,
+   "rating": 7.6,
+   "totalShots": 30,
+   "goalConversionPercentage": 26.666666666667,
+   "keyPasses": 26,
+   "bigChancesCreated": 10
+  },
+  {
+   "competition": "UEFA Champions League",
+   "team": "FC Barcelona",
+   "appearances": 5,
+   "matchesStarted": 3,
+   "minutesPlayed": 324,
+   "goals": 1,
+   "assists": 2,
+   "expectedGoals": 1.7963,
+   "expectedAssists": 0.8165251,
+   "rating": 7.06,
+   "totalShots": 13,
+   "goalConversionPercentage": 7.6923076923077,
+   "keyPasses": 9,
+   "bigChancesCreated": 3
+  },
+  {
+   "competition": "UEFA Nations League",
+   "team": "Spain",
+   "appearances": 5,
+   "matchesStarted": 2,
+   "minutesPlayed": 226,
+   "goals": 0,
+   "assists": 0,
+   "expectedGoals": 0.8041,
+   "expectedAssists": 0.47535164,
+   "rating": 6.62,
+   "totalShots": 9,
+   "goalConversionPercentage": 0,
+   "keyPasses": 5,
+   "bigChancesCreated": 0
+  }
+ ],
+ "club2627_totals": {
+  "appearances": 18,
+  "minutesPlayed": 1258,
+  "goals": 9,
+  "assists": 8
+ },
+ "splits": {
+  "home": {
+   "appearances": 7,
+   "minutes": 467,
+   "goals": 3,
+   "assists": 3,
+   "rating": 7.56,
+   "keyPasses": 12,
+   "ga_per90": 1.156,
+   "keyPasses_per90": 2.313,
+   "shots_per90": 3.084,
+   "accuratePassesPercentage": 87.3,
+   "accurateLongBallsPercentage": 84.6
+  },
+  "away": {
+   "appearances": 6,
+   "minutes": 467,
+   "goals": 5,
+   "assists": 3,
+   "rating": 7.65,
+   "keyPasses": 14,
+   "ga_per90": 1.542,
+   "keyPasses_per90": 2.698,
+   "shots_per90": 2.698,
+   "accuratePassesPercentage": 84.1,
+   "accurateLongBallsPercentage": 33.3
+  }
+ },
+ "ratings": [
+  {
+   "eventId": 16416311,
+   "date": "2026-08-23",
+   "round": 2,
+   "opponent": "Elche",
+   "home": false,
+   "score": "Elche 0-5 FC Barcelona",
+   "rating": 8.6
+  },
+  {
+   "eventId": 16421059,
+   "date": "2026-08-27",
+   "round": 1,
+   "opponent": "Athletic Club",
+   "home": true,
+   "score": "FC Barcelona 2-0 Athletic Club",
+   "rating": 7.6
+  },
+  {
+   "eventId": 16416295,
+   "date": "2026-08-31",
+   "round": 3,
+   "opponent": "Rayo Vallecano",
+   "home": true,
+   "score": "FC Barcelona 5-2 Rayo Vallecano",
+   "rating": 7.2
+  },
+  {
+   "eventId": 16416325,
+   "date": "2026-09-06",
+   "round": 4,
+   "opponent": "Valencia",
+   "home": false,
+   "score": "Valencia 0-5 FC Barcelona",
+   "rating": 8.9
+  },
+  {
+   "eventId": 16416329,
+   "date": "2026-09-13",
+   "round": 5,
+   "opponent": "Levante UD",
+   "home": false,
+   "score": "Levante UD 2-4 FC Barcelona",
+   "rating": 6.6
+  },
+  {
+   "eventId": 16416349,
+   "date": "2026-09-19",
+   "round": 7,
+   "opponent": "Sevilla",
+   "home": false,
+   "score": "Sevilla 1-3 FC Barcelona",
+   "rating": 6.2
+  },
+  {
+   "eventId": 16421060,
+   "date": "2026-10-10",
+   "round": 8,
+   "opponent": "Getafe",
+   "home": true,
+   "score": "FC Barcelona 3-0 Getafe",
+   "rating": 7.4
+  },
+  {
+   "eventId": 16421068,
+   "date": "2026-10-17",
+   "round": 9,
+   "opponent": "Real Betis",
+   "home": false,
+   "score": "Real Betis 2-5 FC Barcelona",
+   "rating": 7.3
+  },
+  {
+   "eventId": 16421080,
+   "date": "2026-10-25",
+   "round": 10,
+   "opponent": "Real Madrid",
+   "home": true,
+   "score": "FC Barcelona 1-2 Real Madrid",
+   "rating": 6.4
+  },
+  {
+   "eventId": 16421091,
+   "date": "2026-10-31",
+   "round": 11,
+   "opponent": "Deportivo Alavés",
+   "home": true,
+   "score": "FC Barcelona 6-1 Deportivo Alavés",
+   "rating": 9.6
+  },
+  {
+   "eventId": 16421101,
+   "date": "2026-11-08",
+   "round": 12,
+   "opponent": "Atlético Madrid",
+   "home": false,
+   "score": "Atlético Madrid 1-2 FC Barcelona",
+   "rating": 8.3
+  },
+  {
+   "eventId": 16421113,
+   "date": "2026-11-22",
+   "round": 13,
+   "opponent": "Villarreal",
+   "home": true,
+   "score": "FC Barcelona 3-2 Villarreal",
+   "rating": 7.1
+  },
+  {
+   "eventId": 16462494,
+   "date": "2026-12-05",
+   "round": 15,
+   "opponent": "Celta Vigo",
+   "home": true,
+   "score": "FC Barcelona 4-1 Celta Vigo",
+   "rating": 7.6
+  }
+ ],
+ "ratings_mean": 7.6,
+ "ratings_ge8": [
+  {
+   "eventId": 16416311,
+   "date": "2026-08-23",
+   "round": 2,
+   "opponent": "Elche",
+   "home": false,
+   "score": "Elche 0-5 FC Barcelona",
+   "rating": 8.6
+  },
+  {
+   "eventId": 16416325,
+   "date": "2026-09-06",
+   "round": 4,
+   "opponent": "Valencia",
+   "home": false,
+   "score": "Valencia 0-5 FC Barcelona",
+   "rating": 8.9
+  },
+  {
+   "eventId": 16421091,
+   "date": "2026-10-31",
+   "round": 11,
+   "opponent": "Deportivo Alavés",
+   "home": true,
+   "score": "FC Barcelona 6-1 Deportivo Alavés",
+   "rating": 9.6
+  },
+  {
+   "eventId": 16421101,
+   "date": "2026-11-08",
+   "round": 12,
+   "opponent": "Atlético Madrid",
+   "home": false,
+   "score": "Atlético Madrid 1-2 FC Barcelona",
+   "rating": 8.3
+  }
+ ],
+ "ratings_lt7": [
+  {
+   "eventId": 16416329,
+   "date": "2026-09-13",
+   "round": 5,
+   "opponent": "Levante UD",
+   "home": false,
+   "score": "Levante UD 2-4 FC Barcelona",
+   "rating": 6.6
+  },
+  {
+   "eventId": 16416349,
+   "date": "2026-09-19",
+   "round": 7,
+   "opponent": "Sevilla",
+   "home": false,
+   "score": "Sevilla 1-3 FC Barcelona",
+   "rating": 6.2
+  },
+  {
+   "eventId": 16421080,
+   "date": "2026-10-25",
+   "round": 10,
+   "opponent": "Real Madrid",
+   "home": true,
+   "score": "FC Barcelona 1-2 Real Madrid",
+   "rating": 6.4
+  }
+ ],
+ "heatmap": {
+  "matches": 13,
+  "points": 722,
+  "weight": 815,
+  "own_half_x_lt_50": 32.0,
+  "middle_third": 47.4,
+  "final_third_x_ge_66.7": 40.1,
+  "defensive_third": 12.5,
+  "right_lane_y_lt_33.3": 50.4,
+  "central_lane": 31.9,
+  "left_lane_y_ge_66.7": 17.7,
+  "right_half_space_final_third": 15.8,
+  "convention": "x 0-100 own goal to opponent goal; low y = Barcelona's right (checked against a right winger's season heatmap, run FfkgLV2tizWsb5tbY)"
+ },
+ "set": {
+  "members": [
+   [
+    "Rodri",
+    882
+   ],
+   [
+    "Fermín López",
+    934
+   ],
+   [
+    "Anthony Gordon",
+    947
+   ],
+   [
+    "Lamine Yamal",
+    1237
+   ],
+   [
+    "Marc Bernal",
+    525
+   ],
+   [
+    "Dani Olmo",
+    525
+   ],
+   [
+    "Karim Adeyemi",
+    630
+   ],
+   [
+    "Raphinha",
+    1117
+   ],
+   [
+    "Pedri",
+    1150
+   ]
+  ],
+  "excluded_under_450": [
+   [
+    "Gavi",
+    261
+   ],
+   [
+    "Frenkie de Jong",
+    298
+   ]
+  ],
+  "n": 9
+ },
+ "pizza": [
+  {
+   "metric": "Goals",
+   "key": "goals",
+   "per90": 0.77,
+   "percentile": 75.0,
+   "rank": 3
+  },
+  {
+   "metric": "xG",
+   "key": "expectedGoals",
+   "per90": 0.44,
+   "percentile": 62.5,
+   "rank": 4
+  },
+  {
+   "metric": "Assists",
+   "key": "assists",
+   "per90": 0.58,
+   "percentile": 75.0,
+   "rank": 3
+  },
+  {
+   "metric": "xA",
+   "key": "expectedAssists",
+   "per90": 0.25,
+   "percentile": 62.5,
+   "rank": 4
+  },
+  {
+   "metric": "Key passes",
+   "key": "keyPasses",
+   "per90": 2.51,
+   "percentile": 50.0,
+   "rank": 5
+  },
+  {
+   "metric": "Big chances created",
+   "key": "bigChancesCreated",
+   "per90": 0.96,
+   "percentile": 62.5,
+   "rank": 4
+  },
+  {
+   "metric": "Shots",
+   "key": "totalShots",
+   "per90": 2.89,
+   "percentile": 37.5,
+   "rank": 6
+  },
+  {
+   "metric": "Touches in opp. box",
+   "key": "touchesInOppBox",
+   "per90": 5.3,
+   "percentile": 50.0,
+   "rank": 5
+  },
+  {
+   "metric": "Dribbles completed",
+   "key": "successfulDribbles",
+   "per90": 1.54,
+   "percentile": 62.5,
+   "rank": 4
+  },
+  {
+   "metric": "Final-third passes",
+   "key": "accurateFinalThirdPasses",
+   "per90": 13.97,
+   "percentile": 37.5,
+   "rank": 6
+  },
+  {
+   "metric": "Ball recoveries",
+   "key": "ballRecovery",
+   "per90": 2.79,
+   "percentile": 37.5,
+   "rank": 6
+  },
+  {
+   "metric": "Tackles",
+   "key": "tackles",
+   "per90": 1.45,
+   "percentile": 50.0,
+   "rank": 5
+  },
+  {
+   "metric": "Possession won in att. third",
+   "key": "possessionWonAttThird",
+   "per90": 0.87,
+   "percentile": 87.5,
+   "rank": 2
+  }
+ ],
+ "set_per90": {
+  "Rodri": {
+   "goals": 0.102,
+   "expectedGoals": 0.11,
+   "assists": 0.102,
+   "expectedAssists": 0.142,
+   "keyPasses": 1.327,
+   "bigChancesCreated": 0.306,
+   "totalShots": 0.816,
+   "touchesInOppBox": 1.633,
+   "successfulDribbles": 0.204,
+   "accurateFinalThirdPasses": 24.694,
+   "ballRecovery": 6.224,
+   "tackles": 2.653,
+   "possessionWonAttThird": 0.51,
+   "possessionLost": 6.939,
+   "passPct": 94.898,
+   "minutes": 882,
+   "rating": 7.677
+  },
+  "Fermín López": {
+   "goals": 0.771,
+   "expectedGoals": 0.445,
+   "assists": 0.578,
+   "expectedAssists": 0.247,
+   "keyPasses": 2.505,
+   "bigChancesCreated": 0.964,
+   "totalShots": 2.891,
+   "touchesInOppBox": 5.3,
+   "successfulDribbles": 1.542,
+   "accurateFinalThirdPasses": 13.972,
+   "ballRecovery": 2.794,
+   "tackles": 1.445,
+   "possessionWonAttThird": 0.867,
+   "possessionLost": 13.876,
+   "passPct": 85.828,
+   "minutes": 934,
+   "rating": 7.6
+  },
+  "Anthony Gordon": {
+   "goals": 0.285,
+   "expectedGoals": 0.4,
+   "assists": 0.475,
+   "expectedAssists": 0.184,
+   "keyPasses": 2.091,
+   "bigChancesCreated": 0.38,
+   "totalShots": 3.231,
+   "touchesInOppBox": 8.078,
+   "successfulDribbles": 2.281,
+   "accurateFinalThirdPasses": 14.161,
+   "ballRecovery": 2.756,
+   "tackles": 0.95,
+   "possessionWonAttThird": 0.57,
+   "possessionLost": 11.975,
+   "passPct": 87.037,
+   "minutes": 947,
+   "rating": 7.153
+  },
+  "Lamine Yamal": {
+   "goals": 0.873,
+   "expectedGoals": 0.717,
+   "assists": 0.8,
+   "expectedAssists": 0.438,
+   "keyPasses": 3.42,
+   "bigChancesCreated": 1.31,
+   "totalShots": 5.893,
+   "touchesInOppBox": 11.059,
+   "successfulDribbles": 4.584,
+   "accurateFinalThirdPasses": 18.116,
+   "ballRecovery": 2.692,
+   "tackles": 1.164,
+   "possessionWonAttThird": 0.946,
+   "possessionLost": 22.627,
+   "passPct": 78.53,
+   "minutes": 1237,
+   "rating": 8.407
+  },
+  "Marc Bernal": {
+   "goals": 0.0,
+   "expectedGoals": 0.154,
+   "assists": 0.343,
+   "expectedAssists": 0.073,
+   "keyPasses": 1.371,
+   "bigChancesCreated": 0.171,
+   "totalShots": 1.2,
+   "touchesInOppBox": 1.2,
+   "successfulDribbles": 1.029,
+   "accurateFinalThirdPasses": 13.543,
+   "ballRecovery": 5.314,
+   "tackles": 3.6,
+   "possessionWonAttThird": 0.514,
+   "possessionLost": 9.257,
+   "passPct": 88.859,
+   "minutes": 525,
+   "rating": 6.845
+  },
+  "Dani Olmo": {
+   "goals": 0.343,
+   "expectedGoals": 0.316,
+   "assists": 0.686,
+   "expectedAssists": 0.43,
+   "keyPasses": 3.771,
+   "bigChancesCreated": 1.543,
+   "totalShots": 3.6,
+   "touchesInOppBox": 4.971,
+   "successfulDribbles": 1.029,
+   "accurateFinalThirdPasses": 26.4,
+   "ballRecovery": 3.429,
+   "tackles": 1.543,
+   "possessionWonAttThird": 0.857,
+   "possessionLost": 12.343,
+   "passPct": 92.442,
+   "minutes": 525,
+   "rating": 7.292
+  },
+  "Karim Adeyemi": {
+   "goals": 0.286,
+   "expectedGoals": 0.911,
+   "assists": 0.429,
+   "expectedAssists": 0.267,
+   "keyPasses": 2.571,
+   "bigChancesCreated": 1.0,
+   "totalShots": 3.714,
+   "touchesInOppBox": 10.0,
+   "successfulDribbles": 3.143,
+   "accurateFinalThirdPasses": 13.0,
+   "ballRecovery": 3.429,
+   "tackles": 0.714,
+   "possessionWonAttThird": 0.857,
+   "possessionLost": 15.571,
+   "passPct": 84.314,
+   "minutes": 630,
+   "rating": 6.919
+  },
+  "Raphinha": {
+   "goals": 1.692,
+   "expectedGoals": 1.245,
+   "assists": 0.242,
+   "expectedAssists": 0.218,
+   "keyPasses": 2.256,
+   "bigChancesCreated": 0.725,
+   "totalShots": 4.109,
+   "touchesInOppBox": 6.446,
+   "successfulDribbles": 1.531,
+   "accurateFinalThirdPasses": 9.266,
+   "ballRecovery": 1.45,
+   "tackles": 0.483,
+   "possessionWonAttThird": 0.564,
+   "possessionLost": 10.152,
+   "passPct": 85.479,
+   "minutes": 1117,
+   "rating": 8.173
+  },
+  "Pedri": {
+   "goals": 0.078,
+   "expectedGoals": 0.058,
+   "assists": 0.313,
+   "expectedAssists": 0.242,
+   "keyPasses": 2.661,
+   "bigChancesCreated": 0.157,
+   "totalShots": 0.939,
+   "touchesInOppBox": 1.8,
+   "successfulDribbles": 1.017,
+   "accurateFinalThirdPasses": 22.617,
+   "ballRecovery": 7.826,
+   "tackles": 1.722,
+   "possessionWonAttThird": 0.861,
+   "possessionLost": 11.035,
+   "passPct": 91.34,
+   "minutes": 1150,
+   "rating": 7.213
+  }
+ },
+ "fermin_rank_possessionLost_most": 3,
+ "fermin_rank_passPct_highest": 6,
+ "fermin_rank_rating_highest": 4,
+ "alaves": {
+  "eventId": 16421091,
+  "date": "2026-10-31",
+  "score": "FC Barcelona 6-1 Deportivo Alavés",
+  "rating": 9.6,
+  "goals": [
+   {
+    "minute": 8,
+    "addedTime": null,
+    "scorer": "Raphinha",
+    "assist": "Fermín López",
+    "score": "1-0",
+    "fermin_actions": [
+     {
+      "type": "pass",
+      "isAssist": true,
+      "from": {
+       "x": 91.7,
+       "y": 72.6
+      },
+      "to": {
+       "x": 94.2,
+       "y": 48.3
+      }
+     }
+    ],
+    "shot_xg": 0.5938800573349
+   },
+   {
+    "minute": 23,
+    "addedTime": null,
+    "scorer": "Fermín López",
+    "assist": "Lamine Yamal",
+    "score": "2-0",
+    "fermin_actions": [
+     {
+      "type": "goal",
+      "isAssist": false,
+      "from": {
+       "x": 96.2,
+       "y": 30.4
+      },
+      "to": null
+     }
+    ],
+    "shot_xg": 0.053444530814886
+   },
+   {
+    "minute": 41,
+    "addedTime": null,
+    "scorer": "Raphinha",
+    "assist": "Fermín López",
+    "score": "3-0",
+    "fermin_actions": [
+     {
+      "type": "interception",
+      "isAssist": false,
+      "from": {
+       "x": 54,
+       "y": 45
+      },
+      "to": null
+     },
+     {
+      "type": "pass",
+      "isAssist": true,
+      "from": {
+       "x": 64.8,
+       "y": 59.1
+      },
+      "to": {
+       "x": 79.1,
+       "y": 36.7
+      }
+     }
+    ],
+    "shot_xg": 0.2736679315567
+   },
+   {
+    "minute": 45,
+    "addedTime": 1,
+    "scorer": "Lamine Yamal",
+    "assist": "João Cancelo",
+    "score": "4-0",
+    "fermin_actions": [
+     {
+      "type": "pass",
+      "isAssist": false,
+      "from": {
+       "x": 84,
+       "y": 25.1
+      },
+      "to": {
+       "x": 85.1,
+       "y": 40.6
+      }
+     }
+    ],
+    "shot_xg": 0.026312189176679
+   },
+   {
+    "minute": 64,
+    "addedTime": null,
+    "scorer": "Lamine Yamal",
+    "assist": "Gabriel Jesus",
+    "score": "5-0",
+    "fermin_actions": [],
+    "shot_xg": 0.28862902522087
+   },
+   {
+    "minute": 81,
+    "addedTime": null,
+    "scorer": "Anthony Gordon",
+    "assist": "Rodri",
+    "score": "6-0",
+    "fermin_actions": [],
+    "shot_xg": 0.42555317282677
+   },
+   {
+    "minute": 84,
+    "addedTime": null,
+    "scorer": "Mariano Díaz",
+    "assist": null,
+    "score": "6-1",
+    "fermin_actions": [],
+    "shot_xg": 0.22912707924843
+   }
+  ]
+ },
+ "attributes": {
+  "player": [
+   {
+    "id": 136480,
+    "attacking": 75,
+    "technical": 77,
+    "tactical": 51,
+    "defending": 35,
+    "creativity": 83,
+    "position": "M",
+    "yearShift": 0
+   },
+   {
+    "id": 180505,
+    "attacking": 73,
+    "technical": 69,
+    "tactical": 42,
+    "defending": 25,
+    "creativity": 75,
+    "position": "M",
+    "yearShift": 1
+   },
+   {
+    "id": 235369,
+    "attacking": 67,
+    "technical": 57,
+    "tactical": 47,
+    "defending": 33,
+    "creativity": 58,
+    "position": "M",
+    "yearShift": 2
+   }
+  ],
+  "average_midfielder": [
+   {
+    "id": 19811,
+    "attacking": 52,
+    "technical": 55,
+    "tactical": 39,
+    "defending": 41,
+    "creativity": 50,
+    "position": "M",
+    "yearShift": 0
+   }
+  ]
+ },
+ "identity": {
+  "name": "Fermín López",
+  "positions": [
+   "AM",
+   "MC"
+  ],
+  "dateOfBirth": "2003-05-11",
+  "age": 23,
+  "height": 176,
+  "preferredFoot": "Right",
+  "contractUntil": "2031-06-30",
+  "marketValue": 113000000,
+  "shirtNumber": 7,
+  "strengths": [
+   "Long balls",
+   "Passing",
+   "Playmaking"
+  ]
+ },
+ "lastMatches_after_villarreal": [
+  [
+   16939014,
+   "2026-11-25",
+   "UEFA Champions League",
+   "Sabah FK",
+   1,
+   4,
+   "FC Barcelona"
+  ],
+  [
+   16462494,
+   "2026-12-05",
+   "LaLiga",
+   "FC Barcelona",
+   4,
+   1,
+   "Celta Vigo"
+  ],
+  [
+   16938782,
+   "2026-12-08",
+   "UEFA Champions League",
+   "FC Barcelona",
+   null,
+   null,
+   "Manchester City"
+  ]
+ ]
+}

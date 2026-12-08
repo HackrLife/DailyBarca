@@ -1,0 +1,67 @@
+{
+  "chart": "finishing audit",
+  "source": "raw/season-career-ratings.json:careerStatistics (LaLiga, FC Barcelona)",
+  "formula": "goals - expectedGoals ; assists - expectedAssists",
+  "rows": [
+    {
+      "season": "23/24",
+      "minutes": 1451,
+      "goals": 8,
+      "assists": 0,
+      "xG": 7.572,
+      "xA": 1.27308903,
+      "ga_per90": 0.496,
+      "xgxa_per90": 0.549,
+      "g_minus_xg": 0.43,
+      "a_minus_xa": -1.27,
+      "conversion": 15.7,
+      "shots": 51,
+      "rating": 6.93
+    },
+    {
+      "season": "24/25",
+      "minutes": 1255,
+      "goals": 6,
+      "assists": 5,
+      "xG": 5.6664,
+      "xA": 4.2800434,
+      "ga_per90": 0.789,
+      "xgxa_per90": 0.713,
+      "g_minus_xg": 0.33,
+      "a_minus_xa": 0.72,
+      "conversion": 14.6,
+      "shots": 41,
+      "rating": 7.02
+    },
+    {
+      "season": "25/26",
+      "minutes": 1797,
+      "goals": 6,
+      "assists": 9,
+      "xG": 6.9835,
+      "xA": 4.47029896,
+      "ga_per90": 0.751,
+      "xgxa_per90": 0.574,
+      "g_minus_xg": -0.98,
+      "a_minus_xa": 4.53,
+      "conversion": 8.8,
+      "shots": 68,
+      "rating": 7.06
+    },
+    {
+      "season": "26/27",
+      "minutes": 934,
+      "goals": 8,
+      "assists": 6,
+      "xG": 4.6151,
+      "xA": 2.5620859,
+      "ga_per90": 1.349,
+      "xgxa_per90": 0.692,
+      "g_minus_xg": 3.38,
+      "a_minus_xa": 3.44,
+      "conversion": 26.7,
+      "shots": 30,
+      "rating": 7.6
+    }
+  ]
+}

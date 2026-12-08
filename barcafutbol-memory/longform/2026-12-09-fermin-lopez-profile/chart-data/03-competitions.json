@@ -1,0 +1,54 @@
+{
+  "chart": "by competition",
+  "source": "raw/season-career-ratings.json:items[0].careerStatistics (26/27 rows)",
+  "rows": [
+    {
+      "competition": "LaLiga",
+      "team": "FC Barcelona",
+      "appearances": 13,
+      "matchesStarted": 11,
+      "minutesPlayed": 934,
+      "goals": 8,
+      "assists": 6,
+      "expectedGoals": 4.6151,
+      "expectedAssists": 2.5620859,
+      "rating": 7.6,
+      "totalShots": 30,
+      "goalConversionPercentage": 26.666666666667,
+      "keyPasses": 26,
+      "bigChancesCreated": 10
+    },
+    {
+      "competition": "UEFA Champions League",
+      "team": "FC Barcelona",
+      "appearances": 5,
+      "matchesStarted": 3,
+      "minutesPlayed": 324,
+      "goals": 1,
+      "assists": 2,
+      "expectedGoals": 1.7963,
+      "expectedAssists": 0.8165251,
+      "rating": 7.06,
+      "totalShots": 13,
+      "goalConversionPercentage": 7.6923076923077,
+      "keyPasses": 9,
+      "bigChancesCreated": 3
+    },
+    {
+      "competition": "UEFA Nations League",
+      "team": "Spain",
+      "appearances": 5,
+      "matchesStarted": 2,
+      "minutesPlayed": 226,
+      "goals": 0,
+      "assists": 0,
+      "expectedGoals": 0.8041,
+      "expectedAssists": 0.47535164,
+      "rating": 6.62,
+      "totalShots": 9,
+      "goalConversionPercentage": 0,
+      "keyPasses": 5,
+      "bigChancesCreated": 0
+    }
+  ]
+}

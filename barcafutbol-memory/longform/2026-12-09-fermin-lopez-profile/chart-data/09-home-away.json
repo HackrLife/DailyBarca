@@ -1,0 +1,31 @@
+{
+  "chart": "home/away",
+  "source": "raw/season-career-ratings.json:items[0].seasonStatistics.splits",
+  "formula": "per90 = value/minutes*90",
+  "home": {
+    "appearances": 7,
+    "minutes": 467,
+    "goals": 3,
+    "assists": 3,
+    "rating": 7.56,
+    "keyPasses": 12,
+    "ga_per90": 1.156,
+    "keyPasses_per90": 2.313,
+    "shots_per90": 3.084,
+    "accuratePassesPercentage": 87.3,
+    "accurateLongBallsPercentage": 84.6
+  },
+  "away": {
+    "appearances": 6,
+    "minutes": 467,
+    "goals": 5,
+    "assists": 3,
+    "rating": 7.65,
+    "keyPasses": 14,
+    "ga_per90": 1.542,
+    "keyPasses_per90": 2.698,
+    "shots_per90": 2.698,
+    "accuratePassesPercentage": 84.1,
+    "accurateLongBallsPercentage": 33.3
+  }
+}
