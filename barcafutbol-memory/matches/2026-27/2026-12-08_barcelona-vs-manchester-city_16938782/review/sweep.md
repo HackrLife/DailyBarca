@@ -172,3 +172,10 @@ Swept 2026-12-08, the night of the match. Some outlets (Mundo Deportivo, Sport, 
 - No tactical pieces were found from Barça Universal, Barça Blaugranes or Fútbol desde Arriba, apart from Barça Blaugranes' match report headline, "Raphinha the hero as Barça earn crucial Champions League home win": https://www.barcablaugranes.com/barcelona-uefa-champions-league/140318/barcelona-manchester-city-champions-league-final-score-match-report-recap-reactions (UNVERIFIED).
 - No full transcript of either press conference was found.
 - Re-sweep on 9 Dec for the morning papers and The Athletic.
+
+---
+
+## Review-writer verification attempt (8 Dec 2026, post-match review)
+- WebFetch on https://www.infobae.com/espana/agencias/2026/12/08/flick-hemos-dado-un-gran-paso-adelante-pero-el-camino-es-largo/ and https://www.infobae.com/america/agencias/2026/12/08/maresca-hemos-acabado-con-la-sensacion-de-ser-demasiado-castigo/ failed DNS (host outside the session's allowed domains). Per the tool's guidance no further hosts were tried.
+- Result: **no quote verified verbatim; no quote is used in the review or thread.** Two items appear only as attributed paraphrase in the review: item 19 (Olmo to Goal: the team lost control a little after Haaland's goal) and item 10 (Maresca: the defeat was too much punishment for City's effort).
+- Player of the match: the review states only rating facts (Raphinha 8.0, the match's top rating). No official award is claimed for anyone.
