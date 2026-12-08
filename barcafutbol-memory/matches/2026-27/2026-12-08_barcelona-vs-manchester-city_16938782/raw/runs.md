@@ -70,3 +70,6 @@ Run Pu6ijH5ZWQERaYtS5, dataset ZKTNrVYMCvVsVHNYI (matchIds [16938782], sections 
 | fresh-match-meta-referee.json | id,slug,date,startTimestamp,homeTeam,awayTeam,statusType,referee,refereeId,refereeCountry,lineupsConfirmed |
 | fresh-match-lineups.json | lineups (missingPlayers: Bernal and Christensen type "doubtful") |
 Both written with the Write tool from the returned text, verbatim. These replace fresh-fresh-pull-summary.json (a checker-made summary, NOT a dataset response) as the trace for the referee and Bernal; that file stays for reference only.
+
+## Note (9 Dec 2026 review run)
+The post-match review pull reuses the names meta.json, lineups.json and managers.json. The preview's versions of those three files (listed above) were moved, unchanged, to preview-meta.json, preview-lineups.json and preview-managers.json. Post-match reads are logged in runs-review.md.
