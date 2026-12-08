@@ -1,0 +1,25 @@
+{
+  "title": "BARCELONA 2–1 MANCHESTER CITY",
+  "line2": "Haaland levelled at 73'. Raphinha answered at 78'",
+  "venue_line": "Spotify Camp Nou  |  Half-time 1–0  |  Fermín 34' · Haaland 73' · Raphinha 78'",
+  "score": "2 – 1",
+  "stats": [
+    [
+      "1.34",
+      "Barcelona xG"
+    ],
+    [
+      "16",
+      "Shots"
+    ],
+    [
+      "4",
+      "Big chances"
+    ],
+    [
+      "58%",
+      "Possession"
+    ]
+  ],
+  "source": "raw/meta.json (score, half-time, venue); goals raw/incidents.json; raw/statistics.json ALL expectedGoals, totalShotsOnGoal, bigChanceCreated, ballPossession (home)"
+}

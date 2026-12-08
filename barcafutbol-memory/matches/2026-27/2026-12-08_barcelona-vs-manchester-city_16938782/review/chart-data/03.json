@@ -1,0 +1,71 @@
+{
+  "chart": "Goal timeline",
+  "source": "raw/incidents.json:incidents[incidentType=goal|substitution].time,isHome,player/playerIn/playerOut",
+  "goals": [
+    {
+      "minute": 34,
+      "team": "home",
+      "scorer": "Fermín"
+    },
+    {
+      "minute": 73,
+      "team": "away",
+      "scorer": "Haaland"
+    },
+    {
+      "minute": 78,
+      "team": "home",
+      "scorer": "Raphinha"
+    }
+  ],
+  "subs": [
+    {
+      "minute": 50,
+      "team": "away",
+      "on": "Nico O'Reilly",
+      "off": "Elliot Anderson"
+    },
+    {
+      "minute": 66,
+      "team": "away",
+      "on": "Antoine Semenyo",
+      "off": "Jérémy Doku"
+    },
+    {
+      "minute": 66,
+      "team": "away",
+      "on": "Rico Lewis",
+      "off": "Matheus Nunes"
+    },
+    {
+      "minute": 66,
+      "team": "away",
+      "on": "Rayan Cherki",
+      "off": "Enzo Fernández"
+    },
+    {
+      "minute": 70,
+      "team": "home",
+      "on": "Marc Bernal",
+      "off": "Anthony Gordon"
+    },
+    {
+      "minute": 84,
+      "team": "home",
+      "on": "Alejandro Balde",
+      "off": "Fermín López"
+    },
+    {
+      "minute": 84,
+      "team": "home",
+      "on": "Gabriel Jesus",
+      "off": "Karim Adeyemi"
+    },
+    {
+      "minute": 89,
+      "team": "home",
+      "on": "Gavi",
+      "off": "Dani Olmo"
+    }
+  ]
+}

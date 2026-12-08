@@ -1,0 +1,188 @@
+{
+  "chart": "Raphinha pizza",
+  "set": "Barcelona outfield players who played (n=14), raw match totals, not per 90",
+  "percentile_formula": "(players below + 0.5*players equal, including Raphinha) / n * 100",
+  "source": "raw/lineups.json:lineups.home.players[].statistics.{goals,expectedGoals,totalShots,expectedAssists,bigChanceCreated,rating,accuratePass,totalPass,onTargetScoringAttempt}; xGOT summed from raw/shotmap.json:shotmap[isHome].xgot",
+  "metrics": {
+    "Goals": {
+      "raphinha": 1,
+      "percentile": 93,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 1,
+        "Rodri": 0,
+        "Dani Olmo": 0,
+        "Karim Adeyemi": 0,
+        "Raphinha": 1,
+        "Anthony Gordon": 0,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "xG": {
+      "raphinha": 0.5534,
+      "percentile": 96,
+      "squad_values": {
+        "Jules Koundé": 0.0895,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 0.3003,
+        "Rodri": 0.0371,
+        "Dani Olmo": 0.057,
+        "Karim Adeyemi": 0.1754,
+        "Raphinha": 0.5534,
+        "Anthony Gordon": 0.1269,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "xG on target": {
+      "raphinha": 0.5595541596412601,
+      "percentile": 89,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 0.96217918395996,
+        "Rodri": 0.047205902636051,
+        "Dani Olmo": 0,
+        "Karim Adeyemi": 0.045590505003929,
+        "Raphinha": 0.5595541596412601,
+        "Anthony Gordon": 0.15751147270203,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Shots": {
+      "raphinha": 7,
+      "percentile": 96,
+      "squad_values": {
+        "Jules Koundé": 1,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 2,
+        "Rodri": 1,
+        "Dani Olmo": 1,
+        "Karim Adeyemi": 3,
+        "Raphinha": 7,
+        "Anthony Gordon": 1,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "xA": {
+      "raphinha": 0.305451,
+      "percentile": 89,
+      "squad_values": {
+        "Jules Koundé": 0.00673646,
+        "Pau Cubarsí": 0.00890749,
+        "Eric García": 0.0213912,
+        "Gerard Martín": 0.00747787,
+        "Fermín López": 0.0438049,
+        "Rodri": 0.0858701,
+        "Dani Olmo": 0.434332,
+        "Karim Adeyemi": 0.168734,
+        "Raphinha": 0.305451,
+        "Anthony Gordon": 0.0368948,
+        "Marc Bernal": 0.00110714,
+        "Alejandro Balde": 0.00160194,
+        "Gabriel Jesus": 0.00670918,
+        "Gavi": 3.602e-05
+      }
+    },
+    "Big chances created": {
+      "raphinha": 1,
+      "percentile": 89,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 0,
+        "Rodri": 0,
+        "Dani Olmo": 2,
+        "Karim Adeyemi": 0,
+        "Raphinha": 1,
+        "Anthony Gordon": 0,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Match rating": {
+      "raphinha": 8,
+      "percentile": 96,
+      "squad_values": {
+        "Jules Koundé": 6.6,
+        "Pau Cubarsí": 6.9,
+        "Eric García": 7,
+        "Gerard Martín": 6.8,
+        "Fermín López": 7.3,
+        "Rodri": 7.1,
+        "Dani Olmo": 7.1,
+        "Karim Adeyemi": 7.5,
+        "Raphinha": 8,
+        "Anthony Gordon": 6.7,
+        "Marc Bernal": 6.3,
+        "Alejandro Balde": 6.5,
+        "Gabriel Jesus": 6.4,
+        "Gavi": 0
+      }
+    },
+    "Pass accuracy %": {
+      "raphinha": 70.37037037037037,
+      "percentile": 11,
+      "squad_values": {
+        "Jules Koundé": 93.75,
+        "Pau Cubarsí": 95.65217391304348,
+        "Eric García": 94.5945945945946,
+        "Gerard Martín": 90.56603773584905,
+        "Fermín López": 82.6923076923077,
+        "Rodri": 92.7536231884058,
+        "Dani Olmo": 92.0,
+        "Karim Adeyemi": 74.07407407407408,
+        "Raphinha": 70.37037037037037,
+        "Anthony Gordon": 84.61538461538461,
+        "Marc Bernal": 75.0,
+        "Alejandro Balde": 50.0,
+        "Gabriel Jesus": 85.71428571428571,
+        "Gavi": 100.0
+      }
+    },
+    "Shots on target": {
+      "raphinha": 2,
+      "percentile": 96,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 1,
+        "Rodri": 1,
+        "Dani Olmo": 0,
+        "Karim Adeyemi": 1,
+        "Raphinha": 2,
+        "Anthony Gordon": 1,
+        "Marc Bernal": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    }
+  }
+}

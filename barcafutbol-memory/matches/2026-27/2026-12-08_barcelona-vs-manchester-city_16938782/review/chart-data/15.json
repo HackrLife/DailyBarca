@@ -1,0 +1,31 @@
+{
+  "chart": "Creators",
+  "source": "raw/lineups.json:lineups.home.players[].statistics.{expectedAssists,keyPass,bigChanceCreated}",
+  "rule": "players with a key pass, a big chance created, or xA >= 0.05",
+  "xA": {
+    "Dani Olmo": 0.434332,
+    "Raphinha": 0.305451,
+    "Karim Adeyemi": 0.168734,
+    "Rodri": 0.0858701,
+    "Fermín López": 0.0438049,
+    "Anthony Gordon": 0.0368948
+  },
+  "keyPasses": {
+    "Dani Olmo": 2,
+    "Raphinha": 2,
+    "Karim Adeyemi": 1,
+    "Rodri": 2,
+    "Fermín López": 3,
+    "Anthony Gordon": 2
+  },
+  "bigChancesCreated": {
+    "Dani Olmo": 2,
+    "Raphinha": 1,
+    "Karim Adeyemi": 0,
+    "Rodri": 0,
+    "Fermín López": 0,
+    "Anthony Gordon": 0
+  },
+  "team_xA_sum": 1.1294,
+  "olmo_share_of_team_xA": 0.3846
+}

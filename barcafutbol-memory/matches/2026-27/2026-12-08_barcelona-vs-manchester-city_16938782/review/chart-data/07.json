@@ -1,0 +1,278 @@
+{
+  "chart": "Average positions",
+  "source": "raw/averagePositions.json:averagePositions.{home,away}[].averageX/averageY/pointsCount; starter flag and shirt from raw/lineups.json",
+  "home": [
+    {
+      "name": "Anthony Gordon",
+      "label": "Gordon",
+      "x": 64.267441860465,
+      "y": 80.016279069767,
+      "starter": true,
+      "shirt": 17,
+      "points": 43
+    },
+    {
+      "name": "Raphinha",
+      "label": "Raphinha",
+      "x": 62.529310344828,
+      "y": 41.834482758621,
+      "starter": true,
+      "shirt": 11,
+      "points": 58
+    },
+    {
+      "name": "Marc Bernal",
+      "label": "Bernal",
+      "x": 43.905882352941,
+      "y": 63.705882352941,
+      "starter": false,
+      "shirt": 22,
+      "points": 17
+    },
+    {
+      "name": "Gavi",
+      "label": "Gavi",
+      "x": 58.1,
+      "y": 94.85,
+      "starter": false,
+      "shirt": 6,
+      "points": 2
+    },
+    {
+      "name": "Gabriel Jesus",
+      "label": "G. Jesus",
+      "x": 43.966666666667,
+      "y": 33.4,
+      "starter": false,
+      "shirt": 9,
+      "points": 12
+    },
+    {
+      "name": "Alejandro Balde",
+      "label": "Balde",
+      "x": 42.7,
+      "y": 71.8,
+      "starter": false,
+      "shirt": 3,
+      "points": 4
+    },
+    {
+      "name": "Joan García",
+      "label": "Joan García",
+      "x": 10.476315789474,
+      "y": 50.784210526316,
+      "starter": true,
+      "shirt": 1,
+      "points": 76
+    },
+    {
+      "name": "Rodri",
+      "label": "Rodri",
+      "x": 44.426804123711,
+      "y": 46.412371134021,
+      "starter": true,
+      "shirt": 16,
+      "points": 97
+    },
+    {
+      "name": "Dani Olmo",
+      "label": "Olmo",
+      "x": 52.562162162162,
+      "y": 60.054054054054,
+      "starter": true,
+      "shirt": 20,
+      "points": 74
+    },
+    {
+      "name": "Jules Koundé",
+      "label": "Koundé",
+      "x": 37.425609756098,
+      "y": 21.531707317073,
+      "starter": true,
+      "shirt": 23,
+      "points": 82
+    },
+    {
+      "name": "Eric García",
+      "label": "Eric García",
+      "x": 31.846153846154,
+      "y": 70.764835164835,
+      "starter": true,
+      "shirt": 24,
+      "points": 91
+    },
+    {
+      "name": "Gerard Martín",
+      "label": "G. Martín",
+      "x": 42.40487804878,
+      "y": 89.226829268293,
+      "starter": true,
+      "shirt": 18,
+      "points": 82
+    },
+    {
+      "name": "Fermín López",
+      "label": "Fermín",
+      "x": 53.516483516484,
+      "y": 49.663736263736,
+      "starter": true,
+      "shirt": 7,
+      "points": 91
+    },
+    {
+      "name": "Pau Cubarsí",
+      "label": "Cubarsí",
+      "x": 31.059770114943,
+      "y": 35.27816091954,
+      "starter": true,
+      "shirt": 5,
+      "points": 87
+    },
+    {
+      "name": "Karim Adeyemi",
+      "label": "Adeyemi",
+      "x": 64.049056603774,
+      "y": 25.27358490566,
+      "starter": true,
+      "shirt": 14,
+      "points": 53
+    }
+  ],
+  "away": [
+    {
+      "name": "Enzo Fernández",
+      "label": "Enzo",
+      "x": 58.736363636364,
+      "y": 63.131818181818,
+      "starter": true,
+      "shirt": 17,
+      "points": 44
+    },
+    {
+      "name": "Erling Haaland",
+      "label": "Haaland",
+      "x": 67.383333333333,
+      "y": 52.096666666667,
+      "starter": true,
+      "shirt": 9,
+      "points": 30
+    },
+    {
+      "name": "Jérémy Doku",
+      "label": "Doku",
+      "x": 58.828571428571,
+      "y": 83.011428571429,
+      "starter": true,
+      "shirt": 11,
+      "points": 35
+    },
+    {
+      "name": "Matheus Nunes",
+      "label": "Nunes",
+      "x": 55.397368421053,
+      "y": 15.044736842105,
+      "starter": true,
+      "shirt": 27,
+      "points": 38
+    },
+    {
+      "name": "Elliot Anderson",
+      "label": "Anderson",
+      "x": 41.790909090909,
+      "y": 39.438636363636,
+      "starter": true,
+      "shirt": 5,
+      "points": 44
+    },
+    {
+      "name": "Nico O'Reilly",
+      "label": "O'Reilly",
+      "x": 62.925,
+      "y": 38.196428571429,
+      "starter": false,
+      "shirt": 33,
+      "points": 28
+    },
+    {
+      "name": "Rico Lewis",
+      "label": "Lewis",
+      "x": 49.830769230769,
+      "y": 15.446153846154,
+      "starter": false,
+      "shirt": 82,
+      "points": 26
+    },
+    {
+      "name": "Antoine Semenyo",
+      "label": "Semenyo",
+      "x": 60.37,
+      "y": 79.855,
+      "starter": false,
+      "shirt": 42,
+      "points": 20
+    },
+    {
+      "name": "Rayan Cherki",
+      "label": "Cherki",
+      "x": 53.476666666667,
+      "y": 50.793333333333,
+      "starter": false,
+      "shirt": 10,
+      "points": 30
+    },
+    {
+      "name": "Abdukodir Khusanov",
+      "label": "Khusanov",
+      "x": 29.94696969697,
+      "y": 56.64696969697,
+      "starter": true,
+      "shirt": 45,
+      "points": 66
+    },
+    {
+      "name": "Joško Gvardiol",
+      "label": "Gvardiol",
+      "x": 39.158666666667,
+      "y": 81.121333333333,
+      "starter": true,
+      "shirt": 24,
+      "points": 75
+    },
+    {
+      "name": "Marc Guéhi",
+      "label": "Guéhi",
+      "x": 33.246835443038,
+      "y": 22.918987341772,
+      "starter": true,
+      "shirt": 6,
+      "points": 79
+    },
+    {
+      "name": "Gianluigi Donnarumma",
+      "label": "Donnarumma",
+      "x": 11.049253731343,
+      "y": 50.732835820896,
+      "starter": true,
+      "shirt": 1,
+      "points": 67
+    },
+    {
+      "name": "Iliman Ndiaye",
+      "label": "Ndiaye",
+      "x": 62.576666666667,
+      "y": 18.51,
+      "starter": true,
+      "shirt": 7,
+      "points": 60
+    },
+    {
+      "name": "Ayyoub Bouaddi",
+      "label": "Bouaddi",
+      "x": 40.866666666667,
+      "y": 50.069841269841,
+      "starter": true,
+      "shirt": 32,
+      "points": 63
+    }
+  ]
+}

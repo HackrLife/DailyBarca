@@ -1,0 +1,80 @@
+{
+  "chart": "Duels and defending",
+  "rows": [
+    {
+      "label": "Aerial duels won",
+      "home": 2,
+      "away": 8,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=aerialDuelsPercentage].homeValue/awayValue",
+      "totals": [
+        10,
+        10
+      ]
+    },
+    {
+      "label": "Ground duels won",
+      "home": 44,
+      "away": 41,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=groundDuelsPercentage].homeValue/awayValue",
+      "totals": [
+        85,
+        85
+      ]
+    },
+    {
+      "label": "Duels won %",
+      "home": 48,
+      "away": 52,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=duelWonPercent].homeValue/awayValue",
+      "totals": null
+    },
+    {
+      "label": "Tackles",
+      "home": 18,
+      "away": 23,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=totalTackle].homeValue/awayValue",
+      "totals": null
+    },
+    {
+      "label": "Dribbles completed",
+      "home": 9,
+      "away": 4,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=dribblesPercentage].homeValue/awayValue",
+      "totals": [
+        23,
+        15
+      ]
+    },
+    {
+      "label": "Interceptions",
+      "home": 7,
+      "away": 5,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=interceptionWon].homeValue/awayValue",
+      "totals": null
+    },
+    {
+      "label": "Recoveries",
+      "home": 54,
+      "away": 53,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=ballRecovery].homeValue/awayValue",
+      "totals": null
+    },
+    {
+      "label": "Clearances",
+      "home": 21,
+      "away": 17,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=totalClearance].homeValue/awayValue",
+      "totals": null
+    },
+    {
+      "label": "Accurate long balls",
+      "home": 18,
+      "away": 26,
+      "src": "raw/statistics.json:statistics[period=ALL].statisticsItems[key=accurateLongBalls].homeValue/awayValue",
+      "totals": [
+        44,
+        52
+      ]
+    }
+  ]
+}

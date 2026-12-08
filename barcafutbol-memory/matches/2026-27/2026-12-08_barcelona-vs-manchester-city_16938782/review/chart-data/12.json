@@ -1,0 +1,282 @@
+{
+  "chart": "Shot map",
+  "source": "raw/shotmap.json:shotmap[].playerCoordinates, xg, shotType, isHome",
+  "transform": "home: X=(100-x)*1.05, Y=(100-y)*0.68 ; away: X=x*1.05, Y=y*0.68 (Barcelona attack right)",
+  "shots": [
+    {
+      "team": "away",
+      "player": "Abdukodir Khusanov",
+      "minute": 90,
+      "X": 11.45,
+      "Y": 36.99,
+      "xg": 0.050833512097597,
+      "goal": false,
+      "label": "Khusanov 90'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Rayan Cherki",
+      "minute": 88,
+      "X": 20.58,
+      "Y": 33.59,
+      "xg": 0.037971150130033,
+      "goal": false,
+      "label": "Cherki 88'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 78,
+      "X": 93.77,
+      "Y": 27.74,
+      "xg": 0.26519140601158,
+      "goal": true,
+      "label": "Raphinha 78'",
+      "off": [
+        2,
+        -13
+      ]
+    },
+    {
+      "team": "away",
+      "player": "Erling Haaland",
+      "minute": 73,
+      "X": 3.15,
+      "Y": 37.54,
+      "xg": 0.24580831825733,
+      "goal": true,
+      "label": "Haaland 73'",
+      "off": [
+        6,
+        9
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 68,
+      "X": 93.77,
+      "Y": 31.35,
+      "xg": 0.096397556364536,
+      "goal": false,
+      "label": "Raphinha 68'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Rayan Cherki",
+      "minute": 67,
+      "X": 19.21,
+      "Y": 38.15,
+      "xg": 0.058725547045469,
+      "goal": false,
+      "label": "Cherki 67'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Iliman Ndiaye",
+      "minute": 65,
+      "X": 15.33,
+      "Y": 36.18,
+      "xg": 0.18274317681789,
+      "goal": false,
+      "label": "Ndiaye 65'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 58,
+      "X": 93.77,
+      "Y": 23.26,
+      "xg": 0.042234845459461,
+      "goal": false,
+      "label": "Adeyemi 58'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 56,
+      "X": 88.52,
+      "Y": 34.61,
+      "xg": 0.056063178926706,
+      "goal": false,
+      "label": "Adeyemi 56'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Jérémy Doku",
+      "minute": 52,
+      "X": 13.97,
+      "Y": 29.85,
+      "xg": 0.10962983965874,
+      "goal": false,
+      "label": "Doku 52'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 50,
+      "X": 79.59,
+      "Y": 26.38,
+      "xg": 0.020408291369677,
+      "goal": false,
+      "label": "Raphinha 50'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 46,
+      "X": 89.15,
+      "Y": 34.34,
+      "xg": 0.065255232155323,
+      "goal": false,
+      "label": "Raphinha 46'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 41,
+      "X": 92.4,
+      "Y": 23.73,
+      "xg": 0.077054463326931,
+      "goal": false,
+      "label": "Adeyemi 41'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 38,
+      "X": 82.11,
+      "Y": 41.14,
+      "xg": 0.035839226096869,
+      "goal": false,
+      "label": "Raphinha 38'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 34,
+      "X": 99.02,
+      "Y": 30.19,
+      "xg": 0.2779136300087,
+      "goal": true,
+      "label": "Fermín 34'",
+      "off": [
+        2,
+        13
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 33,
+      "X": 92.4,
+      "Y": 49.03,
+      "xg": 0.056993898004293,
+      "goal": false,
+      "label": "Olmo 33'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Rodri",
+      "minute": 30,
+      "X": 92.4,
+      "Y": 40.32,
+      "xg": 0.03709227591753,
+      "goal": false,
+      "label": "Rodri 30'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Jules Koundé",
+      "minute": 29,
+      "X": 93.14,
+      "Y": 26.04,
+      "xg": 0.089492671191692,
+      "goal": false,
+      "label": "Koundé 29'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 27,
+      "X": 76.55,
+      "Y": 17.0,
+      "xg": 0.035221491008997,
+      "goal": false,
+      "label": "Raphinha 27'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 25,
+      "X": 93.66,
+      "Y": 21.28,
+      "xg": 0.022344226017594,
+      "goal": false,
+      "label": "Fermín 25'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Enzo Fernández",
+      "minute": 23,
+      "X": 11.03,
+      "Y": 17.61,
+      "xg": 0.020738635212183,
+      "goal": false,
+      "label": "Enzo 23'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Erling Haaland",
+      "minute": 22,
+      "X": 8.19,
+      "Y": 32.44,
+      "xg": 0.11280726641417,
+      "goal": false,
+      "label": "Haaland 22'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 10,
+      "X": 93.66,
+      "Y": 22.51,
+      "xg": 0.03506176546216,
+      "goal": false,
+      "label": "Raphinha 10'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 5,
+      "X": 89.78,
+      "Y": 43.38,
+      "xg": 0.12691625952721,
+      "goal": false,
+      "label": "Gordon 5'",
+      "off": null
+    }
+  ],
+  "home_shots": 16,
+  "away_shots": 8
+}

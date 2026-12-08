@@ -1,0 +1,163 @@
+{
+  "chart": "Midfield per-90 matrix",
+  "source": "raw/lineups.json:lineups.home.players[].statistics",
+  "formula": "per90 = raw * 90 / minutesPlayed (pass accuracy is raw accuratePass/totalPass*100)",
+  "players": {
+    "Rodri": {
+      "minutes": 90,
+      "Passes p90": {
+        "raw": 69,
+        "value": 69.0
+      },
+      "Pass acc. %": {
+        "raw": 92.7536231884058,
+        "value": 92.754
+      },
+      "Opp-half passes p90": {
+        "raw": 35,
+        "value": 35.0
+      },
+      "Recoveries p90": {
+        "raw": 11,
+        "value": 11.0
+      },
+      "Tackles p90": {
+        "raw": 1,
+        "value": 1.0
+      },
+      "Duels won p90": {
+        "raw": 1,
+        "value": 1.0
+      },
+      "Key passes p90": {
+        "raw": 2,
+        "value": 2.0
+      },
+      "xA p90": {
+        "raw": 0.0858701,
+        "value": 0.086
+      },
+      "Poss. lost p90": {
+        "raw": 7,
+        "value": 7.0
+      }
+    },
+    "Fermín López": {
+      "minutes": 84,
+      "Passes p90": {
+        "raw": 52,
+        "value": 55.714
+      },
+      "Pass acc. %": {
+        "raw": 82.6923076923077,
+        "value": 82.692
+      },
+      "Opp-half passes p90": {
+        "raw": 30,
+        "value": 32.143
+      },
+      "Recoveries p90": {
+        "raw": 6,
+        "value": 6.429
+      },
+      "Tackles p90": {
+        "raw": 7,
+        "value": 7.5
+      },
+      "Duels won p90": {
+        "raw": 8,
+        "value": 8.571
+      },
+      "Key passes p90": {
+        "raw": 3,
+        "value": 3.214
+      },
+      "xA p90": {
+        "raw": 0.0438049,
+        "value": 0.047
+      },
+      "Poss. lost p90": {
+        "raw": 17,
+        "value": 18.214
+      }
+    },
+    "Dani Olmo": {
+      "minutes": 89,
+      "Passes p90": {
+        "raw": 50,
+        "value": 50.562
+      },
+      "Pass acc. %": {
+        "raw": 92.0,
+        "value": 92.0
+      },
+      "Opp-half passes p90": {
+        "raw": 28,
+        "value": 28.315
+      },
+      "Recoveries p90": {
+        "raw": 5,
+        "value": 5.056
+      },
+      "Tackles p90": {
+        "raw": 1,
+        "value": 1.011
+      },
+      "Duels won p90": {
+        "raw": 6,
+        "value": 6.067
+      },
+      "Key passes p90": {
+        "raw": 2,
+        "value": 2.022
+      },
+      "xA p90": {
+        "raw": 0.434332,
+        "value": 0.439
+      },
+      "Poss. lost p90": {
+        "raw": 7,
+        "value": 7.079
+      }
+    },
+    "Marc Bernal": {
+      "minutes": 20,
+      "Passes p90": {
+        "raw": 8,
+        "value": 36.0
+      },
+      "Pass acc. %": {
+        "raw": 75.0,
+        "value": 75.0
+      },
+      "Opp-half passes p90": {
+        "raw": 5,
+        "value": 22.5
+      },
+      "Recoveries p90": {
+        "raw": 1,
+        "value": 4.5
+      },
+      "Tackles p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Duels won p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Key passes p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.00110714,
+        "value": 0.005
+      },
+      "Poss. lost p90": {
+        "raw": 5,
+        "value": 22.5
+      }
+    }
+  }
+}

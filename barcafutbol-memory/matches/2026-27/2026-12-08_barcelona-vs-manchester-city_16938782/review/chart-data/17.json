@@ -1,0 +1,97 @@
+{
+  "chart": "Adeyemi vs next best",
+  "source": "raw/lineups.json:lineups.home.players[].statistics",
+  "rows": [
+    {
+      "metric": "Progressive carries",
+      "key": "progressiveBallCarriesCount",
+      "adeyemi": 8,
+      "next_best": 4,
+      "next_best_players": [
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.progressiveBallCarriesCount"
+    },
+    {
+      "metric": "Carry distance (m)",
+      "key": "totalBallCarriesDistance",
+      "adeyemi": 321.84898473529,
+      "next_best": 149.56775651032,
+      "next_best_players": [
+        "Pau Cubarsí"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.totalBallCarriesDistance"
+    },
+    {
+      "metric": "Progressive carry distance (m)",
+      "key": "totalProgressiveBallCarriesDistance",
+      "adeyemi": 179.53146293826,
+      "next_best": 79.15924992747,
+      "next_best_players": [
+        "Anthony Gordon"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.totalProgressiveBallCarriesDistance"
+    },
+    {
+      "metric": "Dribbles completed",
+      "key": "wonContest",
+      "adeyemi": 5,
+      "next_best": 2,
+      "next_best_players": [
+        "Raphinha"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.wonContest"
+    },
+    {
+      "metric": "Expected assists (xA)",
+      "key": "expectedAssists",
+      "adeyemi": 0.168734,
+      "next_best": 0.434332,
+      "next_best_players": [
+        "Dani Olmo"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.expectedAssists"
+    },
+    {
+      "metric": "Expected goals (xG)",
+      "key": "expectedGoals",
+      "adeyemi": 0.1754,
+      "next_best": 0.5534,
+      "next_best_players": [
+        "Raphinha"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.expectedGoals"
+    },
+    {
+      "metric": "Shots",
+      "key": "totalShots",
+      "adeyemi": 3,
+      "next_best": 7,
+      "next_best_players": [
+        "Raphinha"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.totalShots"
+    },
+    {
+      "metric": "Duels won",
+      "key": "duelWon",
+      "adeyemi": 7,
+      "next_best": 8,
+      "next_best_players": [
+        "Gerard Martín",
+        "Fermín López"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.duelWon"
+    },
+    {
+      "metric": "Possession lost",
+      "key": "possessionLostCtrl",
+      "adeyemi": 15,
+      "next_best": 20,
+      "next_best_players": [
+        "Raphinha"
+      ],
+      "src": "raw/lineups.json:lineups.home.players[name=Karim Adeyemi].statistics.possessionLostCtrl"
+    }
+  ]
+}

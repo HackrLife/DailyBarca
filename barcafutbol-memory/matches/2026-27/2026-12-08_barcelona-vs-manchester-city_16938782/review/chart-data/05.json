@@ -1,0 +1,38 @@
+{
+  "actions": [],
+  "shot": [
+    94.3,
+    44.4
+  ],
+  "gk": [
+    97.6,
+    58.7
+  ],
+  "shot_m": 7.093735898664401,
+  "carry_m": 0,
+  "xg": 0.2779136300087,
+  "xgot": 0.96217918395996,
+  "goal_mouth": [
+    5.973011152416355,
+    1.2383000000000002
+  ],
+  "body": "head",
+  "situation": "regular",
+  "gm_raw": {
+    "x": 0,
+    "y": 46.6,
+    "z": 20.3
+  },
+  "goal_mouth_location": "high-right",
+  "n_actions": 1,
+  "timeSeconds": 2014,
+  "minute_label": "34'",
+  "scorer": "Fermín López",
+  "score": "1-0",
+  "how": "Header · open play, no assist recorded",
+  "fact": "The build-up data holds a single action, Fermín's header from about seven metres. No assist is credited. The finish was placed high, and the xG on target rose from 0.28 to 0.96.",
+  "edit": "Eight Barça shots in the first 34 minutes. The eighth went in.",
+  "gk_label": "Donnarumma",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=34].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/shotmap.json:shotmap[player=Fermín López,time=34]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

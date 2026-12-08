@@ -1,0 +1,38 @@
+{
+  "actions": [],
+  "shot": [
+    97,
+    44.8
+  ],
+  "gk": [
+    99.3,
+    47.6
+  ],
+  "shot_m": 4.735588242235596,
+  "carry_m": 0,
+  "xg": 0.24580831825733,
+  "xgot": 0.86061263084412,
+  "goal_mouth": [
+    0.8027509293680292,
+    0.1525
+  ],
+  "body": "head",
+  "situation": "set-piece",
+  "gm_raw": {
+    "x": 0,
+    "y": 54.2,
+    "z": 2.5
+  },
+  "goal_mouth_location": "low-left",
+  "n_actions": 1,
+  "timeSeconds": 4353,
+  "minute_label": "73'",
+  "scorer": "Erling Haaland",
+  "score": "1-1",
+  "how": "Header · set piece, no assist recorded",
+  "fact": "One action in the data: Haaland's header from about five metres, placed low to the left of goal. No assist is credited. It came seven minutes after Maresca's triple change.",
+  "edit": "City won 8 of the match's 10 aerial duels. This was the one that counted.",
+  "gk_label": "Joan García",
+  "source": "raw/incidents.json:incidents[incidentType=goal,time=73].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/shotmap.json:shotmap[player=Erling Haaland,time=73]",
+  "note": "metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}
