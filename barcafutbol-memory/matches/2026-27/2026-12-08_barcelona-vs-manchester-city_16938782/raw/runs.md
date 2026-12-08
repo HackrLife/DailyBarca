@@ -73,3 +73,6 @@ Both written with the Write tool from the returned text, verbatim. These replace
 
 ## Note (9 Dec 2026 review run)
 The post-match review pull reuses the names meta.json, lineups.json and managers.json. The preview's versions of those three files (listed above) were moved, unchanged, to preview-meta.json, preview-lineups.json and preview-managers.json. Post-match reads are logged in runs-review.md.
+
+## Post-match review pull (8 Dec 2026, ~23:36-23:39Z)
+Runs 2vciIF8Kiyj80Oaut / U0dG5YaiNxhp2Z6zf / 7g1uoKroMnhHpTdxC and every read are logged in runs-review.md.

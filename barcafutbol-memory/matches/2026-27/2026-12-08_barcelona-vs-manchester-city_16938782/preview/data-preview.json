@@ -1,0 +1,3985 @@
+{
+ "fixture": {
+  "id": 16938782,
+  "slug": "fc-barcelona-manchester-city",
+  "date": "2026-12-08",
+  "startTimestamp": 1796760000,
+  "homeTeam": "FC Barcelona",
+  "homeTeamId": 2817,
+  "awayTeam": "Manchester City",
+  "awayTeamId": 17,
+  "statusType": "notstarted",
+  "tournament": "UEFA Champions League",
+  "round": 6,
+  "season": "UEFA Champions League 26/27",
+  "seasonId": 96518,
+  "venue": "Spotify Camp Nou",
+  "venueCity": "Barcelona",
+  "referee": null,
+  "lineupsConfirmed": false,
+  "url": "https://www.sofascore.com/football/match/fc-barcelona-manchester-city/rsrgb#id:16938782",
+  "startTimeUTC": "2026-12-08T20:00:00Z (from headToHeadMatches[0].startTime)",
+  "homeManager": {
+   "name": "Hans-Dieter Flick",
+   "slug": "hans-dieter-flick",
+   "shortName": "H. Flick",
+   "id": 793676
+  },
+  "awayManager": {
+   "name": "Enzo Maresca",
+   "slug": "enzo-maresca",
+   "shortName": "E. Maresca",
+   "id": 794873
+  },
+  "source": "raw/meta.json items[0]; raw/managers.json items[0].managers; startTime from raw/headToHeadMatches.json items[0].headToHeadMatches[0].startTime"
+ },
+ "team_season_stats": {
+  "league": {
+   "2817": {
+    "competition": "LaLiga",
+    "season": "LaLiga 26/27",
+    "seasonId": 97268,
+    "statistics": {
+     "matches": 16,
+     "goalsScored": 62,
+     "goalsConceded": 18,
+     "expectedGoals": 52.1277,
+     "expectedGoalsOnTarget": 50.0717,
+     "expectedAssists": 27.913265,
+     "shots": 328,
+     "shotsOnTarget": 127,
+     "shotsAgainst": 116,
+     "shotsOnTargetAgainst": 57,
+     "bigChances": 95,
+     "bigChancesCreated": 77,
+     "bigChancesMissed": 56,
+     "bigChancesAgainst": 39,
+     "bigChancesCreatedAgainst": 28,
+     "averageBallPossession": 68.625,
+     "totalPasses": 11093,
+     "accuratePasses": 10075,
+     "accuratePassesPercentage": 90.823041557739,
+     "accurateOppositionHalfPassesPercentage": 87.733790523691,
+     "accurateLongBallsPercentage": 61.486486486486,
+     "accurateCrossesPercentage": 25.388601036269,
+     "tackles": 255,
+     "interceptions": 107,
+     "clearances": 315,
+     "ballRecovery": 791,
+     "defensiveContributions": 695,
+     "successfulDribbles": 200,
+     "dribbleAttempts": 369,
+     "keyPasses": 272,
+     "touches": 14214,
+     "corners": 102,
+     "fouls": 173,
+     "yellowCards": 26,
+     "redCards": 1,
+     "cleanSheets": 4,
+     "saves": 37,
+     "goalsPrevented": -0.154,
+     "errorsLeadingToGoal": 5,
+     "errorsLeadingToShot": 15,
+     "duelsWonPercentage": 53.60824742268,
+     "aerialDuelsWonPercentage": 62.295081967213,
+     "groundDuelsWonPercentage": 51.857968620974,
+     "possessionLost": 1794,
+     "fastBreaks": 31,
+     "fastBreakGoals": 5,
+     "penaltyGoals": 5,
+     "penaltiesTaken": 7,
+     "headedGoals": 5,
+     "goalsFromOutsideTheBox": 7,
+     "hitWoodwork": 11,
+     "avgRating": 7.99625,
+     "numberOfSprints": 2262,
+     "kilometersCovered": 1678.34
+    },
+    "leagueRanks": {
+     "avgRating": {
+      "rank": 2,
+      "of": 20
+     },
+     "goalsScored": {
+      "rank": 1,
+      "of": 20
+     },
+     "goalsConceded": {
+      "rank": 4,
+      "of": 20
+     },
+     "bigChances": {
+      "rank": 1,
+      "of": 20
+     },
+     "bigChancesMissed": {
+      "rank": 1,
+      "of": 20
+     },
+     "kilometersCovered": {
+      "rank": 3,
+      "of": 20
+     },
+     "numberOfSprints": {
+      "rank": 1,
+      "of": 20
+     },
+     "numberOfSprintsPerGame": {
+      "rank": 1,
+      "of": 20
+     },
+     "kilometersCoveredOutfieldPlayersPerGame": {
+      "rank": 4,
+      "of": 20
+     },
+     "hitWoodwork": {
+      "rank": 2,
+      "of": 20
+     },
+     "yellowCards": {
+      "rank": 19,
+      "of": 20
+     },
+     "redCards": {
+      "rank": 11,
+      "of": 20
+     },
+     "averageBallPossession": {
+      "rank": 1,
+      "of": 20
+     },
+     "accuratePasses": {
+      "rank": 1,
+      "of": 20
+     },
+     "accurateLongBalls": {
+      "rank": 12,
+      "of": 20
+     },
+     "accurateCrosses": {
+      "rank": 16,
+      "of": 20
+     },
+     "shots": {
+      "rank": 1,
+      "of": 20
+     },
+     "shotsOnTarget": {
+      "rank": 1,
+      "of": 20
+     },
+     "successfulDribbles": {
+      "rank": 2,
+      "of": 20
+     },
+     "tackles": {
+      "rank": 16,
+      "of": 20
+     },
+     "interceptions": {
+      "rank": 20,
+      "of": 20
+     },
+     "clearances": {
+      "rank": 17,
+      "of": 20
+     },
+     "corners": {
+      "rank": 4,
+      "of": 20
+     },
+     "fouls": {
+      "rank": 18,
+      "of": 20
+     },
+     "penaltyGoals": {
+      "rank": 3,
+      "of": 20
+     },
+     "penaltyGoalsConceded": {
+      "rank": 20,
+      "of": 20
+     },
+     "cleanSheets": {
+      "rank": 9,
+      "of": 20
+     },
+     "expectedGoals": {
+      "rank": 1,
+      "of": 20
+     },
+     "expectedGoalsOnTarget": {
+      "rank": 1,
+      "of": 20
+     },
+     "expectedAssists": {
+      "rank": 1,
+      "of": 20
+     },
+     "goalsPrevented": {
+      "rank": 7,
+      "of": 20
+     },
+     "touches": {
+      "rank": 1,
+      "of": 20
+     },
+     "keyPasses": {
+      "rank": 1,
+      "of": 20
+     },
+     "defensiveContributions": {
+      "rank": 20,
+      "of": 20
+     }
+    },
+    "goalDistributionOverall": [
+     {
+      "minutes": "1-15",
+      "scored": 8,
+      "conceded": 5
+     },
+     {
+      "minutes": "16-30",
+      "scored": 10,
+      "conceded": 3
+     },
+     {
+      "minutes": "31-45",
+      "scored": 9,
+      "conceded": 1
+     },
+     {
+      "minutes": "46-60",
+      "scored": 9,
+      "conceded": 2
+     },
+     {
+      "minutes": "61-75",
+      "scored": 13,
+      "conceded": 1
+     },
+     {
+      "minutes": "76-90",
+      "scored": 13,
+      "conceded": 6
+     }
+    ],
+    "source": "raw/team-2817-seasonStatistics.json items[0].seasonStatistics (.statistics, .ranks, .goalDistributions[0])"
+   },
+   "17": {
+    "competition": "Premier League",
+    "season": "Premier League 26/27",
+    "seasonId": 96668,
+    "statistics": {
+     "matches": 14,
+     "goalsScored": 27,
+     "goalsConceded": 17,
+     "expectedGoals": 26.399,
+     "expectedGoalsOnTarget": 23.1764,
+     "expectedAssists": 18.981402,
+     "shots": 208,
+     "shotsOnTarget": 72,
+     "shotsAgainst": 147,
+     "shotsOnTargetAgainst": 53,
+     "bigChances": 45,
+     "bigChancesCreated": 41,
+     "bigChancesMissed": 29,
+     "bigChancesAgainst": 35,
+     "bigChancesCreatedAgainst": 25,
+     "averageBallPossession": 61,
+     "totalPasses": 8270,
+     "accuratePasses": 7264,
+     "accuratePassesPercentage": 87.835550181378,
+     "accurateOppositionHalfPassesPercentage": 84.075455143672,
+     "accurateLongBallsPercentage": 50.952380952381,
+     "accurateCrossesPercentage": 30.452674897119,
+     "tackles": 188,
+     "interceptions": 98,
+     "clearances": 287,
+     "ballRecovery": 629,
+     "defensiveContributions": 603,
+     "successfulDribbles": 160,
+     "dribbleAttempts": 322,
+     "keyPasses": 164,
+     "touches": 10976,
+     "corners": 81,
+     "fouls": 154,
+     "yellowCards": 19,
+     "redCards": 1,
+     "cleanSheets": 4,
+     "saves": 36,
+     "goalsPrevented": 0.6198,
+     "errorsLeadingToGoal": 6,
+     "errorsLeadingToShot": 7,
+     "duelsWonPercentage": 51.262798634812,
+     "aerialDuelsWonPercentage": 53.369272237197,
+     "groundDuelsWonPercentage": 50.54844606947,
+     "possessionLost": 1760,
+     "fastBreaks": 24,
+     "fastBreakGoals": 3,
+     "penaltyGoals": 1,
+     "penaltiesTaken": 1,
+     "headedGoals": 5,
+     "goalsFromOutsideTheBox": 3,
+     "hitWoodwork": 8,
+     "avgRating": 7.6278571428571,
+     "numberOfSprints": 1457,
+     "kilometersCovered": 1587.1493921
+    },
+    "leagueRanks": {
+     "avgRating": {
+      "rank": 5,
+      "of": 20
+     },
+     "goalsScored": {
+      "rank": 1,
+      "of": 20
+     },
+     "goalsConceded": {
+      "rank": 8,
+      "of": 20
+     },
+     "bigChances": {
+      "rank": 3,
+      "of": 20
+     },
+     "bigChancesMissed": {
+      "rank": 5,
+      "of": 20
+     },
+     "kilometersCovered": {
+      "rank": 17,
+      "of": 20
+     },
+     "numberOfSprints": {
+      "rank": 18,
+      "of": 20
+     },
+     "kilometersCoveredPerGame": {
+      "rank": 17,
+      "of": 20
+     },
+     "numberOfSprintsPerGame": {
+      "rank": 18,
+      "of": 20
+     },
+     "hitWoodwork": {
+      "rank": 3,
+      "of": 20
+     },
+     "yellowCards": {
+      "rank": 19,
+      "of": 20
+     },
+     "redCards": {
+      "rank": 8,
+      "of": 20
+     },
+     "averageBallPossession": {
+      "rank": 2,
+      "of": 20
+     },
+     "accuratePasses": {
+      "rank": 1,
+      "of": 20
+     },
+     "accurateLongBalls": {
+      "rank": 8,
+      "of": 20
+     },
+     "accurateCrosses": {
+      "rank": 2,
+      "of": 20
+     },
+     "shots": {
+      "rank": 6,
+      "of": 20
+     },
+     "shotsOnTarget": {
+      "rank": 4,
+      "of": 20
+     },
+     "successfulDribbles": {
+      "rank": 1,
+      "of": 20
+     },
+     "tackles": {
+      "rank": 18,
+      "of": 20
+     },
+     "interceptions": {
+      "rank": 19,
+      "of": 20
+     },
+     "clearances": {
+      "rank": 18,
+      "of": 20
+     },
+     "corners": {
+      "rank": 3,
+      "of": 20
+     },
+     "fouls": {
+      "rank": 13,
+      "of": 20
+     },
+     "penaltyGoals": {
+      "rank": 8,
+      "of": 20
+     },
+     "penaltyGoalsConceded": {
+      "rank": 8,
+      "of": 20
+     },
+     "cleanSheets": {
+      "rank": 10,
+      "of": 20
+     },
+     "expectedGoals": {
+      "rank": 1,
+      "of": 20
+     },
+     "expectedGoalsOnTarget": {
+      "rank": 3,
+      "of": 20
+     },
+     "expectedAssists": {
+      "rank": 1,
+      "of": 20
+     },
+     "goalsPrevented": {
+      "rank": 7,
+      "of": 20
+     },
+     "touches": {
+      "rank": 1,
+      "of": 20
+     },
+     "keyPasses": {
+      "rank": 5,
+      "of": 20
+     },
+     "defensiveContributions": {
+      "rank": 20,
+      "of": 20
+     }
+    },
+    "goalDistributionOverall": [
+     {
+      "minutes": "1-15",
+      "scored": 1,
+      "conceded": 4
+     },
+     {
+      "minutes": "16-30",
+      "scored": 5,
+      "conceded": 4
+     },
+     {
+      "minutes": "31-45",
+      "scored": 5,
+      "conceded": 2
+     },
+     {
+      "minutes": "46-60",
+      "scored": 8,
+      "conceded": 3
+     },
+     {
+      "minutes": "61-75",
+      "scored": 3,
+      "conceded": 1
+     },
+     {
+      "minutes": "76-90",
+      "scored": 5,
+      "conceded": 3
+     }
+    ],
+    "source": "raw/team-17-seasonStatistics.json items[0].seasonStatistics (.statistics, .ranks, .goalDistributions[0])"
+   }
+  },
+  "ucl": {
+   "available": false,
+   "note": "Team-level UCL 26/27 season statistics not obtainable: teams run with season=96518 returned seasonStatistics=null (raw/teams-ucl-season-96518-attempt.json); UCL tournament topTeams field >256KB unreadable. UCL team totals available only as table rows (goals for/against) in standings below; UCL player stats are in players[].ucl."
+  }
+ },
+ "standings": {
+  "laliga": {
+   "barcelona": {
+    "position": 1,
+    "matches": 16,
+    "wins": 15,
+    "draws": 0,
+    "losses": 1,
+    "scoresFor": 62,
+    "scoresAgainst": 18,
+    "points": 45,
+    "scoreDiffFormatted": "+44"
+   },
+   "season": "LaLiga 26/27",
+   "top4": [
+    {
+     "pos": 1,
+     "team": "FC Barcelona",
+     "pts": 45,
+     "p": 16
+    },
+    {
+     "pos": 2,
+     "team": "Real Madrid",
+     "pts": 37,
+     "p": 16
+    },
+    {
+     "pos": 3,
+     "team": "Atlético Madrid",
+     "pts": 34,
+     "p": 16
+    },
+    {
+     "pos": 4,
+     "team": "Real Betis",
+     "pts": 30,
+     "p": 15
+    }
+   ],
+   "source": "raw/teams-standings-lastMatches-nextMatches.json items[id=2817].standings.tables[0].rows"
+  },
+  "premier_league": {
+   "man_city": {
+    "position": 2,
+    "matches": 14,
+    "wins": 8,
+    "draws": 3,
+    "losses": 3,
+    "scoresFor": 27,
+    "scoresAgainst": 17,
+    "points": 27,
+    "scoreDiffFormatted": "+10"
+   },
+   "season": "Premier League 26/27",
+   "top4": [
+    {
+     "pos": 1,
+     "team": "Arsenal",
+     "pts": 31,
+     "p": 14
+    },
+    {
+     "pos": 2,
+     "team": "Manchester City",
+     "pts": 27,
+     "p": 14
+    },
+    {
+     "pos": 3,
+     "team": "Liverpool FC",
+     "pts": 25,
+     "p": 14
+    },
+    {
+     "pos": 4,
+     "team": "Brighton & Hove Albion",
+     "pts": 24,
+     "p": 14
+    }
+   ],
+   "source": "raw/teams-standings-lastMatches-nextMatches.json items[id=17].standings.tables[0].rows"
+  },
+  "ucl_league_phase": {
+   "barcelona": {
+    "position": 4,
+    "matches": 5,
+    "wins": 4,
+    "draws": 0,
+    "losses": 1,
+    "scoresFor": 18,
+    "scoresAgainst": 7,
+    "points": 12,
+    "scoreDiffFormatted": "+11"
+   },
+   "man_city": {
+    "position": 8,
+    "matches": 5,
+    "wins": 3,
+    "draws": 1,
+    "losses": 1,
+    "scoresFor": 14,
+    "scoresAgainst": 9,
+    "points": 10,
+    "scoreDiffFormatted": "+5"
+   },
+   "table": [
+    {
+     "pos": 1,
+     "team": "Real Madrid",
+     "teamId": 2829,
+     "p": 5,
+     "w": 5,
+     "d": 0,
+     "l": 0,
+     "gf": 18,
+     "ga": 8,
+     "pts": 15
+    },
+    {
+     "pos": 2,
+     "team": "Paris Saint-Germain",
+     "teamId": 1644,
+     "p": 5,
+     "w": 4,
+     "d": 1,
+     "l": 0,
+     "gf": 22,
+     "ga": 7,
+     "pts": 13
+    },
+    {
+     "pos": 3,
+     "team": "Como",
+     "teamId": 2704,
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 20,
+     "ga": 6,
+     "pts": 12
+    },
+    {
+     "pos": 4,
+     "team": "FC Barcelona",
+     "teamId": 2817,
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 18,
+     "ga": 7,
+     "pts": 12
+    },
+    {
+     "pos": 5,
+     "team": "Liverpool FC",
+     "teamId": 44,
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 17,
+     "ga": 10,
+     "pts": 12
+    },
+    {
+     "pos": 6,
+     "team": "Real Betis",
+     "teamId": 2816,
+     "p": 5,
+     "w": 4,
+     "d": 0,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "pts": 12
+    },
+    {
+     "pos": 7,
+     "team": "Arsenal",
+     "teamId": 42,
+     "p": 5,
+     "w": 3,
+     "d": 2,
+     "l": 0,
+     "gf": 9,
+     "ga": 4,
+     "pts": 11
+    },
+    {
+     "pos": 8,
+     "team": "Manchester City",
+     "teamId": 17,
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 14,
+     "ga": 9,
+     "pts": 10
+    },
+    {
+     "pos": 9,
+     "team": "Sporting CP",
+     "teamId": 3001,
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 10,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "pos": 10,
+     "team": "Borussia Dortmund",
+     "teamId": 2673,
+     "p": 5,
+     "w": 3,
+     "d": 1,
+     "l": 1,
+     "gf": 8,
+     "ga": 6,
+     "pts": 10
+    },
+    {
+     "pos": 11,
+     "team": "Aston Villa",
+     "teamId": 40,
+     "p": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 12,
+     "ga": 7,
+     "pts": 9
+    },
+    {
+     "pos": 12,
+     "team": "Inter",
+     "teamId": 2697,
+     "p": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 10,
+     "ga": 6,
+     "pts": 9
+    },
+    {
+     "pos": 13,
+     "team": "Club Brugge KV",
+     "teamId": 2888,
+     "p": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 11,
+     "ga": 10,
+     "pts": 9
+    },
+    {
+     "pos": 14,
+     "team": "Galatasaray",
+     "teamId": 3061,
+     "p": 5,
+     "w": 3,
+     "d": 0,
+     "l": 2,
+     "gf": 9,
+     "ga": 9,
+     "pts": 9
+    },
+    {
+     "pos": 15,
+     "team": "FC Bayern München",
+     "teamId": 2672,
+     "p": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 13,
+     "ga": 7,
+     "pts": 8
+    },
+    {
+     "pos": 16,
+     "team": "Fenerbahçe",
+     "teamId": 3052,
+     "p": 5,
+     "w": 2,
+     "d": 2,
+     "l": 1,
+     "gf": 7,
+     "ga": 11,
+     "pts": 8
+    },
+    {
+     "pos": 17,
+     "team": "VfB Stuttgart",
+     "teamId": 2677,
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 7,
+     "ga": 6,
+     "pts": 7
+    },
+    {
+     "pos": 18,
+     "team": "Atlético Madrid",
+     "teamId": 2836,
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 6,
+     "ga": 5,
+     "pts": 7
+    },
+    {
+     "pos": 19,
+     "team": "Manchester United",
+     "teamId": 35,
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 10,
+     "ga": 10,
+     "pts": 7
+    },
+    {
+     "pos": 20,
+     "team": "Bodø/Glimt",
+     "teamId": 656,
+     "p": 5,
+     "w": 2,
+     "d": 1,
+     "l": 2,
+     "gf": 5,
+     "ga": 9,
+     "pts": 7
+    },
+    {
+     "pos": 21,
+     "team": "LASK",
+     "teamId": 2058,
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 10,
+     "ga": 10,
+     "pts": 6
+    },
+    {
+     "pos": 22,
+     "team": "FC Porto",
+     "teamId": 3002,
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 7,
+     "ga": 7,
+     "pts": 6
+    },
+    {
+     "pos": 23,
+     "team": "RB Leipzig",
+     "teamId": 36360,
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 8,
+     "ga": 12,
+     "pts": 6
+    },
+    {
+     "pos": 24,
+     "team": "Villarreal",
+     "teamId": 2819,
+     "p": 5,
+     "w": 2,
+     "d": 0,
+     "l": 3,
+     "gf": 9,
+     "ga": 14,
+     "pts": 6
+    },
+    {
+     "pos": 25,
+     "team": "AS Roma",
+     "teamId": 2702,
+     "p": 5,
+     "w": 1,
+     "d": 2,
+     "l": 2,
+     "gf": 12,
+     "ga": 10,
+     "pts": 5
+    },
+    {
+     "pos": 26,
+     "team": "Shakhtar Donetsk",
+     "teamId": 3313,
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 5,
+     "pts": 4
+    },
+    {
+     "pos": 27,
+     "team": "Viking FK",
+     "teamId": 1164,
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 9,
+     "ga": 12,
+     "pts": 4
+    },
+    {
+     "pos": 28,
+     "team": "SSC Napoli",
+     "teamId": 2714,
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 8,
+     "ga": 13,
+     "pts": 4
+    },
+    {
+     "pos": 29,
+     "team": "LOSC Lille",
+     "teamId": 1643,
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 6,
+     "ga": 11,
+     "pts": 4
+    },
+    {
+     "pos": 30,
+     "team": "PSV Eindhoven",
+     "teamId": 2952,
+     "p": 5,
+     "w": 1,
+     "d": 1,
+     "l": 3,
+     "gf": 4,
+     "ga": 9,
+     "pts": 4
+    },
+    {
+     "pos": 31,
+     "team": "AEK Athens",
+     "teamId": 3250,
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 12,
+     "pts": 3
+    },
+    {
+     "pos": 32,
+     "team": "Feyenoord",
+     "teamId": 2959,
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 4,
+     "ga": 12,
+     "pts": 3
+    },
+    {
+     "pos": 33,
+     "team": "Sabah FK",
+     "teamId": 267828,
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 14,
+     "pts": 3
+    },
+    {
+     "pos": 34,
+     "team": "RC Lens",
+     "teamId": 1648,
+     "p": 5,
+     "w": 1,
+     "d": 0,
+     "l": 4,
+     "gf": 5,
+     "ga": 19,
+     "pts": 3
+    },
+    {
+     "pos": 35,
+     "team": "SK Slavia Praha",
+     "teamId": 2216,
+     "p": 5,
+     "w": 0,
+     "d": 1,
+     "l": 4,
+     "gf": 5,
+     "ga": 10,
+     "pts": 1
+    },
+    {
+     "pos": 36,
+     "team": "ŠK Slovan Bratislava",
+     "teamId": 2404,
+     "p": 5,
+     "w": 0,
+     "d": 0,
+     "l": 5,
+     "gf": 1,
+     "ga": 19,
+     "pts": 0
+    }
+   ],
+   "source": "raw/tournament-7-standings.json items[0].standings[0] (type=total) .rows"
+  }
+ },
+ "recent_results": {
+  "barcelona": [
+   {
+    "eventId": 16462494,
+    "date": "2026-12-05",
+    "competition": "LaLiga",
+    "home": "FC Barcelona",
+    "away": "Celta Vigo",
+    "homeScore": 4,
+    "awayScore": 1,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 29
+   },
+   {
+    "eventId": 16462558,
+    "date": "2026-12-02",
+    "competition": "LaLiga",
+    "home": "FC Barcelona",
+    "away": "Atlético Madrid",
+    "homeScore": 2,
+    "awayScore": 1,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 28
+   },
+   {
+    "eventId": 16421123,
+    "date": "2026-11-29",
+    "competition": "LaLiga",
+    "home": "Deportivo de A Coruña",
+    "away": "FC Barcelona",
+    "homeScore": 1,
+    "awayScore": 5,
+    "venue": "A",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 27
+   },
+   {
+    "eventId": 16939014,
+    "date": "2026-11-25",
+    "competition": "UEFA Champions League",
+    "home": "Sabah FK",
+    "away": "FC Barcelona",
+    "homeScore": 1,
+    "awayScore": 4,
+    "venue": "A",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 26
+   },
+   {
+    "eventId": 16421113,
+    "date": "2026-11-22",
+    "competition": "LaLiga",
+    "home": "FC Barcelona",
+    "away": "Villarreal",
+    "homeScore": 3,
+    "awayScore": 2,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 25
+   },
+   {
+    "eventId": 16421101,
+    "date": "2026-11-08",
+    "competition": "LaLiga",
+    "home": "Atlético Madrid",
+    "away": "FC Barcelona",
+    "homeScore": 1,
+    "awayScore": 2,
+    "venue": "A",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 24
+   },
+   {
+    "eventId": 16938783,
+    "date": "2026-11-03",
+    "competition": "UEFA Champions League",
+    "home": "FC Barcelona",
+    "away": "Aston Villa",
+    "homeScore": 3,
+    "awayScore": 0,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 23
+   },
+   {
+    "eventId": 16421091,
+    "date": "2026-10-31",
+    "competition": "LaLiga",
+    "home": "FC Barcelona",
+    "away": "Deportivo Alavés",
+    "homeScore": 6,
+    "awayScore": 1,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 22
+   },
+   {
+    "eventId": 16421080,
+    "date": "2026-10-25",
+    "competition": "LaLiga",
+    "home": "FC Barcelona",
+    "away": "Real Madrid",
+    "homeScore": 1,
+    "awayScore": 2,
+    "venue": "H",
+    "result": "L",
+    "status": "Ended",
+    "lastMatchesIndex": 21
+   },
+   {
+    "eventId": 16938793,
+    "date": "2026-10-20",
+    "competition": "UEFA Champions League",
+    "home": "Paris Saint-Germain",
+    "away": "FC Barcelona",
+    "homeScore": 4,
+    "awayScore": 2,
+    "venue": "A",
+    "result": "L",
+    "status": "Ended",
+    "lastMatchesIndex": 20
+   }
+  ],
+  "man_city": [
+   {
+    "eventId": 16363700,
+    "date": "2026-12-05",
+    "competition": "Premier League",
+    "home": "Brentford",
+    "away": "Manchester City",
+    "homeScore": 1,
+    "awayScore": 1,
+    "venue": "A",
+    "result": "D",
+    "status": "Ended",
+    "lastMatchesIndex": 29
+   },
+   {
+    "eventId": 16363689,
+    "date": "2026-12-02",
+    "competition": "Premier League",
+    "home": "Manchester City",
+    "away": "Leeds United",
+    "homeScore": 2,
+    "awayScore": 0,
+    "venue": "H",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 28
+   },
+   {
+    "eventId": 16363664,
+    "date": "2026-11-29",
+    "competition": "Premier League",
+    "home": "Arsenal",
+    "away": "Manchester City",
+    "homeScore": 2,
+    "awayScore": 2,
+    "venue": "A",
+    "result": "D",
+    "status": "Ended",
+    "lastMatchesIndex": 27
+   },
+   {
+    "eventId": 16938774,
+    "date": "2026-11-24",
+    "competition": "UEFA Champions League",
+    "home": "Manchester City",
+    "away": "SSC Napoli",
+    "homeScore": 2,
+    "awayScore": 2,
+    "venue": "H",
+    "result": "D",
+    "status": "Ended",
+    "lastMatchesIndex": 26
+   },
+   {
+    "eventId": 16363661,
+    "date": "2026-11-21",
+    "competition": "Premier League",
+    "home": "Manchester City",
+    "away": "Fulham",
+    "homeScore": 1,
+    "awayScore": 1,
+    "venue": "H",
+    "result": "D",
+    "status": "Ended",
+    "lastMatchesIndex": 25
+   },
+   {
+    "eventId": 16363919,
+    "date": "2026-11-07",
+    "competition": "Premier League",
+    "home": "Nottingham Forest",
+    "away": "Manchester City",
+    "homeScore": 3,
+    "awayScore": 1,
+    "venue": "A",
+    "result": "L",
+    "status": "Ended",
+    "lastMatchesIndex": 24
+   },
+   {
+    "eventId": 16938938,
+    "date": "2026-11-04",
+    "competition": "UEFA Champions League",
+    "home": "RB Leipzig",
+    "away": "Manchester City",
+    "homeScore": 2,
+    "awayScore": 3,
+    "venue": "A",
+    "result": "W",
+    "status": "Ended",
+    "lastMatchesIndex": 23
+   },
+   {
+    "eventId": 16363908,
+    "date": "2026-10-31",
+    "competition": "Premier League",
+    "home": "Manchester City",
+    "away": "Brighton & Hove Albion",
+    "homeScore": 0,
+    "awayScore": 1,
+    "venue": "H",
+    "result": "L",
+    "status": "Ended",
+    "lastMatchesIndex": 22
+   },
+   {
+    "eventId": 17124624,
+    "date": "2026-10-28",
+    "competition": "EFL Cup",
+    "home": "Manchester City",
+    "away": "Brighton & Hove Albion",
+    "homeScore": 6,
+    "awayScore": 5,
+    "venue": "H",
+    "result": "W",
+    "status": "AP",
+    "lastMatchesIndex": 21,
+    "note": "homeScore/awayScore include shoot-out; display 2-2, pens 4-3"
+   },
+   {
+    "eventId": 16363892,
+    "date": "2026-10-24",
+    "competition": "Premier League",
+    "home": "Aston Villa",
+    "away": "Manchester City",
+    "homeScore": 2,
+    "awayScore": 1,
+    "venue": "A",
+    "result": "L",
+    "status": "Ended",
+    "lastMatchesIndex": 20
+   }
+  ],
+  "source": "raw/teams-standings-lastMatches-nextMatches.json items[].lastMatches[lastMatchesIndex] (finished, sorted by startTimestamp desc, first 10)"
+ },
+ "next_matches": {
+  "barcelona": [
+   {
+    "eventId": 16938782,
+    "date": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "FC Barcelona",
+    "away": "Manchester City"
+   },
+   {
+    "eventId": 16462535,
+    "date": "2026-12-12T17:30:00Z",
+    "competition": "LaLiga",
+    "home": "Málaga CF",
+    "away": "FC Barcelona"
+   },
+   {
+    "eventId": 17625402,
+    "date": "2026-12-15T20:00:00Z",
+    "competition": "Copa del Rey",
+    "home": "Real Zaragoza",
+    "away": "FC Barcelona"
+   }
+  ],
+  "man_city": [
+   {
+    "eventId": 16938782,
+    "date": "2026-12-08T20:00:00Z",
+    "competition": "UEFA Champions League",
+    "home": "FC Barcelona",
+    "away": "Manchester City"
+   },
+   {
+    "eventId": 16363719,
+    "date": "2026-12-12T17:30:00Z",
+    "competition": "Premier League",
+    "home": "Manchester City",
+    "away": "Chelsea"
+   },
+   {
+    "eventId": 17434376,
+    "date": "2026-12-15T20:00:00Z",
+    "competition": "EFL Cup",
+    "home": "Manchester City",
+    "away": "Bradford City"
+   }
+  ],
+  "source": "raw/teams-standings-lastMatches-nextMatches.json items[].nextMatches"
+ },
+ "head_to_head": {
+  "teamDuel_from_barca_home_perspective": {
+   "homeWins": 6,
+   "awayWins": 1,
+   "draws": 1
+  },
+  "managerDuel": {
+   "homeWins": 0,
+   "awayWins": 1,
+   "draws": 0
+  },
+  "note": "teamDuel counts 8 meetings incl. 2 friendlies (2022 3-3; 2024 2-2 Barça won on pens, counted as a Barça win). Competitive (UCL) only: 6 meetings, Barça 5 W, City 1 W, 0 D. managerDuel: Flick 0 W, Maresca 1 W, 0 D.",
+  "meetings": [
+   {
+    "eventId": 12327445,
+    "date": "2024-07-30",
+    "competition": "Club Friendly Games",
+    "season": "Club Friendly Games 2024",
+    "roundName": null,
+    "home": "Manchester City",
+    "away": "FC Barcelona",
+    "homeScore": 3,
+    "awayScore": 6,
+    "winner": "Barcelona",
+    "note": "friendly decided on penalties: normal time 2-2, pens 1-4"
+   },
+   {
+    "eventId": 10591846,
+    "date": "2022-08-24",
+    "competition": "Club Friendly Games",
+    "season": "Club Friendly Games 2022",
+    "roundName": null,
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "homeScore": 3,
+    "awayScore": 3,
+    "winner": "D"
+   },
+   {
+    "eventId": 7191438,
+    "date": "2016-11-01",
+    "competition": "UEFA Champions League",
+    "season": "UEFA Champions League 16/17",
+    "roundName": null,
+    "home": "Manchester City",
+    "away": "FC Barcelona",
+    "homeScore": 3,
+    "awayScore": 1,
+    "winner": "Man City"
+   },
+   {
+    "eventId": 7191426,
+    "date": "2016-10-19",
+    "competition": "UEFA Champions League",
+    "season": "UEFA Champions League 16/17",
+    "roundName": null,
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "homeScore": 4,
+    "awayScore": 0,
+    "winner": "Barcelona"
+   },
+   {
+    "eventId": 6558335,
+    "date": "2015-03-18",
+    "competition": "UEFA Champions League",
+    "season": "Champions League 14/15",
+    "roundName": "Round of 16",
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "homeScore": 1,
+    "awayScore": 0,
+    "winner": "Barcelona"
+   },
+   {
+    "eventId": 6558269,
+    "date": "2015-02-24",
+    "competition": "UEFA Champions League",
+    "season": "Champions League 14/15",
+    "roundName": "Round of 16",
+    "home": "Manchester City",
+    "away": "FC Barcelona",
+    "homeScore": 1,
+    "awayScore": 2,
+    "winner": "Barcelona"
+   },
+   {
+    "eventId": 4803804,
+    "date": "2014-03-12",
+    "competition": "UEFA Champions League",
+    "season": "Champions League 13/14",
+    "roundName": "Round of 16",
+    "home": "FC Barcelona",
+    "away": "Manchester City",
+    "homeScore": 2,
+    "awayScore": 1,
+    "winner": "Barcelona"
+   },
+   {
+    "eventId": 4803788,
+    "date": "2014-02-18",
+    "competition": "UEFA Champions League",
+    "season": "Champions League 13/14",
+    "roundName": "Round of 16",
+    "home": "Manchester City",
+    "away": "FC Barcelona",
+    "homeScore": 0,
+    "awayScore": 2,
+    "winner": "Barcelona"
+   }
+  ],
+  "source": "raw/headToHead.json items[0].headToHead; raw/headToHeadMatches.json items[0].headToHeadMatches[1:] (index 0 is this fixture)"
+ },
+ "pregame_form": {
+  "homeTeam": {
+   "avgRating": "7.99",
+   "position": 4,
+   "value": "12",
+   "form": [
+    "W",
+    "W",
+    "L",
+    "W",
+    "W"
+   ]
+  },
+  "awayTeam": {
+   "avgRating": "7.80",
+   "position": 8,
+   "value": "10",
+   "form": [
+    "W",
+    "L",
+    "W",
+    "W",
+    "D"
+   ]
+  },
+  "label": "Pts",
+  "note": "UCL table context: position and points (value) before round 6; form = last 5 UCL results",
+  "source": "raw/pregameForm.json items[0].pregameForm"
+ },
+ "team_streaks": {
+  "general": [
+   {
+    "name": "Wins",
+    "value": "8",
+    "team": "home"
+   },
+   {
+    "name": "No losses",
+    "value": "5",
+    "team": "away"
+   },
+   {
+    "name": "Without clean sheet",
+    "value": "6",
+    "team": "home"
+   },
+   {
+    "name": "More than 2.5 goals",
+    "value": "10/10",
+    "team": "home"
+   },
+   {
+    "name": "Both teams scoring",
+    "value": "6/6",
+    "team": "home"
+   },
+   {
+    "name": "Both teams scoring",
+    "value": "6/7",
+    "team": "away"
+   },
+   {
+    "name": "First to score",
+    "value": "4/5",
+    "team": "home"
+   },
+   {
+    "name": "First half winner",
+    "value": "4/5",
+    "team": "home"
+   },
+   {
+    "name": "Less than 4.5 cards",
+    "value": "5/6",
+    "team": "away"
+   }
+  ],
+  "head2head": [
+   {
+    "name": "Without clean sheet",
+    "value": "3",
+    "team": "home"
+   },
+   {
+    "name": "Without clean sheet",
+    "value": "8",
+    "team": "away"
+   },
+   {
+    "name": "More than 2.5 goals",
+    "value": "6/7",
+    "team": "both"
+   },
+   {
+    "name": "Both teams scoring",
+    "value": "5/7",
+    "team": "both"
+   },
+   {
+    "name": "First to score",
+    "value": "7/8",
+    "team": "home"
+   },
+   {
+    "name": "More than 4.5 cards",
+    "value": "6/8",
+    "team": "both"
+   }
+  ],
+  "note": "team=home is Barcelona, away is Man City",
+  "source": "raw/teamStreaks.json items[0].teamStreaks"
+ },
+ "availability": {
+  "barcelona_match_missingPlayers": [
+   {
+    "playerId": 2128094,
+    "name": "Jordi Pesquer",
+    "type": "missing",
+    "description": "national_team",
+    "expectedEndDate": "2026-12-12T20:30:00+00:00"
+   },
+   {
+    "playerId": 795222,
+    "name": "Frenkie de Jong",
+    "type": "missing",
+    "description": "Calf Injury",
+    "expectedEndDate": "2027-01-10T00:00:00+00:00"
+   },
+   {
+    "playerId": 1961596,
+    "name": "Hamza Abdelkarim",
+    "type": "missing",
+    "description": "Thigh Injury",
+    "expectedEndDate": "2027-01-10T00:00:00+00:00"
+   },
+   {
+    "playerId": 138892,
+    "name": "João Cancelo",
+    "type": "missing",
+    "description": "Muscle Injury",
+    "expectedEndDate": "2026-12-20T00:00:00+00:00"
+   },
+   {
+    "playerId": 1402912,
+    "name": "Lamine Yamal",
+    "type": "missing",
+    "description": "Muscle Injury",
+    "expectedEndDate": "2027-01-10T00:00:00+00:00"
+   },
+   {
+    "playerId": 1526618,
+    "name": "Marc Bernal",
+    "type": "missing",
+    "description": "Physical Discomfort",
+    "expectedEndDate": "2026-12-11T00:00:00+00:00"
+   },
+   {
+    "playerId": 992587,
+    "name": "Pedri",
+    "type": "missing",
+    "description": "Muscle Injury",
+    "expectedEndDate": "2026-12-20T00:00:00+00:00"
+   },
+   {
+    "playerId": 1546073,
+    "name": "Xavi Espart",
+    "type": "missing",
+    "description": "Ankle Injury",
+    "expectedEndDate": "2027-01-10T00:00:00+00:00"
+   },
+   {
+    "playerId": 186795,
+    "name": "Andreas Christensen",
+    "type": "doubtful",
+    "description": "Physical Discomfort",
+    "expectedEndDate": "2026-12-18T00:00:00+00:00"
+   }
+  ],
+  "man_city_match_missingPlayers": [],
+  "barcelona_squad_injury_flags": [
+   {
+    "playerId": 1961596,
+    "name": "Hamza Abdelkarim",
+    "position": "F",
+    "reason": "Thigh Injury",
+    "status": "out",
+    "squadIndex": 1
+   },
+   {
+    "playerId": 1162107,
+    "name": "Roony Bardghji",
+    "position": "F",
+    "reason": "Cruciate Ligament Injury",
+    "status": "out",
+    "squadIndex": 4
+   },
+   {
+    "playerId": 1402912,
+    "name": "Lamine Yamal",
+    "position": "M",
+    "reason": "Muscle Injury",
+    "status": "out",
+    "squadIndex": 6
+   },
+   {
+    "playerId": 992587,
+    "name": "Pedri",
+    "position": "M",
+    "reason": "Muscle Injury",
+    "status": "out",
+    "squadIndex": 8
+   },
+   {
+    "playerId": 795222,
+    "name": "Frenkie de Jong",
+    "position": "M",
+    "reason": "Calf Injury",
+    "status": "out",
+    "squadIndex": 12
+   },
+   {
+    "playerId": 1526618,
+    "name": "Marc Bernal",
+    "position": "M",
+    "reason": "Physical Discomfort",
+    "status": "out",
+    "squadIndex": 14
+   },
+   {
+    "playerId": 138892,
+    "name": "João Cancelo",
+    "position": "D",
+    "reason": "Muscle Injury",
+    "status": "out",
+    "squadIndex": 19
+   },
+   {
+    "playerId": 1546073,
+    "name": "Xavi Espart",
+    "position": "D",
+    "reason": "Ankle Injury",
+    "status": "out",
+    "squadIndex": 21
+   },
+   {
+    "playerId": 186795,
+    "name": "Andreas Christensen",
+    "position": "D",
+    "reason": "Physical Discomfort",
+    "status": "dayToDay",
+    "squadIndex": 22
+   }
+  ],
+  "man_city_squad_injury_flags": [],
+  "note": "Barcelona: 8 missing + Christensen doubtful per match lineups; squad flags additionally list Roony Bardghji (cruciate ligament, out). Man City: no missing players and no squad injury flags in Sofascore data as of scrape (2026-12-06 ~23:40 UTC).",
+  "source": "raw/lineups.json items[0].lineups.home/away.missingPlayers; raw/teams-squad.json items[].squad[squadIndex].player.injury"
+ },
+ "city_last3": [
+  {
+   "eventId": 16363700,
+   "date": "2026-12-05",
+   "competition": "Premier League",
+   "round": 14,
+   "home": "Brentford",
+   "away": "Manchester City",
+   "score": "1-1",
+   "cityVenue": "away",
+   "formations": {
+    "city": "4-2-3-1",
+    "opponent": "4-2-3-1"
+   },
+   "stats": {
+    "ballPossession": {
+     "city": 46,
+     "opp": 54,
+     "cityText": "46%",
+     "oppText": "54%",
+     "name": "Ball possession"
+    },
+    "kilometersCovered": {
+     "city": 116.2007849,
+     "opp": 116.9314497,
+     "cityText": "116.2 km",
+     "oppText": "116.9 km",
+     "name": "Distance covered"
+    },
+    "expectedGoals": {
+     "city": 2.37,
+     "opp": 2.22,
+     "cityText": "2.37",
+     "oppText": "2.22",
+     "name": "Expected goals"
+    },
+    "bigChanceCreated": {
+     "city": 2,
+     "opp": 1,
+     "cityText": "2",
+     "oppText": "1",
+     "name": "Big chances"
+    },
+    "totalShotsOnGoal": {
+     "city": 17,
+     "opp": 14,
+     "cityText": "17",
+     "oppText": "14",
+     "name": "Total shots"
+    },
+    "goalkeeperSaves": {
+     "city": 3,
+     "opp": 6,
+     "cityText": "3",
+     "oppText": "6",
+     "name": "Goalkeeper saves"
+    },
+    "numberOfSprints": {
+     "city": 114,
+     "opp": 131,
+     "cityText": "114",
+     "oppText": "131",
+     "name": "Number of sprints"
+    },
+    "cornerKicks": {
+     "city": 4,
+     "opp": 7,
+     "cityText": "4",
+     "oppText": "7",
+     "name": "Corner kicks"
+    },
+    "fouls": {
+     "city": 15,
+     "opp": 19,
+     "cityText": "15",
+     "oppText": "19",
+     "name": "Fouls"
+    },
+    "passes": {
+     "city": 405,
+     "opp": 467,
+     "cityText": "405",
+     "oppText": "467",
+     "name": "Passes"
+    },
+    "totalTackle": {
+     "city": 12,
+     "opp": 6,
+     "cityText": "12",
+     "oppText": "6",
+     "name": "Tackles"
+    },
+    "yellowCards": {
+     "city": 1,
+     "opp": 1,
+     "cityText": "1",
+     "oppText": "1",
+     "name": "Yellow cards"
+    },
+    "avgRating": {
+     "city": 7.63,
+     "opp": 7.59,
+     "cityText": "7.63",
+     "oppText": "7.59",
+     "name": "Average rating"
+    },
+    "shotsOnGoal": {
+     "city": 7,
+     "opp": 4,
+     "cityText": "7",
+     "oppText": "4",
+     "name": "Shots on target"
+    },
+    "expectedGoalsOnTarget": {
+     "city": 1.46,
+     "opp": 1.96,
+     "cityText": "1.46",
+     "oppText": "1.96",
+     "name": "Expected goals on target"
+    },
+    "shotsOffGoal": {
+     "city": 2,
+     "opp": 8,
+     "cityText": "2",
+     "oppText": "8",
+     "name": "Shots off target"
+    },
+    "blockedScoringAttempt": {
+     "city": 8,
+     "opp": 2,
+     "cityText": "8",
+     "oppText": "2",
+     "name": "Blocked shots"
+    },
+    "totalShotsInsideBox": {
+     "city": 13,
+     "opp": 13,
+     "cityText": "13",
+     "oppText": "13",
+     "name": "Shots inside box"
+    },
+    "totalShotsOutsideBox": {
+     "city": 4,
+     "opp": 1,
+     "cityText": "4",
+     "oppText": "1",
+     "name": "Shots outside box"
+    },
+    "bigChanceScored": {
+     "city": 1,
+     "opp": 1,
+     "cityText": "1",
+     "oppText": "1",
+     "name": "Big chances scored"
+    },
+    "bigChanceMissed": {
+     "city": 1,
+     "opp": 0,
+     "cityText": "1",
+     "oppText": "0",
+     "name": "Big chances missed"
+    },
+    "touchesInOppBox": {
+     "city": 23,
+     "opp": 25,
+     "cityText": "23",
+     "oppText": "25",
+     "name": "Touches in penalty area"
+    },
+    "offsides": {
+     "city": 1,
+     "opp": 3,
+     "cityText": "1",
+     "oppText": "3",
+     "name": "Offsides"
+    },
+    "accuratePasses": {
+     "city": 340,
+     "opp": 402,
+     "cityText": "340",
+     "oppText": "402",
+     "name": "Accurate passes"
+    },
+    "finalThirdEntries": {
+     "city": 44,
+     "opp": 53,
+     "cityText": "44",
+     "oppText": "53",
+     "name": "Final third entries"
+    },
+    "accurateLongBalls": {
+     "city": 22,
+     "opp": 20,
+     "cityText": "22/52 (42%)",
+     "oppText": "20/40 (50%)",
+     "name": "Long balls"
+    },
+    "accurateCross": {
+     "city": 1,
+     "opp": 4,
+     "cityText": "1/15 (7%)",
+     "oppText": "4/25 (16%)",
+     "name": "Crosses"
+    },
+    "duelWonPercent": {
+     "city": 54,
+     "opp": 46,
+     "cityText": "54%",
+     "oppText": "46%",
+     "name": "Duels"
+    },
+    "dispossessed": {
+     "city": 0,
+     "opp": 7,
+     "cityText": "0",
+     "oppText": "7",
+     "name": "Dispossessed"
+    },
+    "interceptionWon": {
+     "city": 11,
+     "opp": 4,
+     "cityText": "11",
+     "oppText": "4",
+     "name": "Interceptions"
+    },
+    "ballRecovery": {
+     "city": 49,
+     "opp": 50,
+     "cityText": "49",
+     "oppText": "50",
+     "name": "Recoveries"
+    }
+   },
+   "city_shotmap": {
+    "shots": 17,
+    "xg_sum": 2.3853,
+    "goals": 1
+   },
+   "goals": [
+    {
+     "minute": 88,
+     "addedTime": null,
+     "player": "Igor Thiago",
+     "assist": null,
+     "isHome": true,
+     "type": "regular"
+    },
+    {
+     "minute": 45,
+     "addedTime": null,
+     "player": "Erling Haaland",
+     "assist": null,
+     "isHome": false,
+     "type": "penalty"
+    }
+   ],
+   "city_startingXI": [
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "position": "G",
+     "minutes": 90,
+     "rating": 7.6
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 318941,
+     "name": "Rúben Dias",
+     "position": "D",
+     "minutes": 90,
+     "rating": 7.6
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.5
+    },
+    {
+     "playerId": 1142703,
+     "name": "Nico O'Reilly",
+     "position": "D",
+     "minutes": 77,
+     "rating": 6.8
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "position": "M",
+     "minutes": 90,
+     "rating": 7
+    },
+    {
+     "playerId": 136710,
+     "name": "Mateo Kovačić",
+     "position": "M",
+     "minutes": 55,
+     "rating": 7.2
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "position": "M",
+     "minutes": 55,
+     "rating": 6.8
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "position": "M",
+     "minutes": 66,
+     "rating": 6.8
+    },
+    {
+     "playerId": 934354,
+     "name": "Antoine Semenyo",
+     "position": "M",
+     "minutes": 66,
+     "rating": 7.6
+    },
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "position": "F",
+     "minutes": 90,
+     "rating": 7
+    }
+   ],
+   "city_averagePositions": [
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "averageX": 56.937931034483,
+     "averageY": 50.186206896552,
+     "pointsCount": 29
+    },
+    {
+     "playerId": 1564180,
+     "name": "Ayyoub Bouaddi",
+     "averageX": 49.216,
+     "averageY": 53.796,
+     "pointsCount": 25
+    },
+    {
+     "playerId": 136710,
+     "name": "Mateo Kovačić",
+     "averageX": 50.718,
+     "averageY": 63.94,
+     "pointsCount": 50
+    },
+    {
+     "playerId": 964994,
+     "name": "Joško Gvardiol",
+     "averageX": 43.388235294118,
+     "averageY": 80.541176470588,
+     "pointsCount": 17
+    },
+    {
+     "playerId": 979128,
+     "name": "Rayan Cherki",
+     "averageX": 61.916666666667,
+     "averageY": 35.394444444444,
+     "pointsCount": 18
+    },
+    {
+     "playerId": 934386,
+     "name": "Jérémy Doku",
+     "averageX": 49.95,
+     "averageY": 66.06875,
+     "pointsCount": 16
+    },
+    {
+     "playerId": 1142703,
+     "name": "Nico O'Reilly",
+     "averageX": 49.194827586207,
+     "averageY": 73.996551724138,
+     "pointsCount": 58
+    },
+    {
+     "playerId": 934354,
+     "name": "Antoine Semenyo",
+     "averageX": 56.004,
+     "averageY": 77.438,
+     "pointsCount": 50
+    },
+    {
+     "playerId": 859765,
+     "name": "Phil Foden",
+     "averageX": 65.765517241379,
+     "averageY": 21.572413793103,
+     "pointsCount": 29
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "averageX": 66.492727272727,
+     "averageY": 37.832727272727,
+     "pointsCount": 55
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "averageX": 38.133870967742,
+     "averageY": 72.748387096774,
+     "pointsCount": 62
+    },
+    {
+     "playerId": 318941,
+     "name": "Rúben Dias",
+     "averageX": 32.725,
+     "averageY": 45.25,
+     "pointsCount": 68
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "averageX": 48.19746835443,
+     "averageY": 47.078481012658,
+     "pointsCount": 79
+    },
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "averageX": 8.6415094339623,
+     "averageY": 51.811320754717,
+     "pointsCount": 53
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "averageX": 57.289743589744,
+     "averageY": 23.025641025641,
+     "pointsCount": 39
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "averageX": 36.828,
+     "averageY": 21.313333333333,
+     "pointsCount": 75
+    }
+   ],
+   "source": "raw/city-matches-details.json items[id=16363700]; raw/city-match-16363700-statistics-incidents-shotmap-momentum.json items[0].statistics[period=ALL].groups[].statisticsItems / .shotmap / .incidents; raw/city-match-16363700-lineups-averagePositions.json items[0].lineups.away / .averagePositions.away"
+  },
+  {
+   "eventId": 16363689,
+   "date": "2026-12-02",
+   "competition": "Premier League",
+   "round": 13,
+   "home": "Manchester City",
+   "away": "Leeds United",
+   "score": "2-0",
+   "cityVenue": "home",
+   "formations": {
+    "city": "4-2-3-1",
+    "opponent": "3-4-2-1"
+   },
+   "stats": {
+    "ballPossession": {
+     "city": 51,
+     "opp": 49,
+     "cityText": "51%",
+     "oppText": "49%",
+     "name": "Ball possession"
+    },
+    "kilometersCovered": {
+     "city": 113.4335375,
+     "opp": 119.2055194,
+     "cityText": "113.4 km",
+     "oppText": "119.2 km",
+     "name": "Distance covered"
+    },
+    "expectedGoals": {
+     "city": 1.03,
+     "opp": 0.49,
+     "cityText": "1.03",
+     "oppText": "0.49",
+     "name": "Expected goals"
+    },
+    "bigChanceCreated": {
+     "city": 2,
+     "opp": 1,
+     "cityText": "2",
+     "oppText": "1",
+     "name": "Big chances"
+    },
+    "totalShotsOnGoal": {
+     "city": 11,
+     "opp": 9,
+     "cityText": "11",
+     "oppText": "9",
+     "name": "Total shots"
+    },
+    "goalkeeperSaves": {
+     "city": 1,
+     "opp": 1,
+     "cityText": "1",
+     "oppText": "1",
+     "name": "Goalkeeper saves"
+    },
+    "numberOfSprints": {
+     "city": 93,
+     "opp": 116,
+     "cityText": "93",
+     "oppText": "116",
+     "name": "Number of sprints"
+    },
+    "cornerKicks": {
+     "city": 5,
+     "opp": 5,
+     "cityText": "5",
+     "oppText": "5",
+     "name": "Corner kicks"
+    },
+    "fouls": {
+     "city": 9,
+     "opp": 13,
+     "cityText": "9",
+     "oppText": "13",
+     "name": "Fouls"
+    },
+    "passes": {
+     "city": 512,
+     "opp": 471,
+     "cityText": "512",
+     "oppText": "471",
+     "name": "Passes"
+    },
+    "totalTackle": {
+     "city": 12,
+     "opp": 29,
+     "cityText": "12",
+     "oppText": "29",
+     "name": "Tackles"
+    },
+    "avgRating": {
+     "city": 7.62,
+     "opp": 7.18,
+     "cityText": "7.62",
+     "oppText": "7.18",
+     "name": "Average rating"
+    },
+    "shotsOnGoal": {
+     "city": 3,
+     "opp": 1,
+     "cityText": "3",
+     "oppText": "1",
+     "name": "Shots on target"
+    },
+    "expectedGoalsOnTarget": {
+     "city": 1,
+     "opp": 0.07,
+     "cityText": "1.00",
+     "oppText": "0.07",
+     "name": "Expected goals on target"
+    },
+    "shotsOffGoal": {
+     "city": 4,
+     "opp": 5,
+     "cityText": "4",
+     "oppText": "5",
+     "name": "Shots off target"
+    },
+    "blockedScoringAttempt": {
+     "city": 4,
+     "opp": 3,
+     "cityText": "4",
+     "oppText": "3",
+     "name": "Blocked shots"
+    },
+    "totalShotsInsideBox": {
+     "city": 9,
+     "opp": 5,
+     "cityText": "9",
+     "oppText": "5",
+     "name": "Shots inside box"
+    },
+    "totalShotsOutsideBox": {
+     "city": 2,
+     "opp": 4,
+     "cityText": "2",
+     "oppText": "4",
+     "name": "Shots outside box"
+    },
+    "bigChanceScored": {
+     "city": 2,
+     "opp": 0,
+     "cityText": "2",
+     "oppText": "0",
+     "name": "Big chances scored"
+    },
+    "bigChanceMissed": {
+     "city": 0,
+     "opp": 1,
+     "cityText": "0",
+     "oppText": "1",
+     "name": "Big chances missed"
+    },
+    "touchesInOppBox": {
+     "city": 24,
+     "opp": 17,
+     "cityText": "24",
+     "oppText": "17",
+     "name": "Touches in penalty area"
+    },
+    "offsides": {
+     "city": 0,
+     "opp": 1,
+     "cityText": "0",
+     "oppText": "1",
+     "name": "Offsides"
+    },
+    "accuratePasses": {
+     "city": 424,
+     "opp": 376,
+     "cityText": "424",
+     "oppText": "376",
+     "name": "Accurate passes"
+    },
+    "finalThirdEntries": {
+     "city": 48,
+     "opp": 55,
+     "cityText": "48",
+     "oppText": "55",
+     "name": "Final third entries"
+    },
+    "accurateLongBalls": {
+     "city": 15,
+     "opp": 23,
+     "cityText": "15/34 (44%)",
+     "oppText": "23/50 (46%)",
+     "name": "Long balls"
+    },
+    "accurateCross": {
+     "city": 1,
+     "opp": 2,
+     "cityText": "1/7 (14%)",
+     "oppText": "2/23 (9%)",
+     "name": "Crosses"
+    },
+    "duelWonPercent": {
+     "city": 48,
+     "opp": 52,
+     "cityText": "48%",
+     "oppText": "52%",
+     "name": "Duels"
+    },
+    "dispossessed": {
+     "city": 10,
+     "opp": 4,
+     "cityText": "10",
+     "oppText": "4",
+     "name": "Dispossessed"
+    },
+    "interceptionWon": {
+     "city": 7,
+     "opp": 16,
+     "cityText": "7",
+     "oppText": "16",
+     "name": "Interceptions"
+    },
+    "ballRecovery": {
+     "city": 52,
+     "opp": 50,
+     "cityText": "52",
+     "oppText": "50",
+     "name": "Recoveries"
+    }
+   },
+   "city_shotmap": {
+    "shots": 11,
+    "xg_sum": 1.0346,
+    "goals": 2
+   },
+   "goals": [
+    {
+     "minute": 40,
+     "addedTime": null,
+     "player": "Erling Haaland",
+     "assist": "Iliman Ndiaye",
+     "isHome": true,
+     "type": "regular"
+    },
+    {
+     "minute": 28,
+     "addedTime": null,
+     "player": "Enzo Fernández",
+     "assist": "Jérémy Doku",
+     "isHome": true,
+     "type": "regular"
+    }
+   ],
+   "city_startingXI": [
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "position": "G",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "position": "D",
+     "minutes": 90,
+     "rating": 7.5
+    },
+    {
+     "playerId": 1194333,
+     "name": "Abdukodir Khusanov",
+     "position": "D",
+     "minutes": 90,
+     "rating": 7.3
+    },
+    {
+     "playerId": 964994,
+     "name": "Joško Gvardiol",
+     "position": "D",
+     "minutes": 90,
+     "rating": 7.2
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "position": "M",
+     "minutes": 75,
+     "rating": 7
+    },
+    {
+     "playerId": 1564180,
+     "name": "Ayyoub Bouaddi",
+     "position": "M",
+     "minutes": 90,
+     "rating": 7.1
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "position": "M",
+     "minutes": 62,
+     "rating": 7.3
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "position": "M",
+     "minutes": 82,
+     "rating": 7.3
+    },
+    {
+     "playerId": 934386,
+     "name": "Jérémy Doku",
+     "position": "M",
+     "minutes": 82,
+     "rating": 7.5
+    },
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "position": "F",
+     "minutes": 90,
+     "rating": 7.4
+    }
+   ],
+   "city_averagePositions": [
+    {
+     "playerId": 934354,
+     "name": "Antoine Semenyo",
+     "averageX": 62.503571428571,
+     "averageY": 61.060714285714,
+     "pointsCount": 28
+    },
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "averageX": 43.497368421053,
+     "averageY": 47.218421052632,
+     "pointsCount": 38
+    },
+    {
+     "playerId": 1142703,
+     "name": "Nico O'Reilly",
+     "averageX": 71.652941176471,
+     "averageY": 74.047058823529,
+     "pointsCount": 17
+    },
+    {
+     "playerId": 136710,
+     "name": "Mateo Kovačić",
+     "averageX": 60.485714285714,
+     "averageY": 51.952380952381,
+     "pointsCount": 21
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "averageX": 33.327027027027,
+     "averageY": 30.067567567568,
+     "pointsCount": 74
+    },
+    {
+     "playerId": 1835889,
+     "name": "Allan",
+     "averageX": 67.05,
+     "averageY": 19.1,
+     "pointsCount": 6
+    },
+    {
+     "playerId": 964994,
+     "name": "Joško Gvardiol",
+     "averageX": 40.241964285714,
+     "averageY": 77.823214285714,
+     "pointsCount": 112
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "averageX": 63.425423728814,
+     "averageY": 24.749152542373,
+     "pointsCount": 59
+    },
+    {
+     "playerId": 1564180,
+     "name": "Ayyoub Bouaddi",
+     "averageX": 39.701515151515,
+     "averageY": 50.756060606061,
+     "pointsCount": 66
+    },
+    {
+     "playerId": 1194333,
+     "name": "Abdukodir Khusanov",
+     "averageX": 31.932911392405,
+     "averageY": 57.545569620253,
+     "pointsCount": 79
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "averageX": 57.082089552239,
+     "averageY": 59.682089552239,
+     "pointsCount": 67
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "averageX": 44.072527472527,
+     "averageY": 17.149450549451,
+     "pointsCount": 91
+    },
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "averageX": 10.0025,
+     "averageY": 46.3425,
+     "pointsCount": 40
+    },
+    {
+     "playerId": 934386,
+     "name": "Jérémy Doku",
+     "averageX": 58.507246376812,
+     "averageY": 77.386956521739,
+     "pointsCount": 69
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "averageX": 50.652083333333,
+     "averageY": 42.283333333333,
+     "pointsCount": 96
+    }
+   ],
+   "source": "raw/city-matches-details.json items[id=16363689]; raw/city-match-16363689-statistics-incidents-shotmap-momentum.json items[0].statistics[period=ALL].groups[].statisticsItems / .shotmap / .incidents; raw/city-match-16363689-lineups-averagePositions.json items[0].lineups.home / .averagePositions.home"
+  },
+  {
+   "eventId": 16363664,
+   "date": "2026-11-29",
+   "competition": "Premier League",
+   "round": 12,
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "score": "2-2",
+   "cityVenue": "away",
+   "formations": {
+    "city": "4-2-3-1",
+    "opponent": "4-2-3-1"
+   },
+   "stats": {
+    "ballPossession": {
+     "city": 44,
+     "opp": 56,
+     "cityText": "44%",
+     "oppText": "56%",
+     "name": "Ball possession"
+    },
+    "kilometersCovered": {
+     "city": 114.4133459,
+     "opp": 120.435094,
+     "cityText": "114.4 km",
+     "oppText": "120.4 km",
+     "name": "Distance covered"
+    },
+    "expectedGoals": {
+     "city": 1.04,
+     "opp": 1.95,
+     "cityText": "1.04",
+     "oppText": "1.95",
+     "name": "Expected goals"
+    },
+    "bigChanceCreated": {
+     "city": 1,
+     "opp": 6,
+     "cityText": "1",
+     "oppText": "6",
+     "name": "Big chances"
+    },
+    "totalShotsOnGoal": {
+     "city": 15,
+     "opp": 13,
+     "cityText": "15",
+     "oppText": "13",
+     "name": "Total shots"
+    },
+    "goalkeeperSaves": {
+     "city": 4,
+     "opp": 4,
+     "cityText": "4",
+     "oppText": "4",
+     "name": "Goalkeeper saves"
+    },
+    "numberOfSprints": {
+     "city": 95,
+     "opp": 118,
+     "cityText": "95",
+     "oppText": "118",
+     "name": "Number of sprints"
+    },
+    "cornerKicks": {
+     "city": 3,
+     "opp": 6,
+     "cityText": "3",
+     "oppText": "6",
+     "name": "Corner kicks"
+    },
+    "fouls": {
+     "city": 14,
+     "opp": 18,
+     "cityText": "14",
+     "oppText": "18",
+     "name": "Fouls"
+    },
+    "passes": {
+     "city": 373,
+     "opp": 467,
+     "cityText": "373",
+     "oppText": "467",
+     "name": "Passes"
+    },
+    "totalTackle": {
+     "city": 13,
+     "opp": 16,
+     "cityText": "13",
+     "oppText": "16",
+     "name": "Tackles"
+    },
+    "yellowCards": {
+     "city": 4,
+     "opp": 4,
+     "cityText": "4",
+     "oppText": "4",
+     "name": "Yellow cards"
+    },
+    "avgRating": {
+     "city": 7.32,
+     "opp": 6.92,
+     "cityText": "7.32",
+     "oppText": "6.92",
+     "name": "Average rating"
+    },
+    "shotsOnGoal": {
+     "city": 5,
+     "opp": 5,
+     "cityText": "5",
+     "oppText": "5",
+     "name": "Shots on target"
+    },
+    "expectedGoalsOnTarget": {
+     "city": 1.25,
+     "opp": 2.43,
+     "cityText": "1.25",
+     "oppText": "2.43",
+     "name": "Expected goals on target"
+    },
+    "shotsOffGoal": {
+     "city": 4,
+     "opp": 5,
+     "cityText": "4",
+     "oppText": "5",
+     "name": "Shots off target"
+    },
+    "blockedScoringAttempt": {
+     "city": 6,
+     "opp": 3,
+     "cityText": "6",
+     "oppText": "3",
+     "name": "Blocked shots"
+    },
+    "totalShotsInsideBox": {
+     "city": 10,
+     "opp": 11,
+     "cityText": "10",
+     "oppText": "11",
+     "name": "Shots inside box"
+    },
+    "totalShotsOutsideBox": {
+     "city": 5,
+     "opp": 2,
+     "cityText": "5",
+     "oppText": "2",
+     "name": "Shots outside box"
+    },
+    "bigChanceScored": {
+     "city": 1,
+     "opp": 2,
+     "cityText": "1",
+     "oppText": "2",
+     "name": "Big chances scored"
+    },
+    "bigChanceMissed": {
+     "city": 0,
+     "opp": 4,
+     "cityText": "0",
+     "oppText": "4",
+     "name": "Big chances missed"
+    },
+    "touchesInOppBox": {
+     "city": 31,
+     "opp": 30,
+     "cityText": "31",
+     "oppText": "30",
+     "name": "Touches in penalty area"
+    },
+    "offsides": {
+     "city": 0,
+     "opp": 3,
+     "cityText": "0",
+     "oppText": "3",
+     "name": "Offsides"
+    },
+    "accuratePasses": {
+     "city": 310,
+     "opp": 395,
+     "cityText": "310",
+     "oppText": "395",
+     "name": "Accurate passes"
+    },
+    "finalThirdEntries": {
+     "city": 48,
+     "opp": 62,
+     "cityText": "48",
+     "oppText": "62",
+     "name": "Final third entries"
+    },
+    "accurateLongBalls": {
+     "city": 29,
+     "opp": 13,
+     "cityText": "29/58 (50%)",
+     "oppText": "13/31 (42%)",
+     "name": "Long balls"
+    },
+    "accurateCross": {
+     "city": 5,
+     "opp": 4,
+     "cityText": "5/12 (42%)",
+     "oppText": "4/15 (27%)",
+     "name": "Crosses"
+    },
+    "duelWonPercent": {
+     "city": 55,
+     "opp": 45,
+     "cityText": "55%",
+     "oppText": "45%",
+     "name": "Duels"
+    },
+    "dispossessed": {
+     "city": 4,
+     "opp": 8,
+     "cityText": "4",
+     "oppText": "8",
+     "name": "Dispossessed"
+    },
+    "interceptionWon": {
+     "city": 7,
+     "opp": 10,
+     "cityText": "7",
+     "oppText": "10",
+     "name": "Interceptions"
+    },
+    "ballRecovery": {
+     "city": 44,
+     "opp": 44,
+     "cityText": "44",
+     "oppText": "44",
+     "name": "Recoveries"
+    }
+   },
+   "city_shotmap": {
+    "shots": 15,
+    "xg_sum": 1.0445,
+    "goals": 2
+   },
+   "goals": [
+    {
+     "minute": 83,
+     "addedTime": null,
+     "player": "Jurriën Timber",
+     "assist": null,
+     "isHome": true,
+     "type": "regular"
+    },
+    {
+     "minute": 48,
+     "addedTime": null,
+     "player": "Enzo Fernández",
+     "assist": "Ayyoub Bouaddi",
+     "isHome": false,
+     "type": "regular"
+    },
+    {
+     "minute": 40,
+     "addedTime": null,
+     "player": "Kai Havertz",
+     "assist": "Mikel Merino",
+     "isHome": true,
+     "type": "regular"
+    },
+    {
+     "minute": 34,
+     "addedTime": null,
+     "player": "Erling Haaland",
+     "assist": "Joško Gvardiol",
+     "isHome": false,
+     "type": "regular"
+    }
+   ],
+   "city_startingXI": [
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "position": "G",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.5
+    },
+    {
+     "playerId": 1194333,
+     "name": "Abdukodir Khusanov",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.4
+    },
+    {
+     "playerId": 964994,
+     "name": "Joško Gvardiol",
+     "position": "D",
+     "minutes": 90,
+     "rating": 6.9
+    },
+    {
+     "playerId": 1564180,
+     "name": "Ayyoub Bouaddi",
+     "position": "M",
+     "minutes": 90,
+     "rating": 7.4
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "position": "M",
+     "minutes": 90,
+     "rating": 6.8
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "position": "M",
+     "minutes": 77,
+     "rating": 7.2
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "position": "M",
+     "minutes": 67,
+     "rating": 7
+    },
+    {
+     "playerId": 934386,
+     "name": "Jérémy Doku",
+     "position": "M",
+     "minutes": 67,
+     "rating": 6.7
+    },
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "position": "F",
+     "minutes": 90,
+     "rating": 8.2
+    }
+   ],
+   "city_averagePositions": [
+    {
+     "playerId": 1142703,
+     "name": "Nico O'Reilly",
+     "averageX": 62.329166666667,
+     "averageY": 73.608333333333,
+     "pointsCount": 24
+    },
+    {
+     "playerId": 859765,
+     "name": "Phil Foden",
+     "averageX": 61.929411764706,
+     "averageY": 20.164705882353,
+     "pointsCount": 17
+    },
+    {
+     "playerId": 1194333,
+     "name": "Abdukodir Khusanov",
+     "averageX": 32.755769230769,
+     "averageY": 41.144230769231,
+     "pointsCount": 52
+    },
+    {
+     "playerId": 136710,
+     "name": "Mateo Kovačić",
+     "averageX": 64.433333333333,
+     "averageY": 49.466666666667,
+     "pointsCount": 6
+    },
+    {
+     "playerId": 1564180,
+     "name": "Ayyoub Bouaddi",
+     "averageX": 45.161403508772,
+     "averageY": 50.105263157895,
+     "pointsCount": 57
+    },
+    {
+     "playerId": 839956,
+     "name": "Erling Haaland",
+     "averageX": 56.928301886792,
+     "averageY": 62.130188679245,
+     "pointsCount": 53
+    },
+    {
+     "playerId": 974505,
+     "name": "Enzo Fernández",
+     "averageX": 58.071929824561,
+     "averageY": 43.742105263158,
+     "pointsCount": 57
+    },
+    {
+     "playerId": 994546,
+     "name": "Elliot Anderson",
+     "averageX": 50.696103896104,
+     "averageY": 61.638961038961,
+     "pointsCount": 77
+    },
+    {
+     "playerId": 945122,
+     "name": "Matheus Nunes",
+     "averageX": 44.411111111111,
+     "averageY": 23.28253968254,
+     "pointsCount": 63
+    },
+    {
+     "playerId": 914309,
+     "name": "Iliman Ndiaye",
+     "averageX": 69.155714285714,
+     "averageY": 37.03,
+     "pointsCount": 70
+    },
+    {
+     "playerId": 824509,
+     "name": "Gianluigi Donnarumma",
+     "averageX": 9.2521739130435,
+     "averageY": 51.773913043478,
+     "pointsCount": 46
+    },
+    {
+     "playerId": 964994,
+     "name": "Joško Gvardiol",
+     "averageX": 48.427692307692,
+     "averageY": 75.144615384615,
+     "pointsCount": 65
+    },
+    {
+     "playerId": 877994,
+     "name": "Marc Guéhi",
+     "averageX": 36.355555555556,
+     "averageY": 69.361904761905,
+     "pointsCount": 63
+    },
+    {
+     "playerId": 934386,
+     "name": "Jérémy Doku",
+     "averageX": 58.787037037037,
+     "averageY": 77.996296296296,
+     "pointsCount": 54
+    }
+   ],
+   "source": "raw/city-matches-details.json items[id=16363664]; raw/city-match-16363664-statistics-incidents-shotmap-momentum.json items[0].statistics[period=ALL].groups[].statisticsItems / .shotmap / .incidents; raw/city-match-16363664-lineups-averagePositions.json items[0].lineups.away / .averagePositions.away"
+  }
+ ],
+ "players": [
+  {
+   "playerId": 839956,
+   "name": "Erling Haaland",
+   "team": "Manchester City",
+   "position": "F",
+   "positionNames": [
+    "Striker"
+   ],
+   "age": 26,
+   "league": {
+    "season": "Premier League 26/27",
+    "appearances": 14,
+    "matchesStarted": 14,
+    "minutesPlayed": 1250,
+    "goals": 12,
+    "assists": 0,
+    "expectedGoals": 9.8253,
+    "expectedAssists": 0.98992451,
+    "totalShots": 48,
+    "shotsOnTarget": 23,
+    "bigChancesCreated": 3,
+    "bigChancesMissed": 8,
+    "keyPasses": 8,
+    "successfulDribbles": 7,
+    "successfulDribblesPercentage": 50,
+    "touchesInOppBox": 74,
+    "accuratePassesPercentage": 68.062827225131,
+    "accurateFinalThirdPasses": 54,
+    "tackles": 3,
+    "interceptions": 2,
+    "ballRecovery": 28,
+    "defensiveContributions": 26,
+    "possessionWonAttThird": 4,
+    "totalDuelsWonPercentage": 49,
+    "aerialDuelsWonPercentage": 58.490566037736,
+    "rating": 7.55,
+    "goalConversionPercentage": 25,
+    "penaltyGoals": 1
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 4,
+    "matchesStarted": 4,
+    "minutesPlayed": 360,
+    "goals": 5,
+    "assists": 0,
+    "expectedGoals": 3.3346,
+    "expectedAssists": 0.25925966,
+    "totalShots": 18,
+    "shotsOnTarget": 11,
+    "bigChancesCreated": 1,
+    "bigChancesMissed": 7,
+    "keyPasses": 3,
+    "successfulDribbles": 1,
+    "successfulDribblesPercentage": 33.333333333333,
+    "touchesInOppBox": 28,
+    "accuratePassesPercentage": 60,
+    "accurateFinalThirdPasses": 11,
+    "tackles": 1,
+    "interceptions": 2,
+    "ballRecovery": 5,
+    "defensiveContributions": 5,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 52.380952380952,
+    "aerialDuelsWonPercentage": 80,
+    "rating": 7.825,
+    "goalConversionPercentage": 27.777777777778,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Finishing",
+    "Aerial duels",
+    "Positioning"
+   ],
+   "weaknesses": [
+    "Passing"
+   ],
+   "recentRatings": [
+    {
+     "eventId": 16363700,
+     "rating": 7
+    },
+    {
+     "eventId": 16363689,
+     "rating": 7.4
+    },
+    {
+     "eventId": 16363664,
+     "rating": 8.2
+    },
+    {
+     "eventId": 16363661,
+     "rating": 6.3
+    },
+    {
+     "eventId": 16363919,
+     "rating": 6.7
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=839956].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=839956].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset3-4.json items[id=839956].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 974505,
+   "name": "Enzo Fernández",
+   "team": "Manchester City",
+   "position": "M",
+   "positionNames": [
+    "Central midfielder",
+    "Defensive midfielder",
+    "Attacking midfielder"
+   ],
+   "age": 25,
+   "league": {
+    "season": "Premier League 26/27",
+    "appearances": 13,
+    "matchesStarted": 10,
+    "minutesPlayed": 849,
+    "goals": 3,
+    "assists": 0,
+    "expectedGoals": 2.4842,
+    "expectedAssists": 1.57888365,
+    "totalShots": 20,
+    "shotsOnTarget": 6,
+    "bigChancesCreated": 2,
+    "bigChancesMissed": 2,
+    "keyPasses": 16,
+    "successfulDribbles": 6,
+    "successfulDribblesPercentage": 50,
+    "touchesInOppBox": 34,
+    "accuratePassesPercentage": 88.04920913884,
+    "accurateFinalThirdPasses": 169,
+    "tackles": 7,
+    "interceptions": 8,
+    "ballRecovery": 33,
+    "defensiveContributions": 23,
+    "possessionWonAttThird": 4,
+    "totalDuelsWonPercentage": 44.897959183673,
+    "aerialDuelsWonPercentage": 40,
+    "rating": 7.0384615384615,
+    "goalConversionPercentage": 15,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 5,
+    "matchesStarted": 5,
+    "minutesPlayed": 397,
+    "goals": 1,
+    "assists": 1,
+    "expectedGoals": 0.9803,
+    "expectedAssists": 1.6327253,
+    "totalShots": 10,
+    "shotsOnTarget": 2,
+    "bigChancesCreated": 2,
+    "bigChancesMissed": 1,
+    "keyPasses": 13,
+    "successfulDribbles": 4,
+    "successfulDribblesPercentage": 50,
+    "touchesInOppBox": 14,
+    "accuratePassesPercentage": 89.869281045752,
+    "accurateFinalThirdPasses": 95,
+    "tackles": 3,
+    "interceptions": 1,
+    "ballRecovery": 17,
+    "defensiveContributions": 4,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 53.658536585366,
+    "aerialDuelsWonPercentage": 66.666666666667,
+    "rating": 7.28,
+    "goalConversionPercentage": 10,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Long balls",
+    "Direct free kicks",
+    "Playmaking"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16363700,
+     "rating": 6.8
+    },
+    {
+     "eventId": 16363689,
+     "rating": 7.3
+    },
+    {
+     "eventId": 16363664,
+     "rating": 7
+    },
+    {
+     "eventId": 16363661,
+     "rating": 6.6
+    },
+    {
+     "eventId": 16363919,
+     "rating": 6.2
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=974505].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=974505].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset0-3.json items[id=974505].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 934386,
+   "name": "Jérémy Doku",
+   "team": "Manchester City",
+   "position": "M",
+   "positionNames": [
+    "Left winger"
+   ],
+   "age": 24,
+   "league": {
+    "season": "Premier League 26/27",
+    "appearances": 10,
+    "matchesStarted": 7,
+    "minutesPlayed": 659,
+    "goals": 1,
+    "assists": 2,
+    "expectedGoals": 0.9917,
+    "expectedAssists": 2.20071474,
+    "totalShots": 14,
+    "shotsOnTarget": 4,
+    "bigChancesCreated": 6,
+    "bigChancesMissed": 1,
+    "keyPasses": 17,
+    "successfulDribbles": 32,
+    "successfulDribblesPercentage": 43.243243243243,
+    "touchesInOppBox": 76,
+    "accuratePassesPercentage": 83.985765124555,
+    "accurateFinalThirdPasses": 125,
+    "tackles": 8,
+    "interceptions": 2,
+    "ballRecovery": 31,
+    "defensiveContributions": 13,
+    "possessionWonAttThird": 5,
+    "totalDuelsWonPercentage": 48.8,
+    "aerialDuelsWonPercentage": 16.666666666667,
+    "rating": 7.38,
+    "goalConversionPercentage": 7.1428571428571,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 3,
+    "matchesStarted": 1,
+    "minutesPlayed": 106,
+    "goals": 0,
+    "assists": 1,
+    "expectedGoals": 0.1632,
+    "expectedAssists": 1.233652,
+    "totalShots": 2,
+    "shotsOnTarget": 1,
+    "bigChancesCreated": 2,
+    "bigChancesMissed": 0,
+    "keyPasses": 6,
+    "successfulDribbles": 14,
+    "successfulDribblesPercentage": 63.636363636364,
+    "touchesInOppBox": 21,
+    "accuratePassesPercentage": 86.842105263158,
+    "accurateFinalThirdPasses": 25,
+    "tackles": 1,
+    "interceptions": 0,
+    "ballRecovery": 4,
+    "defensiveContributions": 1,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 66.666666666667,
+    "aerialDuelsWonPercentage": 0,
+    "rating": 7.7333333333333,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Playmaking",
+    "Passing",
+    "High pressing"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16363700,
+     "rating": 6.8
+    },
+    {
+     "eventId": 16363689,
+     "rating": 7.5
+    },
+    {
+     "eventId": 16363664,
+     "rating": 6.7
+    },
+    {
+     "eventId": 16363661,
+     "rating": 6.9
+    },
+    {
+     "eventId": 16363919,
+     "rating": 6.3
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=934386].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=934386].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset7-3.json items[id=934386].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 914309,
+   "name": "Iliman Ndiaye",
+   "team": "Manchester City",
+   "position": "M",
+   "positionNames": [
+    "Right winger",
+    "Left winger"
+   ],
+   "age": 26,
+   "league": {
+    "season": "Premier League 26/27",
+    "appearances": 14,
+    "matchesStarted": 13,
+    "minutesPlayed": 1043,
+    "goals": 0,
+    "assists": 4,
+    "expectedGoals": 2.0913,
+    "expectedAssists": 1.98660114,
+    "totalShots": 23,
+    "shotsOnTarget": 9,
+    "bigChancesCreated": 6,
+    "bigChancesMissed": 3,
+    "keyPasses": 17,
+    "successfulDribbles": 34,
+    "successfulDribblesPercentage": 50,
+    "touchesInOppBox": 70,
+    "accuratePassesPercentage": 87.248322147651,
+    "accurateFinalThirdPasses": 187,
+    "tackles": 15,
+    "interceptions": 5,
+    "ballRecovery": 56,
+    "defensiveContributions": 30,
+    "possessionWonAttThird": 9,
+    "totalDuelsWonPercentage": 44.910179640719,
+    "aerialDuelsWonPercentage": 22.222222222222,
+    "rating": 6.9714285714286,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 4,
+    "matchesStarted": 1,
+    "minutesPlayed": 183,
+    "goals": 0,
+    "assists": 3,
+    "expectedGoals": 0.4717,
+    "expectedAssists": 0.721579,
+    "totalShots": 7,
+    "shotsOnTarget": 3,
+    "bigChancesCreated": 3,
+    "bigChancesMissed": 0,
+    "keyPasses": 5,
+    "successfulDribbles": 7,
+    "successfulDribblesPercentage": 58.333333333333,
+    "touchesInOppBox": 19,
+    "accuratePassesPercentage": 88.235294117647,
+    "accurateFinalThirdPasses": 40,
+    "tackles": 2,
+    "interceptions": 2,
+    "ballRecovery": 6,
+    "defensiveContributions": 4,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 50,
+    "aerialDuelsWonPercentage": 25,
+    "rating": 7.1,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "High pressing",
+    "Passing",
+    "Playmaking"
+   ],
+   "weaknesses": [
+    "Aerial duels"
+   ],
+   "recentRatings": [
+    {
+     "eventId": 16363700,
+     "rating": 6.8
+    },
+    {
+     "eventId": 16363689,
+     "rating": 7.3
+    },
+    {
+     "eventId": 16363664,
+     "rating": 7.2
+    },
+    {
+     "eventId": 16363661,
+     "rating": 7.4
+    },
+    {
+     "eventId": 16363919,
+     "rating": 6.8
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=914309].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=914309].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset3-4.json items[id=914309].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 831005,
+   "name": "Raphinha",
+   "team": "FC Barcelona",
+   "position": "M",
+   "positionNames": [
+    "Left winger"
+   ],
+   "age": 29,
+   "league": {
+    "season": "LaLiga 26/27",
+    "appearances": 15,
+    "matchesStarted": 13,
+    "minutesPlayed": 1117,
+    "goals": 21,
+    "assists": 3,
+    "expectedGoals": 15.4488,
+    "expectedAssists": 2.70943397,
+    "totalShots": 51,
+    "shotsOnTarget": 27,
+    "bigChancesCreated": 9,
+    "bigChancesMissed": 9,
+    "keyPasses": 28,
+    "successfulDribbles": 19,
+    "successfulDribblesPercentage": 55.882352941176,
+    "touchesInOppBox": 80,
+    "accuratePassesPercentage": 85.479452054795,
+    "accurateFinalThirdPasses": 115,
+    "tackles": 6,
+    "interceptions": 1,
+    "ballRecovery": 18,
+    "defensiveContributions": 14,
+    "possessionWonAttThird": 7,
+    "totalDuelsWonPercentage": 50,
+    "aerialDuelsWonPercentage": 44.444444444444,
+    "rating": 8.1733333333333,
+    "goalConversionPercentage": 41.176470588235,
+    "penaltyGoals": 4
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 4,
+    "matchesStarted": 3,
+    "minutesPlayed": 215,
+    "goals": 4,
+    "assists": 0,
+    "expectedGoals": 1.5309,
+    "expectedAssists": 0.3277781,
+    "totalShots": 7,
+    "shotsOnTarget": 5,
+    "bigChancesCreated": 0,
+    "bigChancesMissed": 1,
+    "keyPasses": 8,
+    "successfulDribbles": 8,
+    "successfulDribblesPercentage": 80,
+    "touchesInOppBox": 18,
+    "accuratePassesPercentage": 90.804597701149,
+    "accurateFinalThirdPasses": 27,
+    "tackles": 1,
+    "interceptions": 0,
+    "ballRecovery": 4,
+    "defensiveContributions": 1,
+    "possessionWonAttThird": 0,
+    "totalDuelsWonPercentage": 57.142857142857,
+    "aerialDuelsWonPercentage": 100,
+    "rating": 7.975,
+    "goalConversionPercentage": 57.142857142857,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Playmaking",
+    "Penalty taking",
+    "High pressing"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16462494,
+     "rating": 8.4
+    },
+    {
+     "eventId": 16462558,
+     "rating": 7.2
+    },
+    {
+     "eventId": 16421123,
+     "rating": 10
+    },
+    {
+     "eventId": 16421113,
+     "rating": 7
+    },
+    {
+     "eventId": 16421101,
+     "rating": 6.1
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=831005].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=831005].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset7-3.json items[id=831005].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 1153270,
+   "name": "Fermín López",
+   "team": "FC Barcelona",
+   "position": "M",
+   "positionNames": [
+    "Attacking midfielder",
+    "Central midfielder"
+   ],
+   "age": 23,
+   "league": {
+    "season": "LaLiga 26/27",
+    "appearances": 13,
+    "matchesStarted": 11,
+    "minutesPlayed": 934,
+    "goals": 8,
+    "assists": 6,
+    "expectedGoals": 4.6151,
+    "expectedAssists": 2.5620859,
+    "totalShots": 30,
+    "shotsOnTarget": 16,
+    "bigChancesCreated": 10,
+    "bigChancesMissed": 2,
+    "keyPasses": 26,
+    "successfulDribbles": 16,
+    "successfulDribblesPercentage": 69.565217391304,
+    "touchesInOppBox": 55,
+    "accuratePassesPercentage": 85.828343313373,
+    "accurateFinalThirdPasses": 145,
+    "tackles": 15,
+    "interceptions": 3,
+    "ballRecovery": 29,
+    "defensiveContributions": 23,
+    "possessionWonAttThird": 9,
+    "totalDuelsWonPercentage": 44.827586206897,
+    "aerialDuelsWonPercentage": 58.333333333333,
+    "rating": 7.6,
+    "goalConversionPercentage": 26.666666666667,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 5,
+    "matchesStarted": 3,
+    "minutesPlayed": 324,
+    "goals": 1,
+    "assists": 2,
+    "expectedGoals": 1.7963,
+    "expectedAssists": 0.8165251,
+    "totalShots": 13,
+    "shotsOnTarget": 6,
+    "bigChancesCreated": 3,
+    "bigChancesMissed": 3,
+    "keyPasses": 9,
+    "successfulDribbles": 5,
+    "successfulDribblesPercentage": 55.555555555556,
+    "touchesInOppBox": 20,
+    "accuratePassesPercentage": 87.301587301587,
+    "accurateFinalThirdPasses": 41,
+    "tackles": 7,
+    "interceptions": 1,
+    "ballRecovery": 12,
+    "defensiveContributions": 8,
+    "possessionWonAttThird": 3,
+    "totalDuelsWonPercentage": 44.117647058824,
+    "aerialDuelsWonPercentage": 25,
+    "rating": 7.06,
+    "goalConversionPercentage": 7.6923076923077,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Long balls",
+    "Passing",
+    "Playmaking"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16462494,
+     "rating": 7.6
+    },
+    {
+     "eventId": 16421113,
+     "rating": 7.1
+    },
+    {
+     "eventId": 16421101,
+     "rating": 8.3
+    },
+    {
+     "eventId": 16421091,
+     "rating": 9.6
+    },
+    {
+     "eventId": 16421080,
+     "rating": 6.4
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=1153270].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=1153270].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset3-4.json items[id=1153270].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 827606,
+   "name": "Rodri",
+   "team": "FC Barcelona",
+   "position": "M",
+   "positionNames": [
+    "Defensive midfielder",
+    "Central midfielder"
+   ],
+   "age": 30,
+   "league": {
+    "season": "LaLiga 26/27",
+    "appearances": 13,
+    "matchesStarted": 10,
+    "minutesPlayed": 882,
+    "goals": 1,
+    "assists": 1,
+    "expectedGoals": 1.0808,
+    "expectedAssists": 1.39544871,
+    "totalShots": 8,
+    "shotsOnTarget": 2,
+    "bigChancesCreated": 3,
+    "bigChancesMissed": 1,
+    "keyPasses": 13,
+    "successfulDribbles": 2,
+    "successfulDribblesPercentage": 40,
+    "touchesInOppBox": 16,
+    "accuratePassesPercentage": 94.897959183673,
+    "accurateFinalThirdPasses": 242,
+    "tackles": 26,
+    "interceptions": 13,
+    "ballRecovery": 61,
+    "defensiveContributions": 58,
+    "possessionWonAttThird": 5,
+    "totalDuelsWonPercentage": 70.588235294118,
+    "aerialDuelsWonPercentage": 78.571428571429,
+    "rating": 7.6769230769231,
+    "goalConversionPercentage": 12.5,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 4,
+    "matchesStarted": 3,
+    "minutesPlayed": 248,
+    "goals": 0,
+    "assists": 0,
+    "expectedGoals": 0.0452,
+    "expectedAssists": 0.16244854,
+    "totalShots": 1,
+    "shotsOnTarget": 0,
+    "bigChancesCreated": 1,
+    "bigChancesMissed": 0,
+    "keyPasses": 2,
+    "successfulDribbles": 0,
+    "successfulDribblesPercentage": 0,
+    "touchesInOppBox": 2,
+    "accuratePassesPercentage": 94.584837545126,
+    "accurateFinalThirdPasses": 46,
+    "tackles": 3,
+    "interceptions": 3,
+    "ballRecovery": 17,
+    "defensiveContributions": 10,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 66.666666666667,
+    "aerialDuelsWonPercentage": 100,
+    "rating": 7.075,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Long balls",
+    "Aerial duels",
+    "Playmaking"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16462494,
+     "rating": 7.6
+    },
+    {
+     "eventId": 16462558,
+     "rating": 7.5
+    },
+    {
+     "eventId": 16421123,
+     "rating": 7.6
+    },
+    {
+     "eventId": 16421091,
+     "rating": 7.5
+    },
+    {
+     "eventId": 16421080,
+     "rating": 6.7
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=827606].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=827606].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset3-4.json items[id=827606].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 1402913,
+   "name": "Pau Cubarsí",
+   "team": "FC Barcelona",
+   "position": "D",
+   "positionNames": [
+    "Centre-back"
+   ],
+   "age": 19,
+   "league": {
+    "season": "LaLiga 26/27",
+    "appearances": 12,
+    "matchesStarted": 12,
+    "minutesPlayed": 1052,
+    "goals": 0,
+    "assists": 2,
+    "expectedGoals": 0.6448,
+    "expectedAssists": 0.82737358,
+    "totalShots": 5,
+    "shotsOnTarget": 1,
+    "bigChancesCreated": 1,
+    "bigChancesMissed": 2,
+    "keyPasses": 3,
+    "successfulDribbles": 0,
+    "successfulDribblesPercentage": 0,
+    "touchesInOppBox": 5,
+    "accuratePassesPercentage": 95.399305555556,
+    "accurateFinalThirdPasses": 92,
+    "tackles": 14,
+    "interceptions": 17,
+    "ballRecovery": 36,
+    "defensiveContributions": 82,
+    "possessionWonAttThird": 1,
+    "totalDuelsWonPercentage": 64.102564102564,
+    "aerialDuelsWonPercentage": 75.609756097561,
+    "rating": 7.3083333333333,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 4,
+    "matchesStarted": 4,
+    "minutesPlayed": 360,
+    "goals": 0,
+    "assists": 0,
+    "expectedGoals": null,
+    "expectedAssists": 0.14931991,
+    "totalShots": 0,
+    "shotsOnTarget": 0,
+    "bigChancesCreated": 0,
+    "bigChancesMissed": 0,
+    "keyPasses": 1,
+    "successfulDribbles": 0,
+    "successfulDribblesPercentage": 0,
+    "touchesInOppBox": 3,
+    "accuratePassesPercentage": 95.238095238095,
+    "accurateFinalThirdPasses": 21,
+    "tackles": 4,
+    "interceptions": 3,
+    "ballRecovery": 11,
+    "defensiveContributions": 25,
+    "possessionWonAttThird": 0,
+    "totalDuelsWonPercentage": 54.545454545455,
+    "aerialDuelsWonPercentage": 53.846153846154,
+    "rating": 6.825,
+    "goalConversionPercentage": 0,
+    "penaltyGoals": 0
+   },
+   "strengths": null,
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16462494,
+     "rating": 6.9
+    },
+    {
+     "eventId": 16462558,
+     "rating": 6.9
+    },
+    {
+     "eventId": 16421123,
+     "rating": 6.7
+    },
+    {
+     "eventId": 16421101,
+     "rating": 7.1
+    },
+    {
+     "eventId": 16421091,
+     "rating": 7.5
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=1402913].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=1402913].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset0-3.json items[id=1402913].seasonRatings[0:5]"
+  },
+  {
+   "playerId": 914902,
+   "name": "Anthony Gordon",
+   "team": "FC Barcelona",
+   "position": "F",
+   "positionNames": [
+    "Left winger"
+   ],
+   "age": 25,
+   "league": {
+    "season": "LaLiga 26/27",
+    "appearances": 15,
+    "matchesStarted": 11,
+    "minutesPlayed": 947,
+    "goals": 3,
+    "assists": 5,
+    "expectedGoals": 4.2065,
+    "expectedAssists": 1.9378287,
+    "totalShots": 34,
+    "shotsOnTarget": 18,
+    "bigChancesCreated": 4,
+    "bigChancesMissed": 8,
+    "keyPasses": 22,
+    "successfulDribbles": 24,
+    "successfulDribblesPercentage": 54.545454545455,
+    "touchesInOppBox": 85,
+    "accuratePassesPercentage": 87.037037037037,
+    "accurateFinalThirdPasses": 149,
+    "tackles": 10,
+    "interceptions": 3,
+    "ballRecovery": 29,
+    "defensiveContributions": 18,
+    "possessionWonAttThird": 6,
+    "totalDuelsWonPercentage": 44.660194174757,
+    "aerialDuelsWonPercentage": 100,
+    "rating": 7.1533333333333,
+    "goalConversionPercentage": 8.8235294117647,
+    "penaltyGoals": 0
+   },
+   "ucl": {
+    "season": "UEFA Champions League 26/27",
+    "appearances": 5,
+    "matchesStarted": 4,
+    "minutesPlayed": 342,
+    "goals": 3,
+    "assists": 0,
+    "expectedGoals": 2.3377,
+    "expectedAssists": 0.8333455,
+    "totalShots": 14,
+    "shotsOnTarget": 8,
+    "bigChancesCreated": 1,
+    "bigChancesMissed": 4,
+    "keyPasses": 10,
+    "successfulDribbles": 4,
+    "successfulDribblesPercentage": 40,
+    "touchesInOppBox": 34,
+    "accuratePassesPercentage": 88,
+    "accurateFinalThirdPasses": 55,
+    "tackles": 4,
+    "interceptions": 1,
+    "ballRecovery": 8,
+    "defensiveContributions": 8,
+    "possessionWonAttThird": 4,
+    "totalDuelsWonPercentage": 37.5,
+    "aerialDuelsWonPercentage": 25,
+    "rating": 7.14,
+    "goalConversionPercentage": 21.428571428571,
+    "penaltyGoals": 0
+   },
+   "strengths": [
+    "Penalty taking",
+    "Long balls",
+    "Passing"
+   ],
+   "weaknesses": null,
+   "recentRatings": [
+    {
+     "eventId": 16462494,
+     "rating": 7.9
+    },
+    {
+     "eventId": 16462558,
+     "rating": 6.8
+    },
+    {
+     "eventId": 16421123,
+     "rating": 7.8
+    },
+    {
+     "eventId": 16421113,
+     "rating": 7
+    },
+    {
+     "eventId": 16421101,
+     "rating": 6.1
+    }
+   ],
+   "source": "league: raw/players-profile-attributes-characteristics-seasonStatistics.json items[id=914902].seasonStatistics.statistics; ucl: raw/players-seasonStatistics-ucl-96518.json items[id=914902].seasonStatistics.statistics; ratings: raw/players-seasonRatings-offset0-3.json items[id=914902].seasonRatings[0:5]"
+  }
+ ],
+ "players_note": "City 4 chosen: Haaland, Enzo Fernández, Doku, Ndiaye. Barça 5: Raphinha, Fermín López, Rodri, Cubarsí, Anthony Gordon (all started v Celta 5 Dec except Raphinha, sub 34'). Semenyo (934354) also scraped (league stats only) in the player files, not in this block.",
+ "transcription_gaps": [
+  "Team UCL 26/27 season statistics (xG, shots, possession etc.) unavailable: teams run with season=96518 returned seasonStatistics=null (raw/teams-ucl-season-96518-attempt.json). Only UCL table goals for/against + player-level UCL stats exist.",
+  "Team seasonTopPlayers (both teams): array field >256KB per item, not projectable with dot paths; not saved.",
+  "UCL tournament topPlayers and topTeams (dataset l4Essl80S4nnfAoaa): each field >256KB in a single item; not saved. Only standings saved.",
+  "Premier League playerStatistics (run ZjqrW2jltRbcfSTvN, dataset mQvLaugH0c1vEEG90): single ~928KB array field, unreadable via get-dataset-items. LaLiga playerStatistics not attempted for the same reason. No percentile/position-group data available.",
+  "Referee for 16938782 not yet appointed in Sofascore (referee=null). Lineups not confirmed.",
+  "Write-transcribed raw files (small inline responses copied by hand, validated as JSON): meta.json, headToHeadMatches.json, headToHead.json, pregameForm.json, homeAwayPregameForm.json, managers.json, lineups.json, teamStreaks.json, matchContext.json, team-17-seasonStatistics.json, team-2817-seasonStatistics.json, city-matches-details.json, teams-ucl-season-96518-attempt.json. All other raw files are harness-saved tool outputs copied with cp."
+ ]
+}
