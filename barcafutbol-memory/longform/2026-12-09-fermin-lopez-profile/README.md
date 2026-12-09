@@ -5,3 +5,4 @@
 - Checks: check-a.md, check-b.md, check-a-final.md (see handover.md: Agent tool unavailable, checkers were not independent agents).
 - Raw: raw/ (runs in raw/runs.md, incl. 2 new pulls this run); scrape notes: scrape-log.md; sweep: sweep.md (all unverified; no quotes used).
 - Handover: handover.md.
+- Ghost draft: https://www.barcafutbol.com/ghost/#/editor/post/6b189c4a9c331e0001600ca0 (slug fermin-lopez-profile-barcelona-no-7-2026-27, dated 9 Dec 2026 00:30 UTC, primary tag Profile; feature image empty for Dev). HTML with Ghost image URLs: fermin-lopez-profile.ghost.html.
