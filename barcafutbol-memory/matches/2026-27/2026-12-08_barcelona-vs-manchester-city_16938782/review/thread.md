@@ -2,15 +2,15 @@
 
 Draft for @BarcaFutbolLive. Not posted; not in Typefully (the orchestrator handles that). Character counts computed in code (Python len). Charts in review/charts-x/ (3600x2025, 300 dpi).
 
-## Post 1/7 · 325 chars · image: charts-x/x-20-score-card.png
+## Post 1/7 · 306 chars · image: charts-x/x-20-score-card.png
 
 Barcelona 2-1 Manchester City 🧵
 
 Haaland headed City level at 73'. By the match clock, Raphinha scored the winner 4 minutes 58 seconds later.
 
-The goal came at the end of City's longest spell on top in the second half: every momentum reading from 73' to 78' was City's. Barça scored against the run of play, not on top of it.
+The goal came at the end of City's longest spell on top in the second half: every momentum reading from 73' to 78' was City's. Barça scored while City were on top.
 
-## Post 2/7 · 266 chars · image: charts-x/x-04-xg-race.png
+## Post 2/7 · 283 chars · image: charts-x/x-04-xg-race.png
 
 How it was won:
 
@@ -21,9 +21,9 @@ How it was won:
 → First half xG 0.79 v 0.13
 → Second half xG 0.55 v 0.69
 
-Barça built the lead before the break. City edged the second half on xG and won 8 of the 10 aerial duels.
+Barça built the lead before the break. City edged the second half on xG and won 8 of the 10 aerial duels across the match.
 
-## Post 3/7 · 340 chars · image: charts-x/x-12-shot-map.png
+## Post 3/7 · 331 chars · image: charts-x/x-12-shot-map.png
 
 The goals:
 
@@ -31,18 +31,18 @@ The goals:
 → 73' Haaland, header from a set piece, no assist, xG 0.25
 → 78' Raphinha (Olmo), left foot, xG 0.27
 
-The winner took six actions: Rodri switched it to Adeyemi on the right, Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside to Olmo, Olmo slid Raphinha in.
+The winner took six actions: Rodri found Adeyemi on the right, Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside to Olmo, Olmo slid Raphinha in.
 
-## Post 4/7 · 310 chars · image: charts-x/x-02-momentum.png
+## Post 4/7 · 340 chars · image: charts-x/x-02-momentum.png
 
-The minute that settled it.
+The 12 minutes that settled it.
 
 → 66': Maresca's triple change (Semenyo, Lewis, Cherki)
 → From 66': City 4 shots, 0.39 xG
 → From 66': Barça 2 shots, both Raphinha's, 0.36 xG
 → 73'-78': six momentum readings, six City
 
-Barça did not win back control before the winner. One clean move ≠ control, and one was enough.
+Barça did not get one positive momentum reading between 73' and the winner. One clean move ≠ control, and one was enough.
 
 ## Post 5/7 · 294 chars · image: no image
 
@@ -65,18 +65,18 @@ What the 2-1 hides:
 
 Barça won the first half clearly. The second half was close.
 
-## Post 7/7 · 297 chars · image: no image
+## Post 7/7 · 281 chars · image: no image
 
 Next: Málaga v Barça, LaLiga, Saturday 12 Dec.
 
-Lamine Yamal, Pedri and Frenkie de Jong were all listed as missing here. Flick won this with Olmo beside Rodri and Fermín, Adeyemi on the right and Raphinha through the middle, and that may be the shape he has for a while.
+Lamine Yamal, Pedri and Frenkie de Jong were all listed as missing here. Flick won this with Olmo beside Rodri and Fermín, Adeyemi on the right, Gordon on the left until 70' and Raphinha through the middle.
 
 #FCBarcelona #UCL #LaLiga
 
 ---
 
 Trace (every number recomputed from raw/ in review/checka/thread_check.py; event 16938782, https://www.sofascore.com/football/match/fc-barcelona-manchester-city/rsrgb#id:16938782):
-- Post 1: 4 min 58 s = shotmap timeSeconds Raphinha goal 4651 - Haaland goal 4353 = 298 s. 'Longest spell on top in the second half' = longest run of consecutive negative momentum.graphPoints after 45.5: 73-78 (6 readings); next longest 88-90.5 (4).
+- Post 1: 'while City were on top' = momentum 73'-78' all City. 4 min 58 s = shotmap timeSeconds Raphinha goal 4651 - Haaland goal 4353 = 298 s. 'Longest spell on top in the second half' = longest run of consecutive negative momentum.graphPoints after 45.5: 73-78 (6 readings); next longest 88-90.5 (4).
 - Post 2: statistics ALL/1ST/2ND expectedGoals, totalShotsOnGoal, shotsOnGoal, bigChanceCreated, ballPossession; aerialDuelsPercentage away 8/10.
 - Post 3: incidents goals + footballPassingNetworkAction (6 actions for 78'); xG from shotmap.
 - Post 4: from 66' = shotmap shots with time >= 66: City 4 (Cherki 67', Haaland 73', Cherki 88', Khusanov 90+2') sum xG 0.393; Barça 2 (Raphinha 68', 78') sum 0.362. Momentum 73-78 all negative.
@@ -85,3 +85,5 @@ Trace (every number recomputed from raw/ in review/checka/thread_check.py; event
 - Post 7: team nextMatches[0] = 16462535 Málaga CF v FC Barcelona, LaLiga R16, 2026-12-12T17:30Z (Saturday); lineups missingPlayers type 'missing' for Lamine Yamal, Pedri, Frenkie de Jong.
 
 Rules: 7 posts, all <= 500 chars; 1 emoji (🧵 on the opener); no '!'; no we/us/our; 3 hashtags, last post only; no 'Data:' line in posts; no score prediction or betting.
+
+Round 2 (independent check, 8 Dec): five wording fixes applied (post 1 'while City were on top'; post 2 'across the match'; post 3 'Rodri found Adeyemi'; post 4 momentum stated as the measure, header '12 minutes'; post 7 forecast removed, Gordon added).

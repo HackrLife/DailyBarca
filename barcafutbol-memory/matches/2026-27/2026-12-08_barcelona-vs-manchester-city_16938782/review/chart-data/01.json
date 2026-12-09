@@ -76,7 +76,7 @@
   "scorer": "Raphinha",
   "score": "2-1",
   "how": "Left foot · assisted by Dani Olmo",
-  "fact": "Rodri switched it to Adeyemi on the right. Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside and found Olmo, and Olmo's pass put Raphinha in. Raphinha's touchline pass and his shot are 28 metres apart.",
+  "fact": "Rodri found Adeyemi on the right. Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside and found Olmo, and Olmo's pass put Raphinha in. Raphinha's touchline pass and his shot are 28 metres apart.",
   "edit": "4 minutes 58 seconds after Haaland's equaliser, by the match clock.",
   "gk_label": "Donnarumma",
   "source": "raw/incidents.json:incidents[incidentType=goal,time=78].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/shotmap.json:shotmap[player=Raphinha,time=78]",

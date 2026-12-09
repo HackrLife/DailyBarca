@@ -164,9 +164,9 @@ RAPH_RUN_M = math.hypot((_rs["x"] - _rp["x"]) * 1.05, (_rs["y"] - _rp["y"]) * 0.
 GAP_S = CARDS[("Raphinha", 78)]["timeSeconds"] - CARDS[("Erling Haaland", 73)]["timeSeconds"]
 
 if run("01"):
-    card("01", "goal-raphinha", ("Raphinha", 78), "THE WINNER · RAPHINHA 78'", "Six actions from Rodri's switch to Raphinha's left foot",
+    card("01", "goal-raphinha", ("Raphinha", 78), "THE WINNER · RAPHINHA 78'", "Six actions from Rodri's pass to Raphinha's left foot",
          "78'", "2-1", "Left foot · assisted by Dani Olmo",
-         f"Rodri switched it to Adeyemi on the right. Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside "
+         f"Rodri found Adeyemi on the right. Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside "
          f"and found Olmo, and Olmo's pass put Raphinha in. Raphinha's touchline pass and his shot are "
          f"{cc.hu('{:.0f}', RAPH_RUN_M)} metres apart.",
          f"{GAP_S // 60} minutes {GAP_S % 60} seconds after Haaland's equaliser, by the match clock.")
