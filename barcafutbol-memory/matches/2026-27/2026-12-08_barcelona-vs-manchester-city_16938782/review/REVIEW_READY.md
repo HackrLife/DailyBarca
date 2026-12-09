@@ -5,3 +5,4 @@
 - Structure: review/structure.md (THE MOMENT); row appended to matches/STRUCTURES.csv
 - Self-checks: review/check-a.md (103 draft claims + 134 chart values from raw, 0 errors; scripts in review/checka/), review/check-b.md (re-pull diff 0, analysis, all PNGs opened, rules)
 - Gemini step NOT started; waiting for the orchestrator's all-clear.
+- 00:00Z draft updated after independent thread check: 'switch' -> 'pass/found', standfirst 'against the run of play' -> 'while City were on top'; chart 01 re-rendered.

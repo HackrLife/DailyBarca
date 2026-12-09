@@ -60,3 +60,14 @@ All four renders were opened (x-20 score card, x-04 xG race, x-12 shot map, x-02
   - Shot map: the Fermín and Raphinha labels covered other shot markers. Moved.
   - Momentum: the 66' substitution label crowded the Haaland label. Moved.
 - **Clipping:** none.
+
+## Round 2 (after the independent check)
+All 5 open errors from check-thread-independent.md are fixed, using the exact replacements given:
+
+1. "while City were on top"
+2. "across the match"
+3. "Rodri found Adeyemi"
+4. Momentum is named as the measure.
+5. The forecast is removed and Gordon added.
+
+The advisory was also applied: the post 4 header now reads "The 12 minutes that settled it." The same "switch" and "run of play" wording was corrected in the draft and in chart 01's card. All posts are 500 characters or fewer and every rule is re-checked. 0 open errors.

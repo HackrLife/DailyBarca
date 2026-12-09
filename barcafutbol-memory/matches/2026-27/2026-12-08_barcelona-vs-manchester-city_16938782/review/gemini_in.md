@@ -1,20 +1,20 @@
 # Barca beat Manchester City 2-1. Raphinha answers Haaland inside five minutes, at the end of City's best spell
 
-**Standfirst:** Haaland's header levelled it at 73'. By the match clock Raphinha's winner came 4 minutes 58 seconds later, from a six-action move that began with Rodri and ended with Olmo's pass, against the run of play
+**Standfirst:** Haaland's header levelled it at 73'. By the match clock Raphinha's winner came 4 minutes 58 seconds later, from a six-action move that began with Rodri and ended with Olmo's pass, while City were on top
 ---
 
 Rodri has the ball just inside Manchester City's half. Four minutes earlier Erling Haaland headed in from a set piece, and every reading of the game since has belonged to City. Six consecutive minutes of City pressure. A side that had spent 39 minutes defending a lead now has nothing to defend.
 
-Rodri does not play forward. He plays wide, a switch out to Karim Adeyemi on the right touchline. Adeyemi and Raphinha exchange passes down there, by the line. Then Adeyemi comes inside and finds Dani Olmo on the edge of the area, and Olmo's pass is the one City never read. Raphinha has gone from the touchline to the inside-right channel of the box. Left foot. Low, into the corner the data records as low-left, past Donnarumma.
+Rodri does not play it straight forward. He finds Karim Adeyemi out on the right. Adeyemi and Raphinha exchange passes down there, by the line. Then Adeyemi comes inside and finds Dani Olmo on the edge of the area, and Olmo's pass is the one City never read. Raphinha has gone from the touchline to the inside-right channel of the box. Left foot. Low, into the corner the data records as low-left, past Donnarumma.
 
 2-1.
 
 That is the minute that settled a Champions League night at the Spotify Camp Nou, and it is worth slowing down, because it was not the minute Barça were winning.
 
-![Goal card for Raphinha's 78th-minute winner: Rodri's switch to Adeyemi on the right, a pass exchange with Raphinha by the touchline, Adeyemi inside to Olmo, Olmo's assist and Raphinha's left-foot finish low to the left, xG 0.27 and xG on target 0.26](charts/01-goal-raphinha.png)
-*The winner, Raphinha 78': six actions from Rodri's switch to Raphinha's left foot. Barcelona 2-1 Manchester City, Champions League 26/27 league phase, 8 Dec 2026.*
+![Goal card for Raphinha's 78th-minute winner: Rodri's pass to Adeyemi on the right, a pass exchange with Raphinha by the touchline, Adeyemi inside to Olmo, Olmo's assist and Raphinha's left-foot finish low to the left, xG 0.27 and xG on target 0.26](charts/01-goal-raphinha.png)
+*The winner, Raphinha 78': six actions from Rodri's pass to Raphinha's left foot. Barcelona 2-1 Manchester City, Champions League 26/27 league phase, 8 Dec 2026.*
 
-Look at the dotted blue line first, because it is the whole goal in one stroke: Olmo's pass, from the edge of the area to the spot where Raphinha shot. Then widen out to the two grey arrows on the right touchline. Raphinha's touchline pass and his shot are 28 metres apart in the data, which is a long way to travel in a move that only has six recorded actions. The finish itself was no better than the chance. xG 0.27, xG on target 0.26. Raphinha did not need a perfect shot. He needed to be the one who got there.
+Look at the dotted blue line first, because it is the whole goal in one stroke: Olmo's pass, from the edge of the area to the spot where Raphinha shot. Then widen out to the grey arrows on the right touchline. Raphinha's touchline pass and his shot are 28 metres apart in the data, which is a long way to travel in a move that only has six recorded actions. The finish itself was no better than the chance. xG 0.27, xG on target 0.26. Raphinha did not need a perfect shot. He needed to be the one who got there.
 
 ## Thirty-Nine Minutes At 1-0, And Then Six Minutes That Belonged To City
 
@@ -179,7 +179,7 @@ Three points, and a first half that will be forgotten by the weekend.
 ![Score card: Barcelona 2-1 Manchester City at the Spotify Camp Nou, half-time 1-0, goals Fermín 34', Haaland 73', Raphinha 78'; Barcelona xG 1.34, 16 shots, 4 big chances, 58 per cent possession](charts/20-score-card.png)
 *Barcelona 2-1 Manchester City, Champions League 26/27 league phase, 8 Dec 2026.*
 
-Go back to Rodri on the ball in the 78th minute, and the minute reads differently now. City were on top. They had won the air, won the second half on xG, and brought on the better bench. What Barça still had was a structure built in the first half: Adeyemi stretching the right, Raphinha free to drift towards him, Olmo arriving between the lines. Rodri's switch went to the one side of the pitch Adeyemi had been carrying up all night. Olmo's pass went to the one player who was always going to be there.
+Go back to Rodri on the ball in the 78th minute, and the minute reads differently now. City were on top. They had won the air, won the second half on xG, and brought on the better bench. What Barça still had was a structure built in the first half: Adeyemi stretching the right, Raphinha free to drift towards him, Olmo arriving between the lines. Rodri's pass went to the one side of the pitch Adeyemi had been carrying up all night. Olmo's pass went to the one player who was always going to be there.
 
 Olmo told Goal afterwards that the team lost control a little after Haaland's goal. The momentum says the same. What it cannot show is that losing control and losing the game are different things, and the difference on Tuesday was five passes and a left foot. Maresca, for his part, felt the defeat was too much punishment for City's effort. On the second half alone, he has a case. On the whole night, Barça made more and better chances.
 

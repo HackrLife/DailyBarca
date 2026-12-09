@@ -16,3 +16,6 @@
 - **Absences:** lineups missingPlayers lists Lamine Yamal, Pedri and Frenkie de Jong, each with type "missing".
 
 The full output of `python3 review/checka/thread_check.py` is 43 OK lines, 0 errors.
+
+## Round 2 (after the independent check)
+The 5 wording fixes from check-thread-independent.md and its advisory were applied. thread_check.py was re-run: 43 checks, 0 errors. New lengths: 306, 283, 331, 340, 294, 354, 281.
