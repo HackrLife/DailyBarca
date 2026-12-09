@@ -1,0 +1,11 @@
+# Málaga CF v FC Barcelona
+- Date: 2026-12-12, kick-off 17:30 UTC (18:30 CET)
+- Competition: LaLiga 26/27
+- Round: 16
+- Venue: La Rosaleda, Malaga
+- Sofascore: https://www.sofascore.com/football/match/malaga-cf-fc-barcelona/rgbsFgb#id:16462535
+- Raw data: raw/ (zen-studio/sofascore-scraper; runs and datasets in raw/runs.md); data.json built by build_data.py
+- Preview (Ghost draft): TODO
+- Preview thread (Typefully): TODO
+- Review (Ghost draft): TODO
+- Match thread (Typefully): TODO
