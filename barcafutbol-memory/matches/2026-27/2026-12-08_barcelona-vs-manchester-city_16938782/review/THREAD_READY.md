@@ -1,6 +1,6 @@
 # THREAD READY: FC Barcelona 2-1 Manchester City (Champions League, 8 Dec 2026)
 
-Round 2: the five fixes from check-thread-independent.md and its advisory have been applied. Lead self-checks re-run: 43 checks from raw, 0 errors; lengths recounted. Full trace in thread.md.
+Round 2: the five fixes from check-thread-independent.md have been applied; text matches review/thread-final.json (Typefully draft 12519667). Lead self-checks re-run: 43 checks from raw, 0 errors; lengths recounted. Full trace in thread.md.
 
 Chart per post: 1 → charts-x/x-20-score-card.png · 2 → charts-x/x-04-xg-race.png · 3 → charts-x/x-12-shot-map.png · 4 → charts-x/x-02-momentum.png · 5-7 → no image.
 
@@ -35,9 +35,9 @@ The goals:
 
 The winner took six actions: Rodri found Adeyemi on the right, Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside to Olmo, Olmo slid Raphinha in.
 
-## 4/7 (340 chars) · charts-x/x-02-momentum.png
+## 4/7 (337 chars) · charts-x/x-02-momentum.png
 
-The 12 minutes that settled it.
+The minutes that settled it.
 
 → 66': Maresca's triple change (Semenyo, Lewis, Cherki)
 → From 66': City 4 shots, 0.39 xG

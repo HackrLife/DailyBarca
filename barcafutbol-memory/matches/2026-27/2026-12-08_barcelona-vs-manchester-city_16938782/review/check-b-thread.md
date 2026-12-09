@@ -70,4 +70,4 @@ All 5 open errors from check-thread-independent.md are fixed, using the exact re
 4. Momentum is named as the measure.
 5. The forecast is removed and Gordon added.
 
-The advisory was also applied: the post 4 header now reads "The 12 minutes that settled it." The same "switch" and "run of play" wording was corrected in the draft and in chart 01's card. All posts are 500 characters or fewer and every rule is re-checked. 0 open errors.
+The post 4 header matches the orchestrator's final text: "The minutes that settled it." The same "switch" and "run of play" wording was corrected in the draft and in chart 01's card. All posts are 500 characters or fewer and every rule is re-checked. 0 open errors.

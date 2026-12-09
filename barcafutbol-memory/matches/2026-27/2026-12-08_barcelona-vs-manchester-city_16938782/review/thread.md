@@ -33,9 +33,9 @@ The goals:
 
 The winner took six actions: Rodri found Adeyemi on the right, Adeyemi and Raphinha exchanged passes on the touchline, Adeyemi came inside to Olmo, Olmo slid Raphinha in.
 
-## Post 4/7 · 340 chars · image: charts-x/x-02-momentum.png
+## Post 4/7 · 337 chars · image: charts-x/x-02-momentum.png
 
-The 12 minutes that settled it.
+The minutes that settled it.
 
 → 66': Maresca's triple change (Semenyo, Lewis, Cherki)
 → From 66': City 4 shots, 0.39 xG
@@ -86,4 +86,4 @@ Trace (every number recomputed from raw/ in review/checka/thread_check.py; event
 
 Rules: 7 posts, all <= 500 chars; 1 emoji (🧵 on the opener); no '!'; no we/us/our; 3 hashtags, last post only; no 'Data:' line in posts; no score prediction or betting.
 
-Round 2 (independent check, 8 Dec): five wording fixes applied (post 1 'while City were on top'; post 2 'across the match'; post 3 'Rodri found Adeyemi'; post 4 momentum stated as the measure, header '12 minutes'; post 7 forecast removed, Gordon added).
+Round 2 (independent check, 8 Dec): five wording fixes applied (post 1 'while City were on top'; post 2 'across the match'; post 3 'Rodri found Adeyemi'; post 4 momentum stated as the measure, header 'The minutes that settled it.' (orchestrator's final); post 7 forecast removed, Gordon added).

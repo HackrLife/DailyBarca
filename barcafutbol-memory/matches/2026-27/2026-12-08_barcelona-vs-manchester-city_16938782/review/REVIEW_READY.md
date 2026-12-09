@@ -6,3 +6,4 @@
 - Self-checks: review/check-a.md (103 draft claims + 134 chart values from raw, 0 errors; scripts in review/checka/), review/check-b.md (re-pull diff 0, analysis, all PNGs opened, rules)
 - Gemini step NOT started; waiting for the orchestrator's all-clear.
 - 00:00Z draft updated after independent thread check: 'switch' -> 'pass/found', standfirst 'against the run of play' -> 'while City were on top'; chart 01 re-rendered.
+- Thread files now match review/thread-final.json exactly (post 4 header reverted to the orchestrator's final). Review draft + 20 charts pass self-check (103 + 134 checks, 0 errors). READY for independent Checker A and B.
