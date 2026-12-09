@@ -1,6 +1,11 @@
-# Handover: Barça v Man City preview (7 Dec 2026 run, Sydney ~10:35-11:25)
-- Ghost draft 6b15fbcc9cffff0001f9f6d5, 14 charts uploaded to Ghost, ~2,190 words body, dated 7 Dec 2026 20:00 UTC, feature_image empty (Dev adds a photo).
-- Typefully draft 12463780: PREVIEW THREAD, 5 posts, 4 charts (x-01, x-05, x-12, x-14), undated.
-- Checker A: R1 ~854 items, 4 errors; R2 ~880 items, 0 open; final copy re-check 0 open. Checker B: R1 17 errors (fresh pull: referee Turpin appointed, Bernal now doubtful); R2 2; R3 1 (thread header count) closed. Gemini: 6 wording polishes kept, everything else restored (reconcile.md).
-- Gaps: no team-level UCL season stats (team comparisons are domestic, labelled); no percentile tables (Premier League/LaLiga playerStatistics field ~928 KB, unreadable), so no pizzas, per-90 direct comparisons instead; no Koundé/Anderson/Bouaddi player pulls; press items snippet-only (Sports Mole XIs, Maresca quote, Goal/beIN/ESPN/Guardian-AOL team news not verified on page); pre-match press conferences not yet held at sweep time.
-- To check before publishing: confirm press items at source; re-pull injuries/line-ups on match day.
+# Handover, 9 Dec 2026 (Sydney) run
+
+## Review: Barça 2-1 Manchester City (UCL 26/27 R6, 8 Dec 2026)
+- Sofascore: https://www.sofascore.com/football/match/fc-barcelona-manchester-city/rsrgb#id:16938782
+- Ghost draft: https://www.barcafutbol.com/ghost/#/editor/post/6b18ab539c331e0001600cad (dated 9 Dec 2026 20:00 UTC = match day + 1; feature image empty for Dev)
+- 2,828 words, 20 charts, structure THE MOMENT (first chart: Raphinha goal card)
+- Checks: writer self-check (103 claims + 134 chart values); independent Checker A (214 items, 4 open errors fixed); independent Checker B (fresh re-pull run CkfgGX6IU3aKT2qeW, 0 diffs; 9 open errors fixed incl. ~25 chart walk-throughs); Gemini reconciled (8 additions reversed); final independent check (236 items, 4 wording/attribution errors fixed by the orchestrator, verbatim).
+- Gaps: no per-player heatmaps (playerDetails over 256 KB, two attempts); no UCL table pulled; press items snippet-only (Olmo via Goal, Maresca via EFE paraphrased, no direct quotes).
+
+## Match thread
+- Typefully draft 12519667 (undated): https://typefully.com/?d=12519667&a=123445, 7 posts, charts on posts 1-4 (score card, xG race, shot map, momentum). Independent check: 5 wording fixes applied. Saved ~3h after the final whistle.
