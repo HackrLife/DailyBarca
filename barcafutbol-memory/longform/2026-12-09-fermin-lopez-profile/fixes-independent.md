@@ -32,3 +32,6 @@ Applied to draft.md (with trace comments) and final.md; verified_clean.md, fermi
 ## Re-check
 checks/checker_a.py (raw-only recompute) on new final.md and all 12 chart-data files: 164 PASS, 0 FAIL, no unmapped numeric tokens (checks/check-a-independent-fixes-run.txt); draft.md also 0 FAIL. New checks added: 0.86 near-ties, 9 regains, 24/25 xG+xA 0.71, pull size 11, the three named squad players not pulled. "Sofascore" in final.md/html/md: 0; "Barca's": 0. Words: about 2,910.
 Not re-run: the independent checker agents (orchestrator).
+
+## Round 2 fixes (orchestrator)
+Applied the 4 open errors from check-round2.md verbatim, with one wording tweak: Pedri's 0.24 xA per 90 is 'almost level with Fermín's 0.25' (0.242 v 0.247; chart-data/12). checks/checker_a.py re-run on the revised files: FAILURES: 0.

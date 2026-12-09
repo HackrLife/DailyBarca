@@ -111,14 +111,14 @@ The split is unusually clean: 467 minutes at home and 467 away. He has actually 
 
 Now for the costs.
 
-![Possession lost per 90, pass accuracy and ball recoveries per 90 for Barcelona's nine attackers and midfielders with 450+ LaLiga minutes](charts/10-the-cost.png)
+![Possession lost per 90, pass accuracy and ball recoveries per 90 for nine Barcelona attacking and central players with 450+ LaLiga minutes](charts/10-the-cost.png)
 *Ball losses, pass accuracy and recoveries, LaLiga 26/27. Sorted by possession lost per 90.*
 
 He loses the ball 13.9 times per 90, third-most of the nine, behind Lamine and Adeyemi. His pass accuracy of 85.8% ranks sixth, and his 2.79 ball recoveries per 90 sit with the wide forwards, nowhere near Pedri's 7.83 or Rodri's 6.22. He wins 44.8% of his duels, has been dispossessed 17 times and has committed 24 fouls.
 
 Some of that is simply the job. A player who tries the forward pass and the run into the box will naturally lose the ball more than one who recycles it. Some of it is not.
 
-The discipline is the part that truly cost Barcelona. He has four yellow cards and a red in LaLiga. The red came from the bench against Villarreal on 22 November, after he had been substituted, for protesting to the fourth official, as Goal reported, and it brought a two-match domestic ban, which stood after the Competition Committee rejected the club's appeal, according to SI and Comuniate. His match list shows the gap: after Villarreal his next LaLiga game was Celta on 5 December, with only the Champions League trip to Sabah in between. It cost us two league games.
+The discipline is the part that cost him. He has four yellow cards and a red in LaLiga. The red came from the bench against Villarreal on 22 November, after he had been substituted, for protesting to the fourth official, as Goal reported, and it brought a two-match domestic ban, which stood after the Competition Committee rejected the club's appeal, according to SI. His match list shows the gap: after Villarreal his next LaLiga game was Celta on 5 December, with only the Champions League trip to Sabah in between. It cost him two league games, both of which Barcelona won without him.
 
 His one error leading to a goal belongs here too, in fairness. And there is one more lens, drawn from a different kind of number.
 
@@ -131,10 +131,10 @@ The attribute scores sketch the same player from a different angle. Creativity h
 
 Picture the attack as a map of what each player's chances are worth.
 
-![Expected goals per 90 against expected assists per 90 for Barcelona's nine attackers and midfielders with 450+ LaLiga minutes](charts/12-creator-finisher.png)
-*xG per 90 against xA per 90, Barcelona players with 450+ LaLiga minutes, LaLiga 26/27.*
+![Expected goals per 90 against expected assists per 90 for nine Barcelona attacking and central players with 450+ LaLiga minutes](charts/12-creator-finisher.png)
+*xG per 90 against xA per 90, nine Barcelona attacking and central players with 450+ LaLiga minutes, LaLiga 26/27.*
 
-Raphinha is the finisher, on 1.24 xG per 90. Lamine and Olmo are the creators, on 0.44 and 0.43 xA per 90. Pedri and Rodri create little of either, as controllers should. Fermín is in between: 0.44 xG and 0.25 xA per 90, neither a pure finisher nor a pure creator.
+Raphinha is the finisher, on 1.24 xG per 90. Lamine and Olmo are the creators, on 0.44 and 0.43 xA per 90. Rodri creates little of either, as a controller should, and Pedri barely shoots (0.06 xG per 90), though his 0.24 xA per 90 is almost level with Fermín's 0.25. Fermín is in between: 0.44 xG and 0.25 xA per 90, neither a pure finisher nor a pure creator.
 
 That balance is his fit. With Lamine on the right touchline he becomes the second runner, the man arriving in the box when Lamine's pass comes in, which is exactly how the second goal against Alavés was made. With Raphinha he becomes a supplier — both of his assists in that game went to the Brazilian. And behind him sit the set's two leading ball-winners, Pedri and Rodri, on 7.83 and 6.22 recoveries per 90: the cover that makes his 13.9 losses per 90 affordable.
 
