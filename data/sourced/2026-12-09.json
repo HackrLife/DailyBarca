@@ -1,0 +1,2271 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T17:58:21.216168+00:00",
+  "source_pool": 50,
+  "articles_kept": 253,
+  "clusters": 200,
+  "failed_sources": [
+    "UEFA – Barcelona",
+    "LaLiga – Barcelona",
+    "Reuters",
+    "Associated Press",
+    "ESPN",
+    "Sky Sports",
+    "CBS Sports",
+    "FOX Sports",
+    "The Independent",
+    "Goal",
+    "Football España",
+    "Get Spanish Football News",
+    "Barça News Network",
+    "SPORT",
+    "Esport3",
+    "RAC1",
+    "Cadena SER",
+    "AS",
+    "Relevo",
+    "El Periódico",
+    "El Nacional",
+    "Món Esport",
+    "Onda Cero",
+    "COPE",
+    "FotMob",
+    "Sofascore",
+    "FBref",
+    "WhoScored",
+    "Transfermarkt",
+    "OneFootball",
+    "LiveScore",
+    "Opta Analyst"
+  ],
+  "stories": [
+    {
+      "headline": "Records Tumble for Raphinha, Hansi Flick in Barcelona’s Win Over Man City",
+      "summary": "Records Tumble for Raphinha, Hansi Flick in Barcelona’s Win Over Man City",
+      "source_count": 4,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/raphinha-barcelona-legend-champions-league-winner-man-city",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/raphinha-barcelona-legend-champions-league-winner-man-city",
+          "tier": "volume"
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140320/four-talking-points-man-city-raphinha?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140320/four-talking-points-man-city-raphinha",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Records Tumble for Raphinha, Hansi Flick in Barcelona’s Win Over Man City",
+          "url": "https://www.si.com/soccer/raphinha-barcelona-legend-champions-league-winner-man-city",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Records Tumble for Raphinha, Hansi Flick in Barcelona’s Win Over Man City",
+          "url": "https://www.si.com/soccer/raphinha-barcelona-legend-champions-league-winner-man-city",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 17h Four talking points from Barcelona 2-1 Man City as Raphinha secures key win A great win for Hansi Flick’s men.",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140320/four-talking-points-man-city-raphinha?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Four talking points from Barcelona 2-1 Man City as Raphinha secures key winFour talking points from Barcelona 2-1 Man City as Raphinha secures key win",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140320/four-talking-points-man-city-raphinha",
+          "summary": "Barcelona saw off the challenge of Manchester City in the Champions League on Tuesday at Camp Nou, with Fermin Lopez and Raphinha both on target for the Catalans. Let’s take a look at three talking points from the game… Front foot, all-out attack from Barca This was a game where Barca showcased exactly what they […]Barcelona saw off the challenge of Manchester City in the Champions League on Tuesd",
+          "published": "2026-12-08T18:00:00-05:002026-12-08T18:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona Player Ratings vs. Man City: Raphinha Lifts Undermanned Hosts in Vital Test",
+      "summary": "Barcelona Player Ratings vs. Man City: Raphinha Lifts Undermanned Hosts in Vital Test",
+      "source_count": 3,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-man-city-12-8-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/adeyemi-8-5-raphinha-9-barcelona-2-1-manchester-city-player-ratings/",
+          "tier": "specialist"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140330/winners-losers-player-ratings-raphinha-winner-man-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Player Ratings vs. Man City: Raphinha Lifts Undermanned Hosts in Vital Test",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-man-city-12-8-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Adeyemi 8.5, Raphinha 9 | Barcelona 2-1 Manchester City: Player Ratings",
+          "url": "https://barcauniversal.com/adeyemi-8-5-raphinha-9-barcelona-2-1-manchester-city-player-ratings/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona winners, losers and player ratings as Raphinha winner downs Man CityBarcelona winners, losers and player ratings as Raphinha winner downs Man City",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140330/winners-losers-player-ratings-raphinha-winner-man-city",
+          "summary": "Barcelona saw off Manchester City 2-1 in the Champions League on Tuesday night thanks to goals from Fermin Lopez and Raphinha. Erling Haaland was on the scoresheet for the visitors but couldn’t do enough to stop Barcelona taking three important points. Time to check out the winners and losers from the game and find out […]Barcelona saw off Manchester City 2-1 in the Champions League on Tuesday nig",
+          "published": "2026-12-09T04:00:00-05:002026-12-09T04:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Champions League Predictions 12/8: Barcelona Host Man City, Man Utd Aiming to Build Momentum",
+      "summary": "Champions League Predictions 12/8: Barcelona Host Man City, Man Utd Aiming to Build Momentum",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/champions-league-predictions-12-8-26-barcelona-man-city-man-utd",
+          "tier": "volume"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/barcelona-vs-man-city-champions-league-preview-predictions-team-news-and-tv-info",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Champions League Predictions 12/8: Barcelona Host Man City, Man Utd Aiming to Build Momentum",
+          "url": "https://www.si.com/soccer/champions-league-predictions-12-8-26-barcelona-man-city-man-utd",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Man City: Champions League preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-man-city-champions-league-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Celta Vigo: La Liga preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-celta-vigo-la-liga-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Atlético Madrid: La Liga preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-atletico-madrid-la-liga-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Report – How Barcelona defender prepared for his duel with Man City superstar in 2-1 win barcauniversal.com 2h",
+      "summary": "Bleacher Report Report – How Barcelona defender prepared for his duel with Man City superstar in 2-1 win barcauniversal.com 2h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://barcauniversal.com/report-how-barcelona-defender-prepared-for-his-duel-with-man-city-superstar-in-2-1-win/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/report-how-barcelona-defender-prepared-for-his-duel-with-man-city-superstar-in-2-1-win/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Report – How Barcelona defender prepared for his duel with Man City superstar in 2-1 win barcauniversal.com 2h",
+          "url": "https://barcauniversal.com/report-how-barcelona-defender-prepared-for-his-duel-with-man-city-superstar-in-2-1-win/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Juventus contact Jorge Mendes over potential January move for Barcelona defender barcauniversal.com 3h",
+          "url": "https://barcauniversal.com/juventus-contact-jorge-mendes-over-potential-january-move-for-barcelona-defender/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Report – How Barcelona defender prepared for his duel with Man City superstar in 2-1 win",
+          "url": "https://barcauniversal.com/report-how-barcelona-defender-prepared-for-his-duel-with-man-city-superstar-in-2-1-win/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Juventus contact Jorge Mendes over potential January move for Barcelona defender",
+          "url": "https://barcauniversal.com/juventus-contact-jorge-mendes-over-potential-january-move-for-barcelona-defender/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona vs. Man City Predictions: Heavyweights Clash on Rodri’s Reunion",
+      "summary": "Barcelona vs. Man City Predictions: Heavyweights Clash on Rodri’s Reunion",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-vs-man-city-predictions-champions-league-12-8-26",
+          "tier": "volume"
+        },
+        {
+          "name": "BarçaBlog",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs. Man City Predictions: Heavyweights Clash on Rodri’s Reunion",
+          "url": "https://www.si.com/soccer/barcelona-vs-man-city-predictions-champions-league-12-8-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Man City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & PredictionsMan City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "summary": "On episode 882, Dan is joined by Crunk from Shades of Blue ahead of Tuesday’s Champions League match-up with Manchester City. They talk about the threat of Erling Haaland, the highs and lows of the post-Guardiola era, and line-up predictions based on all the Barcelona absences. Check out the Euskobarça feature on Patreon! New Store! […] The post Man City Cometh | Barcelona vs. City Preview | Tacti",
+          "published": "Mon, 07 Dec 2026 21:20:08 +0000Mon, 07 Dec 2026 21:20:08 +0000"
+        },
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & PredictionsRound Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions",
+          "summary": "On episode 878, Dan is joined again by Jeremy Beren ahead of Wednesday’s match-up with Atlético Madrid. They talk about the return of Cuti Romero, the handling of Pablo Barrios, and some thoughts about the U-17 World Cup. New Store! – HERE Join the Discord server! The post Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions appeared first on BarcaBlog . On",
+          "published": "Tue, 01 Dec 2026 05:04:03 +0000Tue, 01 Dec 2026 05:04:03 +0000"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 16h How did you rate Rodri’s performance for Barcelona vs Man City in the Champions League? Tell us what you think.",
+      "summary": "www.barcablaugranes.com • 16h How did you rate Rodri’s performance for Barcelona vs Man City in the Champions League? Tell us what you think.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140364/hrate-rodri-vs-man-city-in-the-champions-league?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140364/hrate-rodri-vs-man-city-in-the-champions-league",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 16h How did you rate Rodri’s performance for Barcelona vs Man City in the Champions League? Tell us what you think.",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140364/hrate-rodri-vs-man-city-in-the-champions-league?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 19h Barcelona 2-1 Manchester City, Champions League: Recap Three massive points",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140318/barcelona-manchester-city-champions-league-final-score-match-report-recap-reactions?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "How did you rate Rodri’s performance for Barcelona vs Man City in the Champions League?How did you rate Rodri’s performance for Barcelona vs Man City in the Champions League?",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140364/hrate-rodri-vs-man-city-in-the-champions-league",
+          "summary": "Barcelona midfielder Rodri came up against his former side Manchester City in the Champions League on Tuesday night and played a key role in his team’s 2-1 victory at Camp Nou. This game was exactly the sort of match that Rodri was brought to the Camp Nou for in the summer and he certainly didn’t […]Barcelona midfielder Rodri came up against his former side Manchester City in the Champions League ",
+          "published": "2026-12-08T20:00:00-05:002026-12-08T20:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Gavi, Martin start in a 4-2-3-1: How Barcelona can line up against Manchester City",
+      "summary": "Gavi, Martin start in a 4-2-3-1: How Barcelona can line up against Manchester City",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/gavi-martin-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-manchester-city/",
+          "tier": "specialist"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/seven-absentees-how-hansi-flick-can-solve-barcelona-s-midfield-crisis-against-manchester-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Gavi, Martin start in a 4-2-3-1: How Barcelona can line up against Manchester City",
+          "url": "https://barcauniversal.com/gavi-martin-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-manchester-city/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Adeyemi, Gavi start in a 4-2-3-1: How Barcelona can line up against Celta Vigo",
+          "url": "https://barcauniversal.com/adeyemi-gavi-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-celta-vigo/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Seven absentees: How Hansi Flick can solve Barcelona's midfield crisis against Manchester City",
+          "url": "https://everythingbarca.com/seven-absentees-how-hansi-flick-can-solve-barcelona-s-midfield-crisis-against-manchester-city",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Three talking points ahead of Barcelona vs Manchester City | UEFA Champions League",
+      "summary": "Three talking points ahead of Barcelona vs Manchester City | UEFA Champions League",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-barcelona-vs-manchester-city-uefa-champions-league/",
+          "tier": "specialist"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261208/208701/fc-barcelona-manchester-city-champions-league-ca-en-directo-ctx.htmlhttps://www.lavanguardia.com/deportes/futbol/20261208/208701/fc-barcelona-manchester-city-champions-league-ca-en-directo-ctx.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Three talking points ahead of Barcelona vs Manchester City | UEFA Champions League",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-barcelona-vs-manchester-city-uefa-champions-league/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "FC Barcelona – Manchester City el partido de fútbol de F. Grupos - Jornada 6 de la Champions League, en directo FC Barcelona – Manchester City el partido de fútbol de F. Grupos - Jornada 6 de la Champions League, en directo",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261208/208701/fc-barcelona-manchester-city-champions-league-ca-en-directo-ctx.htmlhttps://www.lavanguardia.com/deportes/futbol/20261208/208701/fc-barcelona-manchester-city-champions-league-ca-en-directo-ctx.html",
+          "summary": "Sigue en directo el partido de fútbol de la Champions League entre FC Barcelona y Manchester City Sigue en directo el partido de fútbol de la Champions League entre FC Barcelona y Manchester City",
+          "published": "08 Dec 2026 20:30:00 +010008 Dec 2026 20:30:00 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Barcelona 2-1 Manchester City | Resultado, goles, declaraciones y la última hora del partido de la Champions League Barcelona 2-1 Manchester City | Resultado, goles, declaraciones y la última hora del partido de la Champions League",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261208/11703191/barcelona-manchester-city-champions-league-partido-futbol-hoy-en-directo.htmlhttps://www.lavanguardia.com/deportes/futbol/20261208/11703191/barcelona-manchester-city-champions-league-partido-futbol-hoy-en-directo.html",
+          "summary": "Revive el directo del Barcelona 2-1 Manchester City, correspondiente a la 6ª jornada de la Champions Revive el directo del Barcelona 2-1 Manchester City, correspondiente a la 6ª jornada de la Champions",
+          "published": "08 Dec 2026 19:32:08 +010008 Dec 2026 19:32:08 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "El 1x1 del City ante el Barça El 1x1 del City ante el Barça",
+      "summary": "Donnarumma Importante Donnarumma Importante",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260805/1x1-city-barca.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260805/1x1-city-barca.html",
+          "tier": "local"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703409/notas-jugadores-barca-manchester-city.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703409/notas-jugadores-barca-manchester-city.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "El 1x1 del City ante el Barça El 1x1 del City ante el Barça",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260805/1x1-city-barca.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260805/1x1-city-barca.html",
+          "summary": "Donnarumma Importante Donnarumma Importante",
+          "published": "09 Dec 2026 00:02:38 +010009 Dec 2026 00:02:38 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Las notas de los jugadores del Barça ante el Manchester City Las notas de los jugadores del Barça ante el Manchester City",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703409/notas-jugadores-barca-manchester-city.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703409/notas-jugadores-barca-manchester-city.html",
+          "summary": "El conjunto blaugrana rozó el excelente en el triunfo contra los ingleses El conjunto blaugrana rozó el excelente en el triunfo contra los ingleses",
+          "published": "08 Dec 2026 23:58:59 +010008 Dec 2026 23:58:59 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Rodri se reencuentra con su pasado ante el Manchester City Rodri se reencuentra con su pasado ante el Manchester City",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703082/rodri-reencuentra-pasado-manchester-city.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261208/11703082/rodri-reencuentra-pasado-manchester-city.html",
+          "summary": "El centrocampista del Barça se enfrenta por primera vez al equipo en el que pasó siete temporadas y con el que deslumbró y conquistó la Champions El centrocampista del Barça se enfrenta por primera vez al equipo en el que pasó siete temporadas y con el que deslumbró y conquistó la Champions",
+          "published": "08 Dec 2026 07:42:35 +010008 Dec 2026 07:42:35 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "Raphinha sinks Manchester City after Haaland makes impression at BarcelonaRaphinha sinks Manchester City after Haaland makes impression at Barcelona",
+      "summary": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a ",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-reporthttps://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+          "tier": "major"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261208/11702913/barca-manchester-city-champions-duelos-raphinha-9-desencadenado-amenaza-manchester-city-haaland.htmlhttps://www.lavanguardia.com/deportes/futbol/20261208/11702913/barca-manchester-city-champions-duelos-raphinha-9-desencadenado-amenaza-manchester-city-haaland.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha sinks Manchester City after Haaland makes impression at BarcelonaRaphinha sinks Manchester City after Haaland makes impression at Barcelona",
+          "url": "https://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-reporthttps://www.theguardian.com/football/2026/dec/08/barcelona-manchester-city-champions-league-match-report",
+          "summary": "The best striker in the world isn’t even a striker, or so it goes, but there is still no stopping him. On the night when Erling Haaland made his Camp Nou debut and did what he does everywhere, scoring his 63rd Champions League goal in 63 games, it was not enough for Manchester City to beat Barcelona for the first time. The Norwegian’s header gave them hope with 18 minutes left, ­confirmation of a ",
+          "published": "Tue, 08 Dec 2026 22:05:59 GMTTue, 08 Dec 2026 22:05:59 GMT"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Raphinha, el ‘9’ desencadenado que amenaza al Manchester City de Haaland Raphinha, el ‘9’ desencadenado que amenaza al Manchester City de Haaland",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261208/11702913/barca-manchester-city-champions-duelos-raphinha-9-desencadenado-amenaza-manchester-city-haaland.htmlhttps://www.lavanguardia.com/deportes/futbol/20261208/11702913/barca-manchester-city-champions-duelos-raphinha-9-desencadenado-amenaza-manchester-city-haaland.html",
+          "summary": "El delantero es el máximo goleador de las cinco grandes Ligas europeas con 25 tantos El delantero es el máximo goleador de las cinco grandes Ligas europeas con 25 tantos",
+          "published": "08 Dec 2026 06:00:00 +010008 Dec 2026 06:00:00 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "‘Dreams’—Arsenal, Barcelona Striker Target Confirms Stance on January Transfer",
+      "summary": "‘Dreams’—Arsenal, Barcelona Striker Target Confirms Stance on January Transfer",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/arsenal-barcelona-striker-target-stance-january-transfer",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/arsenal-barcelona-striker-target-stance-january-transfer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Dreams’—Arsenal, Barcelona Striker Target Confirms Stance on January Transfer",
+          "url": "https://www.si.com/soccer/arsenal-barcelona-striker-target-stance-january-transfer",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Dreams’—Arsenal, Barcelona Striker Target Confirms Stance on January Transfer",
+          "url": "https://www.si.com/soccer/arsenal-barcelona-striker-target-stance-january-transfer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Transfer Rumors: Barcelona Join Fernandes Race; Real Madrid Set Vinicius Jr Price",
+      "summary": "Transfer Rumors: Barcelona Join Fernandes Race; Real Madrid Set Vinicius Jr Price",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-fernandes-race-real-madrid-vinicius-jr-price",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-fernandes-race-real-madrid-vinicius-jr-price",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Barcelona Join Fernandes Race; Real Madrid Set Vinicius Jr Price",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-fernandes-race-real-madrid-vinicius-jr-price",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Barcelona Join Fernandes Race; Real Madrid Set Vinicius Jr Price",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-fernandes-race-real-madrid-vinicius-jr-price",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Enzo Maresca Addresses Erling Haaland’s Man City Future Amid Rampant Barcelona Links",
+      "summary": "Enzo Maresca Addresses Erling Haaland’s Man City Future Amid Rampant Barcelona Links",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/enzo-maresca-addresses-erling-haaland-future-barcelona-links",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/enzo-maresca-addresses-erling-haaland-future-barcelona-links",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Enzo Maresca Addresses Erling Haaland’s Man City Future Amid Rampant Barcelona Links",
+          "url": "https://www.si.com/soccer/enzo-maresca-addresses-erling-haaland-future-barcelona-links",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Enzo Maresca Addresses Erling Haaland’s Man City Future Amid Rampant Barcelona Links",
+          "url": "https://www.si.com/soccer/enzo-maresca-addresses-erling-haaland-future-barcelona-links",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Man City",
+      "summary": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Man City",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/why-lamine-yamal-isnt-playing-barcelona-vs-man-city-12-8-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/how-hansi-flick-should-line-up-barcelona-vs-celta-vigo-without-lamine-yamal-adeyemi",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Why Lamine Yamal Isn’t Playing for Barcelona vs. Man City",
+          "url": "https://www.si.com/soccer/why-lamine-yamal-isnt-playing-barcelona-vs-man-city-12-8-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "How Barcelona should line up against Celta without Lamine Yamal (and why Adeyemi has a Man City audition)",
+          "url": "https://everythingbarca.com/how-hansi-flick-should-line-up-barcelona-vs-celta-vigo-without-lamine-yamal-adeyemi",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "How Raphinha Compares to Lionel Messi, Barcelona Legends After 100 Goals",
+      "summary": "How Raphinha Compares to Lionel Messi, Barcelona Legends After 100 Goals",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/how-raphinha-compares-lionel-messi-barcelona-legends-100-goals",
+          "tier": "volume"
+        },
+        {
+          "name": "Football365",
+          "url": "https://www.planetfootball.com/barcelona/raphinha-100-barcelona-goals-messi-suarez-neymar-lewandowski#new_tab",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "How Raphinha Compares to Lionel Messi, Barcelona Legends After 100 Goals",
+          "url": "https://www.si.com/soccer/how-raphinha-compares-lionel-messi-barcelona-legends-100-goals",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Which Barcelona legends scored 100 club goals quicker than Raphinha?",
+          "url": "https://www.planetfootball.com/barcelona/raphinha-100-barcelona-goals-messi-suarez-neymar-lewandowski#new_tab",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Transfer Rumors: Barcelona Approach Van Dijk; Sesko Offered Man Utd Exit",
+      "summary": "Transfer Rumors: Barcelona Approach Van Dijk; Sesko Offered Man Utd Exit",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-approach-van-dijk-sesko-offered-man-utd-exit",
+          "tier": "volume"
+        },
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/virgil-van-dijk-offered-barcelona-shock-exit-set-liverpool-fumble",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Barcelona Approach Van Dijk; Sesko Offered Man Utd Exit",
+          "url": "https://www.si.com/soccer/transfer-rumors-barcelona-approach-van-dijk-sesko-offered-man-utd-exit",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Virgil van Dijk offered to Barcelona with shock exit set after Liverpool fumble",
+          "url": "https://www.football365.com/news/virgil-van-dijk-offered-barcelona-shock-exit-set-liverpool-fumble",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona’s Injury Woes Deepen After Key Starter Ruled Out of Man City Clash",
+      "summary": "Barcelona’s Injury Woes Deepen After Key Starter Ruled Out of Man City Clash",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-injury-woes-key-starter-out-man-city-clash",
+          "tier": "volume"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/barcelona-vs-feyenoord-injury-news-as-8-ruled-out-and-2-doubts-01m20ny6e8c4",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona’s Injury Woes Deepen After Key Starter Ruled Out of Man City Clash",
+          "url": "https://www.si.com/soccer/barcelona-injury-woes-key-starter-out-man-city-clash",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Feyenoord injury news as 8 ruled out and 2 doubts",
+          "url": "https://everythingbarca.com/barcelona-vs-feyenoord-injury-news-as-8-ruled-out-and-2-doubts-01m20ny6e8c4",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress www.barcablaugranes.com 41m",
+      "summary": "Bleacher Report Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress www.barcablaugranes.com 41m",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140221/hansi-flick-europes-most-exciting-attack-and-a-defence-still-in-progress?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140221/hansi-flick-europes-most-exciting-attack-and-a-defence-still-in-progress",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress www.barcablaugranes.com 41m",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140221/hansi-flick-europes-most-exciting-attack-and-a-defence-still-in-progress?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progressBarcelona under Hansi Flick: Europe’s most exciting attack and a defence still in progress",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140221/hansi-flick-europes-most-exciting-attack-and-a-defence-still-in-progress",
+          "summary": "Barcelona under Hansi Flick have given fans plenty of reasons to be optimistic. The team is scoring freely, the summer signings have settled in, and the academy keeps on delivering. Still, one area that needs a bit more work is the often-criticized defense. While I believe Flick deserves more credit for what he’s achieved with […]Barcelona under Hansi Flick have given fans plenty of reasons to be ",
+          "published": "2026-12-09T12:00:00-05:002026-12-09T12:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 3h ‘What they were missing’ - Thierry Henry hails Rodri after Barcelona beat Man City The midfielder enjoyed himself against his former side.",
+      "summary": "www.barcablaugranes.com • 3h ‘What they were missing’ - Thierry Henry hails Rodri after Barcelona beat Man City The midfielder enjoyed himself against his former side.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140414/thierry-henry-hails-rodri-after-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140414/thierry-henry-hails-rodri-after-man-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 3h ‘What they were missing’ - Thierry Henry hails Rodri after Barcelona beat Man City The midfielder enjoyed himself against his former side.",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140414/thierry-henry-hails-rodri-after-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "‘What they were missing’ – Thierry Henry hails Rodri after Barcelona beat Man City‘What they were missing’ – Thierry Henry hails Rodri after Barcelona beat Man City",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140414/thierry-henry-hails-rodri-after-man-city",
+          "summary": "Former Barcelona striker Thierry Henry has hailed Rodri and thinks the midfielder is the player the Catalans have been missing. Rodri impressed during Barcelona’s 2-1 win over Manchester City in the Champions League on Tuesday, with Henry saying he’s exactly what’s been needed at Camp Nou. “When Rodri is on the field yes, I think […]Former Barcelona striker Thierry Henry has hailed Rodri and think",
+          "published": "2026-12-09T09:00:00-05:002026-12-09T09:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 4h ‘A big step forward’ - Hansi Flick reacts to Barcelona’s win over Man City The coach was happy with the Champions League victory.",
+      "summary": "www.barcablaugranes.com • 4h ‘A big step forward’ - Hansi Flick reacts to Barcelona’s win over Man City The coach was happy with the Champions League victory.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 4h ‘A big step forward’ - Hansi Flick reacts to Barcelona’s win over Man City The coach was happy with the Champions League victory.",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "‘A big step forward’ – Hansi Flick reacts to Barcelona’s win over Man City‘A big step forward’ – Hansi Flick reacts to Barcelona’s win over Man City",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city",
+          "summary": "Barcelona boss Hansi Flick was proud of his team’s performance against Manchester City in the Champions League following their 2-1 victory at Camp Nou. The German boss said afterwards he felt it was a “big step forwards” for his side as they beat the 2023 European champions. “We defended very well, we had a bit […]Barcelona boss Hansi Flick was proud of his team’s performance against Manchester Ci",
+          "published": "2026-12-09T07:00:00-05:002026-12-09T07:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 9h Raphinha reveals what Erling Haaland told him after Barcelona beat Man City There’s a lot of respect between the two goal machines.",
+      "summary": "www.barcablaugranes.com • 9h Raphinha reveals what Erling Haaland told him after Barcelona beat Man City There’s a lot of respect between the two goal machines.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140397/raphinha-erling-haaland-told-him-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140397/raphinha-erling-haaland-told-him-man-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 9h Raphinha reveals what Erling Haaland told him after Barcelona beat Man City There’s a lot of respect between the two goal machines.",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140397/raphinha-erling-haaland-told-him-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha reveals what Erling Haaland told him after Barcelona beat Man CityRaphinha reveals what Erling Haaland told him after Barcelona beat Man City",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140397/raphinha-erling-haaland-told-him-man-city",
+          "summary": "Raphinha and Erling Haaland enjoyed a chat after the full time whistle at Camp Nou on Tuesday night. Both men scored in the Champions League encounter but it was Raphinha and Barcelona who took all three points in a 2-1 victory. The Brazil captain’s goal was his 26th of the season and continues his incredible […]Raphinha and Erling Haaland enjoyed a chat after the full time whistle at Camp Nou on ",
+          "published": "2026-12-09T03:00:00-05:002026-12-09T03:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 16h Fermin Lopez denies celebration was aimed at Jose Mourinho after scoring for Barcelona vs Man City A curious moment during the match.",
+      "summary": "www.barcablaugranes.com • 16h Fermin Lopez denies celebration was aimed at Jose Mourinho after scoring for Barcelona vs Man City A curious moment during the match.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140374/fermin-lopez-celebration-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140374/fermin-lopez-celebration-man-city",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 16h Fermin Lopez denies celebration was aimed at Jose Mourinho after scoring for Barcelona vs Man City A curious moment during the match.",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140374/fermin-lopez-celebration-man-city?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Fermin Lopez denies celebration was aimed at Jose Mourinho after scoring for Barcelona vs Man CityFermin Lopez denies celebration was aimed at Jose Mourinho after scoring for Barcelona vs Man City",
+          "url": "https://www.barcablaugranes.com/barcelona-uefa-champions-league/140374/fermin-lopez-celebration-man-city",
+          "summary": "Fermin Lopez scored Barcelona’s opening goal against Manchester City and proceeded to celebrate with a ‘shush’ celebration. The midfielder raised his fingers to his lips and then added a talking gesture after making it 1-0 to his side during Tuesday’s 2-1 victory at Camp Nou in the Champions League. Lopez was asked after the game […]Fermin Lopez scored Barcelona’s opening goal against Manchester C",
+          "published": "2026-12-08T19:00:00-05:002026-12-08T19:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo WinRaphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo Win",
+      "summary": "On episode 881, a heavily rotated Barcelona didn’t blow away Celta de Vigo at first, but Gavi’s glorious goal opened up the opposition and Hansi Flick’s men were off to the races. Plus, Raphinha arrived from the bench to score his 100th goal for the club with another brace. Check out the Euskobarça feature on […] The post Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Ce",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BarçaBlog",
+          "url": "https://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-winhttps://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win",
+          "tier": "specialist"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/5-things-that-stood-out-barcelona-4-1-celta-vigo-pedri-injury-gavi-raphinha",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo WinRaphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo Win",
+          "url": "https://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-winhttps://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win",
+          "summary": "On episode 881, a heavily rotated Barcelona didn’t blow away Celta de Vigo at first, but Gavi’s glorious goal opened up the opposition and Hansi Flick’s men were off to the races. Plus, Raphinha arrived from the bench to score his 100th goal for the club with another brace. Check out the Euskobarça feature on […] The post Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Ce",
+          "published": "Sun, 06 Dec 2026 02:55:40 +0000Sun, 06 Dec 2026 02:55:40 +0000"
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Pedri injury scare, Gavi's emotional return, and Raphinha's 100th goal: 5 takeaways from Barcelona vs. Celta",
+          "url": "https://everythingbarca.com/5-things-that-stood-out-barcelona-4-1-celta-vigo-pedri-injury-gavi-raphinha",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Maresca: \"El Barça es candidato a ganar la Champions, un equipazo\" Maresca: \"El Barça es candidato a ganar la Champions, un equipazo\"",
+      "summary": "Enzo Maresca , entrenador del Manchester City , se fue del Spotify Camp Nou con orgullo por el rendimiento de sus jugadores, pero decepcionado con la derrota contra un Barça que ve como uno de los grandes favoritos a poder conquistar el título de la Champions League a final de temporada. Enzo Maresca , entrenador del Manchester City , se fue del Spotify Camp Nou con orgullo por el rendimiento de s",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260806/maresca-barca-candidato-ganar-champions-equipazo.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260806/maresca-barca-candidato-ganar-champions-equipazo.html",
+          "tier": "local"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261207/11702772/maresca-barca-mejores-mundo-favorito-ganar-champions.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261207/11702772/maresca-barca-mejores-mundo-favorito-ganar-champions.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "Maresca: \"El Barça es candidato a ganar la Champions, un equipazo\" Maresca: \"El Barça es candidato a ganar la Champions, un equipazo\"",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260806/maresca-barca-candidato-ganar-champions-equipazo.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260806/maresca-barca-candidato-ganar-champions-equipazo.html",
+          "summary": "Enzo Maresca , entrenador del Manchester City , se fue del Spotify Camp Nou con orgullo por el rendimiento de sus jugadores, pero decepcionado con la derrota contra un Barça que ve como uno de los grandes favoritos a poder conquistar el título de la Champions League a final de temporada. Enzo Maresca , entrenador del Manchester City , se fue del Spotify Camp Nou con orgullo por el rendimiento de s",
+          "published": "09 Dec 2026 00:07:34 +010009 Dec 2026 00:07:34 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Maresca: “El Barça es de los mejores de Europa y favorito para ganar la Champions” Maresca: “El Barça es de los mejores de Europa y favorito para ganar la Champions”",
+          "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261207/11702772/maresca-barca-mejores-mundo-favorito-ganar-champions.htmlhttps://www.lavanguardia.com/deportes/fc-barcelona/20261207/11702772/maresca-barca-mejores-mundo-favorito-ganar-champions.html",
+          "summary": "El entrenador del Manchester City asegura que sus jugadores están “centrados” en el partido del Camp Nou de este martes pese a la dura sanción que se prevé para el club inglés El entrenador del Manchester City asegura que sus jugadores están “centrados” en el partido del Camp Nou de este martes pese a la dura sanción que se prevé para el club inglés",
+          "published": "07 Dec 2026 15:22:05 +010007 Dec 2026 15:22:05 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "BARÇABARÇA",
+      "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+          "published": "Tue, 06 Oct 2026 11:11:22 +0200Tue, 06 Oct 2026 11:11:22 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.html",
+          "summary": "Ha jugado los cuatro partidos y ha marcado dos golazosHa jugado los cuatro partidos y ha marcado dos golazos",
+          "published": "Mon, 05 Oct 2026 19:42:58 +0200Mon, 05 Oct 2026 19:42:58 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.html",
+          "summary": "El artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp NouEl artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp Nou",
+          "published": "Mon, 05 Oct 2026 17:43:42 +0200Mon, 05 Oct 2026 17:43:42 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.html",
+          "summary": "Tiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecuciónTiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecución",
+          "published": "Mon, 05 Oct 2026 16:00:31 +0200Mon, 05 Oct 2026 16:00:31 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.html",
+          "summary": "El menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoríaEl menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoría",
+          "published": "Mon, 05 Oct 2026 14:22:20 +0200Mon, 05 Oct 2026 14:22:20 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.html",
+          "summary": "Los no internacionales han tenido nueve días de descansoLos no internacionales han tenido nueve días de descanso",
+          "published": "Mon, 05 Oct 2026 11:48:13 +0200Mon, 05 Oct 2026 11:48:13 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.html",
+          "summary": "Los jugadores no internacionales disfrutaron de nueve días de descansoLos jugadores no internacionales disfrutaron de nueve días de descanso",
+          "published": "Sun, 04 Oct 2026 17:46:34 +0200Sun, 04 Oct 2026 17:46:34 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.html",
+          "summary": "Los culés, el equipo con mejor porcentaje realizador de las grandes ligasLos culés, el equipo con mejor porcentaje realizador de las grandes ligas",
+          "published": "Sun, 04 Oct 2026 16:48:34 +0200Sun, 04 Oct 2026 16:48:34 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "FC BARCELONAFC BARCELONA",
+      "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+          "published": "Mon, 09 Jun 2025 20:07:06 +0200Mon, 09 Jun 2025 20:07:06 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.html",
+          "summary": "El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"",
+          "published": "Mon, 09 Jun 2025 18:51:43 +0200Mon, 09 Jun 2025 18:51:43 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.html",
+          "summary": "Se reunió con Ceferin para intentar mitigar el castigo por irregularidades financierasSe reunió con Ceferin para intentar mitigar el castigo por irregularidades financieras",
+          "published": "Mon, 09 Jun 2025 12:34:03 +0200Mon, 09 Jun 2025 12:34:03 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.html",
+          "summary": "Principio de acuerdo para la rescisión del contrato del futbolistaPrincipio de acuerdo para la rescisión del contrato del futbolista",
+          "published": "Mon, 09 Jun 2025 13:47:01 +0200Mon, 09 Jun 2025 13:47:01 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "total Barça 28m We did it without either one of them! View on X",
+      "summary": "total Barça 28m We did it without either one of them! View on X",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://twitter.com/totalBarca/status/2130716476038656342",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "total Barça 28m We did it without either one of them! View on X",
+          "url": "https://twitter.com/totalBarca/status/2130716476038656342",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "total Barça 28m https://t.co/JeCSUdLd4M View on X",
+          "url": "https://twitter.com/totalBarca/status/2130716520351404206",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "summary": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona Noticias",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "FC Barcelona – Athletic Club: Todo listo en el Camp Nou para un choque de altura",
+          "url": "https://www.fcbarcelonanoticias.com/fc-barcelona-athletic-club-todo-listo-en-el-camp-nou-para-un-choque-de-altura/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "ticket-vip BARÇA BUSINESS External link",
+      "summary": "ticket-vip BARÇA BUSINESS External link",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "ticket-vip BARÇA BUSINESS External link",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "summary": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Foundation The Official site of the Barça Foundation.",
+      "summary": "Barça Foundation The Official site of the Barça Foundation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Foundation The Official site of the Barça Foundation.",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "summary": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Innovation Hub The center for sports knowledge and innovation.",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "summary": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcamobile.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+          "url": "https://barcamobile.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Espai Barça The largest and most innovative sports and entertainment space",
+      "summary": "Espai Barça The largest and most innovative sports and entertainment space",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Espai Barça The largest and most innovative sports and entertainment space",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "summary": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://memorialfcbarcelona.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+          "url": "https://memorialfcbarcelona.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "summary": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "summary": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "summary": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "summary": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Players Find all the players that have played for Barça!",
+      "summary": "Barça Players Find all the players that have played for Barça!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Players Find all the players that have played for Barça!",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Rookies Barça's most special fans!",
+      "summary": "Barça Rookies Barça's most special fans!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Rookies Barça's most special fans!",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Loss to Barca shows how Man City have fallen behind - and they could fall furtherLoss to Barca shows how Man City have fallen behind - and they could fall further",
+      "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 6,
+          "source": "BBC Sport",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Loss to Barca shows how Man City have fallen behind - and they could fall furtherLoss to Barca shows how Man City have fallen behind - and they could fall further",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+          "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+          "published": "Wed, 09 Dec 2026 00:07:34 GMTWed, 09 Dec 2026 00:07:34 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Spanish Supreme Court upholds Alves' rape acquittalSpanish Supreme Court upholds Alves' rape acquittal",
+      "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 6,
+          "source": "BBC Sport",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Spanish Supreme Court upholds Alves' rape acquittalSpanish Supreme Court upholds Alves' rape acquittal",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+          "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+          "published": "Wed, 09 Dec 2026 14:21:07 GMTWed, 09 Dec 2026 14:21:07 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "José Mourinho claims 2018 title should go to his Manchester United side after City verdictJosé Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+      "summary": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdicthttps://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "José Mourinho claims 2018 title should go to his Manchester United side after City verdictJosé Mourinho claims 2018 title should go to his Manchester United side after City verdict",
+          "url": "https://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdicthttps://www.theguardian.com/football/2026/dec/08/jose-mourinho-claims-2018-title-should-go-to-his-manchester-united-side-after-city-verdict",
+          "summary": "‘I joke with Bernardo … he can give me his medal’ Madrid manager rails at ‘corruption’ favouring Barcelona José Mourinho believes the ­Premier League ought to consider ­retrospectively awarding the 2017-18 title to his Manchester United team, who finished second to ­Manchester City, as he reflected on the scandal that has cast a lengthy shadow over the English game. The Real Madrid manager, who is",
+          "published": "Tue, 08 Dec 2026 20:56:34 GMTTue, 08 Dec 2026 20:56:34 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly videoPSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+      "summary": "Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelona and Manchester United and Aston Villa draw from winning positions. Continue reading... Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelo",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-videohttps://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly videoPSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
+          "url": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-videohttps://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+          "summary": "Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelona and Manchester United and Aston Villa draw from winning positions. Continue reading... Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelo",
+          "published": "Wed, 09 Dec 2026 14:14:46 GMTWed, 09 Dec 2026 14:14:46 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "European football: Betis strike late to seal incredible 6-5 win over AtléticoEuropean football: Betis strike late to seal incredible 6-5 win over Atlético",
+      "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde lev",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventushttps://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "European football: Betis strike late to seal incredible 6-5 win over AtléticoEuropean football: Betis strike late to seal incredible 6-5 win over Atlético",
+          "url": "https://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventushttps://www.theguardian.com/football/2026/dec/06/european-football-real-madrid-borussia-dortmund-lazio-juventus",
+          "summary": "Atlético and Real Madrid drop points in pursuit of Barça Fan clashes mar Dortmund win, Lazio draw with Atalanta Ez Abde struck in the final seconds to earn Real Betis a sensational 6-5 victory at Atlético Madrid in one of the wildest matches in La Liga history. Marc Pubill and Giuliano Simeone fired the hosts into an early two-goal lead but Isco pulled one back for Betis before half-time. Abde lev",
+          "published": "Sun, 06 Dec 2026 23:27:30 GMTSun, 06 Dec 2026 23:27:30 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "European football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clearEuropean football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clear",
+      "summary": "Inter rally from 4-1 down to draw against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito netting a double after the hosts held a three-goal ⁠lead at half-time. Farès Ghedjemis gave Frosinone an ​early advantage before ",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelonahttps://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "European football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clearEuropean football: Inter salvage point in wild 4-4 draw; Barcelona ease nine points clear",
+          "url": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelonahttps://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+          "summary": "Inter rally from 4-1 down to draw against Frosinone Bayer Leverkusen win 3-1 against Mönchengladbach Inter were on the brink ⁠of a humbling defeat at promoted Frosinone until two late ⁠goals earned ⁠the ​champions a 4-4 draw in Serie A, with the ⁠substitute Pio Esposito netting a double after the hosts held a three-goal ⁠lead at half-time. Farès Ghedjemis gave Frosinone an ​early advantage before ",
+          "published": "Sat, 05 Dec 2026 23:10:57 GMTSat, 05 Dec 2026 23:10:57 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "The 100 best male footballers in the world 2025The 100 best male footballers in the world 2025",
+      "summary": "Ousmane Dembélé becomes our seventh winner as he beats Lamine Yamal into second and Vitinha into third on our list of the best players on the planet Premier League dominates list | How every judge voted | Our methodology | The top 100 female players for 2025 2024 edition | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Continue reading... Ousmane Dembélé becomes ",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "The 100 best male footballers in the world 2025The 100 best male footballers in the world 2025",
+          "url": "https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025https://www.theguardian.com/football/ng-interactive/2025/dec/16/the-100-best-male-footballers-in-the-world-2025",
+          "summary": "Ousmane Dembélé becomes our seventh winner as he beats Lamine Yamal into second and Vitinha into third on our list of the best players on the planet Premier League dominates list | How every judge voted | Our methodology | The top 100 female players for 2025 2024 edition | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Continue reading... Ousmane Dembélé becomes ",
+          "published": "Fri, 19 Dec 2025 10:04:51 GMTFri, 19 Dec 2025 10:04:51 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Aitana Bonmatí makes Guardian top 100 history with third title in a rowAitana Bonmatí makes Guardian top 100 history with third title in a row",
+      "summary": "The margin may have got smaller but the brilliant Spanish midfielder makes it a hat-trick of No 1 finishes They say the best things come in threes, and Aitana Bonmatí has written herself into the Guardian’s top 100 history as the first player to finish at the top of the tree for a third consecutive year. Last year the majestic midfielder emulated her Barcelona and Spain teammate Alexia Putellas by",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-titlehttps://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Aitana Bonmatí makes Guardian top 100 history with third title in a rowAitana Bonmatí makes Guardian top 100 history with third title in a row",
+          "url": "https://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-titlehttps://www.theguardian.com/football/2025/dec/05/aitana-bonmati-guardian-top-100-history-third-straight-title",
+          "summary": "The margin may have got smaller but the brilliant Spanish midfielder makes it a hat-trick of No 1 finishes They say the best things come in threes, and Aitana Bonmatí has written herself into the Guardian’s top 100 history as the first player to finish at the top of the tree for a third consecutive year. Last year the majestic midfielder emulated her Barcelona and Spain teammate Alexia Putellas by",
+          "published": "Fri, 05 Dec 2025 08:00:42 GMTFri, 05 Dec 2025 08:00:42 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "‘Mathematics Is Mathematics’—Real Madrid Fighting Barcelona and 97 Years of History",
+      "summary": "‘Mathematics Is Mathematics’—Real Madrid Fighting Barcelona and 97 Years of History",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/real-madrid-fighting-barcelona-97-years-history",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Mathematics Is Mathematics’—Real Madrid Fighting Barcelona and 97 Years of History",
+          "url": "https://www.si.com/soccer/real-madrid-fighting-barcelona-97-years-history",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    }
+  ]
+}
