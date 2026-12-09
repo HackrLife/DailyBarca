@@ -35,3 +35,6 @@ The Agent tool was not available in this writer session, so the two checkers cou
 
 ## Suggested Ghost fields
 Tags: Player Profiles (primary), Fermín López, FC Barcelona, LaLiga, Analysis · slug `fermin-lopez-profile-barcelona-no-7-2026-27` · meta_title and meta_description in the .md frontmatter.
+
+## Update after independent checks (9 Dec)
+All 2 Checker A and 11 Checker B open errors fixed: see fixes-independent.md. Charts 06, 07, 09, 10, 12 and their chart-data re-rendered; html/md rebuilt; raw-only recompute 164/164 PASS on final.md. Headline now "Barça's". Flick's bench remark cut; every remaining press paraphrase names its outlet.

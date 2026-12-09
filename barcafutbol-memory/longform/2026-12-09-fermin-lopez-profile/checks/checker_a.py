@@ -75,6 +75,11 @@ for y, a, b in (("23/24", "0.50", "0.55"), ("24/25", "0.79", "0.71"), ("25/26", 
 C += [
 ("80%", q(100*(p90(LL("26/27")["goals"]+LL("26/27")["assists"],LL("26/27")["minutesPlayed"])/p90(LL("25/26")["goals"]+LL("25/26")["assists"],LL("25/26")["minutesPlayed"])-1),0)+"%", "G+A/90 growth"),
  ("Pedri, Rodri top recoveries", ",".join(sorted(pool, key=lambda n: P(n, "ballRecovery"), reverse=True)[:2]), "top2 recov"),
+ ("0.86 near tie Olmo/Adeyemi/Pedri", ",".join(q(P(n,"possessionWonAttThird"),2) for n in ("Dani Olmo","Karim Adeyemi","Pedri")), "near tie"),
+ ("nine regains", str(S["possessionWonAttThird"]), "regains"),
+ ("0.71 24/25", q(p90(LL("24/25")["expectedGoals"]+LL("24/25")["expectedAssists"],LL("24/25")["minutesPlayed"]),2), "24/25 xG+xA"),
+ ("eleven pulled", str(len(sq)), "pull size"),
+ ("Jesus, Bardghji, Gistau not pulled", ",".join(sorted(p["player"]["name"] for p in json.load(open(os.path.join(RAW,"team-2817-squad.json")))["items"][0]["squad"] if p["player"]["name"] in ("Gabriel Jesus","Roony Bardghji","Òscar Gistau") and p["player"]["id"] not in {i["id"] for i in sq})), "not pulled"),
  ("3.38", q(S["goals"] - S["expectedGoals"], 2), "G-xG"), ("3.44", q(S["assists"] - S["expectedAssists"], 2), "A-xA"),
  ("0.98", q(-(LL("25/26")["goals"] - LL("25/26")["expectedGoals"]), 2), "25/26 xG-G"), ("4.53", q(LL("25/26")["assists"] - LL("25/26")["expectedAssists"], 2), "25/26 A-xA"),
  ("8.8%", q(LL("25/26")["goalConversionPercentage"], 1) + "%", "25/26 conv"), ("26.7%", q(S["goalConversionPercentage"], 1) + "%", "conv"),
@@ -156,7 +161,7 @@ EXPECT = {  # prose token -> expected computed string where token differs from t
  "58/75/83 creativity": "58/75/83", "57/69/77 technical": "57/69/77", "51 tactical, 35 defending, avg 41": "51 tactical, 35 defending, avg 41",
  "1.24 Raphinha xG": "1.24", "0.44 Lamine xA": "0.44", "Fermín and Olmo started City": "[True, True]", "Olmo assisted winner": "Dani Olmo",
  "City opener header": "head", "Celta 5 Dec": "05 Dec 2026", "Atlético 1-2, 8 Nov": "1-2 08 Nov", "Real Madrid 1-2 home loss": "1-2 home=True",
- "positions AM MC": "AM,MC", "Pedri, Rodri top recoveries": "Pedri,Rodri",
+ "positions AM MC": "AM,MC", "0.86 near tie Olmo/Adeyemi/Pedri": "0.86,0.86,0.86", "nine regains": "9", "0.71 24/25": "0.71", "eleven pulled": "11", "Jesus, Bardghji, Gistau not pulled": "Gabriel Jesus,Roony Bardghji,Òscar Gistau", "Pedri, Rodri top recoveries": "Pedri,Rodri",
 }
 bad = 0
 for tok, got, desc in C:

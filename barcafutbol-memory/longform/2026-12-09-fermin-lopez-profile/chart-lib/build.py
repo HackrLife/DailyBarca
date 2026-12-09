@@ -367,7 +367,7 @@ def chart06():
     met = [(lbl, fc.hu("{:.2f}", P90[FL][k]), pct(FL, k)) for lbl, k, _ in METRICS]
     note = "Set: Lamine, Raphinha, Pedri, Gordon, Rodri, Adeyemi, Olmo, Bernal · percentile = share of the other eight he beats"
     fc.pizza(met, p, "FERMÍN LÓPEZ — PER 90, AGAINST HIS OWN DRESSING ROOM",
-             "Per 90 percentile among the nine Barça players with 450+ LaLiga minutes", data={
+             "Percentile among nine Barça attacking and central players, 450+ LaLiga min", data={
                  "chart": "pizza", "source": "raw/barca-squad-season-stats.json", "set": D["set"],
                  "formula": "per90 = stat/minutes*90; percentile = (others below + 0.5*ties)/(n-1)*100",
                  "metrics": D["pizza"]}, data_path=dp, centre="", note=note)
@@ -395,6 +395,7 @@ def chart07():
         ax.text(-2, y, lbl, ha="right", va="center", fontsize=10.5, color=fc.TEXT)
     ax.set_xlim(0, 120); ax.set_ylim(0.35, n + 1.5); ax.set_yticks([]); ax.set_xticks([]); ax.spines["bottom"].set_visible(False)
     fc.legend(ax, [("Fermín López", GREEN), ("Dani Olmo", "#55606e")], loc="upper right", fontsize=9.5)
+    fig.text(0.5, 0.055, "Bar length normalised to the higher value in each row", ha="center", fontsize=9.5, color=fc.DIM)
     fc.footer(fig)
     fc.save(fig, p, {"chart": "Fermín v Olmo per 90", "source": "raw/barca-squad-season-stats.json", "formula": "stat/minutes*90",
                      "rows": [{"metric": a, "fermin": r(b, 3), "olmo": r(c, 3)} for a, b, c, _, _ in rows]}, dp)
@@ -451,7 +452,7 @@ def chart09():
             ("Pass accuracy %", h["accuratePassesPercentage"], a["accuratePassesPercentage"], "{:.1f}"),
             ("Long-ball accuracy %", h["accurateLongBallsPercentage"], a["accurateLongBallsPercentage"], "{:.1f}")]
     fc.paired_bars(rows, p, "HOME AND AWAY: THE SAME PLAYER, MOSTLY",
-                   f"Camp Nou {h['appearances']} games, {h['minutes']} min · away {a['appearances']} games, {a['minutes']} min",
+                   f"Home {h['appearances']} games, {h['minutes']} min · away {a['appearances']} games, {a['minutes']} min",
                    labels=("Home", "Away"), colors=(GREEN, "#5aa0e0"), size=(11, 8.2),
                    caption="Bar length normalised to the higher value in each row",
                    value_colors=(GREEN, "#5aa0e0"),
@@ -469,7 +470,7 @@ def chart10():
               ("Pass accuracy %", {short(n): P90[n]["passPct"] for n in order}, "{:.1f}"),
               ("Ball recoveries per 90", {short(n): P90[n]["ballRecovery"] for n in order}, "{:.2f}")]
     fig = fc.new_fig(12.5, 7.6)
-    top = fc.header(fig, "THE PRICE OF THE RISK", "Ball losses, pass accuracy and recoveries · Barça players with 450+ LaLiga minutes",
+    top = fc.header(fig, "THE PRICE OF THE RISK", "Ball losses, pass accuracy and recoveries · nine Barça attacking and central players, 450+ min",
                     sub="LaLiga 26/27 · data to 5 Dec 2026 · sorted by possession lost per 90")
     k = len(groups); left0, gap = 0.12, 0.04
     wpan = (0.97 - left0 - gap * (k - 1)) / k
@@ -522,12 +523,12 @@ def chart11():
 def chart12():
     p, dp = out(12, "creator-finisher")
     fig = fc.new_fig(11.5, 9.2)
-    top = fc.header(fig, "WHERE HE SITS AMONG THE ATTACKERS", "Expected goals per 90 against expected assists per 90",
-                    sub="Barça players with 450+ LaLiga minutes · LaLiga 26/27 · data to 5 Dec 2026")
+    top = fc.header(fig, "WHERE HE SITS IN BARÇA'S ATTACK AND MIDFIELD", "Expected goals per 90 against expected assists per 90",
+                    sub="Nine Barça attacking and central players with 450+ LaLiga minutes · LaLiga 26/27 · data to 5 Dec 2026")
     ax = fig.add_axes([0.1, 0.1, 0.86, top - 0.16])
     fc.style_ax(ax, grid_axis="both")
     ax.spines["left"].set_visible(True); ax.spines["left"].set_color(fc.BORDER)
-    fixed = {"Fermín López": GREEN, "Lamine Yamal": "#0057B8", "Pedri": "#A50044", "Raphinha": "#E8B000"}
+    fixed = {"Fermín López": GREEN}
     items = []
     for n in P90:
         xa, xg = P90[n]["expectedAssists"], P90[n]["expectedGoals"]
@@ -538,6 +539,7 @@ def chart12():
                     offsets=[(0.012, 0), (-0.012, 0), (0, 0.05), (0, -0.05), (0.012, 0.05), (-0.012, -0.05), (0.02, -0.06), (-0.02, 0.06)])
     ax.set_xlim(0, 0.55); ax.set_ylim(-0.05, 1.45)
     ax.set_xlabel("xA per 90", fontsize=11, color=fc.DIM); ax.set_ylabel("xG per 90", fontsize=11, color=fc.DIM)
+    fc.legend(ax, [("Fermín López", GREEN), ("Other players in the set", "#8a8a8a")], loc="upper right", marker=True, fontsize=9.5)
     fc.footer(fig)
     fc.save(fig, p, {"chart": "xG v xA per 90", "source": "raw/barca-squad-season-stats.json", "formula": "stat/minutes*90",
                      "points": {n: {"xG_per90": r(P90[n]["expectedGoals"], 3), "xA_per90": r(P90[n]["expectedAssists"], 3), "minutes": P90[n]["minutes"]} for n in P90}}, dp)
