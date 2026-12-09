@@ -334,7 +334,12 @@ def avg_positions(home, away, path, line1, line2, data=None, data_path=None):
                 ax.scatter([X], [Y], s=300, facecolor=BG_A, edgecolor=col, lw=2.0, zorder=7)
             ax.text(X, Y, str(p["shirt"]), ha="center", va="center", fontsize=8, fontweight="bold",
                     color=TEXT, zorder=9)
-            items.append((X, Y, p["label"], TEXT if p["starter"] else DIM))
+            if p.get("off"):
+                dx, dy = p["off"]
+                ax.text(X + dx, Y + dy, p["label"], ha="left" if dx > 0 else ("right" if dx < 0 else "center"), va="center",
+                        fontsize=8.2, fontweight="bold", color=TEXT if p["starter"] else DIM, zorder=12)
+            else:
+                items.append((X, Y, p["label"], TEXT if p["starter"] else DIM))
         place_labels(ax, items, fontsize=8.2, avoid_pts=[(i[0], i[1]) for i in items], r_px=fig.dpi * 0.13,
                      offsets=[(0, -3.4), (0, 3.4), (4.2, 0), (-4.2, 0), (0, -6.4), (0, 6.4),
                               (5, -3.5), (-5, -3.5), (5, 3.5), (-5, 3.5), (0, -8.5), (0, 8.5)])

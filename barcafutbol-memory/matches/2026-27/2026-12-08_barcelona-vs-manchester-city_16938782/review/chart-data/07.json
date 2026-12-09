@@ -173,7 +173,11 @@
       "y": 15.044736842105,
       "starter": true,
       "shirt": 27,
-      "points": 38
+      "points": 38,
+      "off": [
+        2.8,
+        0
+      ]
     },
     {
       "name": "Elliot Anderson",
@@ -263,7 +267,11 @@
       "y": 18.51,
       "starter": true,
       "shirt": 7,
-      "points": 60
+      "points": 60,
+      "off": [
+        2.8,
+        0
+      ]
     },
     {
       "name": "Ayyoub Bouaddi",

@@ -126,6 +126,13 @@ c("bench sums", (f2(subs_on("away")), f2(subs_on("home"))), ("0.30", "0.01"))
 c("Semenyo longest sub bar", max([i["playerIn"]["name"] for i in inc if i["incidentType"] == "substitution"], key=lambda n: L(n, "expectedGoals") + L(n, "expectedAssists")), "Antoine Semenyo")
 c("Nunes high", (f0(AP[("away", "Matheus Nunes")]["averageX"]), AP[("away", "Matheus Nunes")]["averageY"] < 50), ("55", True))
 c("next", (nxt[0]["homeTeam"], nxt[0]["tournament"], nxt[0]["startTime"][:10]), ("Málaga CF", "LaLiga", "2026-12-12"))
+
+op = acts[4]["playerCoordinates"]; c("Olmo ~7 m outside box", f0((84.3 - op["x"]) * 1.05), "7")
+c("five passes before goal", sum(1 for a in acts[:-1] if a["eventType"] == "pass"), 5)
+c("nearly five minutes", 298 // 60, 4)
+c("Rodri deepest STARTING mid; Bernal deeper", (AP[("home", "Marc Bernal")]["averageX"] < AP[("home", "Rodri")]["averageX"]), True)
+c("13 of 16 inside box", S("totalShotsInsideBox"), 13)
+c("City xG after 78'", f2(sum(s["xg"] for s in sh if not s["isHome"] and s["time"] > 78)), "0.09")
 bad = [x for x in C if not x[3]]
 for x in C: print(("OK  " if x[3] else "ERR ") + x[0], "|", x[1])
 print(f"\n{len(C)} claims, {len(bad)} errors")

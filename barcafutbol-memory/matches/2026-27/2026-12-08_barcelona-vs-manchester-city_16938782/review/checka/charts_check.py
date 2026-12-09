@@ -50,7 +50,7 @@ for side in ("home", "away"):
     for p in dj("07")[side]:
         q = next(x for x in av[side] if x["player"]["name"] == p["name"]); c("07 " + p["name"], (p["x"], p["y"]), (q["averageX"], q["averageY"]))
 d20 = dj("20"); c("20 stats", d20["stats"], [["1.34", "Barcelona xG"], ["16", "Shots"], ["4", "Big chances"], ["58%", "Possession"]])
-c("20 score/ht", (d20["score"], "Half-time 1–0" in d20["venue_line"]), ("2 – 1", True))
+c("20 score/ht", (d20["score"], "Half-time 1-0" in d20["venue_line"]), ("2-1", True))
 pz = dj("14")["metrics"]
 c("14 values", {k: round(v["raphinha"], 4) for k, v in pz.items()}, {"Goals": 1, "xG": round(P["Raphinha"]["expectedGoals"], 4), "xG on target": round(sum(s["xgot"] for s in sh if s["player"]["name"] == "Raphinha"), 4),
    "Shots": 7, "xA": round(P["Raphinha"]["expectedAssists"], 4), "Big chances created": 1, "Match rating": 8, "Pass accuracy %": round(100 * 19 / 27, 4), "Shots on target": 2})

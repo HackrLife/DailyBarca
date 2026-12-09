@@ -252,17 +252,21 @@ if run("04"):
     cc.xg_race(hs, as_, os.path.join(OUTX, "x-04-xg-race.png"), l1, l2, size=X_SIZE, end_labels=SV("expectedGoals"), caption=cap, ymax=1.6)
 
 # ── 07 average positions ─────────────────────────────────────────────────────
+FORCED_OFF = {"Matheus Nunes": (2.8, 0), "Iliman Ndiaye": (2.8, 0)}  # labels right of their own markers (7 and 27 sit close)
 if run("07"):
     def norm(side):
         res = []
         for p in avg[side]:
             n = p["player"]["name"]
             res.append(dict(name=n, label=short(n), x=p["averageX"], y=p["averageY"], starter=not PL[n]["sub"],
-                            shirt=PL[n]["shirt"], points=p.get("pointsCount")))
+                            shirt=PL[n]["shirt"], points=p.get("pointsCount"), off=FORCED_OFF.get(n)))
         return res
     h, a = norm("home"), norm("away")
+    for side_pts in (h, a):
+        for q in side_pts:
+            if q["off"] is None: q.pop("off")
     png, dj = P("07", "average-positions")
-    cc.avg_positions(h, a, png, "AVERAGE POSITIONS", "Rodri the deepest midfielder; Adeyemi right, Gordon left, Raphinha between",
+    cc.avg_positions(h, a, png, "AVERAGE POSITIONS", "Rodri the deepest starting midfielder; Adeyemi right, Gordon left, Raphinha between",
                      data={"chart": "Average positions", "source": "raw/averagePositions.json:averagePositions.{home,away}[].averageX/averageY/pointsCount; starter flag and shirt from raw/lineups.json",
                            "home": h, "away": a}, data_path=dj)
 
@@ -507,9 +511,9 @@ if run("19"):
 # ── 20 score card ────────────────────────────────────────────────────────────
 if run("20"):
     xh = S("expectedGoals")["homeValue"]
-    d = {"title": "BARCELONA 2–1 MANCHESTER CITY", "line2": "Haaland levelled at 73'. Raphinha answered at 78'",
-         "venue_line": f"{meta['venue']}  |  Half-time {meta['homeScoreHalftime']}–{meta['awayScoreHalftime']}  |  Fermín 34' · Haaland 73' · Raphinha 78'",
-         "score": f"{meta['homeScore']} – {meta['awayScore']}",
+    d = {"title": "BARCELONA 2-1 MANCHESTER CITY", "line2": "Haaland levelled at 73'. Raphinha answered at 78'",
+         "venue_line": f"{meta['venue']}  |  Half-time {meta['homeScoreHalftime']}-{meta['awayScoreHalftime']}  |  Fermín 34' · Haaland 73' · Raphinha 78'",
+         "score": f"{meta['homeScore']}-{meta['awayScore']}",
          "stats": [(cc.hu("{:.2f}", xh), "Barcelona xG"), (str(S('totalShotsOnGoal')['homeValue']), "Shots"),
                    (str(S('bigChanceCreated')['homeValue']), "Big chances"), (str(S('ballPossession')['homeValue']) + "%", "Possession")]}
     png, dj = P("20", "score-card")
