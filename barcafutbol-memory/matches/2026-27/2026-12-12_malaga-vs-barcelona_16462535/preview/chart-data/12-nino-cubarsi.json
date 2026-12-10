@@ -1,0 +1,87 @@
+{
+  "chart": "Niño and Cubarsí, each in his own role, LaLiga 26/27",
+  "minutes": {
+    "nino": 730,
+    "cubarsi": 1052
+  },
+  "nino": [
+    {
+      "label": "Goals p90",
+      "value": 0.863013698630137
+    },
+    {
+      "label": "Shots on target p90",
+      "value": 1.8493150684931505
+    },
+    {
+      "label": "Box touches p90",
+      "value": 5.301369863013699
+    },
+    {
+      "label": "xG p90",
+      "value": 0.5020397260273973
+    },
+    {
+      "label": "Aerials won p90 *",
+      "value": 1.4794520547945205
+    },
+    {
+      "label": "aerial win %",
+      "value": 41.379310344828,
+      "won": 12,
+      "contested": 29
+    }
+  ],
+  "cubarsi": [
+    {
+      "label": "Interceptions p90",
+      "value": 1.4543726235741445
+    },
+    {
+      "label": "Tackles p90",
+      "value": 1.1977186311787071
+    },
+    {
+      "label": "Clearances p90",
+      "value": 4.020912547528517
+    },
+    {
+      "label": "Recoveries p90",
+      "value": 3.079847908745247
+    },
+    {
+      "label": "Aerials won p90 *",
+      "value": 2.6520912547528517
+    },
+    {
+      "label": "aerial win %",
+      "value": 75.609756097561,
+      "won": 31,
+      "contested": 41
+    }
+  ],
+  "raw": {
+    "nino": {
+      "goals": 7,
+      "shotsOnTarget": 15,
+      "touchesInOppBox": 43,
+      "expectedGoals": 4.0721,
+      "aerialDuelsWon": 12,
+      "aerialLost": 17,
+      "aerialDuelsWonPercentage": 41.379310344828,
+      "headedGoals": 1
+    },
+    "cubarsi": {
+      "interceptions": 17,
+      "tackles": 14,
+      "clearances": 47,
+      "ballRecovery": 36,
+      "aerialDuelsWon": 31,
+      "aerialLost": 10,
+      "aerialDuelsWonPercentage": 75.609756097561,
+      "dribbledPast": 7
+    }
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1402927].seasonStatistics.statistics and raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=1402913].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90; aerial contested = aerialDuelsWon + aerialLost; win % as given"
+}

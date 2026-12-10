@@ -1,0 +1,31 @@
+{
+  "chart": "Predicted line-ups, not confirmed",
+  "source": "raw/refresh-2026-12-11-lineups.json:items[0].lineups (confirmed=false; home = Málaga 3-4-2-1, away = Barça 4-3-3; players[] in listed order)",
+  "barca": [
+    "Joan García",
+    "Eric García",
+    "Cubarsí",
+    "G. Martín",
+    "Cancelo",
+    "Rodri",
+    "Olmo",
+    "Bernal",
+    "Adeyemi",
+    "Raphinha",
+    "Gordon"
+  ],
+  "malaga": [
+    "Herrero",
+    "Puga",
+    "Recio",
+    "Murillo",
+    "J. Muñoz",
+    "Merino",
+    "Cajuste",
+    "Salinas",
+    "Larrubia",
+    "P. Martínez",
+    "Niño"
+  ],
+  "drawing": "players placed in listed order, right to left across each line; flanks not confirmed"
+}

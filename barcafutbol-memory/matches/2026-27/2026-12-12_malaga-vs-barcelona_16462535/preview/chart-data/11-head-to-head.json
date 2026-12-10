@@ -1,0 +1,148 @@
+{
+  "chart": "Last ten meetings",
+  "source": "raw/headToHead-matches-matchContext.json:items[0].headToHeadMatches[] (statusType=finished, sorted by startTimestamp, last 10); teamDuel from items[0].headToHead.teamDuel",
+  "games": [
+    {
+      "eventId": 4060617,
+      "date": "25 Aug 2013",
+      "home": "Málaga",
+      "away": "Barça",
+      "score": "0-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 1,
+      "malaga_goals": 0,
+      "at_rosaleda": true
+    },
+    {
+      "eventId": 4061001,
+      "date": "26 Jan 2014",
+      "home": "Barça",
+      "away": "Málaga",
+      "score": "3-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 3,
+      "malaga_goals": 0,
+      "at_rosaleda": false
+    },
+    {
+      "eventId": 5764204,
+      "date": "24 Sep 2014",
+      "home": "Málaga",
+      "away": "Barça",
+      "score": "0-0",
+      "res": "Draw",
+      "comp": "LaLiga",
+      "barca_goals": 0,
+      "malaga_goals": 0,
+      "at_rosaleda": true
+    },
+    {
+      "eventId": 5764584,
+      "date": "21 Feb 2015",
+      "home": "Barça",
+      "away": "Málaga",
+      "score": "0-1",
+      "res": "Málaga",
+      "comp": "LaLiga",
+      "barca_goals": 0,
+      "malaga_goals": 1,
+      "at_rosaleda": false
+    },
+    {
+      "eventId": 6807380,
+      "date": "29 Aug 2015",
+      "home": "Barça",
+      "away": "Málaga",
+      "score": "1-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 1,
+      "malaga_goals": 0,
+      "at_rosaleda": false
+    },
+    {
+      "eventId": 6807665,
+      "date": "23 Jan 2016",
+      "home": "Málaga",
+      "away": "Barça",
+      "score": "1-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 2,
+      "malaga_goals": 1,
+      "at_rosaleda": true
+    },
+    {
+      "eventId": 7127519,
+      "date": "19 Nov 2016",
+      "home": "Barça",
+      "away": "Málaga",
+      "score": "0-0",
+      "res": "Draw",
+      "comp": "LaLiga",
+      "barca_goals": 0,
+      "malaga_goals": 0,
+      "at_rosaleda": false
+    },
+    {
+      "eventId": 7127734,
+      "date": "8 Apr 2017",
+      "home": "Málaga",
+      "away": "Barça",
+      "score": "2-0",
+      "res": "Málaga",
+      "comp": "LaLiga",
+      "barca_goals": 0,
+      "malaga_goals": 2,
+      "at_rosaleda": true
+    },
+    {
+      "eventId": 7490593,
+      "date": "21 Oct 2017",
+      "home": "Barça",
+      "away": "Málaga",
+      "score": "2-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 2,
+      "malaga_goals": 0,
+      "at_rosaleda": false
+    },
+    {
+      "eventId": 7490787,
+      "date": "10 Mar 2018",
+      "home": "Málaga",
+      "away": "Barça",
+      "score": "0-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 2,
+      "malaga_goals": 0,
+      "at_rosaleda": true
+    }
+  ],
+  "teamDuel": {
+    "homeWins": 2,
+    "awayWins": 6,
+    "draws": 2
+  },
+  "derived": {
+    "barca_wins": 6,
+    "draws": 2,
+    "malaga_wins": 2,
+    "barca_goals": 11,
+    "malaga_goals": 4,
+    "at_rosaleda": {
+      "n": 5,
+      "barca_wins": 3,
+      "draws": 1,
+      "malaga_wins": 1,
+      "barca_goals": 5,
+      "malaga_goals": 3
+    }
+  },
+  "check": "derived W/D/L 6/2/2 v teamDuel awayWins/draws/homeWins 6/2/2",
+  "formula": "counts and goal sums over the ten games (display scores)"
+}

@@ -1,0 +1,79 @@
+{
+  "chart": "Goals scored and conceded by 15-minute block, LaLiga 26/27",
+  "source": "raw/team-2817-seasonStatistics-squad.json:items[0].seasonStatistics.goalDistributions[type=overall]; raw/team-2830-seasonStatistics-squad.json:items[0].seasonStatistics.goalDistributions[type=overall]",
+  "barcelona": [
+    {
+      "minutes": "1-15",
+      "scored": 8,
+      "conceded": 5
+    },
+    {
+      "minutes": "16-30",
+      "scored": 10,
+      "conceded": 3
+    },
+    {
+      "minutes": "31-45",
+      "scored": 9,
+      "conceded": 1
+    },
+    {
+      "minutes": "46-60",
+      "scored": 9,
+      "conceded": 2
+    },
+    {
+      "minutes": "61-75",
+      "scored": 13,
+      "conceded": 1
+    },
+    {
+      "minutes": "76-90",
+      "scored": 13,
+      "conceded": 6
+    }
+  ],
+  "malaga": [
+    {
+      "minutes": "1-15",
+      "scored": 2,
+      "conceded": 3
+    },
+    {
+      "minutes": "16-30",
+      "scored": 1,
+      "conceded": 8
+    },
+    {
+      "minutes": "31-45",
+      "scored": 3,
+      "conceded": 8
+    },
+    {
+      "minutes": "46-60",
+      "scored": 2,
+      "conceded": 4
+    },
+    {
+      "minutes": "61-75",
+      "scored": 2,
+      "conceded": 4
+    },
+    {
+      "minutes": "76-90",
+      "scored": 3,
+      "conceded": 7
+    }
+  ],
+  "derived": {
+    "malaga_conceded_16_45": 16,
+    "malaga_conceded_total": 34,
+    "malaga_conceded_first_half": 19,
+    "barca_scored_first_half": 27,
+    "barca_scored_16_45": 19,
+    "barca_conceded_76_90": 6,
+    "barca_conceded_total": 18,
+    "malaga_scored_first_half": 6,
+    "formula": "sums of the listed 15-minute blocks"
+  }
+}

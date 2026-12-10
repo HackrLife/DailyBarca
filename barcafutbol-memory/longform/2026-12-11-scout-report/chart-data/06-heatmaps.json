@@ -1,0 +1,24 @@
+{
+  "formulas": "(written into derived.json and each chart-data JSON):\n  per90(x)        = x * 90 / minutesPlayed\n  np_goals_p90    = (goals - penaltyGoals) * 90 / minutesPlayed\n  percentile      = (pool members below + 0.5 * pool members tied, self excluded) / (n - 1) * 100\n                    within the named pool; for \"lower is better\" metrics the sign is flipped first\n  physical per 90 = kilometersCoveredPer90 / numberOfSprintsPer90 / metersCoveredHighSpeedRunningPer90\n                    as given in raw (the provider's own per-90 over tracked minutes)\n  age             = the 'age' field as given in raw (pulled 10 Dec 2026)",
+  "pool_definition": "133 strikers with 600+ league minutes across the Eredivisie, Primeira Liga, Belgian Pro League, Austrian Bundesliga, Swiss Super League and Danish Superliga, 2026/27",
+  "zone_shares": {
+    "1413536": {
+      "matches": 15,
+      "points": 876,
+      "final_third_pct": 46.5,
+      "own_half_pct": 30.4,
+      "box_approx_pct": 14.8,
+      "src": "raw/shortlist-heatmap-o3-l3.json"
+    },
+    "794839": {
+      "matches": 9,
+      "points": 181,
+      "final_third_pct": 51.9,
+      "own_half_pct": 22.7,
+      "box_approx_pct": 12.2,
+      "src": "raw/shortlist-heatmap-o3-l3.json"
+    }
+  },
+  "zone_defs": "x>=66.7 final third; x<50 own half; box approx x>=83 and 21<=y<=79 (heatmap grid 0-100)",
+  "src": "raw/shortlist-heatmap-o0-l3.json, raw/shortlist-heatmap-o3-l3.json (seasonHeatmap.points)"
+}

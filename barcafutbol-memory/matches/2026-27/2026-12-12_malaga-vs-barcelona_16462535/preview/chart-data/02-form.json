@@ -1,0 +1,230 @@
+{
+  "chart": "Last 10 finished matches, all competitions, oldest to newest",
+  "source": "raw/teams-standings-lastMatches.json:items[id].lastMatches[] (statusType=finished, sorted by startTimestamp, last 10); score = homeScoreDetail/awayScoreDetail.display; result from winnerCode",
+  "barcelona": [
+    {
+      "eventId": 16421080,
+      "date": "25 Oct",
+      "res": "L",
+      "score": "1-2",
+      "opp": "v Real Madrid",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 2
+    },
+    {
+      "eventId": 16421091,
+      "date": "31 Oct",
+      "res": "W",
+      "score": "6-1",
+      "opp": "v Alavés",
+      "comp": "LaLiga",
+      "mine": 6,
+      "theirs": 1
+    },
+    {
+      "eventId": 16938783,
+      "date": "3 Nov",
+      "res": "W",
+      "score": "3-0",
+      "opp": "v Aston Villa",
+      "comp": "Champions League",
+      "mine": 3,
+      "theirs": 0
+    },
+    {
+      "eventId": 16421101,
+      "date": "8 Nov",
+      "res": "W",
+      "score": "2-1",
+      "opp": "at Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421113,
+      "date": "22 Nov",
+      "res": "W",
+      "score": "3-2",
+      "opp": "v Villarreal",
+      "comp": "LaLiga",
+      "mine": 3,
+      "theirs": 2
+    },
+    {
+      "eventId": 16939014,
+      "date": "25 Nov",
+      "res": "W",
+      "score": "4-1",
+      "opp": "at Sabah FK",
+      "comp": "Champions League",
+      "mine": 4,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421123,
+      "date": "29 Nov",
+      "res": "W",
+      "score": "5-1",
+      "opp": "at Deportivo",
+      "comp": "LaLiga",
+      "mine": 5,
+      "theirs": 1
+    },
+    {
+      "eventId": 16462558,
+      "date": "2 Dec",
+      "res": "W",
+      "score": "2-1",
+      "opp": "v Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1
+    },
+    {
+      "eventId": 16462494,
+      "date": "5 Dec",
+      "res": "W",
+      "score": "4-1",
+      "opp": "v Celta Vigo",
+      "comp": "LaLiga",
+      "mine": 4,
+      "theirs": 1
+    },
+    {
+      "eventId": 16938782,
+      "date": "8 Dec",
+      "res": "W",
+      "score": "2-1",
+      "opp": "v Man City",
+      "comp": "Champions League",
+      "mine": 2,
+      "theirs": 1
+    }
+  ],
+  "malaga": [
+    {
+      "eventId": 16421062,
+      "date": "9 Oct",
+      "res": "D",
+      "score": "1-1",
+      "opp": "v Espanyol",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421073,
+      "date": "18 Oct",
+      "res": "L",
+      "score": "2-5",
+      "opp": "v Real Sociedad",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 5
+    },
+    {
+      "eventId": 16421077,
+      "date": "23 Oct",
+      "res": "D",
+      "score": "1-1",
+      "opp": "at Alavés",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 1
+    },
+    {
+      "eventId": 17259811,
+      "date": "27 Oct",
+      "res": "W",
+      "score": "3-0",
+      "opp": "at Sp. Alcázar",
+      "comp": "Copa del Rey",
+      "mine": 3,
+      "theirs": 0
+    },
+    {
+      "eventId": 16421087,
+      "date": "31 Oct",
+      "res": "L",
+      "score": "1-2",
+      "opp": "at Real Betis",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 2
+    },
+    {
+      "eventId": 16421103,
+      "date": "7 Nov",
+      "res": "L",
+      "score": "1-2",
+      "opp": "v Racing",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 2
+    },
+    {
+      "eventId": 16421117,
+      "date": "22 Nov",
+      "res": "L",
+      "score": "0-1",
+      "opp": "at Osasuna",
+      "comp": "LaLiga",
+      "mine": 0,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421128,
+      "date": "28 Nov",
+      "res": "L",
+      "score": "3-4",
+      "opp": "v Athletic",
+      "comp": "LaLiga",
+      "mine": 3,
+      "theirs": 4
+    },
+    {
+      "eventId": 17619870,
+      "date": "3 Dec",
+      "res": "W",
+      "score": "2-0",
+      "opp": "at CD Coria",
+      "comp": "Copa del Rey",
+      "mine": 2,
+      "theirs": 0
+    },
+    {
+      "eventId": 16462511,
+      "date": "7 Dec",
+      "res": "L",
+      "score": "1-6",
+      "opp": "at Sevilla",
+      "comp": "LaLiga",
+      "mine": 1,
+      "theirs": 6
+    }
+  ],
+  "derived": {
+    "barcelona_WDL_GF_GA": [
+      9,
+      0,
+      1,
+      32,
+      11
+    ],
+    "malaga_WDL_GF_GA": [
+      2,
+      2,
+      6,
+      15,
+      22
+    ],
+    "malaga_laliga_in_last10_WDL": [
+      0,
+      2,
+      6
+    ],
+    "formula": "counts of res over the 10 games; GF/GA = sums of display scores"
+  }
+}

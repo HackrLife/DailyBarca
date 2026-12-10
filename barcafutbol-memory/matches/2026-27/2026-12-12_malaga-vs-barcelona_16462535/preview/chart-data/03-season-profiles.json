@@ -1,0 +1,117 @@
+{
+  "chart": "LaLiga 26/27 season profile, per game",
+  "barca_matches": 16,
+  "malaga_matches": 15,
+  "source": "raw/team-2817-seasonStatistics-squad.json:items[0].seasonStatistics.statistics/.ranks; raw/team-2830-seasonStatistics-squad.json:items[0].seasonStatistics.statistics/.ranks",
+  "rows": [
+    {
+      "label": "Goals per game",
+      "key": "goalsScored",
+      "barca": 3.875,
+      "malaga": 0.8666666666666667,
+      "per_game": true,
+      "barca_raw": 62,
+      "malaga_raw": 13,
+      "barca_rank": 1,
+      "malaga_rank": 19,
+      "formula": "goalsScored / matches"
+    },
+    {
+      "label": "xG per game",
+      "key": "expectedGoals",
+      "barca": 3.25798125,
+      "malaga": 0.9614066666666666,
+      "per_game": true,
+      "barca_raw": 52.1277,
+      "malaga_raw": 14.4211,
+      "barca_rank": 1,
+      "malaga_rank": 19,
+      "formula": "expectedGoals / matches"
+    },
+    {
+      "label": "Shots per game",
+      "key": "shots",
+      "barca": 20.5,
+      "malaga": 11.133333333333333,
+      "per_game": true,
+      "barca_raw": 328,
+      "malaga_raw": 167,
+      "barca_rank": 1,
+      "malaga_rank": 17,
+      "formula": "shots / matches"
+    },
+    {
+      "label": "Big chances per game",
+      "key": "bigChances",
+      "barca": 5.9375,
+      "malaga": 1.6,
+      "per_game": true,
+      "barca_raw": 95,
+      "malaga_raw": 24,
+      "barca_rank": 1,
+      "malaga_rank": 19,
+      "formula": "bigChances / matches"
+    },
+    {
+      "label": "Dribbles per game",
+      "key": "successfulDribbles",
+      "barca": 12.5,
+      "malaga": 11.0,
+      "per_game": true,
+      "barca_raw": 200,
+      "malaga_raw": 165,
+      "barca_rank": 2,
+      "malaga_rank": 3,
+      "formula": "successfulDribbles / matches"
+    },
+    {
+      "label": "Possession %",
+      "key": "averageBallPossession",
+      "barca": 68.625,
+      "malaga": 50,
+      "per_game": false,
+      "barca_raw": 68.625,
+      "malaga_raw": 50,
+      "barca_rank": 1,
+      "malaga_rank": 10,
+      "formula": "averageBallPossession as given"
+    },
+    {
+      "label": "Goals conceded per game",
+      "key": "goalsConceded",
+      "barca": 1.125,
+      "malaga": 2.2666666666666666,
+      "per_game": true,
+      "barca_raw": 18,
+      "malaga_raw": 34,
+      "barca_rank": 4,
+      "malaga_rank": 19,
+      "formula": "goalsConceded / matches"
+    },
+    {
+      "label": "Shots faced per game",
+      "key": "shotsAgainst",
+      "barca": 7.25,
+      "malaga": 16.0,
+      "per_game": true,
+      "barca_raw": 116,
+      "malaga_raw": 240,
+      "barca_rank": null,
+      "malaga_rank": null,
+      "formula": "shotsAgainst / matches"
+    },
+    {
+      "label": "Big chances faced per game",
+      "key": "bigChancesAgainst",
+      "barca": 2.4375,
+      "malaga": 3.3333333333333335,
+      "per_game": true,
+      "barca_raw": 39,
+      "malaga_raw": 50,
+      "barca_rank": null,
+      "malaga_rank": null,
+      "formula": "bigChancesAgainst / matches"
+    }
+  ],
+  "note": "ranks of 20 (1 = highest value) shown for the attacking rows only; conceded ranks omitted on the chart"
+}

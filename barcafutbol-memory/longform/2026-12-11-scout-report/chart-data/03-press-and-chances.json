@@ -1,0 +1,1348 @@
+{
+  "formulas": "(written into derived.json and each chart-data JSON):\n  per90(x)        = x * 90 / minutesPlayed\n  np_goals_p90    = (goals - penaltyGoals) * 90 / minutesPlayed\n  percentile      = (pool members below + 0.5 * pool members tied, self excluded) / (n - 1) * 100\n                    within the named pool; for \"lower is better\" metrics the sign is flipped first\n  physical per 90 = kilometersCoveredPer90 / numberOfSprintsPer90 / metersCoveredHighSpeedRunningPer90\n                    as given in raw (the provider's own per-90 over tracked minutes)\n  age             = the 'age' field as given in raw (pulled 10 Dec 2026)",
+  "pool_definition": "133 strikers with 600+ league minutes across the Eredivisie, Primeira Liga, Belgian Pro League, Austrian Bundesliga, Swiss Super League and Danish Superliga, 2026/27",
+  "x": "ballRecovery_p90",
+  "y": "xG_p90",
+  "medians": {
+    "xG_p90": 0.431,
+    "np_goals_p90": 0.365,
+    "ballRecovery_p90": 2.467,
+    "possWonAttThird_p90": 0.527,
+    "km_p90": 10.068,
+    "sprints_p90": 11.853,
+    "shots_p90": 2.669,
+    "aerialWonPct": 41.026
+  },
+  "points": [
+    {
+      "name": "Filip Bundgaard",
+      "team": "Brøndby IF",
+      "league": "Danish Superliga",
+      "minutes": 797,
+      "age": null,
+      "x": 3.388,
+      "y": 0.144,
+      "src": "raw/aut-sui-den-teamstats-o0-l1.json:items[id=1281].playerStatistics[player.id=1035238].statistics"
+    },
+    {
+      "name": "Jacob Ambaek",
+      "team": "Brøndby IF",
+      "league": "Danish Superliga",
+      "minutes": 603,
+      "age": null,
+      "x": 1.642,
+      "y": 0.318,
+      "src": "raw/aut-sui-den-teamstats-o0-l1.json:items[id=1281].playerStatistics[player.id=1957733].statistics"
+    },
+    {
+      "name": "Antonio Verinac",
+      "team": "SC Austria Lustenau",
+      "league": "Austrian Bundesliga",
+      "minutes": 726,
+      "age": 21,
+      "x": 1.24,
+      "y": 0.465,
+      "src": "raw/aut-sui-den-teamstats-o1-l1.json:items[id=2062].playerStatistics[player.id=1394703].statistics"
+    },
+    {
+      "name": "Tonni Adamsen",
+      "team": "SK Rapid Wien",
+      "league": "Austrian Bundesliga",
+      "minutes": 1103,
+      "age": 32,
+      "x": 3.182,
+      "y": 0.406,
+      "src": "raw/aut-sui-den-teamstats-o10-l1.json:items[id=2055].playerStatistics[player.id=995069].statistics"
+    },
+    {
+      "name": "Ercan Kara",
+      "team": "SK Rapid Wien",
+      "league": "Austrian Bundesliga",
+      "minutes": 1027,
+      "age": 30,
+      "x": 1.49,
+      "y": 0.815,
+      "src": "raw/aut-sui-den-teamstats-o10-l1.json:items[id=2055].playerStatistics[player.id=843039].statistics"
+    },
+    {
+      "name": "Alexander Lind",
+      "team": "FC Nordsjælland",
+      "league": "Danish Superliga",
+      "minutes": 1034,
+      "age": 24,
+      "x": 1.915,
+      "y": 0.544,
+      "src": "raw/aut-sui-den-teamstats-o11-l1.json:items[id=1292].playerStatistics[player.id=963041].statistics"
+    },
+    {
+      "name": "Marco Hoffmann",
+      "team": "TSV Hartberg",
+      "league": "Austrian Bundesliga",
+      "minutes": 1253,
+      "age": 23,
+      "x": 1.868,
+      "y": 0.706,
+      "src": "raw/aut-sui-den-teamstats-o12-l1.json:items[id=2075].playerStatistics[player.id=1896883].statistics"
+    },
+    {
+      "name": "Angelo Gattermayer",
+      "team": "TSV Hartberg",
+      "league": "Austrian Bundesliga",
+      "minutes": 1109,
+      "age": null,
+      "x": 3.003,
+      "y": 0.343,
+      "src": "raw/aut-sui-den-teamstats-o12-l1.json:items[id=2075].playerStatistics[player.id=1122374].statistics"
+    },
+    {
+      "name": "Young-Jun Lee",
+      "team": "Grasshopper Club Zürich",
+      "league": "Swiss Super League",
+      "minutes": 667,
+      "age": 23,
+      "x": 2.294,
+      "y": 0.448,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1109112].statistics"
+    },
+    {
+      "name": "Nikolas Muci",
+      "team": "Grasshopper Club Zürich",
+      "league": "Swiss Super League",
+      "minutes": 698,
+      "age": 23,
+      "x": 2.966,
+      "y": 0.445,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1113453].statistics"
+    },
+    {
+      "name": "Renato Steffen",
+      "team": "FC Lugano",
+      "league": "Swiss Super League",
+      "minutes": 728,
+      "age": 35,
+      "x": 3.091,
+      "y": 0.434,
+      "src": "raw/aut-sui-den-teamstats-o14-l1.json:items[id=2443].playerStatistics[player.id=243049].statistics"
+    },
+    {
+      "name": "Ante Bajić",
+      "team": "SV Ried",
+      "league": "Austrian Bundesliga",
+      "minutes": 1144,
+      "age": null,
+      "x": 3.698,
+      "y": 0.165,
+      "src": "raw/aut-sui-den-teamstats-o15-l1.json:items[id=2049].playerStatistics[player.id=799710].statistics"
+    },
+    {
+      "name": "Miloš Cocić",
+      "team": "FC Vaduz",
+      "league": "Swiss Super League",
+      "minutes": 1122,
+      "age": null,
+      "x": 4.171,
+      "y": 0.226,
+      "src": "raw/aut-sui-den-teamstats-o16-l1.json:items[id=2463].playerStatistics[player.id=1084376].statistics"
+    },
+    {
+      "name": "Marcel Monsberger",
+      "team": "FC Vaduz",
+      "league": "Swiss Super League",
+      "minutes": 1219,
+      "age": 25,
+      "x": 1.698,
+      "y": 0.553,
+      "src": "raw/aut-sui-den-teamstats-o16-l1.json:items[id=2463].playerStatistics[player.id=885832].statistics"
+    },
+    {
+      "name": "Mike Themsen",
+      "team": "Randers FC",
+      "league": "Danish Superliga",
+      "minutes": 1384,
+      "age": null,
+      "x": 4.422,
+      "y": 0.244,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=1490059].statistics"
+    },
+    {
+      "name": "Kasper Junker",
+      "team": "Randers FC",
+      "league": "Danish Superliga",
+      "minutes": 670,
+      "age": null,
+      "x": 2.284,
+      "y": 0.209,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=320495].statistics"
+    },
+    {
+      "name": "Mohamed Sankoh",
+      "team": "Randers FC",
+      "league": "Danish Superliga",
+      "minutes": 911,
+      "age": 23,
+      "x": 2.667,
+      "y": 0.652,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=982779].statistics"
+    },
+    {
+      "name": "Tobias Bech",
+      "team": "AGF",
+      "league": "Danish Superliga",
+      "minutes": 1157,
+      "age": null,
+      "x": 3.656,
+      "y": 0.25,
+      "src": "raw/aut-sui-den-teamstats-o18-l1.json:items[id=1291].playerStatistics[player.id=1123460].statistics"
+    },
+    {
+      "name": "James Bogere",
+      "team": "AGF",
+      "league": "Danish Superliga",
+      "minutes": 631,
+      "age": 18,
+      "x": 3.138,
+      "y": 0.452,
+      "src": "raw/aut-sui-den-teamstats-o18-l1.json:items[id=1291].playerStatistics[player.id=2108904].statistics"
+    },
+    {
+      "name": "Samuel Essende",
+      "team": "BSC Young Boys",
+      "league": "Swiss Super League",
+      "minutes": 1407,
+      "age": 28,
+      "x": 1.791,
+      "y": 0.701,
+      "src": "raw/aut-sui-den-teamstats-o19-l1.json:items[id=2445].playerStatistics[player.id=855808].statistics"
+    },
+    {
+      "name": "Johannes Eggestein",
+      "team": "FK Austria Wien",
+      "league": "Austrian Bundesliga",
+      "minutes": 1174,
+      "age": null,
+      "x": 2.683,
+      "y": 0.192,
+      "src": "raw/aut-sui-den-teamstats-o2-l1.json:items[id=2203].playerStatistics[player.id=591588].statistics"
+    },
+    {
+      "name": "Oliver Ross",
+      "team": "Silkeborg IF",
+      "league": "Danish Superliga",
+      "minutes": 1151,
+      "age": 22,
+      "x": 2.893,
+      "y": 0.427,
+      "src": "raw/aut-sui-den-teamstats-o20-l1.json:items[id=1285].playerStatistics[player.id=1083392].statistics"
+    },
+    {
+      "name": "Giacomo Vrioni",
+      "team": "Wolfsberger AC",
+      "league": "Austrian Bundesliga",
+      "minutes": 715,
+      "age": 28,
+      "x": 1.888,
+      "y": 0.434,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=862484].statistics"
+    },
+    {
+      "name": "Donis Avdijaj",
+      "team": "Wolfsberger AC",
+      "league": "Austrian Bundesliga",
+      "minutes": 835,
+      "age": null,
+      "x": 3.988,
+      "y": 0.172,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=281271].statistics"
+    },
+    {
+      "name": "Phillip Verhounig",
+      "team": "Wolfsberger AC",
+      "league": "Austrian Bundesliga",
+      "minutes": 839,
+      "age": null,
+      "x": 2.038,
+      "y": 0.355,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=1423479].statistics"
+    },
+    {
+      "name": "Friday Etim",
+      "team": "FC Midtjylland",
+      "league": "Danish Superliga",
+      "minutes": 1119,
+      "age": 24,
+      "x": 3.941,
+      "y": 0.487,
+      "src": "raw/aut-sui-den-teamstats-o22-l1.json:items[id=1289].playerStatistics[player.id=1172464].statistics"
+    },
+    {
+      "name": "Gue-sung Cho",
+      "team": "FC Midtjylland",
+      "league": "Danish Superliga",
+      "minutes": 816,
+      "age": null,
+      "x": 1.985,
+      "y": 0.334,
+      "src": "raw/aut-sui-den-teamstats-o22-l1.json:items[id=1289].playerStatistics[player.id=1014281].statistics"
+    },
+    {
+      "name": "Andrin Hunziker",
+      "team": "FC St. Gallen 1879",
+      "league": "Swiss Super League",
+      "minutes": 815,
+      "age": 23,
+      "x": 2.54,
+      "y": 0.638,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1105053].statistics"
+    },
+    {
+      "name": "Aliou Balde",
+      "team": "FC St. Gallen 1879",
+      "league": "Swiss Super League",
+      "minutes": 995,
+      "age": 23,
+      "x": 2.985,
+      "y": 0.504,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1002357].statistics"
+    },
+    {
+      "name": "Alexander Hofleitner",
+      "team": "Grazer AK 1902",
+      "league": "Austrian Bundesliga",
+      "minutes": 1136,
+      "age": null,
+      "x": 2.852,
+      "y": 0.278,
+      "src": "raw/aut-sui-den-teamstats-o24-l1.json:items[id=2052].playerStatistics[player.id=1510108].statistics"
+    },
+    {
+      "name": "Ísak Snær Þorvaldsson",
+      "team": "Lyngby",
+      "league": "Danish Superliga",
+      "minutes": 1239,
+      "age": 25,
+      "x": 1.961,
+      "y": 0.549,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=996543].statistics"
+    },
+    {
+      "name": "Frederik Gytkjær",
+      "team": "Lyngby",
+      "league": "Danish Superliga",
+      "minutes": 695,
+      "age": 33,
+      "x": 1.424,
+      "y": 0.583,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=94288].statistics"
+    },
+    {
+      "name": "Simon Colyn",
+      "team": "Lyngby",
+      "league": "Danish Superliga",
+      "minutes": 1241,
+      "age": null,
+      "x": 3.118,
+      "y": 0.35,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=932713].statistics"
+    },
+    {
+      "name": "Nikolai Frederiksen",
+      "team": "WSG Tirol",
+      "league": "Austrian Bundesliga",
+      "minutes": 986,
+      "age": 26,
+      "x": 1.826,
+      "y": 0.528,
+      "src": "raw/aut-sui-den-teamstats-o26-l1.json:items[id=5405].playerStatistics[player.id=935076].statistics"
+    },
+    {
+      "name": "Husein Balić",
+      "team": "WSG Tirol",
+      "league": "Austrian Bundesliga",
+      "minutes": 718,
+      "age": null,
+      "x": 3.384,
+      "y": 0.177,
+      "src": "raw/aut-sui-den-teamstats-o26-l1.json:items[id=5405].playerStatistics[player.id=355288].statistics"
+    },
+    {
+      "name": "Mathis Lambourde",
+      "team": "Servette FC",
+      "league": "Swiss Super League",
+      "minutes": 949,
+      "age": null,
+      "x": 4.837,
+      "y": 0.323,
+      "src": "raw/aut-sui-den-teamstats-o27-l1.json:items[id=2448].playerStatistics[player.id=1426235].statistics"
+    },
+    {
+      "name": "Mohamed Elyounoussi",
+      "team": "FC København",
+      "league": "Danish Superliga",
+      "minutes": 1405,
+      "age": null,
+      "x": 4.932,
+      "y": 0.374,
+      "src": "raw/aut-sui-den-teamstats-o28-l1.json:items[id=1284].playerStatistics[player.id=119151].statistics"
+    },
+    {
+      "name": "Andreas Cornelius",
+      "team": "FC København",
+      "league": "Danish Superliga",
+      "minutes": 817,
+      "age": null,
+      "x": 2.203,
+      "y": 0.308,
+      "src": "raw/aut-sui-den-teamstats-o28-l1.json:items[id=1284].playerStatistics[player.id=183483].statistics"
+    },
+    {
+      "name": "Ousmane Diawara",
+      "team": "SCR Altach",
+      "league": "Austrian Bundesliga",
+      "minutes": 1092,
+      "age": 28,
+      "x": 2.473,
+      "y": 0.413,
+      "src": "raw/aut-sui-den-teamstats-o29-l1.json:items[id=4856].playerStatistics[player.id=1009557].statistics"
+    },
+    {
+      "name": "Furkan Dursun",
+      "team": "FC Thun",
+      "league": "Swiss Super League",
+      "minutes": 666,
+      "age": 21,
+      "x": 2.297,
+      "y": 0.255,
+      "src": "raw/aut-sui-den-teamstats-o3-l1.json:items[id=2454].playerStatistics[player.id=1149221].statistics"
+    },
+    {
+      "name": "Brighton Labeau",
+      "team": "FC Thun",
+      "league": "Swiss Super League",
+      "minutes": 1107,
+      "age": 30,
+      "x": 2.846,
+      "y": 0.458,
+      "src": "raw/aut-sui-den-teamstats-o3-l1.json:items[id=2454].playerStatistics[player.id=886289].statistics"
+    },
+    {
+      "name": "Daniel Mikołajewski",
+      "team": "FC Luzern",
+      "league": "Swiss Super League",
+      "minutes": 921,
+      "age": 20,
+      "x": 1.954,
+      "y": 0.506,
+      "src": "raw/aut-sui-den-teamstats-o30-l1.json:items[id=2453].playerStatistics[player.id=1423452].statistics"
+    },
+    {
+      "name": "Oscar Kabwit",
+      "team": "FC Luzern",
+      "league": "Swiss Super League",
+      "minutes": 1016,
+      "age": null,
+      "x": 4.075,
+      "y": 0.303,
+      "src": "raw/aut-sui-den-teamstats-o30-l1.json:items[id=2453].playerStatistics[player.id=2268394].statistics"
+    },
+    {
+      "name": "Dorian Hanza",
+      "team": "Viborg FF",
+      "league": "Danish Superliga",
+      "minutes": 1403,
+      "age": 25,
+      "x": 1.732,
+      "y": 0.408,
+      "src": "raw/aut-sui-den-teamstats-o31-l1.json:items[id=1288].playerStatistics[player.id=1160222].statistics"
+    },
+    {
+      "name": "Žan Celar",
+      "team": "Basel",
+      "league": "Swiss Super League",
+      "minutes": 1263,
+      "age": 27,
+      "x": 1.496,
+      "y": 0.503,
+      "src": "raw/aut-sui-den-teamstats-o32-l1.json:items[id=2501].playerStatistics[player.id=840740].statistics"
+    },
+    {
+      "name": "Noah Ganaus",
+      "team": "Odense Boldklub",
+      "league": "Danish Superliga",
+      "minutes": 1332,
+      "age": 25,
+      "x": 2.432,
+      "y": 0.402,
+      "src": "raw/aut-sui-den-teamstats-o33-l1.json:items[id=1286].playerStatistics[player.id=1182939].statistics"
+    },
+    {
+      "name": "Fiete Arp",
+      "team": "Odense Boldklub",
+      "league": "Danish Superliga",
+      "minutes": 871,
+      "age": null,
+      "x": 4.03,
+      "y": 0.231,
+      "src": "raw/aut-sui-den-teamstats-o33-l1.json:items[id=1286].playerStatistics[player.id=877837].statistics"
+    },
+    {
+      "name": "Omar Janneh",
+      "team": "FC Lausanne-Sport",
+      "league": "Swiss Super League",
+      "minutes": 1084,
+      "age": 20,
+      "x": 1.993,
+      "y": 0.504,
+      "src": "raw/aut-sui-den-teamstats-o34-l1.json:items[id=2446].playerStatistics[player.id=1544436].statistics"
+    },
+    {
+      "name": "Nathan Butler-Oyedeji",
+      "team": "FC Lausanne-Sport",
+      "league": "Swiss Super League",
+      "minutes": 797,
+      "age": null,
+      "x": 3.614,
+      "y": 0.036,
+      "src": "raw/aut-sui-den-teamstats-o34-l1.json:items[id=2446].playerStatistics[player.id=998835].statistics"
+    },
+    {
+      "name": "Oumar Diakité",
+      "team": "SK Sturm Graz",
+      "league": "Austrian Bundesliga",
+      "minutes": 672,
+      "age": 22,
+      "x": 2.545,
+      "y": 1.096,
+      "src": "raw/aut-sui-den-teamstats-o35-l1.json:items[id=2051].playerStatistics[player.id=1188191].statistics"
+    },
+    {
+      "name": "Osaze De Rosario",
+      "team": "Sønderjyske Fodbold",
+      "league": "Danish Superliga",
+      "minutes": 958,
+      "age": null,
+      "x": 3.1,
+      "y": 0.372,
+      "src": "raw/aut-sui-den-teamstats-o4-l1.json:items[id=1295].playerStatistics[player.id=1015307].statistics"
+    },
+    {
+      "name": "Winsley Boteli",
+      "team": "FC Sion",
+      "league": "Swiss Super League",
+      "minutes": 886,
+      "age": 20,
+      "x": 1.524,
+      "y": 0.708,
+      "src": "raw/aut-sui-den-teamstats-o5-l1.json:items[id=2452].playerStatistics[player.id=1495869].statistics"
+    },
+    {
+      "name": "Rilind Nivokazi",
+      "team": "FC Sion",
+      "league": "Swiss Super League",
+      "minutes": 689,
+      "age": 26,
+      "x": 2.221,
+      "y": 0.933,
+      "src": "raw/aut-sui-den-teamstats-o5-l1.json:items[id=2452].playerStatistics[player.id=865650].statistics"
+    },
+    {
+      "name": "Edmund Baidoo",
+      "team": "Red Bull Salzburg",
+      "league": "Austrian Bundesliga",
+      "minutes": 725,
+      "age": null,
+      "x": 2.855,
+      "y": 0.176,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=1805062].statistics"
+    },
+    {
+      "name": "Yorbe Vertessen",
+      "team": "Red Bull Salzburg",
+      "league": "Austrian Bundesliga",
+      "minutes": 744,
+      "age": 25,
+      "x": 3.387,
+      "y": 0.695,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=909958].statistics"
+    },
+    {
+      "name": "Karim Konaté",
+      "team": "Red Bull Salzburg",
+      "league": "Austrian Bundesliga",
+      "minutes": 604,
+      "age": 22,
+      "x": 2.086,
+      "y": 0.926,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=1139103].statistics"
+    },
+    {
+      "name": "Haris Tabaković",
+      "team": "Red Bull Salzburg",
+      "league": "Austrian Bundesliga",
+      "minutes": 782,
+      "age": 32,
+      "x": 1.036,
+      "y": 0.769,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=259803].statistics"
+    },
+    {
+      "name": "Christoph Lang",
+      "team": "LASK",
+      "league": "Austrian Bundesliga",
+      "minutes": 735,
+      "age": 24,
+      "x": 2.694,
+      "y": 0.481,
+      "src": "raw/aut-sui-den-teamstats-o7-l1.json:items[id=2058].playerStatistics[player.id=1104216].statistics"
+    },
+    {
+      "name": "Moses Usor",
+      "team": "LASK",
+      "league": "Austrian Bundesliga",
+      "minutes": 739,
+      "age": 24,
+      "x": 2.314,
+      "y": 0.578,
+      "src": "raw/aut-sui-den-teamstats-o7-l1.json:items[id=2058].playerStatistics[player.id=1215061].statistics"
+    },
+    {
+      "name": "Kelvin Ehibhatiomhan",
+      "team": "AC Horsens",
+      "league": "Danish Superliga",
+      "minutes": 1060,
+      "age": null,
+      "x": 1.358,
+      "y": 0.385,
+      "src": "raw/aut-sui-den-teamstats-o8-l1.json:items[id=1297].playerStatistics[player.id=1086629].statistics"
+    },
+    {
+      "name": "Adrian Justinussen",
+      "team": "AC Horsens",
+      "league": "Danish Superliga",
+      "minutes": 758,
+      "age": null,
+      "x": 4.037,
+      "y": 0.188,
+      "src": "raw/aut-sui-den-teamstats-o8-l1.json:items[id=1297].playerStatistics[player.id=798033].statistics"
+    },
+    {
+      "name": "Philippe Keny",
+      "team": "FC Zürich",
+      "league": "Swiss Super League",
+      "minutes": 1223,
+      "age": 27,
+      "x": 1.987,
+      "y": 0.436,
+      "src": "raw/aut-sui-den-teamstats-o9-l1.json:items[id=2450].playerStatistics[player.id=988909].statistics"
+    },
+    {
+      "name": "Samed Baždar",
+      "team": "Sint-Truidense VV",
+      "league": "Belgian Pro League",
+      "minutes": 651,
+      "age": 22,
+      "x": 2.074,
+      "y": 0.537,
+      "src": "raw/bel-teamstats-o0-l1.json:items[id=2895].playerStatistics[player.id=1100965].statistics"
+    },
+    {
+      "name": "Jason van Duiven",
+      "team": "Lommel SK",
+      "league": "Belgian Pro League",
+      "minutes": 1170,
+      "age": null,
+      "x": 5.0,
+      "y": 0.054,
+      "src": "raw/bel-teamstats-o1-l1.json:items[id=5046].playerStatistics[player.id=1195745].statistics"
+    },
+    {
+      "name": "Don-Angelo Konadu",
+      "team": "Lommel SK",
+      "league": "Belgian Pro League",
+      "minutes": 922,
+      "age": 20,
+      "x": 2.343,
+      "y": 0.454,
+      "src": "raw/bel-teamstats-o1-l1.json:items[id=5046].playerStatistics[player.id=1403073].statistics"
+    },
+    {
+      "name": "Christian Brüls",
+      "team": "SK Beveren",
+      "league": "Belgian Pro League",
+      "minutes": 899,
+      "age": null,
+      "x": 5.506,
+      "y": 0.044,
+      "src": "raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=43432].statistics"
+    },
+    {
+      "name": "Moise Kaboré",
+      "team": "SK Beveren",
+      "league": "Belgian Pro League",
+      "minutes": 671,
+      "age": null,
+      "x": 2.817,
+      "y": 0.391,
+      "src": "raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=1490960].statistics"
+    },
+    {
+      "name": "Danylo Sikan",
+      "team": "RSC Anderlecht",
+      "league": "Belgian Pro League",
+      "minutes": 685,
+      "age": 25,
+      "x": 2.891,
+      "y": 0.422,
+      "src": "raw/bel-teamstats-o11-l1.json:items[id=2900].playerStatistics[player.id=945479].statistics"
+    },
+    {
+      "name": "Mihajlo Cvetković",
+      "team": "RSC Anderlecht",
+      "league": "Belgian Pro League",
+      "minutes": 786,
+      "age": 19,
+      "x": 1.603,
+      "y": 0.49,
+      "src": "raw/bel-teamstats-o11-l1.json:items[id=2900].playerStatistics[player.id=1427166].statistics"
+    },
+    {
+      "name": "Aurélien Scheidler",
+      "team": "RC Sporting Charleroi",
+      "league": "Belgian Pro League",
+      "minutes": 957,
+      "age": 28,
+      "x": 1.411,
+      "y": 0.608,
+      "src": "raw/bel-teamstats-o12-l1.json:items[id=2898].playerStatistics[player.id=915567].statistics"
+    },
+    {
+      "name": "Jakob Napoleon Romsaas",
+      "team": "RC Sporting Charleroi",
+      "league": "Belgian Pro League",
+      "minutes": 1024,
+      "age": null,
+      "x": 4.57,
+      "y": 0.192,
+      "src": "raw/bel-teamstats-o12-l1.json:items[id=2898].playerStatistics[player.id=1198306].statistics"
+    },
+    {
+      "name": "Michael Frey",
+      "team": "Royal Antwerp FC",
+      "league": "Belgian Pro League",
+      "minutes": 704,
+      "age": 32,
+      "x": 1.662,
+      "y": 0.554,
+      "src": "raw/bel-teamstats-o13-l1.json:items[id=2889].playerStatistics[player.id=134248].statistics"
+    },
+    {
+      "name": "Nicolò Tresoldi",
+      "team": "Club Brugge KV",
+      "league": "Belgian Pro League",
+      "minutes": 1025,
+      "age": 22,
+      "x": 2.546,
+      "y": 0.909,
+      "src": "raw/bel-teamstats-o14-l1.json:items[id=2888].playerStatistics[player.id=1177167].statistics"
+    },
+    {
+      "name": "Norman Bassette",
+      "team": "KVC Westerlo",
+      "league": "Belgian Pro League",
+      "minutes": 980,
+      "age": 22,
+      "x": 1.561,
+      "y": 0.507,
+      "src": "raw/bel-teamstats-o15-l1.json:items[id=2893].playerStatistics[player.id=1137328].statistics"
+    },
+    {
+      "name": "Raul Florucz",
+      "team": "Royale Union Saint-Gilloise",
+      "league": "Belgian Pro League",
+      "minutes": 615,
+      "age": 25,
+      "x": 3.951,
+      "y": 0.454,
+      "src": "raw/bel-teamstats-o16-l1.json:items[id=4860].playerStatistics[player.id=1022491].statistics"
+    },
+    {
+      "name": "Guilherme Smith",
+      "team": "Royale Union Saint-Gilloise",
+      "league": "Belgian Pro League",
+      "minutes": 978,
+      "age": null,
+      "x": 5.429,
+      "y": 0.167,
+      "src": "raw/bel-teamstats-o16-l1.json:items[id=4860].playerStatistics[player.id=1820381].statistics"
+    },
+    {
+      "name": "Rafiu Durosinmi",
+      "team": "KRC Genk",
+      "league": "Belgian Pro League",
+      "minutes": 1027,
+      "age": 23,
+      "x": 2.103,
+      "y": 0.608,
+      "src": "raw/bel-teamstats-o17-l1.json:items[id=2890].playerStatistics[player.id=1152386].statistics"
+    },
+    {
+      "name": "Anosike Ementa",
+      "team": "SV Zulte Waregem",
+      "league": "Belgian Pro League",
+      "minutes": 1131,
+      "age": null,
+      "x": 2.228,
+      "y": 0.218,
+      "src": "raw/bel-teamstats-o2-l1.json:items[id=2933].playerStatistics[player.id=1094132].statistics"
+    },
+    {
+      "name": "Tobias Hedl",
+      "team": "SV Zulte Waregem",
+      "league": "Belgian Pro League",
+      "minutes": 841,
+      "age": 23,
+      "x": 3.639,
+      "y": 0.488,
+      "src": "raw/bel-teamstats-o2-l1.json:items[id=2933].playerStatistics[player.id=1064825].statistics"
+    },
+    {
+      "name": "Dennis Eckert Ayensa",
+      "team": "Standard Liège",
+      "league": "Belgian Pro League",
+      "minutes": 947,
+      "age": 29,
+      "x": 2.091,
+      "y": 0.652,
+      "src": "raw/bel-teamstats-o3-l1.json:items[id=2901].playerStatistics[player.id=812797].statistics"
+    },
+    {
+      "name": "Malcolm Lohunanu-Mbasi",
+      "team": "KV Mechelen",
+      "league": "Belgian Pro League",
+      "minutes": 648,
+      "age": null,
+      "x": 1.667,
+      "y": 0.186,
+      "src": "raw/bel-teamstats-o4-l1.json:items[id=5044].playerStatistics[player.id=2536811].statistics"
+    },
+    {
+      "name": "Zsombor Gruber",
+      "team": "RAAL La Louvière",
+      "league": "Belgian Pro League",
+      "minutes": 669,
+      "age": null,
+      "x": 3.363,
+      "y": 0.226,
+      "src": "raw/bel-teamstats-o5-l1.json:items[id=368506].playerStatistics[player.id=1108206].statistics"
+    },
+    {
+      "name": "Mustapha Isah",
+      "team": "RAAL La Louvière",
+      "league": "Belgian Pro League",
+      "minutes": 1071,
+      "age": 22,
+      "x": 2.521,
+      "y": 0.556,
+      "src": "raw/bel-teamstats-o5-l1.json:items[id=368506].playerStatistics[player.id=1414475].statistics"
+    },
+    {
+      "name": "Dante Vanzeir",
+      "team": "Cercle Brugge",
+      "league": "Belgian Pro League",
+      "minutes": 647,
+      "age": null,
+      "x": 3.199,
+      "y": 0.27,
+      "src": "raw/bel-teamstats-o6-l1.json:items[id=2929].playerStatistics[player.id=822673].statistics"
+    },
+    {
+      "name": "Steve Ngoura",
+      "team": "Cercle Brugge",
+      "league": "Belgian Pro League",
+      "minutes": 961,
+      "age": 21,
+      "x": 3.278,
+      "y": 0.792,
+      "src": "raw/bel-teamstats-o6-l1.json:items[id=2929].playerStatistics[player.id=1394411].statistics"
+    },
+    {
+      "name": "Josué Vergara",
+      "team": "KAA Gent",
+      "league": "Belgian Pro League",
+      "minutes": 750,
+      "age": 19,
+      "x": 2.64,
+      "y": 0.56,
+      "src": "raw/bel-teamstats-o7-l1.json:items[id=2903].playerStatistics[player.id=1916618].statistics"
+    },
+    {
+      "name": "Goduine Koyalipou",
+      "team": "KV Kortrijk",
+      "league": "Belgian Pro League",
+      "minutes": 936,
+      "age": 26,
+      "x": 3.654,
+      "y": 0.562,
+      "src": "raw/bel-teamstats-o8-l1.json:items[id=4858].playerStatistics[player.id=891505].statistics"
+    },
+    {
+      "name": "Thierry Ambrose",
+      "team": "KV Kortrijk",
+      "league": "Belgian Pro League",
+      "minutes": 1051,
+      "age": null,
+      "x": 3.425,
+      "y": 0.162,
+      "src": "raw/bel-teamstats-o8-l1.json:items[id=4858].playerStatistics[player.id=356024].statistics"
+    },
+    {
+      "name": "Robin Mirisola",
+      "team": "Oud-Heverlee Leuven",
+      "league": "Belgian Pro League",
+      "minutes": 715,
+      "age": 20,
+      "x": 1.888,
+      "y": 0.539,
+      "src": "raw/bel-teamstats-o9-l1.json:items[id=2918].playerStatistics[player.id=1405446].statistics"
+    },
+    {
+      "name": "Yannick Eduardo",
+      "team": "ADO Den Haag",
+      "league": "Eredivisie",
+      "minutes": 962,
+      "age": null,
+      "x": 1.684,
+      "y": 0.322,
+      "src": "raw/ned-teamstats-o0-l1.json:items[id=2966].playerStatistics[player.id=1440627].statistics"
+    },
+    {
+      "name": "Evan Rottier",
+      "team": "ADO Den Haag",
+      "league": "Eredivisie",
+      "minutes": 1154,
+      "age": null,
+      "x": 3.588,
+      "y": 0.205,
+      "src": "raw/ned-teamstats-o0-l1.json:items[id=2966].playerStatistics[player.id=1047335].statistics"
+    },
+    {
+      "name": "Nicolas Binder",
+      "team": "SC Cambuur",
+      "league": "Eredivisie",
+      "minutes": 823,
+      "age": 24,
+      "x": 2.187,
+      "y": 0.433,
+      "src": "raw/ned-teamstats-o1-l1.json:items[id=2970].playerStatistics[player.id=962285].statistics"
+    },
+    {
+      "name": "Artem Stepanov",
+      "team": "FC Utrecht",
+      "league": "Eredivisie",
+      "minutes": 766,
+      "age": 19,
+      "x": 2.82,
+      "y": 0.645,
+      "src": "raw/ned-teamstats-o11-l1.json:items[id=2948].playerStatistics[player.id=1489193].statistics"
+    },
+    {
+      "name": "Bryan Linssen",
+      "team": "NEC Nijmegen",
+      "league": "Eredivisie",
+      "minutes": 997,
+      "age": null,
+      "x": 1.174,
+      "y": 0.297,
+      "src": "raw/ned-teamstats-o12-l1.json:items[id=2962].playerStatistics[player.id=47753].statistics"
+    },
+    {
+      "name": "Dušan Tadić",
+      "team": "NEC Nijmegen",
+      "league": "Eredivisie",
+      "minutes": 978,
+      "age": null,
+      "x": 2.761,
+      "y": 0.141,
+      "src": "raw/ned-teamstats-o12-l1.json:items[id=2962].playerStatistics[player.id=38560].statistics"
+    },
+    {
+      "name": "Thijs Oosting",
+      "team": "PEC Zwolle",
+      "league": "Eredivisie",
+      "minutes": 776,
+      "age": null,
+      "x": 2.668,
+      "y": 0.154,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=876233].statistics"
+    },
+    {
+      "name": "Sydney van Hooijdonk",
+      "team": "PEC Zwolle",
+      "league": "Eredivisie",
+      "minutes": 739,
+      "age": null,
+      "x": 1.218,
+      "y": 0.312,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=943595].statistics"
+    },
+    {
+      "name": "Koen Kostons",
+      "team": "PEC Zwolle",
+      "league": "Eredivisie",
+      "minutes": 679,
+      "age": null,
+      "x": 3.181,
+      "y": 0.356,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=847073].statistics"
+    },
+    {
+      "name": "Guus Til",
+      "team": "PSV Eindhoven",
+      "league": "Eredivisie",
+      "minutes": 1121,
+      "age": 28,
+      "x": 2.489,
+      "y": 0.471,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2952].playerStatistics[player.id=845798].statistics"
+    },
+    {
+      "name": "Ricardo Pepi",
+      "team": "PSV Eindhoven",
+      "league": "Eredivisie",
+      "minutes": 660,
+      "age": 23,
+      "x": 2.182,
+      "y": 0.696,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2952].playerStatistics[player.id=986395].statistics"
+    },
+    {
+      "name": "Stefán Ingi Sigurðarson",
+      "team": "Go Ahead Eagles",
+      "league": "Eredivisie",
+      "minutes": 758,
+      "age": 25,
+      "x": 1.781,
+      "y": 0.746,
+      "src": "raw/ned-teamstats-o15-l1.json:items[id=2979].playerStatistics[player.id=907517].statistics"
+    },
+    {
+      "name": "Victor Edvardsen",
+      "team": "Go Ahead Eagles",
+      "league": "Eredivisie",
+      "minutes": 1222,
+      "age": null,
+      "x": 3.535,
+      "y": 0.247,
+      "src": "raw/ned-teamstats-o15-l1.json:items[id=2979].playerStatistics[player.id=841420].statistics"
+    },
+    {
+      "name": "Tolu Arokodare",
+      "team": "AFC Ajax",
+      "league": "Eredivisie",
+      "minutes": 838,
+      "age": 26,
+      "x": 1.611,
+      "y": 0.527,
+      "src": "raw/ned-teamstats-o16-l1.json:items[id=2953].playerStatistics[player.id=987734].statistics"
+    },
+    {
+      "name": "Brynjólfur Darri Willumsson",
+      "team": "FC Groningen",
+      "league": "Eredivisie",
+      "minutes": 1193,
+      "age": 26,
+      "x": 1.886,
+      "y": 0.486,
+      "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=907520].statistics"
+    },
+    {
+      "name": "Thom van Bergen",
+      "team": "FC Groningen",
+      "league": "Eredivisie",
+      "minutes": 1330,
+      "age": 22,
+      "x": 5.481,
+      "y": 0.753,
+      "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=1413536].statistics"
+    },
+    {
+      "name": "Nacho Ferri",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "minutes": 873,
+      "age": 22,
+      "x": 1.237,
+      "y": 0.794,
+      "src": "raw/ned-teamstats-o2-l1.json:items[id=2959].playerStatistics[player.id=1196903].statistics"
+    },
+    {
+      "name": "Devin Haen",
+      "team": "Willem II Tilburg",
+      "league": "Eredivisie",
+      "minutes": 1322,
+      "age": null,
+      "x": 1.702,
+      "y": 0.368,
+      "src": "raw/ned-teamstats-o3-l1.json:items[id=2961].playerStatistics[player.id=1106765].statistics"
+    },
+    {
+      "name": "Nökkvi Þórisson",
+      "team": "SC Telstar",
+      "league": "Eredivisie",
+      "minutes": 869,
+      "age": null,
+      "x": 1.657,
+      "y": 0.378,
+      "src": "raw/ned-teamstats-o4-l1.json:items[id=2972].playerStatistics[player.id=987077].statistics"
+    },
+    {
+      "name": "Mexx Meerdink",
+      "team": "AZ Alkmaar",
+      "league": "Eredivisie",
+      "minutes": 1259,
+      "age": 23,
+      "x": 1.573,
+      "y": 0.873,
+      "src": "raw/ned-teamstats-o5-l2.json:items[id=2950].playerStatistics[player.id=1153117].statistics"
+    },
+    {
+      "name": "David Garden",
+      "team": "Excelsior",
+      "league": "Eredivisie",
+      "minutes": 703,
+      "age": null,
+      "x": 1.536,
+      "y": 0.379,
+      "src": "raw/ned-teamstats-o5-l2.json:items[id=2967].playerStatistics[player.id=1500765].statistics"
+    },
+    {
+      "name": "Wout Weghorst",
+      "team": "FC Twente",
+      "league": "Eredivisie",
+      "minutes": 1281,
+      "age": 34,
+      "x": 2.389,
+      "y": 0.646,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2955].playerStatistics[player.id=252215].statistics"
+    },
+    {
+      "name": "Lequincio Zeefuik",
+      "team": "Fortuna Sittard",
+      "league": "Eredivisie",
+      "minutes": 695,
+      "age": null,
+      "x": 2.072,
+      "y": 0.205,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2957].playerStatistics[player.id=1118181].statistics"
+    },
+    {
+      "name": "Anthony Descotte",
+      "team": "Fortuna Sittard",
+      "league": "Eredivisie",
+      "minutes": 972,
+      "age": 23,
+      "x": 2.222,
+      "y": 0.337,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2957].playerStatistics[player.id=1008697].statistics"
+    },
+    {
+      "name": "Milan Zonneveld",
+      "team": "Sparta Rotterdam",
+      "league": "Eredivisie",
+      "minutes": 1058,
+      "age": 23,
+      "x": 2.467,
+      "y": 0.675,
+      "src": "raw/ned-teamstats-o9-l2.json:items[id=2960].playerStatistics[player.id=1137227].statistics"
+    },
+    {
+      "name": "Dylan Vente",
+      "team": "SC Heerenveen",
+      "league": "Eredivisie",
+      "minutes": 1271,
+      "age": 27,
+      "x": 1.204,
+      "y": 0.442,
+      "src": "raw/ned-teamstats-o9-l2.json:items[id=2964].playerStatistics[player.id=825843].statistics"
+    },
+    {
+      "name": "Ivan Barbero",
+      "team": "FC Arouca",
+      "league": "Primeira Liga",
+      "minutes": 934,
+      "age": 28,
+      "x": 1.445,
+      "y": 0.465,
+      "src": "raw/por-teamstats-o0-l1.json:items[id=25777].playerStatistics[player.id=913728].statistics"
+    },
+    {
+      "name": "Luis Javier Suárez",
+      "team": "Sporting CP",
+      "league": "Primeira Liga",
+      "minutes": 918,
+      "age": 29,
+      "x": 1.176,
+      "y": 0.585,
+      "src": "raw/por-teamstats-o1-l1.json:items[id=3001].playerStatistics[player.id=914213].statistics"
+    },
+    {
+      "name": "Pablo Messias Cardozo",
+      "team": "CD Nacional",
+      "league": "Primeira Liga",
+      "minutes": 673,
+      "age": null,
+      "x": 2.14,
+      "y": 0.176,
+      "src": "raw/por-teamstats-o10-l1.json:items[id=3013].playerStatistics[player.id=1579664].statistics"
+    },
+    {
+      "name": "Adrián Butzke",
+      "team": "CS Marítimo",
+      "league": "Primeira Liga",
+      "minutes": 961,
+      "age": null,
+      "x": 2.529,
+      "y": 0.228,
+      "src": "raw/por-teamstats-o11-l1.json:items[id=3007].playerStatistics[player.id=991292].statistics"
+    },
+    {
+      "name": "Gonçalo Paciência",
+      "team": "Santa Clara",
+      "league": "Primeira Liga",
+      "minutes": 701,
+      "age": 32,
+      "x": 1.926,
+      "y": 0.511,
+      "src": "raw/por-teamstats-o13-l1.json:items[id=3011].playerStatistics[player.id=138890].statistics"
+    },
+    {
+      "name": "André Clóvis",
+      "team": "Académico Viseu FC",
+      "league": "Primeira Liga",
+      "minutes": 1071,
+      "age": 29,
+      "x": 1.681,
+      "y": 0.467,
+      "src": "raw/por-teamstats-o15-l1.json:items[id=3022].playerStatistics[player.id=929846].statistics"
+    },
+    {
+      "name": "André Silva",
+      "team": "FC Porto",
+      "league": "Primeira Liga",
+      "minutes": 681,
+      "age": 31,
+      "x": 2.643,
+      "y": 0.559,
+      "src": "raw/por-teamstats-o16-l1.json:items[id=3002].playerStatistics[player.id=190159].statistics"
+    },
+    {
+      "name": "Vangelis Pavlidis",
+      "team": "Benfica",
+      "league": "Primeira Liga",
+      "minutes": 1072,
+      "age": 28,
+      "x": 2.938,
+      "y": 0.87,
+      "src": "raw/por-teamstats-o2-l1.json:items[id=3006].playerStatistics[player.id=795236].statistics"
+    },
+    {
+      "name": "Pau Víctor",
+      "team": "Sporting Braga",
+      "league": "Primeira Liga",
+      "minutes": 957,
+      "age": 25,
+      "x": 3.95,
+      "y": 0.42,
+      "src": "raw/por-teamstats-o3-l1.json:items[id=2999].playerStatistics[player.id=1031567].statistics"
+    },
+    {
+      "name": "Georgios Koutsias",
+      "team": "Famalicão",
+      "league": "Primeira Liga",
+      "minutes": 1012,
+      "age": 22,
+      "x": 1.601,
+      "y": 0.413,
+      "src": "raw/por-teamstats-o4-l1.json:items[id=49531].playerStatistics[player.id=999237].statistics"
+    },
+    {
+      "name": "Jalen Blesa",
+      "team": "Rio Ave",
+      "league": "Primeira Liga",
+      "minutes": 1007,
+      "age": null,
+      "x": 2.771,
+      "y": 0.248,
+      "src": "raw/por-teamstats-o5-l1.json:items[id=3036].playerStatistics[player.id=1499082].statistics"
+    },
+    {
+      "name": "Tamblé Monteiro",
+      "team": "Rio Ave",
+      "league": "Primeira Liga",
+      "minutes": 603,
+      "age": null,
+      "x": 2.836,
+      "y": 0.161,
+      "src": "raw/por-teamstats-o5-l1.json:items[id=3036].playerStatistics[player.id=1094384].statistics"
+    },
+    {
+      "name": "Ianis Stoica",
+      "team": "CF Estrela Amadora",
+      "league": "Primeira Liga",
+      "minutes": 900,
+      "age": null,
+      "x": 3.3,
+      "y": 0.281,
+      "src": "raw/por-teamstats-o6-l1.json:items[id=3035].playerStatistics[player.id=910316].statistics"
+    },
+    {
+      "name": "Leandro Antonetti",
+      "team": "CF Estrela Amadora",
+      "league": "Primeira Liga",
+      "minutes": 1159,
+      "age": null,
+      "x": 1.009,
+      "y": 0.319,
+      "src": "raw/por-teamstats-o6-l1.json:items[id=3035].playerStatistics[player.id=1158547].statistics"
+    },
+    {
+      "name": "André Lacximicant",
+      "team": "Estoril Praia",
+      "league": "Primeira Liga",
+      "minutes": 687,
+      "age": null,
+      "x": 3.668,
+      "y": 0.259,
+      "src": "raw/por-teamstats-o7-l1.json:items[id=4500].playerStatistics[player.id=1120679].statistics"
+    },
+    {
+      "name": "Yanis Begraoui",
+      "team": "Estoril Praia",
+      "league": "Primeira Liga",
+      "minutes": 800,
+      "age": null,
+      "x": 2.362,
+      "y": 0.37,
+      "src": "raw/por-teamstats-o7-l1.json:items[id=4500].playerStatistics[player.id=930246].statistics"
+    },
+    {
+      "name": "Arnel Jakupović",
+      "team": "Vitória SC",
+      "league": "Primeira Liga",
+      "minutes": 612,
+      "age": null,
+      "x": 2.353,
+      "y": 0.321,
+      "src": "raw/por-teamstats-o8-l1.json:items[id=3009].playerStatistics[player.id=794957].statistics"
+    },
+    {
+      "name": "Henrique Araújo",
+      "team": "Casa Pia",
+      "league": "Primeira Liga",
+      "minutes": 769,
+      "age": 24,
+      "x": 3.511,
+      "y": 0.431,
+      "src": "raw/por-teamstats-o9-l1.json:items[id=36365].playerStatistics[player.id=998870].statistics"
+    }
+  ]
+}

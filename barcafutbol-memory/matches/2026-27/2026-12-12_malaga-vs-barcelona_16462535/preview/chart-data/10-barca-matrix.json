@@ -1,0 +1,131 @@
+{
+  "chart": "Barça attackers per 90, LaLiga 26/27",
+  "formula": "per90 = season total / minutesPlayed * 90",
+  "rows": [
+    {
+      "player": "Raphinha",
+      "minutes": 1117,
+      "raw": {
+        "goals": 21,
+        "expectedGoals": 15.4488,
+        "expectedAssists": 2.70943397,
+        "keyPasses": 28,
+        "shotsOnTarget": 27,
+        "touchesInOppBox": 80,
+        "successfulDribbles": 19,
+        "bigChancesMissed": 9
+      },
+      "per90": {
+        "goals": 1.6920322291853178,
+        "expectedGoals": 1.2447555953446732,
+        "expectedAssists": 0.21830712381378695,
+        "keyPasses": 2.2560429722470903,
+        "shotsOnTarget": 2.1754700089525514,
+        "touchesInOppBox": 6.445837063563115,
+        "successfulDribbles": 1.5308863025962398,
+        "bigChancesMissed": 0.7251566696508506
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=831005].seasonStatistics.statistics"
+    },
+    {
+      "player": "Fermín López",
+      "minutes": 934,
+      "raw": {
+        "goals": 8,
+        "expectedGoals": 4.6151,
+        "expectedAssists": 2.5620859,
+        "keyPasses": 26,
+        "shotsOnTarget": 16,
+        "touchesInOppBox": 55,
+        "successfulDribbles": 16,
+        "bigChancesMissed": 2
+      },
+      "per90": {
+        "goals": 0.7708779443254818,
+        "expectedGoals": 0.4447098501070664,
+        "expectedAssists": 0.24688193897216276,
+        "keyPasses": 2.5053533190578157,
+        "shotsOnTarget": 1.5417558886509637,
+        "touchesInOppBox": 5.299785867237688,
+        "successfulDribbles": 1.5417558886509637,
+        "bigChancesMissed": 0.19271948608137046
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=1153270].seasonStatistics.statistics"
+    },
+    {
+      "player": "Anthony Gordon",
+      "minutes": 947,
+      "raw": {
+        "goals": 3,
+        "expectedGoals": 4.2065,
+        "expectedAssists": 1.9378287,
+        "keyPasses": 22,
+        "shotsOnTarget": 18,
+        "touchesInOppBox": 85,
+        "successfulDribbles": 24,
+        "bigChancesMissed": 8
+      },
+      "per90": {
+        "goals": 0.28511087645195354,
+        "expectedGoals": 0.3997729672650475,
+        "expectedAssists": 0.1841653463569166,
+        "keyPasses": 2.0908130939809926,
+        "shotsOnTarget": 1.7106652587117213,
+        "touchesInOppBox": 8.078141499472018,
+        "successfulDribbles": 2.2808870116156283,
+        "bigChancesMissed": 0.7602956705385427
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=914902].seasonStatistics.statistics"
+    },
+    {
+      "player": "Karim Adeyemi",
+      "minutes": 630,
+      "raw": {
+        "goals": 2,
+        "expectedGoals": 6.3739,
+        "expectedAssists": 1.86978191,
+        "keyPasses": 18,
+        "shotsOnTarget": 9,
+        "touchesInOppBox": 70,
+        "successfulDribbles": 22,
+        "bigChancesMissed": 12
+      },
+      "per90": {
+        "goals": 0.2857142857142857,
+        "expectedGoals": 0.910557142857143,
+        "expectedAssists": 0.26711170142857144,
+        "keyPasses": 2.571428571428571,
+        "shotsOnTarget": 1.2857142857142856,
+        "touchesInOppBox": 10.0,
+        "successfulDribbles": 3.142857142857143,
+        "bigChancesMissed": 1.7142857142857144
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=940054].seasonStatistics.statistics"
+    },
+    {
+      "player": "Gabriel Jesus",
+      "minutes": 308,
+      "raw": {
+        "goals": 3,
+        "expectedGoals": 1.8793,
+        "expectedAssists": 0.45242779,
+        "keyPasses": 5,
+        "shotsOnTarget": 3,
+        "touchesInOppBox": 19,
+        "successfulDribbles": 4,
+        "bigChancesMissed": 3
+      },
+      "per90": {
+        "goals": 0.8766233766233766,
+        "expectedGoals": 0.5491461038961039,
+        "expectedAssists": 0.13220292564935066,
+        "keyPasses": 1.461038961038961,
+        "shotsOnTarget": 0.8766233766233766,
+        "touchesInOppBox": 5.5519480519480515,
+        "successfulDribbles": 1.168831168831169,
+        "bigChancesMissed": 0.8766233766233766
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=794839].seasonStatistics.statistics"
+    }
+  ]
+}

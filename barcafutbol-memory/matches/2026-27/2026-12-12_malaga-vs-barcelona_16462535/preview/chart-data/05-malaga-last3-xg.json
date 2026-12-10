@@ -1,0 +1,57 @@
+{
+  "chart": "Málaga's last three LaLiga matches: xG for and against",
+  "source": "raw/malaga-match-<id>-details-statistics-incidents-shotmap-momentum.json:items[0].statistics[period=ALL].groups[].statisticsItems[key=expectedGoals|ballPossession|bigChanceCreated].homeValue/awayValue; homeScore/awayScore, homeFormation/awayFormation, homeTeamId",
+  "games": [
+    {
+      "eventId": 16421117,
+      "date": "2026-11-22",
+      "opp": "Osasuna",
+      "venue": "A",
+      "mal_xg": 0.64,
+      "opp_xg": 1.23,
+      "mal_poss": 53,
+      "mal_big": 2,
+      "opp_big": 2,
+      "score": "0-1",
+      "formation": "4-4-2",
+      "label": "at Osasuna, 22 Nov\nMálaga 0-1 · 4-4-2\nbig chances 2 v 2"
+    },
+    {
+      "eventId": 16421128,
+      "date": "2026-11-28",
+      "opp": "Athletic Club",
+      "venue": "H",
+      "mal_xg": 1.92,
+      "opp_xg": 3.41,
+      "mal_poss": 51,
+      "mal_big": 4,
+      "opp_big": 8,
+      "score": "3-4",
+      "formation": "4-2-3-1",
+      "label": "v Athletic, 28 Nov\nMálaga 3-4 · 4-2-3-1\nbig chances 4 v 8"
+    },
+    {
+      "eventId": 16462511,
+      "date": "2026-12-07",
+      "opp": "Sevilla",
+      "venue": "A",
+      "mal_xg": 0.37,
+      "opp_xg": 2.35,
+      "mal_poss": 49,
+      "mal_big": 0,
+      "opp_big": 6,
+      "score": "1-6",
+      "formation": "3-5-2",
+      "label": "at Sevilla, 7 Dec\nMálaga 1-6 · 3-5-2\nbig chances 0 v 6"
+    }
+  ],
+  "totals": {
+    "mal_xg": 2.93,
+    "opp_xg": 6.99,
+    "mal_big": 6,
+    "opp_big": 16,
+    "mal_goals": 4,
+    "opp_goals": 11
+  },
+  "formula": "totals = sums over the three games (goals include Kike Salas's own goal for Málaga at Sevilla)"
+}

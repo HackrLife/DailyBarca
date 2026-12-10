@@ -52,3 +52,14 @@ Optional tournament pull (tournamentIds ["8"]) not run: standings come from run 
 
 Player item order in fb3h8y2vKKPXj3Liw: 827606 Rodri, 827212 Koundé, 1402913 Cubarsí, 940054 Adeyemi, 794839 Gabriel Jesus, 1913386 Chupete, 1103693 Gavi, 1153270 Fermín López, 997035 Balde, 1402927 Adrián Niño, 914902 Gordon, 927066 Pablo Martínez, 876214 Eric García, 1002405 Larrubia, 831005 Raphinha, 930267 Joan García, 857671 Cajuste.
 Overlapping pages (seasonRatings offset 5-4 / 14-3) repeat a player already in a previous file; build_data.py takes the first occurrence.
+
+## Refresh 2026-12-10 ~23:37 UTC (files named refresh-2026-12-11-*)
+| # | runId | datasetId | input | items |
+|---|---|---|---|---|
+| 5 | 9zC965QQyiEWIr5So | 8AcUFX4YG2t2gJsSt | matchIds ["16462535"], maxItems 1, matchSections [details,managers,lineups], maxTotalChargeUsd 1.00 | 1 |
+
+| file | dataset | read | how |
+|---|---|---|---|
+| refresh-2026-12-11-details.json | 8AcUFX4YG2t2gJsSt | fields id,slug,startTimestamp,homeTeam,awayTeam,statusType,tournament,season,referee,venue,homeManager,awayManager | W |
+| refresh-2026-12-11-managers.json | 8AcUFX4YG2t2gJsSt | fields managers | W |
+| refresh-2026-12-11-lineups.json | 8AcUFX4YG2t2gJsSt | fields lineups | W |

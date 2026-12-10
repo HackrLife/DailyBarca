@@ -1,0 +1,312 @@
+{
+  "formulas": "(written into derived.json and each chart-data JSON):\n  per90(x)        = x * 90 / minutesPlayed\n  np_goals_p90    = (goals - penaltyGoals) * 90 / minutesPlayed\n  percentile      = (pool members below + 0.5 * pool members tied, self excluded) / (n - 1) * 100\n                    within the named pool; for \"lower is better\" metrics the sign is flipped first\n  physical per 90 = kilometersCoveredPer90 / numberOfSprintsPer90 / metersCoveredHighSpeedRunningPer90\n                    as given in raw (the provider's own per-90 over tracked minutes)\n  age             = the 'age' field as given in raw (pulled 10 Dec 2026)",
+  "pool_definition": "133 strikers with 600+ league minutes across the Eredivisie, Primeira Liga, Belgian Pro League, Austrian Bundesliga, Swiss Super League and Danish Superliga, 2026/27",
+  "points": [
+    {
+      "name": "Antonio Verinac",
+      "team": "SC Austria Lustenau",
+      "age": 21,
+      "value_eur": 475000,
+      "xG_p90": 0.465,
+      "src": "raw/aut-sui-den-teamstats-o1-l1.json:items[id=2062].playerStatistics[player.id=1394703].statistics",
+      "value_src": "raw/agecheck-51-o0-l25.json:items[id=1394703]"
+    },
+    {
+      "name": "Marco Hoffmann",
+      "team": "TSV Hartberg",
+      "age": 23,
+      "value_eur": 635000,
+      "xG_p90": 0.706,
+      "src": "raw/aut-sui-den-teamstats-o12-l1.json:items[id=2075].playerStatistics[player.id=1896883].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1896883]"
+    },
+    {
+      "name": "Young-Jun Lee",
+      "team": "Grasshopper Club Zürich",
+      "age": 23,
+      "value_eur": 430000,
+      "xG_p90": 0.448,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1109112].statistics",
+      "value_src": "raw/agecheck-51-o0-l25.json:items[id=1109112]"
+    },
+    {
+      "name": "Nikolas Muci",
+      "team": "Grasshopper Club Zürich",
+      "age": 23,
+      "value_eur": 990000,
+      "xG_p90": 0.445,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1113453].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=1113453]"
+    },
+    {
+      "name": "Mohamed Sankoh",
+      "team": "Randers FC",
+      "age": 23,
+      "value_eur": 475000,
+      "xG_p90": 0.652,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=982779].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=982779]"
+    },
+    {
+      "name": "James Bogere",
+      "team": "AGF",
+      "age": 18,
+      "value_eur": 270000,
+      "xG_p90": 0.452,
+      "src": "raw/aut-sui-den-teamstats-o18-l1.json:items[id=1291].playerStatistics[player.id=2108904].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=2108904]"
+    },
+    {
+      "name": "Oliver Ross",
+      "team": "Silkeborg IF",
+      "age": 22,
+      "value_eur": 1300000,
+      "xG_p90": 0.427,
+      "src": "raw/aut-sui-den-teamstats-o20-l1.json:items[id=1285].playerStatistics[player.id=1083392].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=1083392]"
+    },
+    {
+      "name": "Andrin Hunziker",
+      "team": "FC St. Gallen 1879",
+      "age": 23,
+      "value_eur": 1300000,
+      "xG_p90": 0.638,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1105053].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1105053]"
+    },
+    {
+      "name": "Aliou Balde",
+      "team": "FC St. Gallen 1879",
+      "age": 23,
+      "value_eur": 2400000,
+      "xG_p90": 0.504,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1002357].statistics",
+      "value_src": "raw/agecheck-51-o0-l25.json:items[id=1002357]"
+    },
+    {
+      "name": "Furkan Dursun",
+      "team": "FC Thun",
+      "age": 21,
+      "value_eur": 755000,
+      "xG_p90": 0.255,
+      "src": "raw/aut-sui-den-teamstats-o3-l1.json:items[id=2454].playerStatistics[player.id=1149221].statistics",
+      "value_src": "raw/agecheck-51-o0-l25.json:items[id=1149221]"
+    },
+    {
+      "name": "Daniel Mikołajewski",
+      "team": "FC Luzern",
+      "age": 20,
+      "value_eur": 2900000,
+      "xG_p90": 0.506,
+      "src": "raw/aut-sui-den-teamstats-o30-l1.json:items[id=2453].playerStatistics[player.id=1423452].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1423452]"
+    },
+    {
+      "name": "Omar Janneh",
+      "team": "FC Lausanne-Sport",
+      "age": 20,
+      "value_eur": 3800000,
+      "xG_p90": 0.504,
+      "src": "raw/aut-sui-den-teamstats-o34-l1.json:items[id=2446].playerStatistics[player.id=1544436].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1544436]"
+    },
+    {
+      "name": "Oumar Diakité",
+      "team": "SK Sturm Graz",
+      "age": 22,
+      "value_eur": 4900000,
+      "xG_p90": 1.096,
+      "src": "raw/aut-sui-den-teamstats-o35-l1.json:items[id=2051].playerStatistics[player.id=1188191].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1188191]"
+    },
+    {
+      "name": "Winsley Boteli",
+      "team": "FC Sion",
+      "age": 20,
+      "value_eur": 16100000,
+      "xG_p90": 0.708,
+      "src": "raw/aut-sui-den-teamstats-o5-l1.json:items[id=2452].playerStatistics[player.id=1495869].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1495869]"
+    },
+    {
+      "name": "Karim Konaté",
+      "team": "Red Bull Salzburg",
+      "age": 22,
+      "value_eur": 10900000,
+      "xG_p90": 0.926,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=1139103].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1139103]"
+    },
+    {
+      "name": "Samed Baždar",
+      "team": "Sint-Truidense VV",
+      "age": 22,
+      "value_eur": 3200000,
+      "xG_p90": 0.537,
+      "src": "raw/bel-teamstats-o0-l1.json:items[id=2895].playerStatistics[player.id=1100965].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1100965]"
+    },
+    {
+      "name": "Don-Angelo Konadu",
+      "team": "Lommel SK",
+      "age": 20,
+      "value_eur": 1600000,
+      "xG_p90": 0.454,
+      "src": "raw/bel-teamstats-o1-l1.json:items[id=5046].playerStatistics[player.id=1403073].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1403073]"
+    },
+    {
+      "name": "Mihajlo Cvetković",
+      "team": "RSC Anderlecht",
+      "age": 19,
+      "value_eur": 10500000,
+      "xG_p90": 0.49,
+      "src": "raw/bel-teamstats-o11-l1.json:items[id=2900].playerStatistics[player.id=1427166].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1427166]"
+    },
+    {
+      "name": "Nicolò Tresoldi",
+      "team": "Club Brugge KV",
+      "age": 22,
+      "value_eur": 38000000,
+      "xG_p90": 0.909,
+      "src": "raw/bel-teamstats-o14-l1.json:items[id=2888].playerStatistics[player.id=1177167].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1177167]"
+    },
+    {
+      "name": "Norman Bassette",
+      "team": "KVC Westerlo",
+      "age": 22,
+      "value_eur": 3100000,
+      "xG_p90": 0.507,
+      "src": "raw/bel-teamstats-o15-l1.json:items[id=2893].playerStatistics[player.id=1137328].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1137328]"
+    },
+    {
+      "name": "Rafiu Durosinmi",
+      "team": "KRC Genk",
+      "age": 23,
+      "value_eur": 9500000,
+      "xG_p90": 0.608,
+      "src": "raw/bel-teamstats-o17-l1.json:items[id=2890].playerStatistics[player.id=1152386].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1152386]"
+    },
+    {
+      "name": "Tobias Hedl",
+      "team": "SV Zulte Waregem",
+      "age": 23,
+      "value_eur": 930000,
+      "xG_p90": 0.488,
+      "src": "raw/bel-teamstats-o2-l1.json:items[id=2933].playerStatistics[player.id=1064825].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=1064825]"
+    },
+    {
+      "name": "Mustapha Isah",
+      "team": "RAAL La Louvière",
+      "age": 22,
+      "value_eur": 2300000,
+      "xG_p90": 0.556,
+      "src": "raw/bel-teamstats-o5-l1.json:items[id=368506].playerStatistics[player.id=1414475].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1414475]"
+    },
+    {
+      "name": "Steve Ngoura",
+      "team": "Cercle Brugge",
+      "age": 21,
+      "value_eur": 3700000,
+      "xG_p90": 0.792,
+      "src": "raw/bel-teamstats-o6-l1.json:items[id=2929].playerStatistics[player.id=1394411].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1394411]"
+    },
+    {
+      "name": "Josué Vergara",
+      "team": "KAA Gent",
+      "age": 19,
+      "value_eur": 5200000,
+      "xG_p90": 0.56,
+      "src": "raw/bel-teamstats-o7-l1.json:items[id=2903].playerStatistics[player.id=1916618].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1916618]"
+    },
+    {
+      "name": "Robin Mirisola",
+      "team": "Oud-Heverlee Leuven",
+      "age": 20,
+      "value_eur": 3600000,
+      "xG_p90": 0.539,
+      "src": "raw/bel-teamstats-o9-l1.json:items[id=2918].playerStatistics[player.id=1405446].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1405446]"
+    },
+    {
+      "name": "Artem Stepanov",
+      "team": "FC Utrecht",
+      "age": 19,
+      "value_eur": 9500000,
+      "xG_p90": 0.645,
+      "src": "raw/ned-teamstats-o11-l1.json:items[id=2948].playerStatistics[player.id=1489193].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1489193]"
+    },
+    {
+      "name": "Ricardo Pepi",
+      "team": "PSV Eindhoven",
+      "age": 23,
+      "value_eur": 31000000,
+      "xG_p90": 0.696,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2952].playerStatistics[player.id=986395].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=986395]"
+    },
+    {
+      "name": "Thom van Bergen",
+      "team": "FC Groningen",
+      "age": 22,
+      "value_eur": 7200000,
+      "xG_p90": 0.753,
+      "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=1413536].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1413536]"
+    },
+    {
+      "name": "Nacho Ferri",
+      "team": "Feyenoord",
+      "age": 22,
+      "value_eur": 10900000,
+      "xG_p90": 0.794,
+      "src": "raw/ned-teamstats-o2-l1.json:items[id=2959].playerStatistics[player.id=1196903].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1196903]"
+    },
+    {
+      "name": "Mexx Meerdink",
+      "team": "AZ Alkmaar",
+      "age": 23,
+      "value_eur": 13500000,
+      "xG_p90": 0.873,
+      "src": "raw/ned-teamstats-o5-l2.json:items[id=2950].playerStatistics[player.id=1153117].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1153117]"
+    },
+    {
+      "name": "Anthony Descotte",
+      "team": "Fortuna Sittard",
+      "age": 23,
+      "value_eur": 880000,
+      "xG_p90": 0.337,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2957].playerStatistics[player.id=1008697].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=1008697]"
+    },
+    {
+      "name": "Milan Zonneveld",
+      "team": "Sparta Rotterdam",
+      "age": 23,
+      "value_eur": 730000,
+      "xG_p90": 0.675,
+      "src": "raw/ned-teamstats-o9-l2.json:items[id=2960].playerStatistics[player.id=1137227].statistics",
+      "value_src": "raw/candidates-profile-26.json:items[id=1137227]"
+    },
+    {
+      "name": "Georgios Koutsias",
+      "team": "Famalicão",
+      "age": 22,
+      "value_eur": 4600000,
+      "xG_p90": 0.413,
+      "src": "raw/por-teamstats-o4-l1.json:items[id=49531].playerStatistics[player.id=999237].statistics",
+      "value_src": "raw/agecheck-51-o25-l26.json:items[id=999237]"
+    }
+  ]
+}

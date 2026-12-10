@@ -1,0 +1,172 @@
+{
+  "chart": "Adrián Niño percentile pizza within a stated set",
+  "comparison_set": "the nine attacking players pulled for this preview with 300+ LaLiga 26/27 minutes: Niño, Chupete, Larrubia, Pablo Martínez (Málaga); Raphinha, Fermín López, Anthony Gordon, Karim Adeyemi, Gabriel Jesus (Barça)",
+  "minutes": {
+    "Adrián Niño": 730,
+    "Chupete": 1025,
+    "David Larrubia": 1211,
+    "Pablo Martínez": 698,
+    "Raphinha": 1117,
+    "Fermín López": 934,
+    "Anthony Gordon": 947,
+    "Karim Adeyemi": 630,
+    "Gabriel Jesus": 308
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset*.json:items[id].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90; percentile = (others below + 0.5 * others equal) / 8 * 100; goals minus xG per 90 = (goals - expectedGoals) / minutesPlayed * 90",
+  "rows": [
+    {
+      "metric": "Goals",
+      "key": "goals",
+      "nino_p90": 0.863013698630137,
+      "percentile": 75.0,
+      "set_values": {
+        "Adrián Niño": 0.863013698630137,
+        "Chupete": 0.08780487804878048,
+        "David Larrubia": 0.0,
+        "Pablo Martínez": 0.12893982808022922,
+        "Raphinha": 1.6920322291853178,
+        "Fermín López": 0.7708779443254818,
+        "Anthony Gordon": 0.28511087645195354,
+        "Karim Adeyemi": 0.2857142857142857,
+        "Gabriel Jesus": 0.8766233766233766
+      }
+    },
+    {
+      "metric": "xG",
+      "key": "expectedGoals",
+      "nino_p90": 0.5020397260273973,
+      "percentile": 62.5,
+      "set_values": {
+        "Adrián Niño": 0.5020397260273973,
+        "Chupete": 0.3698868292682927,
+        "David Larrubia": 0.0753963666391412,
+        "Pablo Martínez": 0.10516332378223496,
+        "Raphinha": 1.2447555953446732,
+        "Fermín López": 0.4447098501070664,
+        "Anthony Gordon": 0.3997729672650475,
+        "Karim Adeyemi": 0.910557142857143,
+        "Gabriel Jesus": 0.5491461038961039
+      }
+    },
+    {
+      "metric": "Shots",
+      "key": "totalShots",
+      "nino_p90": 3.452054794520548,
+      "percentile": 75.0,
+      "set_values": {
+        "Adrián Niño": 3.452054794520548,
+        "Chupete": 2.721951219512195,
+        "David Larrubia": 1.263418662262593,
+        "Pablo Martínez": 1.8051575931232093,
+        "Raphinha": 4.109221128021486,
+        "Fermín López": 2.890792291220557,
+        "Anthony Gordon": 3.2312565997888067,
+        "Karim Adeyemi": 3.7142857142857144,
+        "Gabriel Jesus": 2.6298701298701297
+      }
+    },
+    {
+      "metric": "Shots on target",
+      "key": "shotsOnTarget",
+      "nino_p90": 1.8493150684931505,
+      "percentile": 87.5,
+      "set_values": {
+        "Adrián Niño": 1.8493150684931505,
+        "Chupete": 0.7902439024390244,
+        "David Larrubia": 0.2972749793559042,
+        "Pablo Martínez": 0.5157593123209169,
+        "Raphinha": 2.1754700089525514,
+        "Fermín López": 1.5417558886509637,
+        "Anthony Gordon": 1.7106652587117213,
+        "Karim Adeyemi": 1.2857142857142856,
+        "Gabriel Jesus": 0.8766233766233766
+      }
+    },
+    {
+      "metric": "Box touches",
+      "key": "touchesInOppBox",
+      "nino_p90": 5.301369863013699,
+      "percentile": 50.0,
+      "set_values": {
+        "Adrián Niño": 5.301369863013699,
+        "Chupete": 3.951219512195122,
+        "David Larrubia": 4.236168455821635,
+        "Pablo Martínez": 2.1919770773638967,
+        "Raphinha": 6.445837063563115,
+        "Fermín López": 5.299785867237688,
+        "Anthony Gordon": 8.078141499472018,
+        "Karim Adeyemi": 10.0,
+        "Gabriel Jesus": 5.5519480519480515
+      }
+    },
+    {
+      "metric": "Aerials won",
+      "key": "aerialDuelsWon",
+      "nino_p90": 1.4794520547945205,
+      "percentile": 87.5,
+      "set_values": {
+        "Adrián Niño": 1.4794520547945205,
+        "Chupete": 1.6682926829268292,
+        "David Larrubia": 0.1486374896779521,
+        "Pablo Martínez": 0.25787965616045844,
+        "Raphinha": 0.3222918531781558,
+        "Fermín López": 0.6745182012847966,
+        "Anthony Gordon": 0.1900739176346357,
+        "Karim Adeyemi": 0.5714285714285714,
+        "Gabriel Jesus": 0.0
+      }
+    },
+    {
+      "metric": "Key passes",
+      "key": "keyPasses",
+      "nino_p90": 0.7397260273972602,
+      "percentile": 12.5,
+      "set_values": {
+        "Adrián Niño": 0.7397260273972602,
+        "Chupete": 0.526829268292683,
+        "David Larrubia": 1.5606936416184969,
+        "Pablo Martínez": 2.965616045845272,
+        "Raphinha": 2.2560429722470903,
+        "Fermín López": 2.5053533190578157,
+        "Anthony Gordon": 2.0908130939809926,
+        "Karim Adeyemi": 2.571428571428571,
+        "Gabriel Jesus": 1.461038961038961
+      }
+    },
+    {
+      "metric": "Dribbles",
+      "key": "successfulDribbles",
+      "nino_p90": 0.863013698630137,
+      "percentile": 25.0,
+      "set_values": {
+        "Adrián Niño": 0.863013698630137,
+        "Chupete": 0.526829268292683,
+        "David Larrubia": 2.6754748142031377,
+        "Pablo Martínez": 0.5157593123209169,
+        "Raphinha": 1.5308863025962398,
+        "Fermín López": 1.5417558886509637,
+        "Anthony Gordon": 2.2808870116156283,
+        "Karim Adeyemi": 3.142857142857143,
+        "Gabriel Jesus": 1.168831168831169
+      }
+    },
+    {
+      "metric": "Goals minus xG",
+      "key": "goals - expectedGoals",
+      "nino_p90": 0.36097397260273967,
+      "percentile": 87.5,
+      "set_values": {
+        "Adrián Niño": 0.36097397260273967,
+        "Chupete": -0.2820819512195122,
+        "David Larrubia": -0.0753963666391412,
+        "Pablo Martínez": 0.023776504297994258,
+        "Raphinha": 0.44727663384064464,
+        "Fermín López": 0.32616809421841547,
+        "Anthony Gordon": -0.11466209081309398,
+        "Karim Adeyemi": -0.6248428571428573,
+        "Gabriel Jesus": 0.3274772727272728
+      }
+    }
+  ]
+}

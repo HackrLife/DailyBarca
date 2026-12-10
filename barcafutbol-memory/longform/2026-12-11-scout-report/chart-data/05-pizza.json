@@ -1,0 +1,79 @@
+{
+  "formulas": "(written into derived.json and each chart-data JSON):\n  per90(x)        = x * 90 / minutesPlayed\n  np_goals_p90    = (goals - penaltyGoals) * 90 / minutesPlayed\n  percentile      = (pool members below + 0.5 * pool members tied, self excluded) / (n - 1) * 100\n                    within the named pool; for \"lower is better\" metrics the sign is flipped first\n  physical per 90 = kilometersCoveredPer90 / numberOfSprintsPer90 / metersCoveredHighSpeedRunningPer90\n                    as given in raw (the provider's own per-90 over tracked minutes)\n  age             = the 'age' field as given in raw (pulled 10 Dec 2026)",
+  "pool_definition": "133 strikers with 600+ league minutes across the Eredivisie, Primeira Liga, Belgian Pro League, Austrian Bundesliga, Swiss Super League and Danish Superliga, 2026/27",
+  "metrics": [
+    {
+      "metric": "np_goals_p90",
+      "value": 0.609,
+      "percentile": 82.6,
+      "pool_rank_of_133": 24
+    },
+    {
+      "metric": "xG_p90",
+      "value": 0.753,
+      "percentile": 92.4,
+      "pool_rank_of_133": 11
+    },
+    {
+      "metric": "shots_p90",
+      "value": 4.602,
+      "percentile": 98.5,
+      "pool_rank_of_133": 3
+    },
+    {
+      "metric": "touchesInOppBox_p90",
+      "value": 7.038,
+      "percentile": 87.9,
+      "pool_rank_of_133": 17
+    },
+    {
+      "metric": "xA_p90",
+      "value": 0.142,
+      "percentile": 75.0,
+      "pool_rank_of_133": 34
+    },
+    {
+      "metric": "keyPasses_p90",
+      "value": 1.286,
+      "percentile": 53.8,
+      "pool_rank_of_133": 62
+    },
+    {
+      "metric": "passPct",
+      "value": 79.651,
+      "percentile": 87.9,
+      "pool_rank_of_133": 17
+    },
+    {
+      "metric": "possWonAttThird_p90",
+      "value": 1.421,
+      "percentile": 99.2,
+      "pool_rank_of_133": 2
+    },
+    {
+      "metric": "ballRecovery_p90",
+      "value": 5.481,
+      "percentile": 99.2,
+      "pool_rank_of_133": 2
+    },
+    {
+      "metric": "groundWonPct",
+      "value": 52.903,
+      "percentile": 90.9,
+      "pool_rank_of_133": 13
+    },
+    {
+      "metric": "aerialWonPct",
+      "value": 30.508,
+      "percentile": 20.5,
+      "pool_rank_of_133": 106
+    },
+    {
+      "metric": "rating",
+      "value": 7.56,
+      "percentile": 98.5,
+      "pool_rank_of_133": 3
+    }
+  ],
+  "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=1413536].statistics"
+}

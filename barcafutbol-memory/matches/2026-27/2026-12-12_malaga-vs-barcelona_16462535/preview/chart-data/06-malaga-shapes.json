@@ -1,0 +1,325 @@
+{
+  "chart": "Málaga starters' average positions, last three LaLiga matches",
+  "source": "raw/malaga-match-<id>-lineups-averagePositions.json:items[0].averagePositions.<side>[] (averageX, averageY, pointsCount); starters and shirtNumber from items[0].lineups.<side>.players[] (substitute=false); formation from items[0].lineups.<side>.formation",
+  "panels": [
+    {
+      "eventId": 16421117,
+      "formation": "4-4-2",
+      "side": "away",
+      "players": [
+        {
+          "name": "Adrián Niño",
+          "label": "Niño",
+          "x": 64.402941176471,
+          "y": 58.732352941176,
+          "shirt": 21,
+          "starter": true,
+          "points": 34
+        },
+        {
+          "name": "Joaquín Muñoz",
+          "label": "J. Muñoz",
+          "x": 57.811538461538,
+          "y": 51.026923076923,
+          "shirt": 11,
+          "starter": true,
+          "points": 26
+        },
+        {
+          "name": "Alfonso Herrero",
+          "label": "Herrero",
+          "x": 8.8239130434783,
+          "y": 49.447826086957,
+          "shirt": 1,
+          "starter": true,
+          "points": 46
+        },
+        {
+          "name": "Rafa Rodríguez",
+          "label": "Rafa Rodríguez",
+          "x": 46.534375,
+          "y": 45.975,
+          "shirt": 14,
+          "starter": true,
+          "points": 32
+        },
+        {
+          "name": "Pablo Martínez",
+          "label": "P. Martínez",
+          "x": 46.531428571429,
+          "y": 58.824285714286,
+          "shirt": 18,
+          "starter": true,
+          "points": 70
+        },
+        {
+          "name": "Álex Pastor",
+          "label": "Pastor",
+          "x": 24.686486486486,
+          "y": 43.310810810811,
+          "shirt": 5,
+          "starter": true,
+          "points": 37
+        },
+        {
+          "name": "Carlos Dotor",
+          "label": "Dotor",
+          "x": 55.809230769231,
+          "y": 43.6,
+          "shirt": 8,
+          "starter": true,
+          "points": 65
+        },
+        {
+          "name": "Diego Murillo",
+          "label": "Murillo",
+          "x": 35.129126213592,
+          "y": 22.557281553398,
+          "shirt": 16,
+          "starter": true,
+          "points": 103
+        },
+        {
+          "name": "Jose Salinas",
+          "label": "Salinas",
+          "x": 46.546341463415,
+          "y": 81.809756097561,
+          "shirt": 12,
+          "starter": true,
+          "points": 82
+        },
+        {
+          "name": "Ángel Recio",
+          "label": "Recio",
+          "x": 35.315217391304,
+          "y": 69.564130434783,
+          "shirt": 15,
+          "starter": true,
+          "points": 92
+        },
+        {
+          "name": "David Larrubia",
+          "label": "Larrubia",
+          "x": 55.479411764706,
+          "y": 39.604411764706,
+          "shirt": 10,
+          "starter": true,
+          "points": 68
+        }
+      ]
+    },
+    {
+      "eventId": 16421128,
+      "formation": "4-2-3-1",
+      "side": "home",
+      "players": [
+        {
+          "name": "Jens-Lys Cajuste",
+          "label": "Cajuste",
+          "x": 49.095238095238,
+          "y": 44.72619047619,
+          "shirt": 2,
+          "starter": true,
+          "points": 42
+        },
+        {
+          "name": "Jose Salinas",
+          "label": "Salinas",
+          "x": 38.508,
+          "y": 78.508,
+          "shirt": 12,
+          "starter": true,
+          "points": 25
+        },
+        {
+          "name": "Dani Lorenzo",
+          "label": "D. Lorenzo",
+          "x": 41.874,
+          "y": 58.64,
+          "shirt": 22,
+          "starter": true,
+          "points": 50
+        },
+        {
+          "name": "Alfonso Herrero",
+          "label": "Herrero",
+          "x": 9.0297872340426,
+          "y": 46.376595744681,
+          "shirt": 1,
+          "starter": true,
+          "points": 47
+        },
+        {
+          "name": "Joaquín Muñoz",
+          "label": "J. Muñoz",
+          "x": 61.1046875,
+          "y": 81.678125,
+          "shirt": 11,
+          "starter": true,
+          "points": 64
+        },
+        {
+          "name": "Adrián Niño",
+          "label": "Niño",
+          "x": 64.264705882353,
+          "y": 48.126470588235,
+          "shirt": 21,
+          "starter": true,
+          "points": 34
+        },
+        {
+          "name": "Izan Merino",
+          "label": "Merino",
+          "x": 44.794,
+          "y": 43.072,
+          "shirt": 23,
+          "starter": true,
+          "points": 50
+        },
+        {
+          "name": "Diego Murillo",
+          "label": "Murillo",
+          "x": 31.917525773196,
+          "y": 37.277319587629,
+          "shirt": 16,
+          "starter": true,
+          "points": 97
+        },
+        {
+          "name": "David Larrubia",
+          "label": "Larrubia",
+          "x": 56.852127659574,
+          "y": 28.190425531915,
+          "shirt": 10,
+          "starter": true,
+          "points": 94
+        },
+        {
+          "name": "Ángel Recio",
+          "label": "Recio",
+          "x": 40.085507246377,
+          "y": 72.649275362319,
+          "shirt": 15,
+          "starter": true,
+          "points": 69
+        },
+        {
+          "name": "Carlos Puga",
+          "label": "Puga",
+          "x": 48.869230769231,
+          "y": 20.070085470085,
+          "shirt": 3,
+          "starter": true,
+          "points": 117
+        }
+      ]
+    },
+    {
+      "eventId": 16462511,
+      "formation": "3-5-2",
+      "side": "away",
+      "players": [
+        {
+          "name": "Adrián Niño",
+          "label": "Niño",
+          "x": 63.703703703704,
+          "y": 60.714814814815,
+          "shirt": 21,
+          "starter": true,
+          "points": 27
+        },
+        {
+          "name": "Chupete",
+          "label": "Chupete",
+          "x": 62.910869565217,
+          "y": 47.978260869565,
+          "shirt": 9,
+          "starter": true,
+          "points": 46
+        },
+        {
+          "name": "Carlos Puga",
+          "label": "Puga",
+          "x": 38.232394366197,
+          "y": 19.754929577465,
+          "shirt": 3,
+          "starter": true,
+          "points": 71
+        },
+        {
+          "name": "Diego Murillo",
+          "label": "Murillo",
+          "x": 28.531958762887,
+          "y": 36.907216494845,
+          "shirt": 16,
+          "starter": true,
+          "points": 97
+        },
+        {
+          "name": "David Larrubia",
+          "label": "Larrubia",
+          "x": 47.015151515152,
+          "y": 29.362121212121,
+          "shirt": 10,
+          "starter": true,
+          "points": 66
+        },
+        {
+          "name": "Ángel Recio",
+          "label": "Recio",
+          "x": 35.802083333333,
+          "y": 76.589583333333,
+          "shirt": 15,
+          "starter": true,
+          "points": 48
+        },
+        {
+          "name": "Izan Merino",
+          "label": "Merino",
+          "x": 43.296296296296,
+          "y": 58.983333333333,
+          "shirt": 23,
+          "starter": true,
+          "points": 54
+        },
+        {
+          "name": "Joaquín Muñoz",
+          "label": "J. Muñoz",
+          "x": 50.562962962963,
+          "y": 62.035185185185,
+          "shirt": 11,
+          "starter": true,
+          "points": 54
+        },
+        {
+          "name": "Pablo Martínez",
+          "label": "P. Martínez",
+          "x": 50.853448275862,
+          "y": 53.534482758621,
+          "shirt": 18,
+          "starter": true,
+          "points": 58
+        },
+        {
+          "name": "Jens-Lys Cajuste",
+          "label": "Cajuste",
+          "x": 49.179166666667,
+          "y": 39.491666666667,
+          "shirt": 2,
+          "starter": true,
+          "points": 48
+        },
+        {
+          "name": "Alfonso Herrero",
+          "label": "Herrero",
+          "x": 10.689655172414,
+          "y": 50.015517241379,
+          "shirt": 1,
+          "starter": true,
+          "points": 58
+        }
+      ]
+    }
+  ],
+  "transform": "across = (100 - averageY) * 68 / 100; along = averageX * 105 / 100; attacking upward"
+}

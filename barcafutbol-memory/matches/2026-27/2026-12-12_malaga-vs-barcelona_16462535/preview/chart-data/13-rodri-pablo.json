@@ -1,0 +1,79 @@
+{
+  "chart": "Rodri v Pablo Martínez per 90, LaLiga 26/27",
+  "minutes": {
+    "rodri": 882,
+    "pablo_martinez": 698
+  },
+  "pass_accuracy_pct": {
+    "rodri": 94.897959183673,
+    "pablo_martinez": 86.319218241042
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=827606].seasonStatistics.statistics and raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=927066].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90",
+  "rows": [
+    {
+      "label": "Key passes",
+      "key": "keyPasses",
+      "rodri_raw": 13,
+      "pablo_raw": 23,
+      "rodri_p90": 1.3265306122448979,
+      "pablo_p90": 2.965616045845272
+    },
+    {
+      "label": "xA",
+      "key": "expectedAssists",
+      "rodri_raw": 1.39544871,
+      "pablo_raw": 1.3201358,
+      "rodri_p90": 0.14239272551020407,
+      "pablo_p90": 0.17021808309455588
+    },
+    {
+      "label": "Final-third passes",
+      "key": "accurateFinalThirdPasses",
+      "rodri_raw": 242,
+      "pablo_raw": 72,
+      "rodri_p90": 24.69387755102041,
+      "pablo_p90": 9.283667621776505
+    },
+    {
+      "label": "Passes completed",
+      "key": "accuratePasses",
+      "rodri_raw": 1023,
+      "pablo_raw": 265,
+      "rodri_p90": 104.38775510204083,
+      "pablo_p90": 34.16905444126075
+    },
+    {
+      "label": "Recoveries",
+      "key": "ballRecovery",
+      "rodri_raw": 61,
+      "pablo_raw": 30,
+      "rodri_p90": 6.224489795918367,
+      "pablo_p90": 3.8681948424068766
+    },
+    {
+      "label": "Tackles",
+      "key": "tackles",
+      "rodri_raw": 26,
+      "pablo_raw": 9,
+      "rodri_p90": 2.6530612244897958,
+      "pablo_p90": 1.1604584527220632
+    },
+    {
+      "label": "Interceptions",
+      "key": "interceptions",
+      "rodri_raw": 13,
+      "pablo_raw": 5,
+      "rodri_p90": 1.3265306122448979,
+      "pablo_p90": 0.6446991404011462
+    },
+    {
+      "label": "Possession lost",
+      "key": "possessionLost",
+      "rodri_raw": 68,
+      "pablo_raw": 110,
+      "rodri_p90": 6.938775510204081,
+      "pablo_p90": 14.183381088825215
+    }
+  ]
+}

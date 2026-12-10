@@ -1,0 +1,949 @@
+{
+  "formulas": "(written into derived.json and each chart-data JSON):\n  per90(x)        = x * 90 / minutesPlayed\n  np_goals_p90    = (goals - penaltyGoals) * 90 / minutesPlayed\n  percentile      = (pool members below + 0.5 * pool members tied, self excluded) / (n - 1) * 100\n                    within the named pool; for \"lower is better\" metrics the sign is flipped first\n  physical per 90 = kilometersCoveredPer90 / numberOfSprintsPer90 / metersCoveredHighSpeedRunningPer90\n                    as given in raw (the provider's own per-90 over tracked minutes)\n  age             = the 'age' field as given in raw (pulled 10 Dec 2026)",
+  "pool_definition": "133 strikers with 600+ league minutes across the Eredivisie, Primeira Liga, Belgian Pro League, Austrian Bundesliga, Swiss Super League and Danish Superliga, 2026/27",
+  "x": "kilometersCoveredPer90 (as given)",
+  "y": "numberOfSprintsPer90 (as given)",
+  "medians": {
+    "xG_p90": 0.431,
+    "np_goals_p90": 0.365,
+    "ballRecovery_p90": 2.467,
+    "possWonAttThird_p90": 0.527,
+    "km_p90": 10.068,
+    "sprints_p90": 11.853,
+    "shots_p90": 2.669,
+    "aerialWonPct": 41.026
+  },
+  "points": [
+    {
+      "name": "Filip Bundgaard",
+      "league": "Danish Superliga",
+      "x": 10.339,
+      "y": 10.748,
+      "src": "raw/aut-sui-den-teamstats-o0-l1.json:items[id=1281].playerStatistics[player.id=1035238].statistics"
+    },
+    {
+      "name": "Jacob Ambaek",
+      "league": "Danish Superliga",
+      "x": 10.835,
+      "y": 15.98,
+      "src": "raw/aut-sui-den-teamstats-o0-l1.json:items[id=1281].playerStatistics[player.id=1957733].statistics"
+    },
+    {
+      "name": "Antonio Verinac",
+      "league": "Austrian Bundesliga",
+      "x": 9.14,
+      "y": 18.503,
+      "src": "raw/aut-sui-den-teamstats-o1-l1.json:items[id=2062].playerStatistics[player.id=1394703].statistics"
+    },
+    {
+      "name": "Tonni Adamsen",
+      "league": "Austrian Bundesliga",
+      "x": 11.026,
+      "y": 10.982,
+      "src": "raw/aut-sui-den-teamstats-o10-l1.json:items[id=2055].playerStatistics[player.id=995069].statistics"
+    },
+    {
+      "name": "Ercan Kara",
+      "league": "Austrian Bundesliga",
+      "x": 10.157,
+      "y": 9.678,
+      "src": "raw/aut-sui-den-teamstats-o10-l1.json:items[id=2055].playerStatistics[player.id=843039].statistics"
+    },
+    {
+      "name": "Alexander Lind",
+      "league": "Danish Superliga",
+      "x": 11.257,
+      "y": 16.801,
+      "src": "raw/aut-sui-den-teamstats-o11-l1.json:items[id=1292].playerStatistics[player.id=963041].statistics"
+    },
+    {
+      "name": "Marco Hoffmann",
+      "league": "Austrian Bundesliga",
+      "x": 9.94,
+      "y": 15.371,
+      "src": "raw/aut-sui-den-teamstats-o12-l1.json:items[id=2075].playerStatistics[player.id=1896883].statistics"
+    },
+    {
+      "name": "Angelo Gattermayer",
+      "league": "Austrian Bundesliga",
+      "x": 10.09,
+      "y": 15.825,
+      "src": "raw/aut-sui-den-teamstats-o12-l1.json:items[id=2075].playerStatistics[player.id=1122374].statistics"
+    },
+    {
+      "name": "Young-Jun Lee",
+      "league": "Swiss Super League",
+      "x": 10.067,
+      "y": 11.045,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1109112].statistics"
+    },
+    {
+      "name": "Nikolas Muci",
+      "league": "Swiss Super League",
+      "x": 10.241,
+      "y": 8.985,
+      "src": "raw/aut-sui-den-teamstats-o13-l1.json:items[id=2449].playerStatistics[player.id=1113453].statistics"
+    },
+    {
+      "name": "Renato Steffen",
+      "league": "Swiss Super League",
+      "x": 9.706,
+      "y": 10.201,
+      "src": "raw/aut-sui-den-teamstats-o14-l1.json:items[id=2443].playerStatistics[player.id=243049].statistics"
+    },
+    {
+      "name": "Ante Bajić",
+      "league": "Austrian Bundesliga",
+      "x": 9.853,
+      "y": 11.47,
+      "src": "raw/aut-sui-den-teamstats-o15-l1.json:items[id=2049].playerStatistics[player.id=799710].statistics"
+    },
+    {
+      "name": "Miloš Cocić",
+      "league": "Swiss Super League",
+      "x": 11.187,
+      "y": 9.366,
+      "src": "raw/aut-sui-den-teamstats-o16-l1.json:items[id=2463].playerStatistics[player.id=1084376].statistics"
+    },
+    {
+      "name": "Marcel Monsberger",
+      "league": "Swiss Super League",
+      "x": 9.799,
+      "y": 10.044,
+      "src": "raw/aut-sui-den-teamstats-o16-l1.json:items[id=2463].playerStatistics[player.id=885832].statistics"
+    },
+    {
+      "name": "Mike Themsen",
+      "league": "Danish Superliga",
+      "x": 11.65,
+      "y": 16.442,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=1490059].statistics"
+    },
+    {
+      "name": "Kasper Junker",
+      "league": "Danish Superliga",
+      "x": 9.946,
+      "y": 8.72,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=320495].statistics"
+    },
+    {
+      "name": "Mohamed Sankoh",
+      "league": "Danish Superliga",
+      "x": 9.178,
+      "y": 16.736,
+      "src": "raw/aut-sui-den-teamstats-o17-l1.json:items[id=1301].playerStatistics[player.id=982779].statistics"
+    },
+    {
+      "name": "Tobias Bech",
+      "league": "Danish Superliga",
+      "x": 10.834,
+      "y": 12.082,
+      "src": "raw/aut-sui-den-teamstats-o18-l1.json:items[id=1291].playerStatistics[player.id=1123460].statistics"
+    },
+    {
+      "name": "James Bogere",
+      "league": "Danish Superliga",
+      "x": 10.147,
+      "y": 20.414,
+      "src": "raw/aut-sui-den-teamstats-o18-l1.json:items[id=1291].playerStatistics[player.id=2108904].statistics"
+    },
+    {
+      "name": "Samuel Essende",
+      "league": "Swiss Super League",
+      "x": 9.5,
+      "y": 11.642,
+      "src": "raw/aut-sui-den-teamstats-o19-l1.json:items[id=2445].playerStatistics[player.id=855808].statistics"
+    },
+    {
+      "name": "Johannes Eggestein",
+      "league": "Austrian Bundesliga",
+      "x": 10.188,
+      "y": 9.825,
+      "src": "raw/aut-sui-den-teamstats-o2-l1.json:items[id=2203].playerStatistics[player.id=591588].statistics"
+    },
+    {
+      "name": "Oliver Ross",
+      "league": "Danish Superliga",
+      "x": 10.713,
+      "y": 8.415,
+      "src": "raw/aut-sui-den-teamstats-o20-l1.json:items[id=1285].playerStatistics[player.id=1083392].statistics"
+    },
+    {
+      "name": "Giacomo Vrioni",
+      "league": "Austrian Bundesliga",
+      "x": 8.886,
+      "y": 6.175,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=862484].statistics"
+    },
+    {
+      "name": "Donis Avdijaj",
+      "league": "Austrian Bundesliga",
+      "x": 10.196,
+      "y": 8.607,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=281271].statistics"
+    },
+    {
+      "name": "Phillip Verhounig",
+      "league": "Austrian Bundesliga",
+      "x": 10.137,
+      "y": 11.323,
+      "src": "raw/aut-sui-den-teamstats-o21-l1.json:items[id=2076].playerStatistics[player.id=1423479].statistics"
+    },
+    {
+      "name": "Friday Etim",
+      "league": "Danish Superliga",
+      "x": 9.906,
+      "y": 16.829,
+      "src": "raw/aut-sui-den-teamstats-o22-l1.json:items[id=1289].playerStatistics[player.id=1172464].statistics"
+    },
+    {
+      "name": "Gue-sung Cho",
+      "league": "Danish Superliga",
+      "x": 10.337,
+      "y": 15.547,
+      "src": "raw/aut-sui-den-teamstats-o22-l1.json:items[id=1289].playerStatistics[player.id=1014281].statistics"
+    },
+    {
+      "name": "Andrin Hunziker",
+      "league": "Swiss Super League",
+      "x": 9.908,
+      "y": 10.491,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1105053].statistics"
+    },
+    {
+      "name": "Aliou Balde",
+      "league": "Swiss Super League",
+      "x": 9.458,
+      "y": 15.71,
+      "src": "raw/aut-sui-den-teamstats-o23-l1.json:items[id=2442].playerStatistics[player.id=1002357].statistics"
+    },
+    {
+      "name": "Alexander Hofleitner",
+      "league": "Austrian Bundesliga",
+      "x": 9.981,
+      "y": 9.349,
+      "src": "raw/aut-sui-den-teamstats-o24-l1.json:items[id=2052].playerStatistics[player.id=1510108].statistics"
+    },
+    {
+      "name": "Ísak Snær Þorvaldsson",
+      "league": "Danish Superliga",
+      "x": 9.352,
+      "y": 8.136,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=996543].statistics"
+    },
+    {
+      "name": "Frederik Gytkjær",
+      "league": "Danish Superliga",
+      "x": 10.015,
+      "y": 8.894,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=94288].statistics"
+    },
+    {
+      "name": "Simon Colyn",
+      "league": "Danish Superliga",
+      "x": 10.667,
+      "y": 8.34,
+      "src": "raw/aut-sui-den-teamstats-o25-l1.json:items[id=1756].playerStatistics[player.id=932713].statistics"
+    },
+    {
+      "name": "Nikolai Frederiksen",
+      "league": "Austrian Bundesliga",
+      "x": 9.41,
+      "y": 9.772,
+      "src": "raw/aut-sui-den-teamstats-o26-l1.json:items[id=5405].playerStatistics[player.id=935076].statistics"
+    },
+    {
+      "name": "Husein Balić",
+      "league": "Austrian Bundesliga",
+      "x": 9.907,
+      "y": 13.868,
+      "src": "raw/aut-sui-den-teamstats-o26-l1.json:items[id=5405].playerStatistics[player.id=355288].statistics"
+    },
+    {
+      "name": "Mathis Lambourde",
+      "league": "Swiss Super League",
+      "x": 10.051,
+      "y": 13.056,
+      "src": "raw/aut-sui-den-teamstats-o27-l1.json:items[id=2448].playerStatistics[player.id=1426235].statistics"
+    },
+    {
+      "name": "Mohamed Elyounoussi",
+      "league": "Danish Superliga",
+      "x": 10.881,
+      "y": 10.762,
+      "src": "raw/aut-sui-den-teamstats-o28-l1.json:items[id=1284].playerStatistics[player.id=119151].statistics"
+    },
+    {
+      "name": "Andreas Cornelius",
+      "league": "Danish Superliga",
+      "x": 9.259,
+      "y": 7.66,
+      "src": "raw/aut-sui-den-teamstats-o28-l1.json:items[id=1284].playerStatistics[player.id=183483].statistics"
+    },
+    {
+      "name": "Ousmane Diawara",
+      "league": "Austrian Bundesliga",
+      "x": 9.522,
+      "y": 11.853,
+      "src": "raw/aut-sui-den-teamstats-o29-l1.json:items[id=4856].playerStatistics[player.id=1009557].statistics"
+    },
+    {
+      "name": "Furkan Dursun",
+      "league": "Swiss Super League",
+      "x": 9.266,
+      "y": 10.462,
+      "src": "raw/aut-sui-den-teamstats-o3-l1.json:items[id=2454].playerStatistics[player.id=1149221].statistics"
+    },
+    {
+      "name": "Brighton Labeau",
+      "league": "Swiss Super League",
+      "x": 9.704,
+      "y": 13.238,
+      "src": "raw/aut-sui-den-teamstats-o3-l1.json:items[id=2454].playerStatistics[player.id=886289].statistics"
+    },
+    {
+      "name": "Daniel Mikołajewski",
+      "league": "Swiss Super League",
+      "x": 10.148,
+      "y": 17.429,
+      "src": "raw/aut-sui-den-teamstats-o30-l1.json:items[id=2453].playerStatistics[player.id=1423452].statistics"
+    },
+    {
+      "name": "Oscar Kabwit",
+      "league": "Swiss Super League",
+      "x": 9.301,
+      "y": 22.861,
+      "src": "raw/aut-sui-den-teamstats-o30-l1.json:items[id=2453].playerStatistics[player.id=2268394].statistics"
+    },
+    {
+      "name": "Dorian Hanza",
+      "league": "Danish Superliga",
+      "x": 9.808,
+      "y": 14.498,
+      "src": "raw/aut-sui-den-teamstats-o31-l1.json:items[id=1288].playerStatistics[player.id=1160222].statistics"
+    },
+    {
+      "name": "Žan Celar",
+      "league": "Swiss Super League",
+      "x": 9.276,
+      "y": 9.409,
+      "src": "raw/aut-sui-den-teamstats-o32-l1.json:items[id=2501].playerStatistics[player.id=840740].statistics"
+    },
+    {
+      "name": "Noah Ganaus",
+      "league": "Danish Superliga",
+      "x": 10.738,
+      "y": 12.207,
+      "src": "raw/aut-sui-den-teamstats-o33-l1.json:items[id=1286].playerStatistics[player.id=1182939].statistics"
+    },
+    {
+      "name": "Fiete Arp",
+      "league": "Danish Superliga",
+      "x": 10.983,
+      "y": 9.513,
+      "src": "raw/aut-sui-den-teamstats-o33-l1.json:items[id=1286].playerStatistics[player.id=877837].statistics"
+    },
+    {
+      "name": "Omar Janneh",
+      "league": "Swiss Super League",
+      "x": 9.893,
+      "y": 12.989,
+      "src": "raw/aut-sui-den-teamstats-o34-l1.json:items[id=2446].playerStatistics[player.id=1544436].statistics"
+    },
+    {
+      "name": "Nathan Butler-Oyedeji",
+      "league": "Swiss Super League",
+      "x": 9.233,
+      "y": 13.5,
+      "src": "raw/aut-sui-den-teamstats-o34-l1.json:items[id=2446].playerStatistics[player.id=998835].statistics"
+    },
+    {
+      "name": "Oumar Diakité",
+      "league": "Austrian Bundesliga",
+      "x": 9.164,
+      "y": 12.286,
+      "src": "raw/aut-sui-den-teamstats-o35-l1.json:items[id=2051].playerStatistics[player.id=1188191].statistics"
+    },
+    {
+      "name": "Osaze De Rosario",
+      "league": "Danish Superliga",
+      "x": 9.728,
+      "y": 11.837,
+      "src": "raw/aut-sui-den-teamstats-o4-l1.json:items[id=1295].playerStatistics[player.id=1015307].statistics"
+    },
+    {
+      "name": "Winsley Boteli",
+      "league": "Swiss Super League",
+      "x": 8.822,
+      "y": 5.578,
+      "src": "raw/aut-sui-den-teamstats-o5-l1.json:items[id=2452].playerStatistics[player.id=1495869].statistics"
+    },
+    {
+      "name": "Rilind Nivokazi",
+      "league": "Swiss Super League",
+      "x": 9.283,
+      "y": 14.879,
+      "src": "raw/aut-sui-den-teamstats-o5-l1.json:items[id=2452].playerStatistics[player.id=865650].statistics"
+    },
+    {
+      "name": "Edmund Baidoo",
+      "league": "Austrian Bundesliga",
+      "x": 10.666,
+      "y": 21.168,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=1805062].statistics"
+    },
+    {
+      "name": "Yorbe Vertessen",
+      "league": "Austrian Bundesliga",
+      "x": 10.57,
+      "y": 16.248,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=909958].statistics"
+    },
+    {
+      "name": "Karim Konaté",
+      "league": "Austrian Bundesliga",
+      "x": 10.082,
+      "y": 16.275,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=1139103].statistics"
+    },
+    {
+      "name": "Haris Tabaković",
+      "league": "Austrian Bundesliga",
+      "x": 9.423,
+      "y": 13.556,
+      "src": "raw/aut-sui-den-teamstats-o6-l1.json:items[id=2046].playerStatistics[player.id=259803].statistics"
+    },
+    {
+      "name": "Christoph Lang",
+      "league": "Austrian Bundesliga",
+      "x": 10.002,
+      "y": 14.553,
+      "src": "raw/aut-sui-den-teamstats-o7-l1.json:items[id=2058].playerStatistics[player.id=1104216].statistics"
+    },
+    {
+      "name": "Moses Usor",
+      "league": "Austrian Bundesliga",
+      "x": 9.616,
+      "y": 13.605,
+      "src": "raw/aut-sui-den-teamstats-o7-l1.json:items[id=2058].playerStatistics[player.id=1215061].statistics"
+    },
+    {
+      "name": "Kelvin Ehibhatiomhan",
+      "league": "Danish Superliga",
+      "x": 10.215,
+      "y": 13.144,
+      "src": "raw/aut-sui-den-teamstats-o8-l1.json:items[id=1297].playerStatistics[player.id=1086629].statistics"
+    },
+    {
+      "name": "Adrian Justinussen",
+      "league": "Danish Superliga",
+      "x": 11.165,
+      "y": 20.407,
+      "src": "raw/aut-sui-den-teamstats-o8-l1.json:items[id=1297].playerStatistics[player.id=798033].statistics"
+    },
+    {
+      "name": "Philippe Keny",
+      "league": "Swiss Super League",
+      "x": 9.275,
+      "y": 13.777,
+      "src": "raw/aut-sui-den-teamstats-o9-l1.json:items[id=2450].playerStatistics[player.id=988909].statistics"
+    },
+    {
+      "name": "Samed Baždar",
+      "league": "Belgian Pro League",
+      "x": 10.132,
+      "y": 19.371,
+      "src": "raw/bel-teamstats-o0-l1.json:items[id=2895].playerStatistics[player.id=1100965].statistics"
+    },
+    {
+      "name": "Jason van Duiven",
+      "league": "Belgian Pro League",
+      "x": 10.083,
+      "y": 10.583,
+      "src": "raw/bel-teamstats-o1-l1.json:items[id=5046].playerStatistics[player.id=1195745].statistics"
+    },
+    {
+      "name": "Don-Angelo Konadu",
+      "league": "Belgian Pro League",
+      "x": 9.622,
+      "y": 10.64,
+      "src": "raw/bel-teamstats-o1-l1.json:items[id=5046].playerStatistics[player.id=1403073].statistics"
+    },
+    {
+      "name": "Christian Brüls",
+      "league": "Belgian Pro League",
+      "x": 10.408,
+      "y": 3.992,
+      "src": "raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=43432].statistics"
+    },
+    {
+      "name": "Moise Kaboré",
+      "league": "Belgian Pro League",
+      "x": 10.422,
+      "y": 11.801,
+      "src": "raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=1490960].statistics"
+    },
+    {
+      "name": "Danylo Sikan",
+      "league": "Belgian Pro League",
+      "x": 10.1,
+      "y": 9.372,
+      "src": "raw/bel-teamstats-o11-l1.json:items[id=2900].playerStatistics[player.id=945479].statistics"
+    },
+    {
+      "name": "Mihajlo Cvetković",
+      "league": "Belgian Pro League",
+      "x": 10.363,
+      "y": 14.453,
+      "src": "raw/bel-teamstats-o11-l1.json:items[id=2900].playerStatistics[player.id=1427166].statistics"
+    },
+    {
+      "name": "Aurélien Scheidler",
+      "league": "Belgian Pro League",
+      "x": 10.053,
+      "y": 7.057,
+      "src": "raw/bel-teamstats-o12-l1.json:items[id=2898].playerStatistics[player.id=915567].statistics"
+    },
+    {
+      "name": "Jakob Napoleon Romsaas",
+      "league": "Belgian Pro League",
+      "x": 11.694,
+      "y": 10.784,
+      "src": "raw/bel-teamstats-o12-l1.json:items[id=2898].playerStatistics[player.id=1198306].statistics"
+    },
+    {
+      "name": "Michael Frey",
+      "league": "Belgian Pro League",
+      "x": 10.033,
+      "y": 6,
+      "src": "raw/bel-teamstats-o13-l1.json:items[id=2889].playerStatistics[player.id=134248].statistics"
+    },
+    {
+      "name": "Nicolò Tresoldi",
+      "league": "Belgian Pro League",
+      "x": 10.21,
+      "y": 13.826,
+      "src": "raw/bel-teamstats-o14-l1.json:items[id=2888].playerStatistics[player.id=1177167].statistics"
+    },
+    {
+      "name": "Norman Bassette",
+      "league": "Belgian Pro League",
+      "x": 9.895,
+      "y": 15.263,
+      "src": "raw/bel-teamstats-o15-l1.json:items[id=2893].playerStatistics[player.id=1137328].statistics"
+    },
+    {
+      "name": "Raul Florucz",
+      "league": "Belgian Pro League",
+      "x": 9.9,
+      "y": 15.028,
+      "src": "raw/bel-teamstats-o16-l1.json:items[id=4860].playerStatistics[player.id=1022491].statistics"
+    },
+    {
+      "name": "Guilherme Smith",
+      "league": "Belgian Pro League",
+      "x": 9.876,
+      "y": 11.015,
+      "src": "raw/bel-teamstats-o16-l1.json:items[id=4860].playerStatistics[player.id=1820381].statistics"
+    },
+    {
+      "name": "Rafiu Durosinmi",
+      "league": "Belgian Pro League",
+      "x": 10.015,
+      "y": 15.047,
+      "src": "raw/bel-teamstats-o17-l1.json:items[id=2890].playerStatistics[player.id=1152386].statistics"
+    },
+    {
+      "name": "Anosike Ementa",
+      "league": "Belgian Pro League",
+      "x": 11.134,
+      "y": 6.525,
+      "src": "raw/bel-teamstats-o2-l1.json:items[id=2933].playerStatistics[player.id=1094132].statistics"
+    },
+    {
+      "name": "Tobias Hedl",
+      "league": "Belgian Pro League",
+      "x": 10.735,
+      "y": 13.436,
+      "src": "raw/bel-teamstats-o2-l1.json:items[id=2933].playerStatistics[player.id=1064825].statistics"
+    },
+    {
+      "name": "Dennis Eckert Ayensa",
+      "league": "Belgian Pro League",
+      "x": 9.629,
+      "y": 8.725,
+      "src": "raw/bel-teamstats-o3-l1.json:items[id=2901].playerStatistics[player.id=812797].statistics"
+    },
+    {
+      "name": "Malcolm Lohunanu-Mbasi",
+      "league": "Belgian Pro League",
+      "x": 10.482,
+      "y": 17,
+      "src": "raw/bel-teamstats-o4-l1.json:items[id=5044].playerStatistics[player.id=2536811].statistics"
+    },
+    {
+      "name": "Zsombor Gruber",
+      "league": "Belgian Pro League",
+      "x": 11.775,
+      "y": 13.134,
+      "src": "raw/bel-teamstats-o5-l1.json:items[id=368506].playerStatistics[player.id=1108206].statistics"
+    },
+    {
+      "name": "Mustapha Isah",
+      "league": "Belgian Pro League",
+      "x": 10.247,
+      "y": 18.992,
+      "src": "raw/bel-teamstats-o5-l1.json:items[id=368506].playerStatistics[player.id=1414475].statistics"
+    },
+    {
+      "name": "Dante Vanzeir",
+      "league": "Belgian Pro League",
+      "x": 10.276,
+      "y": 16.136,
+      "src": "raw/bel-teamstats-o6-l1.json:items[id=2929].playerStatistics[player.id=822673].statistics"
+    },
+    {
+      "name": "Steve Ngoura",
+      "league": "Belgian Pro League",
+      "x": 9.795,
+      "y": 9.927,
+      "src": "raw/bel-teamstats-o6-l1.json:items[id=2929].playerStatistics[player.id=1394411].statistics"
+    },
+    {
+      "name": "Josué Vergara",
+      "league": "Belgian Pro League",
+      "x": 10.237,
+      "y": 8.003,
+      "src": "raw/bel-teamstats-o7-l1.json:items[id=2903].playerStatistics[player.id=1916618].statistics"
+    },
+    {
+      "name": "Goduine Koyalipou",
+      "league": "Belgian Pro League",
+      "x": 10.668,
+      "y": 12.093,
+      "src": "raw/bel-teamstats-o8-l1.json:items[id=4858].playerStatistics[player.id=891505].statistics"
+    },
+    {
+      "name": "Thierry Ambrose",
+      "league": "Belgian Pro League",
+      "x": 9.669,
+      "y": 9.342,
+      "src": "raw/bel-teamstats-o8-l1.json:items[id=4858].playerStatistics[player.id=356024].statistics"
+    },
+    {
+      "name": "Robin Mirisola",
+      "league": "Belgian Pro League",
+      "x": 9.778,
+      "y": 15.959,
+      "src": "raw/bel-teamstats-o9-l1.json:items[id=2918].playerStatistics[player.id=1405446].statistics"
+    },
+    {
+      "name": "Yannick Eduardo",
+      "league": "Eredivisie",
+      "x": 10.164,
+      "y": 13.83,
+      "src": "raw/ned-teamstats-o0-l1.json:items[id=2966].playerStatistics[player.id=1440627].statistics"
+    },
+    {
+      "name": "Evan Rottier",
+      "league": "Eredivisie",
+      "x": 11.086,
+      "y": 11.218,
+      "src": "raw/ned-teamstats-o0-l1.json:items[id=2966].playerStatistics[player.id=1047335].statistics"
+    },
+    {
+      "name": "Nicolas Binder",
+      "league": "Eredivisie",
+      "x": 10.037,
+      "y": 8.798,
+      "src": "raw/ned-teamstats-o1-l1.json:items[id=2970].playerStatistics[player.id=962285].statistics"
+    },
+    {
+      "name": "Artem Stepanov",
+      "league": "Eredivisie",
+      "x": 10.244,
+      "y": 15.36,
+      "src": "raw/ned-teamstats-o11-l1.json:items[id=2948].playerStatistics[player.id=1489193].statistics"
+    },
+    {
+      "name": "Bryan Linssen",
+      "league": "Eredivisie",
+      "x": 8.86,
+      "y": 8.557,
+      "src": "raw/ned-teamstats-o12-l1.json:items[id=2962].playerStatistics[player.id=47753].statistics"
+    },
+    {
+      "name": "Dušan Tadić",
+      "league": "Eredivisie",
+      "x": 10.359,
+      "y": 7.196,
+      "src": "raw/ned-teamstats-o12-l1.json:items[id=2962].playerStatistics[player.id=38560].statistics"
+    },
+    {
+      "name": "Thijs Oosting",
+      "league": "Eredivisie",
+      "x": 11.635,
+      "y": 11.026,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=876233].statistics"
+    },
+    {
+      "name": "Sydney van Hooijdonk",
+      "league": "Eredivisie",
+      "x": 10.366,
+      "y": 8.417,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=943595].statistics"
+    },
+    {
+      "name": "Koen Kostons",
+      "league": "Eredivisie",
+      "x": 10.248,
+      "y": 14.247,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2971].playerStatistics[player.id=847073].statistics"
+    },
+    {
+      "name": "Guus Til",
+      "league": "Eredivisie",
+      "x": 10.443,
+      "y": 16.712,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2952].playerStatistics[player.id=845798].statistics"
+    },
+    {
+      "name": "Ricardo Pepi",
+      "league": "Eredivisie",
+      "x": 9.75,
+      "y": 13.618,
+      "src": "raw/ned-teamstats-o13-l2.json:items[id=2952].playerStatistics[player.id=986395].statistics"
+    },
+    {
+      "name": "Stefán Ingi Sigurðarson",
+      "league": "Eredivisie",
+      "x": 10.037,
+      "y": 7.468,
+      "src": "raw/ned-teamstats-o15-l1.json:items[id=2979].playerStatistics[player.id=907517].statistics"
+    },
+    {
+      "name": "Victor Edvardsen",
+      "league": "Eredivisie",
+      "x": 10.557,
+      "y": 13.552,
+      "src": "raw/ned-teamstats-o15-l1.json:items[id=2979].playerStatistics[player.id=841420].statistics"
+    },
+    {
+      "name": "Tolu Arokodare",
+      "league": "Eredivisie",
+      "x": 8.835,
+      "y": 8.778,
+      "src": "raw/ned-teamstats-o16-l1.json:items[id=2953].playerStatistics[player.id=987734].statistics"
+    },
+    {
+      "name": "Brynjólfur Darri Willumsson",
+      "league": "Eredivisie",
+      "x": 10.261,
+      "y": 8.44,
+      "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=907520].statistics"
+    },
+    {
+      "name": "Thom van Bergen",
+      "league": "Eredivisie",
+      "x": 10.614,
+      "y": 16.699,
+      "src": "raw/ned-teamstats-o17-l1.json:items[id=2951].playerStatistics[player.id=1413536].statistics"
+    },
+    {
+      "name": "Nacho Ferri",
+      "league": "Eredivisie",
+      "x": 9.672,
+      "y": 14.032,
+      "src": "raw/ned-teamstats-o2-l1.json:items[id=2959].playerStatistics[player.id=1196903].statistics"
+    },
+    {
+      "name": "Devin Haen",
+      "league": "Eredivisie",
+      "x": 9.887,
+      "y": 11.506,
+      "src": "raw/ned-teamstats-o3-l1.json:items[id=2961].playerStatistics[player.id=1106765].statistics"
+    },
+    {
+      "name": "Nökkvi Þórisson",
+      "league": "Eredivisie",
+      "x": 10.562,
+      "y": 14.77,
+      "src": "raw/ned-teamstats-o4-l1.json:items[id=2972].playerStatistics[player.id=987077].statistics"
+    },
+    {
+      "name": "Mexx Meerdink",
+      "league": "Eredivisie",
+      "x": 10.095,
+      "y": 9.722,
+      "src": "raw/ned-teamstats-o5-l2.json:items[id=2950].playerStatistics[player.id=1153117].statistics"
+    },
+    {
+      "name": "David Garden",
+      "league": "Eredivisie",
+      "x": 10.301,
+      "y": 10.794,
+      "src": "raw/ned-teamstats-o5-l2.json:items[id=2967].playerStatistics[player.id=1500765].statistics"
+    },
+    {
+      "name": "Wout Weghorst",
+      "league": "Eredivisie",
+      "x": 10.293,
+      "y": 11.593,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2955].playerStatistics[player.id=252215].statistics"
+    },
+    {
+      "name": "Lequincio Zeefuik",
+      "league": "Eredivisie",
+      "x": 9.164,
+      "y": 14.464,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2957].playerStatistics[player.id=1118181].statistics"
+    },
+    {
+      "name": "Anthony Descotte",
+      "league": "Eredivisie",
+      "x": 10.238,
+      "y": 12.229,
+      "src": "raw/ned-teamstats-o7-l2.json:items[id=2957].playerStatistics[player.id=1008697].statistics"
+    },
+    {
+      "name": "Milan Zonneveld",
+      "league": "Eredivisie",
+      "x": 9.462,
+      "y": 11.012,
+      "src": "raw/ned-teamstats-o9-l2.json:items[id=2960].playerStatistics[player.id=1137227].statistics"
+    },
+    {
+      "name": "Dylan Vente",
+      "league": "Eredivisie",
+      "x": 10.068,
+      "y": 11.859,
+      "src": "raw/ned-teamstats-o9-l2.json:items[id=2964].playerStatistics[player.id=825843].statistics"
+    },
+    {
+      "name": "Ivan Barbero",
+      "league": "Primeira Liga",
+      "x": 10.333,
+      "y": 13.201,
+      "src": "raw/por-teamstats-o0-l1.json:items[id=25777].playerStatistics[player.id=913728].statistics"
+    },
+    {
+      "name": "Luis Javier Suárez",
+      "league": "Primeira Liga",
+      "x": 9.517,
+      "y": 14.15,
+      "src": "raw/por-teamstats-o1-l1.json:items[id=3001].playerStatistics[player.id=914213].statistics"
+    },
+    {
+      "name": "Pablo Messias Cardozo",
+      "league": "Primeira Liga",
+      "x": 9.554,
+      "y": 13.927,
+      "src": "raw/por-teamstats-o10-l1.json:items[id=3013].playerStatistics[player.id=1579664].statistics"
+    },
+    {
+      "name": "Adrián Butzke",
+      "league": "Primeira Liga",
+      "x": 9.86,
+      "y": 9.365,
+      "src": "raw/por-teamstats-o11-l1.json:items[id=3007].playerStatistics[player.id=991292].statistics"
+    },
+    {
+      "name": "Gonçalo Paciência",
+      "league": "Primeira Liga",
+      "x": 9.771,
+      "y": 2.825,
+      "src": "raw/por-teamstats-o13-l1.json:items[id=3011].playerStatistics[player.id=138890].statistics"
+    },
+    {
+      "name": "André Clóvis",
+      "league": "Primeira Liga",
+      "x": 9.485,
+      "y": 10.336,
+      "src": "raw/por-teamstats-o15-l1.json:items[id=3022].playerStatistics[player.id=929846].statistics"
+    },
+    {
+      "name": "André Silva",
+      "league": "Primeira Liga",
+      "x": 10.083,
+      "y": 12.568,
+      "src": "raw/por-teamstats-o16-l1.json:items[id=3002].playerStatistics[player.id=190159].statistics"
+    },
+    {
+      "name": "Vangelis Pavlidis",
+      "league": "Primeira Liga",
+      "x": 10.539,
+      "y": 8.647,
+      "src": "raw/por-teamstats-o2-l1.json:items[id=3006].playerStatistics[player.id=795236].statistics"
+    },
+    {
+      "name": "Pau Víctor",
+      "league": "Primeira Liga",
+      "x": 10.725,
+      "y": 11.595,
+      "src": "raw/por-teamstats-o3-l1.json:items[id=2999].playerStatistics[player.id=1031567].statistics"
+    },
+    {
+      "name": "Georgios Koutsias",
+      "league": "Primeira Liga",
+      "x": 9.456,
+      "y": 10.138,
+      "src": "raw/por-teamstats-o4-l1.json:items[id=49531].playerStatistics[player.id=999237].statistics"
+    },
+    {
+      "name": "Jalen Blesa",
+      "league": "Primeira Liga",
+      "x": 10.016,
+      "y": 12.95,
+      "src": "raw/por-teamstats-o5-l1.json:items[id=3036].playerStatistics[player.id=1499082].statistics"
+    },
+    {
+      "name": "Tamblé Monteiro",
+      "league": "Primeira Liga",
+      "x": 10.4,
+      "y": 11.754,
+      "src": "raw/por-teamstats-o5-l1.json:items[id=3036].playerStatistics[player.id=1094384].statistics"
+    },
+    {
+      "name": "Ianis Stoica",
+      "league": "Primeira Liga",
+      "x": 9.377,
+      "y": 11.7,
+      "src": "raw/por-teamstats-o6-l1.json:items[id=3035].playerStatistics[player.id=910316].statistics"
+    },
+    {
+      "name": "Leandro Antonetti",
+      "league": "Primeira Liga",
+      "x": 9.393,
+      "y": 15.298,
+      "src": "raw/por-teamstats-o6-l1.json:items[id=3035].playerStatistics[player.id=1158547].statistics"
+    },
+    {
+      "name": "André Lacximicant",
+      "league": "Primeira Liga",
+      "x": 10.151,
+      "y": 13.419,
+      "src": "raw/por-teamstats-o7-l1.json:items[id=4500].playerStatistics[player.id=1120679].statistics"
+    },
+    {
+      "name": "Yanis Begraoui",
+      "league": "Primeira Liga",
+      "x": 9.914,
+      "y": 10.238,
+      "src": "raw/por-teamstats-o7-l1.json:items[id=4500].playerStatistics[player.id=930246].statistics"
+    },
+    {
+      "name": "Arnel Jakupović",
+      "league": "Primeira Liga",
+      "x": 10.449,
+      "y": 12,
+      "src": "raw/por-teamstats-o8-l1.json:items[id=3009].playerStatistics[player.id=794957].statistics"
+    },
+    {
+      "name": "Henrique Araújo",
+      "league": "Primeira Liga",
+      "x": 10.518,
+      "y": 12.365,
+      "src": "raw/por-teamstats-o9-l1.json:items[id=36365].playerStatistics[player.id=998870].statistics"
+    }
+  ]
+}
