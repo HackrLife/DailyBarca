@@ -284,7 +284,7 @@ if run("06"):
     png, dj = P("06", "malaga-shapes")
     mc.shapes_triple(panels, png, "THREE GAMES, THREE SHAPES", "4-4-2 at Osasuna, 4-2-3-1 against Athletic, a back three at Sevilla",
                      "Málaga starters' average positions · LaLiga 26/27 · rounds 13-15", data=data, data_path=dj,
-                     note="Starters only · average position from each player's touches · listed formation above each pitch · overlapping markers nudged apart · attacking upward")
+                     note="Starters only · average position from touches · shirt-number key under each pitch · overlapping markers nudged apart · attacking upward")
 
 if run("07"):
     mine, conc = [], []
@@ -300,22 +300,38 @@ if run("07"):
                        situation=s["situation"], X=round(y * 0.68, 2), Y=round(105 - x * 1.05, 2), x_raw=x, y_raw=y)
             (mine if s["isHome"] == h else conc).append(rec)
     def agg(sh):
-        return dict(shots=len(sh), xg_sum=round(sum(s["xg"] for s in sh), 4), goals=sum(s["goal"] for s in sh),
-                    inside_box=sum(1 for s in sh if s["x_raw"] <= 15.7))
+        return dict(shots=len(sh), xg_sum=round(sum(s["xg"] for s in sh), 4), goals=sum(s["goal"] for s in sh))
     am, ac = agg(mine), agg(conc)
+    # Box counts come from the printed match statistics (period ALL), not from shot-map coordinates (ruling r1).
+    box = dict(malaga=dict(inside=0, outside=0, total=0), opponents=dict(inside=0, outside=0, total=0), per_match=[])
+    for mid in L3:
+        h = mal_home(mid)
+        pick = lambda st_: (st_["homeValue"], st_["awayValue"]) if h else (st_["awayValue"], st_["homeValue"])
+        mi, oi = pick(stat(mid, "totalShotsInsideBox")); mo, oo = pick(stat(mid, "totalShotsOutsideBox"))
+        mt, ot = pick(stat(mid, "totalShotsOnGoal"))
+        box["per_match"].append(dict(eventId=int(mid), malaga_inside=mi, malaga_outside=mo, malaga_total=mt,
+                                     opp_inside=oi, opp_outside=oo, opp_total=ot))
+        for k, a, b, t in (("malaga", mi, mo, mt), ("opponents", oi, oo, ot)):
+            box[k]["inside"] += a; box[k]["outside"] += b; box[k]["total"] += t
+    assert box["malaga"]["total"] == am["shots"] and box["opponents"]["total"] == ac["shots"]
+    # Goals conceded by shot location (for alt text): six-yard box = x <= 5.24 (5.5 m), penalty spot depth = x <= 10.48 (11 m), central = 20.35 <= y <= 79.65
+    cg = [s for s in conc if s["goal"]]
+    conc_goal_loc = dict(goals=len(cg), inside_six_yard=sum(1 for s in cg if s["x_raw"] <= 5.24 and 36.5 <= s["y_raw"] <= 63.5),
+                         central_within_12_6m=sum(1 for s in cg if s["x_raw"] <= 12.0 and 20.35 <= s["y_raw"] <= 79.65))
     nino = [s for s in mine if s["player"] == "Adrián Niño"]
     an = agg(nino)
     data = {"chart": "Málaga shots taken and conceded, last three LaLiga matches",
             "source": "raw/malaga-match-<id>-details-statistics-incidents-shotmap-momentum.json:items[0].shotmap[] (Málaga side: isHome equals Málaga's venue); X = y*0.68, Y = 105 - x*1.05 (attacking up)",
             "taken": mine, "conceded": conc, "totals": {"taken": am, "conceded": ac, "nino": an},
+            "box_from_match_statistics": box, "conceded_goal_locations": conc_goal_loc,
             "skipped_no_xg": skipped,
-            "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05); inside_box = playerCoordinates.x <= 15.7 (16.5 m of 105 m)"}
+            "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m) and 20.35 <= y_raw <= 79.65 (central)"}
     png, dj = P("07", "malaga-shotmaps")
     mc.shots_two([(f"MÁLAGA'S SHOTS\n{am['shots']} shots · {am['goals']} goals", mc.MAL, mc.MAL_TXT, mine),
                   (f"SHOTS MÁLAGA CONCEDED\n{ac['shots']} shots · {ac['goals']} goals", "#c9d1da", TEXT, conc)],
-                 png, "WHERE THE SHOTS CAME FROM", f"{am['inside_box']} of Málaga's {am['shots']} shots came from inside the box; {ac['inside_box']} of the {ac['shots']} they faced did",
+                 png, "WHERE THE SHOTS CAME FROM", f"{box['malaga']['inside']} of Málaga's {box['malaga']['total']} shots came from inside the box; {box['opponents']['inside']} of the {box['opponents']['total']} they faced did",
                  "Osasuna, Athletic, Sevilla · LaLiga 26/27 · rounds 13-15 · 22 Nov - 7 Dec 2026", data=data, data_path=dj,
-                 note="Circle area = xG of the shot · both panels attacking upward · Kike Salas's own goal for Málaga at Sevilla is not shown (no shot xG)")
+                 note="Circle area = xG of the shot · location only; box counts from the match statistics · attacking upward · Sevilla own goal (13') not shown, no shot xG")
 
 # ── 08 Niño pizza ────────────────────────────────────────────────────────────
 SET9 = ["nino", "chupete", "larrubia", "pablo", "raphinha", "fermin", "gordon", "adeyemi", "jesus"]
@@ -367,7 +383,7 @@ if run("09"):
                           per90=dict(zip([c[1] for c in cols], vr)), source=srcp(pid)))
     data = {"chart": "Málaga attackers per 90, LaLiga 26/27", "formula": "per90 = season total / minutesPlayed * 90", "rows": drows}
     png, dj = P("09", "malaga-matrix")
-    pc.matrix(rows, [c[0] for c in cols], vals, disp, png, "MÁLAGA'S FRONT FOUR, PER 90", "Niño finishes; Larrubia carries and tackles; Pablo Martínez makes the passes",
+    pc.matrix(rows, [c[0] for c in cols], vals, disp, png, "FOUR MÁLAGA ATTACKERS, PER 90", "Niño finishes; Larrubia carries and tackles; Pablo Martínez makes the passes",
               "LaLiga 26/27 · per 90, minutes in brackets", data=data, data_path=dj,
               note="Shading is per column, darkest = lowest of the four. Cajuste (170 min) left out: too few minutes.")
 
@@ -485,8 +501,8 @@ if run("14"):
     bp = [short(p["player"]["name"]) for p in REF["away"]["players"]]
     mp_ = [short(p["player"]["name"]) for p in REF["home"]["players"]]
     assert REF["away"]["formation"] == "4-3-3" and REF["home"]["formation"] == "3-4-2-1" and not REF["confirmed"]
-    bx = [(6, 34, "in_r"), (20, 9), (20, 25), (20, 43), (20, 59), (31, 14), (31, 34), (31, 54), (42, 10), (44, 34, "up"), (42, 58)]
-    mx = [(99, 34, "in_l"), (86, 55), (86, 34), (86, 13), (75, 63), (75, 44), (75, 24), (75, 5), (65, 46), (65, 22), (58, 34, "up")]
+    bx = [(6, 34), (20, 9), (20, 25), (20, 43), (20, 59), (31, 14), (31, 34), (31, 54), (42, 10), (44, 34, "up"), (42, 58)]
+    mx = [(99, 34), (86, 55), (86, 34), (86, 13), (75, 63), (75, 44), (75, 24), (75, 5), (65, 46), (65, 22), (58, 34, "up")]
     home = [(n_,) + c for n_, c in zip(bp, bx)]
     away = [(n_,) + c for n_, c in zip(mp_, mx)]
     data = {"chart": "Predicted line-ups, not confirmed",

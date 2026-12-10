@@ -70,32 +70,35 @@ def last3_xg(games, path, line1, line2, sub, size=(11.5, 7.6), data=None, data_p
 
 
 def shapes_triple(panels, path, line1, line2, sub, data=None, data_path=None, note=None):
-    """panels: [(title, [pts])] pts: dict label, x (0-100 along own attack), y (0-100, high = left), shirt, starter."""
-    fig = new_fig(15, 9.4)
+    """panels: [(title, [pts])] pts: dict label, x (0-100 along own attack), y (0-100, high = left), shirt, starter.
+    Markers carry shirt numbers only; a shirt-number key sits under each pitch (no floating name labels)."""
+    fig = new_fig(15, 10.6)
     top = header(fig, line1, line2, sub=sub)
     wpan = 0.305
     for pi, (ttl, pts) in enumerate(panels):
-        ax = fig.add_axes([0.02 + pi * (wpan + 0.02), 0.08, wpan, top - 0.12])
+        ax = fig.add_axes([0.02 + pi * (wpan + 0.02), 0.075, wpan, top - 0.105])
         ax.set_facecolor(BG_A)
         pitch_v(ax, pad=3)
-        items, placed = [], []
+        placed = []
         for p in pts:
             X, Y = (100 - p["y"]) * W / 100, p["x"] * L / 100
-            for (qx, qy) in placed:
-                if abs(X - qx) < 4.2 and abs(Y - qy) < 4.2:
-                    X = qx + (4.4 if X >= qx else -4.4)
+            for _ in range(3):
+                for (qx, qy) in placed:
+                    if abs(X - qx) < 5.2 and abs(Y - qy) < 5.2:
+                        X = qx + (5.4 if X >= qx else -5.4)
             placed.append((X, Y))
-            ax.scatter([X], [Y], s=300, color=MAL, edgecolor=MAL_TXT, lw=1.4, zorder=8)
-            ax.text(X, Y, str(p["shirt"]), ha="center", va="center", fontsize=7.2, fontweight="bold", color=TEXT, zorder=9)
-            items.append((X, Y, p["label"], TEXT))
-        place_labels(ax, items, fontsize=7.4, avoid_pts=[(i[0], i[1]) for i in items], r_px=fig.dpi * 0.11,
-                     offsets=[(0, -3.6), (0, 3.6), (4.6, 0), (-4.6, 0), (0, -6.4), (0, 6.4),
-                              (5.5, -3.8), (-5.5, -3.8), (5.5, 3.8), (-5.5, 3.8), (0, -8.8), (0, 8.8)])
+            ax.scatter([X], [Y], s=360, color=MAL, edgecolor=MAL_TXT, lw=1.4, zorder=8)
+            ax.text(X, Y, str(p["shirt"]), ha="center", va="center", fontsize=7.8, fontweight="bold", color=TEXT, zorder=9)
         ax.text(W / 2, L + 4.5, ttl, ha="center", va="bottom", fontsize=10.5, fontweight="bold", color=MAL_TXT,
                 linespacing=1.25)
-        ax.set_ylim(-3, L + 14)
+        key = sorted(pts, key=lambda q: int(q["shirt"]))
+        lines = []
+        for i in range(0, len(key), 4):
+            lines.append("   ".join(f"{q['shirt']} {q['label']}" for q in key[i:i + 4]))
+        ax.text(W / 2, -4.5, "\n".join(lines), ha="center", va="top", fontsize=8.2, color=TEXT, linespacing=1.55)
+        ax.set_ylim(-24, L + 14)
     if note:
-        fig.text(0.5, 0.04, note, ha="center", fontsize=8.8, color=DIM)
+        fig.text(0.5, 0.035, note, ha="center", fontsize=8.8, color=DIM)
     footer(fig)
     return save(fig, path, data, data_path)
 

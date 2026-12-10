@@ -909,21 +909,64 @@
     "taken": {
       "shots": 32,
       "xg_sum": 2.9614,
-      "goals": 3,
-      "inside_box": 16
+      "goals": 3
     },
     "conceded": {
       "shots": 43,
       "xg_sum": 7.2688,
-      "goals": 11,
-      "inside_box": 35
+      "goals": 11
     },
     "nino": {
       "shots": 5,
       "xg_sum": 1.72,
-      "goals": 2,
-      "inside_box": 5
+      "goals": 2
     }
+  },
+  "box_from_match_statistics": {
+    "malaga": {
+      "inside": 17,
+      "outside": 15,
+      "total": 32
+    },
+    "opponents": {
+      "inside": 36,
+      "outside": 7,
+      "total": 43
+    },
+    "per_match": [
+      {
+        "eventId": 16421117,
+        "malaga_inside": 4,
+        "malaga_outside": 1,
+        "malaga_total": 5,
+        "opp_inside": 9,
+        "opp_outside": 2,
+        "opp_total": 11
+      },
+      {
+        "eventId": 16421128,
+        "malaga_inside": 9,
+        "malaga_outside": 9,
+        "malaga_total": 18,
+        "opp_inside": 13,
+        "opp_outside": 2,
+        "opp_total": 15
+      },
+      {
+        "eventId": 16462511,
+        "malaga_inside": 4,
+        "malaga_outside": 5,
+        "malaga_total": 9,
+        "opp_inside": 14,
+        "opp_outside": 3,
+        "opp_total": 17
+      }
+    ]
+  },
+  "conceded_goal_locations": {
+    "goals": 11,
+    "inside_six_yard": 2,
+    "central_within_12_6m": 10
   },
   "skipped_no_xg": [
     {
@@ -933,5 +976,5 @@
       "isHome": false
     }
   ],
-  "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05); inside_box = playerCoordinates.x <= 15.7 (16.5 m of 105 m)"
+  "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m) and 20.35 <= y_raw <= 79.65 (central)"
 }
