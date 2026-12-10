@@ -1,0 +1,13 @@
+draft body == html text: False
+   - Barça beat City on Tuesday and play Real Zaragoza in the Copa next Tuesday, per beIN Sports.
+   + Barça beat City on Tuesday and play Real Zaragoza in the Copa next Tuesday, per beIN Sports .
+html numbers == draft-body numbers: True
+preview.md body == html text: False
+preview.md head: Málaga vs Barca preview: bottom, winless and between coaches, Málaga leak goals before half-time. That is where Barca have to win it Málaga have five points from 15 games and concede almost half their goals between the 16th and 45th minutes. Barça come without Lamine, Pedri and De Jong, four days after City. Adrián Niño is the Málaga player to respect --- 
+draft head: Málaga vs Barca preview: bottom, winless and between coaches, Málaga leak goals before half-time. That is where Barca have to win it Málaga have five points from 15 games and concede almost half their goals between the 16th and 45th minutes. Barça come without Lamine, Pedri and De Jong, four days after City. Adrián Niño is the Málaga player to respect --- 
+Sofascore in HTML (any, incl. attrs): 0  in thread: 0  in alts: 0
+post 1 claimed 300 actual 300
+post 2 claimed 342 actual 342
+post 3 claimed 283 actual 283
+post 4 claimed 337 actual 337
+post 5 claimed 335 actual 335

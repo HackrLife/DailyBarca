@@ -1,0 +1,26 @@
+== Barça (LaLiga 26/27, 16 matches)
+  goalsScored            total 62        per game 3.875  rank 1 of 20
+  expectedGoals          total 52.1277   per game 3.258  rank 1 of 20
+  shots                  total 328       per game 20.500  rank 1 of 20
+  bigChances             total 95        per game 5.938  rank 1 of 20
+  successfulDribbles     total 200       per game 12.500  rank 2 of 20
+  goalsConceded          total 18        per game 1.125  rank 4 of 20
+  shotsAgainst           total 116       per game 7.250  rank None of None
+  bigChancesAgainst      total 39        per game 2.438  rank None of None
+  averageBallPossession 68.625 rank {'rank': 1, 'value': 68.625, 'matches': 16, 'of': 20}
+  goalsPrevented -0.154  errorsLeadingToGoal 5
+  goal blocks (start,end,scored,conceded): [(1, 15, 8, 5), (16, 30, 10, 3), (31, 45, 9, 1), (46, 60, 9, 2), (61, 75, 13, 1), (76, 90, 13, 6)] totals 62 18
+  scored 16-45: 19  conceded 16-45: 4  conceded 76-90: 6
+== Málaga (LaLiga 26/27, 15 matches)
+  goalsScored            total 13        per game 0.867  rank 19 of 20
+  expectedGoals          total 14.4211   per game 0.961  rank 19 of 20
+  shots                  total 167       per game 11.133  rank 17 of 20
+  bigChances             total 24        per game 1.600  rank 19 of 20
+  successfulDribbles     total 165       per game 11.000  rank 3 of 20
+  goalsConceded          total 34        per game 2.267  rank 19 of 20
+  shotsAgainst           total 240       per game 16.000  rank None of None
+  bigChancesAgainst      total 50        per game 3.333  rank None of None
+  averageBallPossession 50 rank {'rank': 10, 'value': 50, 'matches': 15, 'of': 20}
+  goalsPrevented -3.7326  errorsLeadingToGoal 4
+  goal blocks (start,end,scored,conceded): [(1, 15, 2, 3), (16, 30, 1, 8), (31, 45, 3, 8), (46, 60, 2, 4), (61, 75, 2, 4), (76, 90, 3, 7)] totals 13 34
+  scored 16-45: 4  conceded 16-45: 16  conceded 76-90: 7

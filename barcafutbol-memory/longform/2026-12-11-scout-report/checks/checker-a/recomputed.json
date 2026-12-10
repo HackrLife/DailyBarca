@@ -1,0 +1,1416 @@
+{
+ "teams_read": 90,
+ "teams_not_in_league_list": [],
+ "pool_n": 133,
+ "pool_duplicate_ids": {},
+ "pool_by_league": {
+  "Danish Superliga": 22,
+  "Austrian Bundesliga": 21,
+  "Swiss Super League": 19,
+  "Belgian Pro League": 27,
+  "Eredivisie": 26,
+  "Primeira Liga": 18
+ },
+ "physical_data_available_by_league[n,with_km]": {
+  "Danish Superliga": [
+   22,
+   22
+  ],
+  "Austrian Bundesliga": [
+   21,
+   21
+  ],
+  "Swiss Super League": [
+   19,
+   19
+  ],
+  "Belgian Pro League": [
+   27,
+   27
+  ],
+  "Eredivisie": [
+   26,
+   26
+  ],
+  "Primeira Liga": [
+   18,
+   18
+  ]
+ },
+ "vb_pool_row": {
+  "id": 1413536,
+  "name": "Thom van Bergen",
+  "team": "FC Groningen",
+  "teamId": 2951,
+  "league": "Eredivisie",
+  "file": "ned-teamstats-o17-l1.json",
+  "minutes": 1330,
+  "goals": 10,
+  "pen": 1,
+  "xG": 11.1283,
+  "np_goals_p90": 0.6090225563909775,
+  "xG_p90": 0.7530428571428571,
+  "shots_p90": 4.601503759398496,
+  "xA_p90": 0.14214225112781956,
+  "keyPasses_p90": 1.2857142857142858,
+  "touchesInOppBox_p90": 7.037593984962406,
+  "possWonAttThird_p90": 1.4210526315789473,
+  "ballRecovery_p90": 5.481203007518797,
+  "unsuccessfulTouches_p90": 3.4511278195488724,
+  "dispossessed_p90": 1.556390977443609,
+  "possessionLost_p90": 12.451127819548873,
+  "bigChancesMissed_p90": 0.8796992481203008,
+  "aerialWonPct": 30.508474576271,
+  "groundWonPct": 52.903225806452,
+  "passPct": 79.651162790698,
+  "rating": 7.56,
+  "km_p90": 10.61421686747,
+  "sprints_p90": 16.698795180723,
+  "aerialDuelsWon": 18,
+  "aerialLost": 41
+ },
+ "vb_pool_pct": {
+  "np_goals_p90": 82.576,
+  "xG_p90": 92.424,
+  "shots_p90": 98.485,
+  "touchesInOppBox_p90": 87.879,
+  "xA_p90": 75.0,
+  "keyPasses_p90": 53.788,
+  "passPct": 87.879,
+  "possWonAttThird_p90": 99.242,
+  "ballRecovery_p90": 99.242,
+  "groundWonPct": 90.909,
+  "aerialWonPct": 20.455,
+  "rating": 98.485
+ },
+ "vb_pool_rank": {
+  "np_goals_p90": 24,
+  "xG_p90": 11,
+  "shots_p90": 3,
+  "touchesInOppBox_p90": 17,
+  "xA_p90": 34,
+  "keyPasses_p90": 62,
+  "passPct": 17,
+  "possWonAttThird_p90": 2,
+  "ballRecovery_p90": 2,
+  "groundWonPct": 13,
+  "aerialWonPct": 106,
+  "rating": 3
+ },
+ "vb_pool_pct_inverted": {
+  "unsuccessfulTouches_p90": 28.788,
+  "dispossessed_p90": 28.03,
+  "possessionLost_p90": 40.909,
+  "bigChancesMissed_p90": 9.091
+ },
+ "vb_pool_rank_inverted(1=fewest)": {
+  "unsuccessfulTouches_p90": 95,
+  "dispossessed_p90": 96,
+  "possessionLost_p90": 79,
+  "bigChancesMissed_p90": 121
+ },
+ "pool_medians": {
+  "xG_p90": 0.43104031209362803,
+  "ballRecovery_p90": 2.4669187145557654,
+  "aerialWonPct": 41.025641025641,
+  "shots_p90": 2.668711656441718,
+  "np_goals_p90": 0.36535859269282817,
+  "possWonAttThird_p90": 0.52734375
+ },
+ "vb_km_p90_pct_all133": 84.091,
+ "vb_km_p90_pct_trackedonly(n=133)": 84.091,
+ "median_km_p90_all133": 10.068140794224,
+ "median_km_p90_tracked": 10.068140794224,
+ "vb_sprints_p90_pct_all133": 90.152,
+ "vb_sprints_p90_pct_trackedonly(n=133)": 90.152,
+ "median_sprints_p90_all133": 11.853245531515,
+ "median_sprints_p90_tracked": 11.853245531515,
+ "vb_km_p90_raw": 10.61421686747,
+ "vb_sprints_p90_raw": 16.698795180723,
+ "ballRecovery_top3": [
+  [
+   "Christian Brüls",
+   "SK Beveren",
+   "Belgian Pro League",
+   5.506,
+   0.044
+  ],
+  [
+   "Thom van Bergen",
+   "FC Groningen",
+   "Eredivisie",
+   5.481,
+   0.753
+  ],
+  [
+   "Guilherme Smith",
+   "Royale Union Saint-Gilloise",
+   "Belgian Pro League",
+   5.429,
+   0.167
+  ]
+ ],
+ "xg060_rec350": [
+  "Thom van Bergen"
+ ],
+ "eredivisie_n": 26,
+ "vb_ere_rank": {
+  "ballRecovery_p90": 1,
+  "possWonAttThird_p90": 1,
+  "xG_p90": 3
+ },
+ "cleared_bar": 77,
+ "age_checked_n": 77,
+ "age_checked_equals_bar_set": true,
+ "age_checked_not_in_bar": [],
+ "bar_not_age_checked": [],
+ "age_band_18_23": 34,
+ "vb_band_rank": {
+  "shots_p90": 1,
+  "ballRecovery_p90": 1,
+  "possWonAttThird_p90": 1,
+  "rating": 1,
+  "xG_p90": 7,
+  "minutes": 1
+ },
+ "band_more_xg_than_vb": [
+  [
+   "Oumar Diakité",
+   1.096,
+   4900000
+  ],
+  [
+   "Karim Konaté",
+   0.926,
+   10900000
+  ],
+  [
+   "Nicolò Tresoldi",
+   0.909,
+   38000000
+  ],
+  [
+   "Steve Ngoura",
+   0.792,
+   3700000
+  ],
+  [
+   "Nacho Ferri",
+   0.794,
+   10900000
+  ],
+  [
+   "Mexx Meerdink",
+   0.873,
+   13500000
+  ]
+ ],
+ "band_more_xg_and_cheaper": [
+  "Oumar Diakité",
+  "Steve Ngoura"
+ ],
+ "band_values": [
+  [
+   "Nicolò Tresoldi",
+   38000000,
+   0.909,
+   22
+  ],
+  [
+   "Ricardo Pepi",
+   31000000,
+   0.696,
+   23
+  ],
+  [
+   "Winsley Boteli",
+   16100000,
+   0.708,
+   20
+  ],
+  [
+   "Mexx Meerdink",
+   13500000,
+   0.873,
+   23
+  ],
+  [
+   "Karim Konaté",
+   10900000,
+   0.926,
+   22
+  ],
+  [
+   "Nacho Ferri",
+   10900000,
+   0.794,
+   22
+  ],
+  [
+   "Mihajlo Cvetković",
+   10500000,
+   0.49,
+   19
+  ],
+  [
+   "Rafiu Durosinmi",
+   9500000,
+   0.608,
+   23
+  ],
+  [
+   "Artem Stepanov",
+   9500000,
+   0.645,
+   19
+  ],
+  [
+   "Thom van Bergen",
+   7200000,
+   0.753,
+   22
+  ],
+  [
+   "Josué Vergara",
+   5200000,
+   0.56,
+   19
+  ],
+  [
+   "Oumar Diakité",
+   4900000,
+   1.096,
+   22
+  ],
+  [
+   "Georgios Koutsias",
+   4600000,
+   0.413,
+   22
+  ],
+  [
+   "Omar Janneh",
+   3800000,
+   0.504,
+   20
+  ],
+  [
+   "Steve Ngoura",
+   3700000,
+   0.792,
+   21
+  ],
+  [
+   "Robin Mirisola",
+   3600000,
+   0.539,
+   20
+  ],
+  [
+   "Samed Baždar",
+   3200000,
+   0.537,
+   22
+  ],
+  [
+   "Norman Bassette",
+   3100000,
+   0.507,
+   22
+  ],
+  [
+   "Daniel Mikołajewski",
+   2900000,
+   0.506,
+   20
+  ],
+  [
+   "Aliou Balde",
+   2400000,
+   0.504,
+   23
+  ],
+  [
+   "Mustapha Isah",
+   2300000,
+   0.556,
+   22
+  ],
+  [
+   "Don-Angelo Konadu",
+   1600000,
+   0.454,
+   20
+  ],
+  [
+   "Oliver Ross",
+   1300000,
+   0.427,
+   22
+  ],
+  [
+   "Andrin Hunziker",
+   1300000,
+   0.638,
+   23
+  ],
+  [
+   "Nikolas Muci",
+   990000,
+   0.445,
+   23
+  ],
+  [
+   "Tobias Hedl",
+   930000,
+   0.488,
+   23
+  ],
+  [
+   "Anthony Descotte",
+   880000,
+   0.337,
+   23
+  ],
+  [
+   "Furkan Dursun",
+   755000,
+   0.255,
+   21
+  ],
+  [
+   "Milan Zonneveld",
+   730000,
+   0.675,
+   23
+  ],
+  [
+   "Marco Hoffmann",
+   635000,
+   0.706,
+   23
+  ],
+  [
+   "Antonio Verinac",
+   475000,
+   0.465,
+   21
+  ],
+  [
+   "Mohamed Sankoh",
+   475000,
+   0.652,
+   23
+  ],
+  [
+   "Young-Jun Lee",
+   430000,
+   0.448,
+   23
+  ],
+  [
+   "James Bogere",
+   270000,
+   0.452,
+   18
+  ]
+ ],
+ "shortlist": {
+  "Thom van Bergen": {
+   "team": "FC Groningen",
+   "league": "Eredivisie",
+   "minutes": 1330,
+   "age": 22,
+   "dob": "2004-01-06",
+   "height": 180,
+   "value": 7200000,
+   "contract": "2028-06-30",
+   "strengths": [
+    "Positioning",
+    "Anchor play",
+    "High pressing"
+   ],
+   "weaknesses": [
+    "Ball control"
+   ],
+   "np_goals_p90": 0.6090225563909775,
+   "xG_p90": 0.7530428571428571,
+   "shots_p90": 4.601503759398496,
+   "xA_p90": 0.14214225112781956,
+   "possWonAttThird_p90": 1.4210526315789473,
+   "ballRecovery_p90": 5.481203007518797,
+   "aerialWonPct": 30.508474576271,
+   "groundWonPct": 52.903225806452,
+   "passPct": 79.651162790698,
+   "rating": 7.56,
+   "touchesInOppBox_p90": 7.037593984962406,
+   "keyPasses_p90": 1.2857142857142858,
+   "pct": {
+    "np_goals_p90": 82.58,
+    "xG_p90": 92.42,
+    "shots_p90": 98.48,
+    "touchesInOppBox_p90": 87.88,
+    "xA_p90": 75.0,
+    "keyPasses_p90": 53.79,
+    "passPct": 87.88,
+    "possWonAttThird_p90": 99.24,
+    "ballRecovery_p90": 99.24,
+    "groundWonPct": 90.91,
+    "aerialWonPct": 20.45,
+    "rating": 98.48
+   },
+   "band_age_value": [
+    22,
+    7200000,
+    "2028-06-30"
+   ]
+  },
+  "Oumar Diakité": {
+   "team": "SK Sturm Graz",
+   "league": "Austrian Bundesliga",
+   "minutes": 672,
+   "age": 22,
+   "dob": "2003-12-20",
+   "height": 181,
+   "value": 4900000,
+   "contract": "2027-06-30",
+   "strengths": [
+    "High pressing"
+   ],
+   "weaknesses": [
+    "Ball control"
+   ],
+   "np_goals_p90": 1.0714285714285714,
+   "xG_p90": 1.0959508928571426,
+   "shots_p90": 4.151785714285714,
+   "xA_p90": 0.08308807901785714,
+   "possWonAttThird_p90": 1.3392857142857142,
+   "ballRecovery_p90": 2.544642857142857,
+   "aerialWonPct": 34.48275862069,
+   "groundWonPct": 39.130434782609,
+   "passPct": 79.310344827586,
+   "rating": 7.51,
+   "touchesInOppBox_p90": 6.294642857142857,
+   "keyPasses_p90": 0.6696428571428571,
+   "pct": {
+    "np_goals_p90": 100.0,
+    "xG_p90": 100.0,
+    "shots_p90": 93.18,
+    "touchesInOppBox_p90": 78.03,
+    "xA_p90": 43.94,
+    "keyPasses_p90": 18.94,
+    "passPct": 86.36,
+    "possWonAttThird_p90": 98.48,
+    "ballRecovery_p90": 54.55,
+    "groundWonPct": 25.76,
+    "aerialWonPct": 31.44,
+    "rating": 96.97
+   },
+   "band_age_value": [
+    22,
+    4900000,
+    "2027-06-30"
+   ]
+  },
+  "Steve Ngoura": {
+   "team": "Cercle Brugge",
+   "league": "Belgian Pro League",
+   "minutes": 961,
+   "age": 21,
+   "dob": "2005-02-22",
+   "height": 193,
+   "value": 3700000,
+   "contract": "2028-06-30",
+   "strengths": [
+    "High pressing"
+   ],
+   "weaknesses": [
+    "Ball control",
+    "Passing"
+   ],
+   "np_goals_p90": 0.5619146722164412,
+   "xG_p90": 0.7921966701352757,
+   "shots_p90": 4.120707596253903,
+   "xA_p90": 0.11473051186264309,
+   "possWonAttThird_p90": 0.46826222684703434,
+   "ballRecovery_p90": 3.2778355879292405,
+   "aerialWonPct": 49.230769230769,
+   "groundWonPct": 40.366972477064,
+   "passPct": 68.072289156627,
+   "rating": 7.2307692307692,
+   "touchesInOppBox_p90": 7.211238293444329,
+   "keyPasses_p90": 0.7492195629552549,
+   "pct": {
+    "np_goals_p90": 78.03,
+    "xG_p90": 93.94,
+    "shots_p90": 91.67,
+    "touchesInOppBox_p90": 92.42,
+    "xA_p90": 63.64,
+    "keyPasses_p90": 24.24,
+    "passPct": 27.27,
+    "possWonAttThird_p90": 39.39,
+    "ballRecovery_p90": 76.52,
+    "groundWonPct": 28.79,
+    "aerialWonPct": 68.56,
+    "rating": 87.88
+   },
+   "band_age_value": [
+    21,
+    3700000,
+    "2028-06-30"
+   ]
+  },
+  "Artem Stepanov": {
+   "team": "FC Utrecht",
+   "league": "Eredivisie",
+   "minutes": 766,
+   "age": 19,
+   "dob": "2007-08-10",
+   "height": 192,
+   "value": 9500000,
+   "contract": "2027-06-30",
+   "strengths": [
+    "Positioning",
+    "Finishing"
+   ],
+   "weaknesses": [
+    "Ball control",
+    "Ground duels"
+   ],
+   "np_goals_p90": 0.8224543080939948,
+   "xG_p90": 0.6453798955613577,
+   "shots_p90": 2.2323759791122715,
+   "xA_p90": 0.044261754438642296,
+   "possWonAttThird_p90": 0.8224543080939948,
+   "ballRecovery_p90": 2.8198433420365534,
+   "aerialWonPct": 29.411764705882,
+   "groundWonPct": 27.536231884058,
+   "passPct": 79.012345679012,
+   "rating": 6.9333333333333,
+   "touchesInOppBox_p90": 4.2297650130548305,
+   "keyPasses_p90": 0.7049608355091384,
+   "pct": {
+    "np_goals_p90": 93.18,
+    "xG_p90": 84.09,
+    "shots_p90": 28.79,
+    "touchesInOppBox_p90": 31.06,
+    "xA_p90": 22.73,
+    "keyPasses_p90": 21.97,
+    "passPct": 84.09,
+    "possWonAttThird_p90": 81.82,
+    "ballRecovery_p90": 62.88,
+    "groundWonPct": 2.27,
+    "aerialWonPct": 19.32,
+    "rating": 53.41
+   },
+   "band_age_value": [
+    19,
+    9500000,
+    "2027-06-30"
+   ]
+  },
+  "Nicolò Tresoldi": {
+   "team": "Club Brugge KV",
+   "league": "Belgian Pro League",
+   "minutes": 1025,
+   "age": 22,
+   "dob": "2004-08-20",
+   "height": 186,
+   "value": 38000000,
+   "contract": "2029-06-30",
+   "strengths": [
+    "Anchor play",
+    "Positioning",
+    "Finishing"
+   ],
+   "weaknesses": null,
+   "np_goals_p90": 0.7024390243902439,
+   "xG_p90": 0.9091141463414634,
+   "shots_p90": 3.8634146341463413,
+   "xA_p90": 0.06522841931707316,
+   "possWonAttThird_p90": 0.7024390243902439,
+   "ballRecovery_p90": 2.546341463414634,
+   "aerialWonPct": 53.658536585366,
+   "groundWonPct": 44.594594594595,
+   "passPct": 76.170212765957,
+   "rating": 7.2461538461538,
+   "touchesInOppBox_p90": 6.585365853658536,
+   "keyPasses_p90": 0.6146341463414634,
+   "pct": {
+    "np_goals_p90": 90.15,
+    "xG_p90": 97.73,
+    "shots_p90": 87.88,
+    "touchesInOppBox_p90": 81.82,
+    "xA_p90": 34.85,
+    "keyPasses_p90": 12.88,
+    "passPct": 68.18,
+    "possWonAttThird_p90": 75.0,
+    "ballRecovery_p90": 55.3,
+    "groundWonPct": 55.3,
+    "aerialWonPct": 79.55,
+    "rating": 90.15
+   },
+   "band_age_value": [
+    22,
+    38000000,
+    "2029-06-30"
+   ]
+  }
+ },
+ "vb_season_name": "Eredivisie 26/27",
+ "vb_season_stats": {
+  "goals": 10,
+  "assists": 3,
+  "matchesStarted": 15,
+  "appearances": 15,
+  "minutesPlayed": 1330,
+  "rating": 7.56,
+  "expectedGoals": 11.1283,
+  "expectedGoalsOnTarget": 12.2324,
+  "totalShots": 68,
+  "shotsOnTarget": 31,
+  "shotsOffTarget": 20,
+  "blockedShots": 17,
+  "shotsFromInsideTheBox": 51,
+  "shotsFromOutsideTheBox": 17,
+  "goalsFromInsideTheBox": 10,
+  "goalsFromOutsideTheBox": 0,
+  "leftFootGoals": 4,
+  "rightFootGoals": 6,
+  "headedGoals": 0,
+  "hitWoodwork": 2,
+  "bigChancesMissed": 13,
+  "topSpeed": 34.41,
+  "wasFouled": 38,
+  "kilometersCovered": 146.83,
+  "kilometersCoveredPer90": 10.61421686747,
+  "numberOfSprintsPer90": 16.698795180723,
+  "aerialDuelsWon": 18,
+  "aerialLost": 41,
+  "aerialDuelsWonPercentage": 30.508474576271,
+  "groundDuelsWonPercentage": 52.903225806452,
+  "unsuccessfulTouches": 51,
+  "dispossessed": 23,
+  "penaltyGoals": 1,
+  "penaltiesTaken": 2,
+  "ballRecovery": 81,
+  "possessionWonAttThird": 21,
+  "touchesInOppBox": 104,
+  "keyPasses": 19,
+  "accuratePassesPercentage": 79.651162790698,
+  "expectedAssists": 2.1005466
+ },
+ "vb_team_vs_profile_same": {
+  "minutesPlayed": [
+   1330,
+   1330
+  ],
+  "expectedGoals": [
+   11.1283,
+   11.1283
+  ],
+  "goals": [
+   10,
+   10
+  ],
+  "ballRecovery": [
+   81,
+   81
+  ],
+  "totalShots": [
+   68,
+   68
+  ]
+ },
+ "vb_derived": {
+  "xG_per_shot": 0.1636514705882353,
+  "inside_share": 75.0,
+  "fouled_p90": 2.5714285714285716,
+  "tracked_minutes": 1244.999999999986,
+  "goals_minus_xG": -1.1282999999999994,
+  "bcm_p90": 0.8796992481203008,
+  "aerials_total": 59
+ },
+ "vb_splits": {
+  "home": {
+   "goals": 7,
+   "expectedGoals": 6.5477,
+   "minutesPlayed": 705,
+   "appearances": 8
+  },
+  "away": {
+   "goals": 3,
+   "expectedGoals": 4.5806,
+   "minutesPlayed": 625,
+   "appearances": 7
+  }
+ },
+ "vb_profile": {
+  "dateOfBirth": "2004-01-06",
+  "age": 22,
+  "height": 180,
+  "preferredFoot": "Right",
+  "positions": [
+   "ST",
+   "AM"
+  ],
+  "contractUntil": "2028-06-30",
+  "marketValue": 7200000,
+  "strengths": [
+   "Positioning",
+   "Anchor play",
+   "High pressing"
+  ],
+  "weaknesses": [
+   "Ball control"
+  ],
+  "team": "FC Groningen"
+ },
+ "vb_career": [
+  {
+   "year": "26/27",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 10,
+   "pen": 1,
+   "min": 1330,
+   "apps": 15,
+   "xG": 11.1283,
+   "shots": 68,
+   "rating": 7.56,
+   "xG_p90": 0.7530428571428571,
+   "np_p90": 0.6090225563909775,
+   "shots_p90": 4.601503759398496,
+   "g_minus_xG": -1.1282999999999994
+  },
+  {
+   "year": "25/26",
+   "comp": "U21 Euro Qualification",
+   "team": "Netherlands U21",
+   "goals": 2,
+   "pen": 0,
+   "min": 556,
+   "apps": 9,
+   "xG": null,
+   "shots": 22,
+   "rating": 7.08
+  },
+  {
+   "year": "26/27",
+   "comp": "Eurojackpot KNVB Beker",
+   "team": "FC Groningen",
+   "goals": 0,
+   "pen": 0,
+   "min": 90,
+   "apps": 1,
+   "xG": 0.75,
+   "shots": 5,
+   "rating": 5.8
+  },
+  {
+   "year": "25/26",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 9,
+   "pen": 0,
+   "min": 2977,
+   "apps": 34,
+   "xG": 17.1672,
+   "shots": 102,
+   "rating": 6.76,
+   "xG_p90": 0.5189949613705073,
+   "np_p90": 0.2720859926100101,
+   "shots_p90": 3.0836412495801144,
+   "g_minus_xG": -8.167200000000001
+  },
+  {
+   "year": "25/26",
+   "comp": "Eurojackpot KNVB Beker",
+   "team": "FC Groningen",
+   "goals": 1,
+   "pen": 0,
+   "min": 79,
+   "apps": 1,
+   "xG": null,
+   "shots": 5,
+   "rating": 7.9
+  },
+  {
+   "year": "2025",
+   "comp": "U21 European Championship",
+   "team": "Netherlands U21",
+   "goals": 1,
+   "pen": 0,
+   "min": 291,
+   "apps": 5,
+   "xG": 0.31,
+   "shots": 5,
+   "rating": 6.8
+  },
+  {
+   "year": "24/25",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 5,
+   "pen": 0,
+   "min": 2489,
+   "apps": 34,
+   "xG": 8.3016,
+   "shots": 42,
+   "rating": 6.86,
+   "xG_p90": 0.30017838489353155,
+   "np_p90": 0.1807955002008839,
+   "shots_p90": 1.5186822016874246,
+   "g_minus_xG": -3.3016000000000005
+  },
+  {
+   "year": "24/25",
+   "comp": "Eurojackpot KNVB Beker",
+   "team": "FC Groningen",
+   "goals": 0,
+   "pen": 0,
+   "min": 34,
+   "apps": 2,
+   "xG": null,
+   "shots": 0,
+   "rating": 7.1
+  },
+  {
+   "year": "23/24",
+   "comp": "Eerste Divisie",
+   "team": "FC Groningen",
+   "goals": 9,
+   "pen": 0,
+   "min": 2473,
+   "apps": 36,
+   "xG": null,
+   "shots": 47,
+   "rating": 7.02
+  },
+  {
+   "year": "23/24",
+   "comp": "Eurojackpot KNVB Beker",
+   "team": "FC Groningen",
+   "goals": 0,
+   "pen": 0,
+   "min": 408,
+   "apps": 5,
+   "xG": null,
+   "shots": 1,
+   "rating": 6.52
+  },
+  {
+   "year": "22/23",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 0,
+   "pen": 0,
+   "min": 361,
+   "apps": 12,
+   "xG": null,
+   "shots": 5,
+   "rating": 6.65
+  },
+  {
+   "year": "22/23",
+   "comp": "Eurojackpot KNVB Beker",
+   "team": "FC Groningen",
+   "goals": 0,
+   "pen": 0,
+   "min": 90,
+   "apps": 1,
+   "xG": null,
+   "shots": 1,
+   "rating": 5.8
+  }
+ ],
+ "vb_eredivisie_xg_seasons": [
+  {
+   "year": "26/27",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 10,
+   "pen": 1,
+   "min": 1330,
+   "apps": 15,
+   "xG": 11.1283,
+   "shots": 68,
+   "rating": 7.56,
+   "xG_p90": 0.7530428571428571,
+   "np_p90": 0.6090225563909775,
+   "shots_p90": 4.601503759398496,
+   "g_minus_xG": -1.1282999999999994
+  },
+  {
+   "year": "25/26",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 9,
+   "pen": 0,
+   "min": 2977,
+   "apps": 34,
+   "xG": 17.1672,
+   "shots": 102,
+   "rating": 6.76,
+   "xG_p90": 0.5189949613705073,
+   "np_p90": 0.2720859926100101,
+   "shots_p90": 3.0836412495801144,
+   "g_minus_xG": -8.167200000000001
+  },
+  {
+   "year": "24/25",
+   "comp": "VriendenLoterij Eredivisie",
+   "team": "FC Groningen",
+   "goals": 5,
+   "pen": 0,
+   "min": 2489,
+   "apps": 34,
+   "xG": 8.3016,
+   "shots": 42,
+   "rating": 6.86,
+   "xG_p90": 0.30017838489353155,
+   "np_p90": 0.1807955002008839,
+   "shots_p90": 1.5186822016874246,
+   "g_minus_xG": -3.3016000000000005
+  }
+ ],
+ "vb_3season_total": {
+  "goals": 24,
+  "xG": 36.5971,
+  "gap": -12.597099999999998
+ },
+ "vb_form": [
+  {
+   "round": 1,
+   "date": "2026-08-09",
+   "opp": "FC Utrecht",
+   "home": true,
+   "gf": 2,
+   "ga": 1,
+   "res": "W",
+   "rating": 7.7,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 2,
+   "date": "2026-08-16",
+   "opp": "ADO Den Haag",
+   "home": false,
+   "gf": 4,
+   "ga": 1,
+   "res": "W",
+   "rating": 8.9,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 3,
+   "date": "2026-08-23",
+   "opp": "PSV Eindhoven",
+   "home": false,
+   "gf": 1,
+   "ga": 5,
+   "res": "L",
+   "rating": 6.5,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 4,
+   "date": "2026-08-28",
+   "opp": "Fortuna Sittard",
+   "home": true,
+   "gf": 2,
+   "ga": 3,
+   "res": "L",
+   "rating": 6.8,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 5,
+   "date": "2026-09-06",
+   "opp": "FC Twente",
+   "home": true,
+   "gf": 2,
+   "ga": 2,
+   "res": "D",
+   "rating": 7.8,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 6,
+   "date": "2026-09-12",
+   "opp": "Go Ahead Eagles",
+   "home": false,
+   "gf": 1,
+   "ga": 1,
+   "res": "D",
+   "rating": 6.9,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 7,
+   "date": "2026-09-18",
+   "opp": "PEC Zwolle",
+   "home": true,
+   "gf": 3,
+   "ga": 0,
+   "res": "W",
+   "rating": 8.8,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 8,
+   "date": "2026-10-11",
+   "opp": "Excelsior",
+   "home": false,
+   "gf": 5,
+   "ga": 1,
+   "res": "W",
+   "rating": 7.3,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 9,
+   "date": "2026-10-18",
+   "opp": "AFC Ajax",
+   "home": true,
+   "gf": 2,
+   "ga": 5,
+   "res": "L",
+   "rating": 7.5,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 10,
+   "date": "2026-10-25",
+   "opp": "NEC Nijmegen",
+   "home": false,
+   "gf": 2,
+   "ga": 2,
+   "res": "D",
+   "rating": 7.5,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 11,
+   "date": "2026-11-01",
+   "opp": "Sparta Rotterdam",
+   "home": true,
+   "gf": 2,
+   "ga": 3,
+   "res": "L",
+   "rating": 7.1,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 12,
+   "date": "2026-11-08",
+   "opp": "AZ Alkmaar",
+   "home": false,
+   "gf": 3,
+   "ga": 4,
+   "res": "L",
+   "rating": 8.5,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 13,
+   "date": "2026-11-21",
+   "opp": "SC Heerenveen",
+   "home": true,
+   "gf": 1,
+   "ga": 3,
+   "res": "L",
+   "rating": 6.7,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 14,
+   "date": "2026-11-27",
+   "opp": "Willem II Tilburg",
+   "home": true,
+   "gf": 1,
+   "ga": 1,
+   "res": "D",
+   "rating": 8.6,
+   "comp": "VriendenLoterij Eredivisie"
+  },
+  {
+   "round": 15,
+   "date": "2026-12-04",
+   "opp": "SC Telstar",
+   "home": false,
+   "gf": 1,
+   "ga": 1,
+   "res": "D",
+   "rating": 6.8,
+   "comp": "VriendenLoterij Eredivisie"
+  }
+ ],
+ "groningen_record": {
+  "W": 4,
+  "D": 5,
+  "L": 6,
+  "GF": 32,
+  "GA": 33,
+  "n": 15,
+  "goals_share": 31.25,
+  "ga_share": 40.625
+ },
+ "games_rating_ge_8_5": [
+  [
+   2,
+   "ADO Den Haag",
+   8.9
+  ],
+  [
+   7,
+   "PEC Zwolle",
+   8.8
+  ],
+  [
+   12,
+   "AZ Alkmaar",
+   8.5
+  ],
+  [
+   14,
+   "Willem II Tilburg",
+   8.6
+  ]
+ ],
+ "vb_next_match": [
+  [
+   "2026-12-13T13:30:00Z",
+   "FC Groningen",
+   "Feyenoord",
+   16,
+   "notstarted"
+  ]
+ ],
+ "heatmaps": {
+  "Nicolò Tresoldi": {
+   "matches": 13,
+   "entries": 444,
+   "counts": 508,
+   "own_half_pct_entries": 34.00900900900901,
+   "own_half_pct_counts": 31.496062992125985
+  },
+  "Artem Stepanov": {
+   "matches": 12,
+   "entries": 335,
+   "counts": 377,
+   "own_half_pct_entries": 37.014925373134325,
+   "own_half_pct_counts": 39.787798408488065
+  },
+  "Oumar Diakité": {
+   "matches": 10,
+   "entries": 274,
+   "counts": 302,
+   "own_half_pct_entries": 17.51824817518248,
+   "own_half_pct_counts": 18.211920529801322
+  },
+  "Thom van Bergen": {
+   "matches": 15,
+   "entries": 774,
+   "counts": 876,
+   "own_half_pct_entries": 31.007751937984494,
+   "own_half_pct_counts": 30.36529680365297
+  },
+  "Steve Ngoura": {
+   "matches": 13,
+   "entries": 501,
+   "counts": 554,
+   "own_half_pct_entries": 21.35728542914172,
+   "own_half_pct_counts": 21.48014440433213
+  },
+  "Gabriel Jesus": {
+   "matches": 9,
+   "entries": 170,
+   "counts": 181,
+   "own_half_pct_entries": 21.176470588235293,
+   "own_half_pct_counts": 22.65193370165746
+  }
+ },
+ "barca_manager": "Hans-Dieter Flick",
+ "barca_st_listed": [
+  {
+   "id": 1961596,
+   "name": "Hamza Abdelkarim",
+   "pos": [
+    "ST"
+   ],
+   "dob": "2008-01-01",
+   "age": 18,
+   "contract": "2030-06-30",
+   "value": 8199999,
+   "injury": "Thigh Injury"
+  },
+  {
+   "id": 794839,
+   "name": "Gabriel Jesus",
+   "pos": [
+    "ST"
+   ],
+   "dob": "1997-04-03",
+   "age": 29,
+   "contract": "2029-06-30",
+   "value": 17600000,
+   "injury": null
+  },
+  {
+   "id": 1539491,
+   "name": "Òscar Gistau",
+   "pos": [
+    "ST"
+   ],
+   "dob": "2008-03-08",
+   "age": 18,
+   "contract": "2028-06-30",
+   "value": 52000,
+   "injury": null
+  },
+  {
+   "id": 831005,
+   "name": "Raphinha",
+   "pos": [
+    "LW",
+    "ST"
+   ],
+   "dob": "1996-12-14",
+   "age": 29,
+   "contract": "2030-06-30",
+   "value": 63000000,
+   "injury": null
+  }
+ ],
+ "raphinha_30th_birthday_weekday": "Monday",
+ "vb_next_match_weekday": "Sunday",
+ "vb_turns23": "2027-01-06 Wednesday",
+ "barca_laliga_goals_sum": 59,
+ "barca_laliga_players": 25,
+ "gistau_in_laliga_stats": false,
+ "laliga_Raphinha": {
+  "goals": 21,
+  "penaltyGoals": 4,
+  "minutesPlayed": 1117,
+  "expectedGoals": 15.4488,
+  "appearances": 15,
+  "matchesStarted": 13,
+  "totalShots": 51,
+  "expectedAssists": 2.70943397,
+  "keyPasses": 28,
+  "touchesInOppBox": 80,
+  "possessionWonAttThird": 7,
+  "ballRecovery": 18,
+  "aerialDuelsWonPercentage": 44.444444444444,
+  "aerialDuelsWon": 4,
+  "aerialLost": 5,
+  "groundDuelsWonPercentage": 50.724637681159,
+  "accuratePassesPercentage": 85.479452054795,
+  "rating": 8.1733333333333
+ },
+ "laliga_Gabriel Jesus": {
+  "goals": 3,
+  "penaltyGoals": 0,
+  "minutesPlayed": 308,
+  "expectedGoals": 1.8793,
+  "appearances": 9,
+  "matchesStarted": 3,
+  "totalShots": 9,
+  "expectedAssists": 0.45242779,
+  "keyPasses": 5,
+  "touchesInOppBox": 19,
+  "possessionWonAttThird": 7,
+  "ballRecovery": 12,
+  "aerialDuelsWonPercentage": 0,
+  "aerialDuelsWon": 0,
+  "aerialLost": 4,
+  "groundDuelsWonPercentage": 48.387096774194,
+  "accuratePassesPercentage": 84.94623655914,
+  "rating": 6.7222222222222
+ },
+ "laliga_Hamza Abdelkarim": {
+  "goals": 0,
+  "penaltyGoals": 0,
+  "minutesPlayed": 17,
+  "expectedGoals": null,
+  "appearances": 2,
+  "matchesStarted": 0,
+  "totalShots": 0,
+  "expectedAssists": 0.00523018,
+  "keyPasses": 0,
+  "touchesInOppBox": 0,
+  "possessionWonAttThird": 0,
+  "ballRecovery": 1,
+  "aerialDuelsWonPercentage": 100,
+  "aerialDuelsWon": 1,
+  "aerialLost": 0,
+  "groundDuelsWonPercentage": 33.333333333333,
+  "accuratePassesPercentage": 50,
+  "rating": 6.5
+ },
+ "incumbents": {
+  "Thom van Bergen": {
+   "minutes": 1330,
+   "np_goals_p90": 0.6090225563909775,
+   "xG_p90": 0.7530428571428571,
+   "shots_p90": 4.601503759398496,
+   "xA_p90": 0.14214225112781956,
+   "keyPasses_p90": 1.2857142857142858,
+   "touchesInOppBox_p90": 7.037593984962406,
+   "possWonAttThird_p90": 1.4210526315789473,
+   "ballRecovery_p90": 5.481203007518797,
+   "aerialWonPct": 30.508474576271,
+   "groundWonPct": 52.903225806452,
+   "passPct": 79.651162790698,
+   "rating": 7.56
+  },
+  "Gabriel Jesus": {
+   "minutes": 308,
+   "np_goals_p90": 0.8766233766233766,
+   "xG_p90": 0.5491461038961039,
+   "shots_p90": 2.6298701298701297,
+   "xA_p90": 0.13220292564935063,
+   "keyPasses_p90": 1.4610389610389611,
+   "touchesInOppBox_p90": 5.5519480519480515,
+   "possWonAttThird_p90": 2.0454545454545454,
+   "ballRecovery_p90": 3.5064935064935066,
+   "aerialWonPct": 0,
+   "groundWonPct": 48.387096774194,
+   "passPct": 84.94623655914,
+   "rating": 6.7222222222222
+  },
+  "Raphinha": {
+   "minutes": 1117,
+   "np_goals_p90": 1.369740376007162,
+   "xG_p90": 1.2447555953446732,
+   "shots_p90": 4.1092211280214865,
+   "xA_p90": 0.21830712381378692,
+   "keyPasses_p90": 2.2560429722470903,
+   "touchesInOppBox_p90": 6.445837063563116,
+   "possWonAttThird_p90": 0.5640107430617726,
+   "ballRecovery_p90": 1.450313339301701,
+   "aerialWonPct": 44.444444444444,
+   "groundWonPct": 50.724637681159,
+   "passPct": 85.479452054795,
+   "rating": 8.1733333333333
+  }
+ },
+ "jesus_profile_strengths": [
+  "High pressing"
+ ],
+ "jesus_profile_season_minutes": 308,
+ "malaga_missing_abdelkarim": [
+  [
+   "Hamza Abdelkarim",
+   "Thigh Injury",
+   "2027-01-10T00:00:00+00:00"
+  ]
+ ],
+ "ratios": {
+  "raph_share": 35.59322033898305,
+  "value_ratio": 18.947368421052634,
+  "diak_games": 7.466666666666667,
+  "xg_rise": -42.16159939186075
+ }
+}

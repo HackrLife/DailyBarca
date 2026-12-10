@@ -1,0 +1,386 @@
+{
+ "standings_LaLiga_26_27_total_rows_relevant": {
+  "FC Barcelona": {
+   "position": 1,
+   "matches": 16,
+   "wins": 15,
+   "draws": 0,
+   "losses": 1,
+   "scoresFor": 62,
+   "scoresAgainst": 18,
+   "points": 45,
+   "expectedGoals": 52.13,
+   "expectedGoalsAgainst": 16.66
+  },
+  "Real Madrid": {
+   "position": 2,
+   "matches": 16,
+   "points": 37
+  },
+  "Elche": {
+   "position": 19,
+   "matches": 15,
+   "points": 11
+  },
+  "Levante UD": {
+   "position": 18,
+   "matches": 15,
+   "points": 12
+  },
+  "Málaga CF": {
+   "position": 20,
+   "matches": 15,
+   "wins": 0,
+   "draws": 5,
+   "losses": 10,
+   "scoresFor": 13,
+   "scoresAgainst": 34,
+   "points": 5,
+   "expectedGoals": 14.42,
+   "expectedGoalsAgainst": 27.84
+  },
+  "updatedAtTimestamp": 1796848522
+ },
+ "seasonStatistics": {
+  "FC Barcelona": {
+   "matches": 16,
+   "goalsScored": 62,
+   "goalsConceded": 18,
+   "expectedGoals": 52.1277,
+   "shots": 328,
+   "shotsAgainst": 116,
+   "bigChances": 95,
+   "bigChancesAgainst": 39,
+   "averageBallPossession": 68.625,
+   "aerialDuelsWonPercentage": 62.295081967213,
+   "successfulDribbles": 200,
+   "cleanSheets": 4,
+   "errorsLeadingToGoal": 5,
+   "goalsPrevented": -0.154,
+   "goalDistributions": {
+    "overall": [
+     [
+      8,
+      5
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      9,
+      1
+     ],
+     [
+      9,
+      2
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      13,
+      6
+     ]
+    ],
+    "home": [
+     [
+      3,
+      3
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      1
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      8,
+      1
+     ],
+     [
+      6,
+      4
+     ]
+    ],
+    "away": [
+     [
+      5,
+      2
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      3,
+      0
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      5,
+      0
+     ],
+     [
+      7,
+      2
+     ]
+    ]
+   }
+  },
+  "Málaga CF": {
+   "matches": 15,
+   "goalsScored": 13,
+   "goalsConceded": 34,
+   "expectedGoals": 14.4211,
+   "shots": 167,
+   "shotsAgainst": 240,
+   "bigChances": 24,
+   "bigChancesAgainst": 50,
+   "averageBallPossession": 50,
+   "aerialDuelsWonPercentage": 42.748091603053,
+   "successfulDribbles": 165,
+   "cleanSheets": 1,
+   "errorsLeadingToGoal": 4,
+   "goalsPrevented": -3.7326,
+   "ranks_note": "identical to writer raw except numberOfSprints rank 17 (writer 16)",
+   "goalDistributions": {
+    "overall": [
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      8
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      7
+     ]
+    ],
+    "home": [
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      2,
+      3
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      1
+     ]
+    ],
+    "away": [
+     [
+      1,
+      1
+     ],
+     [
+      0,
+      5
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      1,
+      6
+     ]
+    ]
+   }
+  }
+ },
+ "pregameForm": {
+  "FC Barcelona": {
+   "avgRating": "7.51",
+   "position": 1,
+   "value": "45",
+   "form": [
+    "W",
+    "W",
+    "W",
+    "W",
+    "W"
+   ]
+  },
+  "Málaga CF": {
+   "avgRating": "6.76",
+   "position": 20,
+   "value": "5",
+   "form": [
+    "L",
+    "L",
+    "L",
+    "L",
+    "L"
+   ]
+  }
+ },
+ "managers_team_items": {
+  "FC Barcelona": "Hans-Dieter Flick",
+  "Málaga CF": "Juan Funes"
+ },
+ "match_details": {
+  "id": 16462535,
+  "startTime": "2026-12-12T17:30:00Z",
+  "tournament": "LaLiga",
+  "season": "LaLiga 26/27",
+  "round": 16,
+  "referee": null,
+  "venue": "La Rosaleda",
+  "venueCity": "Malaga",
+  "homePregamePosition": 20,
+  "awayPregamePosition": 1,
+  "lineupsConfirmed": false,
+  "homeFormation": "3-4-2-1",
+  "awayFormation": "4-3-3"
+ },
+ "headToHead": {
+  "teamDuel": {
+   "homeWins": 2,
+   "awayWins": 6,
+   "draws": 2
+  },
+  "managerDuel": null
+ },
+ "lineups_predicted": {
+  "confirmed": false,
+  "home": {
+   "formation": "3-4-2-1",
+   "players": [
+    "Alfonso Herrero",
+    "Carlos Puga",
+    "Ángel Recio",
+    "Diego Murillo",
+    "Joaquín Muñoz",
+    "Izan Merino",
+    "Jens-Lys Cajuste",
+    "Jose Salinas",
+    "David Larrubia",
+    "Pablo Martínez",
+    "Adrián Niño"
+   ],
+   "missing": [
+    [
+     "Carlos Dotor",
+     "missing",
+     "Muscle Injury"
+    ],
+    [
+     "Julen Lobete",
+     "missing",
+     "Cruciate Ligament Injury"
+    ],
+    [
+     "Rafa Garrido",
+     "missing",
+     "Hamstring Injury"
+    ]
+   ]
+  },
+  "away": {
+   "formation": "4-3-3",
+   "players": [
+    "Joan García",
+    "Eric García",
+    "Pau Cubarsí",
+    "Gerard Martín",
+    "João Cancelo",
+    "Rodri",
+    "Dani Olmo",
+    "Marc Bernal",
+    "Karim Adeyemi",
+    "Raphinha",
+    "Anthony Gordon"
+   ],
+   "missing": [
+    [
+     "Jordi Pesquer",
+     "missing",
+     "national_team"
+    ],
+    [
+     "Frenkie de Jong",
+     "missing",
+     "Calf Injury"
+    ],
+    [
+     "Hamza Abdelkarim",
+     "missing",
+     "Thigh Injury"
+    ],
+    [
+     "Lamine Yamal",
+     "missing",
+     "Muscle Injury"
+    ],
+    [
+     "Pedri",
+     "missing",
+     "Muscle Injury"
+    ],
+    [
+     "Roony Bardghji",
+     "missing",
+     "Cruciate Ligament Injury"
+    ],
+    [
+     "Xavi Espart",
+     "missing",
+     "Ankle Injury"
+    ],
+    [
+     "Andreas Christensen",
+     "doubtful",
+     "Physical Discomfort"
+    ]
+   ]
+  }
+ }
+}

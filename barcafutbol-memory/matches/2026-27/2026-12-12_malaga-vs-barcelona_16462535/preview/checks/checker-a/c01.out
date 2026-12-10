@@ -1,0 +1,88 @@
+== IDENTITY
+  meta.id = 16462535
+  meta.date = 2026-12-12
+  meta.startTime = 2026-12-12T17:30:00Z
+  meta.homeTeam = Málaga CF
+  meta.awayTeam = FC Barcelona
+  meta.tournament = LaLiga
+  meta.season = LaLiga 26/27
+  meta.round = 16
+  meta.statusType = notstarted
+  meta.venue = La Rosaleda
+  meta.referee = None
+  meta.homeManager = Juan Funes
+  meta.awayManager = Hans-Dieter Flick
+  meta.lineupsConfirmed = False
+  refresh: {'id': 16462535, 'startTimestamp': 1797096600, 'homeTeam': 'Málaga CF', 'awayTeam': 'FC Barcelona', 'tournament': 'LaLiga', 'season': 'LaLiga 26/27', 'referee': None, 'venue': 'La Rosaleda', 'homeManager': 'Juan Funes', 'awayManager': 'Hans-Dieter Flick', 'statusType': 'notstarted'}
+  refresh managers: Juan Funes / Hans-Dieter Flick
+  kickoff UTC 2026-12-12 17:30:00+00:00 weekday Saturday  Madrid (UTC+1 in Dec): 18:30
+== TABLE
+   1 FC Barcelona             P16 W15 D0 L1 62-18 GD+44 Pts45
+   2 Real Madrid              P16 W12 D1 L3 39-14 GD+25 Pts37
+   3 Atlético Madrid          P16 W11 D1 L4 35-20 GD+15 Pts34
+   4 Real Betis               P15 W9 D3 L3 27-22 GD+5 Pts30
+   5 Sevilla                  P15 W7 D4 L4 28-23 GD+5 Pts25
+   6 Athletic Club            P15 W6 D5 L4 25-16 GD+9 Pts23
+   7 Real Sociedad            P16 W7 D1 L8 26-34 GD-8 Pts22
+   8 Villarreal               P15 W6 D3 L6 24-20 GD+4 Pts21
+   9 Deportivo Alavés         P15 W5 D5 L5 22-21 GD+1 Pts20
+  10 Real Racing Club         P15 W6 D2 L7 24-35 GD-11 Pts20
+  11 Osasuna                  P15 W5 D4 L6 16-24 GD-8 Pts19
+  12 Deportivo de A Coruña    P15 W4 D6 L5 19-23 GD-4 Pts18
+  13 Rayo Vallecano           P15 W5 D3 L7 18-28 GD-10 Pts18
+  14 Espanyol                 P15 W4 D5 L6 16-16 GD+0 Pts17
+  15 Valencia                 P15 W4 D4 L7 13-21 GD-8 Pts16
+  16 Celta Vigo               P15 W2 D7 L6 13-18 GD-5 Pts13
+  17 Getafe                   P15 W3 D4 L8 8-24 GD-16 Pts13
+  18 Levante UD               P15 W2 D6 L7 19-27 GD-8 Pts12
+  19 Elche                    P15 W2 D5 L8 17-26 GD-9 Pts11
+  20 Málaga CF                P15 W0 D5 L10 13-34 GD-21 Pts5
+  Barça-item table identical to Málaga-item table: True
+  Barça lead over 2nd: 8 Real Madrid
+  Málaga gap to 17th: Getafe 8
+  Málaga gap to 19th: Elche 6
+  top-bottom gap: 40 games diff 1
+  most conceded: [(35, 'Real Racing Club'), (34, 'Real Sociedad'), (34, 'Málaga CF'), (28, 'Rayo Vallecano')]
+  2nd-worst defence (by GA): (34, 'Real Sociedad')
+== FORM last 10 finished, all comps
+   2026-10-09 LaLiga                     Málaga CF 1-1 Espanyol  D
+   2026-10-18 LaLiga                     Málaga CF 2-5 Real Sociedad  L
+   2026-10-23 LaLiga                     Deportivo Alavés 1-1 Málaga CF  D
+   2026-10-27 Copa del Rey               Sporting de Alcázar CF 0-3 Málaga CF  W
+   2026-10-31 LaLiga                     Real Betis 2-1 Málaga CF  L
+   2026-11-07 LaLiga                     Málaga CF 1-2 Real Racing Club  L
+   2026-11-22 LaLiga                     Osasuna 1-0 Málaga CF  L
+   2026-11-28 LaLiga                     Málaga CF 3-4 Athletic Club  L
+   2026-12-03 Copa del Rey               CD Coria 0-2 Málaga CF  W
+   2026-12-07 LaLiga                     Sevilla 6-1 Málaga CF  L
+  Málaga CF: DLDWLLLLWL W2 D2 L6 GF15 GA22
+   trailing win streak 0; games without clean sheet 1
+   last 5 LaLiga 26/27: LLLLL
+   2026-10-25 LaLiga                     FC Barcelona 1-2 Real Madrid  L
+   2026-10-31 LaLiga                     FC Barcelona 6-1 Deportivo Alavés  W
+   2026-11-03 UEFA Champions League      FC Barcelona 3-0 Aston Villa  W
+   2026-11-08 LaLiga                     Atlético Madrid 1-2 FC Barcelona  W
+   2026-11-22 LaLiga                     FC Barcelona 3-2 Villarreal  W
+   2026-11-25 UEFA Champions League      Sabah FK 1-4 FC Barcelona  W
+   2026-11-29 LaLiga                     Deportivo de A Coruña 1-5 FC Barcelona  W
+   2026-12-02 LaLiga                     FC Barcelona 2-1 Atlético Madrid  W
+   2026-12-05 LaLiga                     FC Barcelona 4-1 Celta Vigo  W
+   2026-12-08 UEFA Champions League      FC Barcelona 2-1 Manchester City  W
+  FC Barcelona: LWWWWWWWWW W9 D0 L1 GF32 GA11
+   trailing win streak 9; games without clean sheet 7
+   last 5 LaLiga 26/27: WWWWW
+== PREGAME FORM {"homeTeam": {"avgRating": "6.76", "position": 20, "value": "5", "form": ["L", "L", "L", "L", "L"]}, "awayTeam": {"avgRating": "7.51", "position": 1, "value": "45", "form": ["W", "W", "W", "W", "W"]}, "label": "Pts"}
+== STREAKS
+   general away Wins 9 None
+   general away Without clean sheet 7 None
+   general home More than 2.5 goals 5/7 None
+   general away More than 2.5 goals 10/10 None
+   general away Both teams scoring 7/7 None
+   general away First to score 5/5 None
+   general away First half winner 5/5 None
+   general home Less than 4.5 cards 5/6 None
+   general away Less than 4.5 cards 4/5 None
+   general home Less than 10.5 corners 8/10 None
+   general away Less than 10.5 corners 5/7 None
+   head2head both Less than 2.5 goals 7/8 None
+   head2head both Less than 10.5 corners 4/5 None
