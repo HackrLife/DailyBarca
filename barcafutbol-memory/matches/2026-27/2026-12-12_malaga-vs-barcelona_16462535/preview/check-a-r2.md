@@ -196,8 +196,8 @@ WebFetch on every linked host failed in round 1 (`getaddrinfo ENOTFOUND`: barcab
 
 ## Totals
 
-- Items checked: 130 (126 from round 1 plus 75b, 114b, 114c, and the box check folded into 53/54)
-- PASS: 123
+- Items checked: 129 (the 126 round-1 items, re-run, plus 75b, 114b, 114c; ruling-1 box counts re-checked in 53/54)
+- PASS: 122
 - NOTE (no fix required): 6 (#16 joint second-worst defence; #120, 121, 123, 124, 125 unverified attributed paraphrases)
 - ERROR: 1 (open)
 - All 7 round-1 open errors are fixed and verified.
