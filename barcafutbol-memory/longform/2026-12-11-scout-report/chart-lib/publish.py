@@ -5,7 +5,7 @@ import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SLUG = "thom-van-bergen-scout-report"
-src = open(os.path.join(ROOT, "draft.md"), encoding="utf-8").read()
+src = open(os.path.join(ROOT, "final.md" if os.path.exists(os.path.join(ROOT, "final.md")) else "draft.md"), encoding="utf-8").read()
 
 title = re.search(r"^# (.+)$", src, re.M).group(1).strip()
 stand = re.search(r"^\*\*Standfirst:\*\* (.+)$", src, re.M).group(1).strip()
