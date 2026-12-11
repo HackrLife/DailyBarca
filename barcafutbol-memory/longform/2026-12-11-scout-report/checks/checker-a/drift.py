@@ -1,5 +1,6 @@
 import re,html,sys,difflib
-d=open('draft.md').read()
+import sys
+d=open(sys.argv[1] if len(sys.argv)>1 else 'draft.md').read()
 d=re.sub(r'<!--.*?-->','',d,flags=re.S)
 d=re.sub(r'!\[([^\]]*)\]\([^)]*\)',r'[IMG \1]',d)
 d=re.sub(r'\[([^\]]*)\]\([^)]*\)',r'\1',d)
