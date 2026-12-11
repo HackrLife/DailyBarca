@@ -13,7 +13,7 @@ tags: ["Preview", "LaLiga", "Málaga vs Barca", "Adrián Niño", "Raphinha", "Pa
 
 Monday night in Sevilla, the 85th minute. Isaac Romero made it 6-1.
 
-Málaga had actually been level after 13 minutes, thanks to a Sevilla own goal. All night they managed one shot on target and 0.37 expected goals, against Sevilla's 2.35.
+Málaga had actually been level after 13 minutes, thanks to a Sevilla own goal. Across the entire evening they mustered just one shot on target and 0.37 expected goals, against Sevilla's 2.35.
 
 Two days later, [Andalucía Información](https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html) reported that Málaga and Funes had parted ways and that Francis Bravo would take charge on an interim basis. [101TV](https://www.101tv.es/malagacf/francis-bravo-se-sentara-en-el-banquillo-del-malaga-cf-ante-el-barcelona-y-el-club-suena-con-convencer-a-javi-gracia/) reported that Bravo, the reserve-team coach, will sit on the bench against Barça. [Futeros](https://futeros.com/con-el-despido-de-funes-a-punto-el-malaga-suma-pretendientes-a-su-banquillo/) said the exit was not yet official because the termination of his contract was still being negotiated. And the match data, as pulled late on Thursday, still lists Funes as Málaga's manager.
 
@@ -41,14 +41,14 @@ That run of wins hides something easy to miss: Barça have not kept a clean shee
 
 ## How Málaga Play: Half The Ball, Few Real Chances
 
-Málaga are not a side that sits in a low block and hopes. They have 50 per cent of the ball on average, tenth in the league, and only two teams complete more dribbles. The problem is what happens after the dribble.
+Málaga are not a side that sits in a low block and hopes. They have 50 per cent of the ball on average, tenth in the league, and only two teams complete more dribbles. Their crisis begins the moment the dribble ends.
 
 ![Per-game LaLiga figures for Barça and Málaga: Barça ahead on goals, xG, shots and big chances; Málaga close on possession and dribbles but face more than twice as many shots](charts/03-season-profiles.png)
 *LaLiga 26/27, per game. Barça 16 games, Málaga 15. Ranks are out of 20.*
 
-Málaga produce 0.96 xG a game and 1.60 big chances, both 19th in LaLiga. They face 16.0 shots a game and 3.33 big chances. Only Racing, with 35, have conceded more than their 34. Málaga's goalkeeping sits at minus 3.73 goals prevented: they have let in almost four more than the shots on target they faced were worth.
+For all that ball-carrying, Málaga generate a meagre 0.96 xG and 1.60 big chances a game, both 19th in LaLiga. They face 16.0 shots a game and 3.33 big chances. Only Racing, with 35, have conceded more than their 34. Málaga's goalkeeping sits at minus 3.73 goals prevented: they have let in almost four more than the shots on target they faced were worth.
 
-Barça are on 3.88 goals and 3.26 xG a game. Nothing more needs saying about that gap.
+Put that beside Barça's 3.88 goals and 3.26 xG a game, and the mismatch speaks for itself.
 
 The number that matters for Saturday is when Málaga concede.
 

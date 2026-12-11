@@ -1,8 +1,8 @@
 """Build malaga-vs-barcelona-match-preview.md (trace comments stripped) and the Ghost-ready
-.html fragment (h2, p, figure with charts/NN-name.png; no h1, no standfirst, no comments) from draft.md."""
+.html fragment (h2, p, figure with charts/NN-name.png; no h1, no standfirst, no comments) from final.md (verified draft plus reconciled Gemini wording)."""
 import re, html
 SLUG = "malaga-vs-barcelona-match-preview"
-s = open("draft.md").read()
+s = open("final.md").read()
 fm, body = re.match(r'^---\n(.*?)\n---\n(.*)$', s, re.S).groups()
 clean = re.sub(r'[ \t]*<!--.*?-->', '', s, flags=re.S)
 clean = re.sub(r'[ \t]+\n', '\n', clean)
