@@ -8,7 +8,7 @@ On Monday Raphinha turns 30<!-- src: raw/team-2817-squad.json:squad[Raphinha].da
 
 He is not, on the squad sheet, a centre-forward. He is a left winger who also carries the ST tag<!-- src: raw/team-2817-squad.json:squad[Raphinha].positionsDetailed=["LW","ST"] -->. And the day before his birthday, in the north of the Netherlands, a 22-year-old who carries the same tag is expected to lead the line for FC Groningen against Feyenoord<!-- src: raw/player-1413536-career-ratings-lastMatches.json:lastMatches[-1] FC Groningen v Feyenoord, 2026-12-13T13:30:00Z, round 16, notstarted -->.
 
-Nobody has linked Thom van Bergen with Barcelona. This piece does not either. It asks a different question: if you screened every regular striker in six of Europe's best feeder leagues for the profile Hansi Flick's football needs — a No.9 who presses, arrives in the box and shoots — who comes out the other end?
+Nobody has linked Thom van Bergen with Barcelona, and this piece does not either. Instead, it asks a different question: if you screened every regular striker in six of Europe's best feeder leagues for the profile Hansi Flick's football needs — a No.9 who presses, arrives in the box and shoots — who comes out the other end?
 
 ## The Need: One Specialist No.9, and a Winger Turning 30
 
@@ -40,9 +40,9 @@ Two jobs, then. Getting the chances, and getting the ball back. Put every strike
 ![Scatter of 133 strikers by ball recoveries per 90 and xG per 90, with Thom van Bergen isolated in the top right, the only striker high on both axes](charts/03-press-and-chances.png)
 *Van Bergen sits alone in the top right: 5.48 ball recoveries and 0.75 xG per 90. Pool: 133 strikers, 600+ league minutes, six leagues, 2026/27.*
 
-He is the only striker in the 133 with at least 0.60 xG and 3.50 recoveries per 90<!-- src: derived.json:only_striker_xg060_rec350=["Thom van Bergen"] -->. His 5.48 recoveries<!-- src: derived.json:vb_pool_row.ballRecovery_p90=5.481 (81 x 90 / 1330) --> rank second of 133<!-- src: derived.json:vb_pool_rank.ballRecovery_p90=2 -->, more than double the pool median of 2.47<!-- src: derived.json:pool.median.ballRecovery_p90=2.467 -->. Narrow it to his own league and it holds: of the 26 Eredivisie strikers in the pool, he is first for ball recoveries and for possession won in the final third, and third for xG per 90<!-- src: derived.json:eredivisie_strikers n=26, vb_rank ballRecovery_p90=1, possWonAttThird_p90=1, xG_p90=3 -->.
+He is the only striker in the 133 with at least 0.60 xG and 3.50 recoveries per 90<!-- src: derived.json:only_striker_xg060_rec350=["Thom van Bergen"] -->. His 5.48 recoveries<!-- src: derived.json:vb_pool_row.ballRecovery_p90=5.481 (81 x 90 / 1330) --> rank second of 133<!-- src: derived.json:vb_pool_rank.ballRecovery_p90=2 -->, more than double the pool median of 2.47<!-- src: derived.json:pool.median.ballRecovery_p90=2.467 -->. Narrow it to his own league and it holds: of the 26 Eredivisie strikers in the pool, he ranks first for ball recoveries, first for possession won in the final third, and third for xG per 90<!-- src: derived.json:eredivisie_strikers n=26, vb_rank ballRecovery_p90=1, possWonAttThird_p90=1, xG_p90=3 -->.
 
-The one striker above him in the full pool, Beveren's Christian Brüls, produces 0.04 xG per 90 — a different job altogether<!-- src: chart-data/03-press-and-chances.json:points[Christian Brüls] x=5.506, y=0.044; raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=43432] -->.
+The one striker above him for recoveries in the full pool, Beveren's Christian Brüls, produces 0.04 xG per 90 — a different job altogether<!-- src: chart-data/03-press-and-chances.json:points[Christian Brüls] x=5.506, y=0.044; raw/bel-teamstats-o10-l1.json:items[id=4859].playerStatistics[player.id=43432] -->.
 
 ## Who He Is: Groningen's No.9, Two Years Out of the Second Tier
 
@@ -77,7 +77,7 @@ There is a hot spot around the penalty spot, which is where the ten goals came f
 
 One audit on that pitch. The hot spot in the centre circle is partly kick-offs. Groningen have conceded 33 in his games<!-- src: derived.json:groningen_gf_ga_in_his_games[1]=33 -->; after each one they kick off, and a striker touches the ball at nearly every kick-off. Treat the centre-circle numbers with that in mind.
 
-The press needs legs, and he has them. He covers 10.61km per 90<!-- src: derived.json:vb_season.kilometersCoveredPer90=10.614 --> with 16.7 sprints<!-- src: derived.json:vb_season.numberOfSprintsPer90=16.699 -->, the 84th and 90th percentiles of the pool<!-- src: derived.json:vb_pool_pct.km_p90=84.1, sprints_p90=90.2 -->.
+The press needs legs, and he has them. He covers 10.61km per 90<!-- src: derived.json:vb_season.kilometersCoveredPer90=10.614 --> with 16.7 sprints<!-- src: derived.json:vb_season.numberOfSprintsPer90=16.699 -->, the 84th and 90th percentiles of the pool respectively<!-- src: derived.json:vb_pool_pct.km_p90=84.1, sprints_p90=90.2 -->.
 
 ![Scatter of the 133-striker pool by kilometres covered and sprints per 90, with Thom van Bergen in the upper right quadrant](charts/07-engine.png)
 *Above both medians, though not alone out there. Physical per-90 figures over his 1,245 tracked minutes of 1,330. Pool: 133 strikers, 600+ league minutes, six leagues, 2026/27.*
@@ -149,9 +149,9 @@ Oumar Diakité of Sturm Graz has the loudest numbers of anyone in the screen —
 *Tresoldi's estimated market value is €38m; Van Bergen's €7.2m. 34 strikers aged 18 to 23 from the pool, December 2026.*
 <!-- src: raw/shortlist-profile-attributes-seasonStatistics.json:items[id=1177167].marketValue=38000000; items[id=1413536].marketValue=7200000 -->
 
-Six under-24s in the screen out-chance Van Bergen per 90 and two of them, Diakité and Ngoura, are valued lower<!-- src: derived.json:band_more_xg_than_vb (6 names: Diakité, Konaté, Tresoldi, Ngoura, Ferri, Meerdink); band_more_xg_and_cheaper_than_vb=[Oumar Diakité, Steve Ngoura] -->. None of them also presses like him.
+Across the wider under-24 screen, six strikers generate more xG per 90 than Van Bergen, and two of them, Diakité and Ngoura, carry lower estimated market values<!-- src: derived.json:band_more_xg_than_vb (6 names: Diakité, Konaté, Tresoldi, Ngoura, Ferri, Meerdink); band_more_xg_and_cheaper_than_vb=[Oumar Diakité, Steve Ngoura] -->. None of them also presses like him.
 
-If the data had pointed elsewhere, this piece would have followed it. Diakité is the one that tempted me: the output is absurd and the contract is short. But 672 minutes is seven and a half games<!-- src: 672 / 90 = 7.47 -->, and a 1.10 xG rate over that span is as likely to be a hot streak as a level. Van Bergen's 1,330 minutes, on top of two full Eredivisie seasons, make him the safer read of the same pressing profile.
+If the data had pointed elsewhere, this piece would have followed it. Diakité is the one that tempted me: the output is absurd and the contract is short. But 672 minutes is seven and a half games<!-- src: 672 / 90 = 7.47 -->, and a 1.10 xG rate over that span is as likely to be a hot streak as a true baseline. Van Bergen's 1,330 minutes, on top of two full Eredivisie seasons, make him the safer read of the same pressing profile.
 
 ## One to Watch, Not Yet One to Buy
 

@@ -121,7 +121,7 @@ With two creators out, the goals have to come from somewhere.
 
 Raphinha has 21 league goals in 1,117 minutes, from 15.45 xG. He is in the predicted XI. Fermín López has eight goals and six assists in 934 minutes.
 
-Then there is Karim Adeyemi. Two goals from 6.37 xG, and 12 big chances missed in 630 minutes. He touches the ball in the box ten times per 90, more than anyone in that group. He gets there. He just has not been finishing. Against the second-worst defence in the league, Saturday is a decent place to start.
+Then there is Karim Adeyemi. Two goals from 6.37 xG, and 12 big chances missed in 630 minutes. He touches the ball in the box ten times per 90, more than anyone in that group. He gets there. He just has not been finishing. Against the joint second-worst defence in the league, Saturday is a decent place to start.
 
 ## Ten Meetings, None Since 2018
 

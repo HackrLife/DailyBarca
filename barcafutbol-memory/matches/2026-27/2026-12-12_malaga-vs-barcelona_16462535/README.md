@@ -9,3 +9,4 @@
 - Preview thread (Typefully): TODO
 - Review (Ghost draft): TODO
 - Match thread (Typefully): TODO
+- Preview (11 Dec 2026 run): Ghost draft https://www.barcafutbol.com/ghost/#/editor/post/6b1b3f1dc0becb0001898b4d (dated 11 Dec 17:30 UTC), 14 charts; PREVIEW THREAD Typefully draft 12574771 https://typefully.com/?d=12574771&a=123445 (5 posts, 4 charts). Checker A 2 rounds + final, Checker B 2 rounds, 0 open.
