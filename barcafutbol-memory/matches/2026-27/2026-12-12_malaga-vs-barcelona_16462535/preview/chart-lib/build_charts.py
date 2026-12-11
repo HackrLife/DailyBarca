@@ -172,7 +172,7 @@ if run("03"):
             "source": "raw/team-2817-seasonStatistics-squad.json:items[0].seasonStatistics.statistics/.ranks; raw/team-2830-seasonStatistics-squad.json:items[0].seasonStatistics.statistics/.ranks",
             "rows": drows, "note": "ranks of 20 (1 = highest value) shown for the attacking rows only; conceded ranks omitted on the chart"}
     png, dj = P("03", "season-profiles")
-    pc.butterfly(rows, png, "THE SAME LEAGUE, TWO DIFFERENT SEASONS", "Málaga keep half the ball and dribble well, then create almost nothing",
+    pc.butterfly(rows, png, "THE SAME LEAGUE, TWO DIFFERENT SEASONS", "Málaga keep half the ball and dribble well, then create very little",
                  f"LaLiga 26/27 · per game · Barça {nb} games, Málaga {nm_} games",
                  "BARÇA", "MÁLAGA", data=data, data_path=dj,
                  note="Small grey text: LaLiga rank of 20 (Barça · Málaga). Bars normalised to the higher value in each row.")

@@ -25,3 +25,14 @@ All changes are in draft.md and then carried into malaga-vs-barcelona-match-prev
 Thread recounted in code (len): 300, 342, 300, 341, 335. All are 500 or under. There are no exclamation marks, one emoji, and three hashtags on the last post only.
 
 Not committed, not pushed. Ghost and Typefully were not touched.
+
+## Round 2 (check-b-r2.md: 3 open, 1 advisory)
+
+| # | Error | Fix |
+|---|---|---|
+| B-r2 1 | Chart 09 alt text still said "Málaga's four main attackers" | Now reads "Per-90 matrix for four Málaga attackers pulled for this preview: …". The rest is unchanged. |
+| B-r2 2 | "something we should not ignore" used "we" for writer and reader | Now reads "That run of wins hides something easy to miss: Barça have not kept a clean sheet in seven matches (all competitions)." |
+| B-r2 3 | "Francis Bravo" named in full twice in a row | The second mention now reads "101TV reported that Bravo, the reserve-team coach, will sit on the bench against Barça." |
+| Advisory | Chart 03 subtitle "create almost nothing" | Changed to "then create very little". Re-rendered 03 through the validator and opened the PNG. |
+
+draft.md was edited, then .md and .html were rebuilt with build_html.py. All three copies carry the three text fixes. The HTML body is 2,181 words, with 0 provider mentions and 0 comments. Not committed. Ghost and Typefully were not touched.

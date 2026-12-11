@@ -34,3 +34,16 @@ Applied in draft.md, then regenerated thom-van-bergen-scout-report.md and .html 
 | B26 | Comparative claim | "the clearest hole in the squad" -> "a clear hole in the squad". |
 
 Other: notes.md updated (quote cut, colours, round-1 note). Nothing committed or pushed; Ghost untouched.
+
+## Round 2 (check-b-r2.md, 6 open; Checker A clean 182/182)
+
+Text only, no chart changes. Applied in draft.md, then .md and .html regenerated with chart-lib/publish.py.
+
+| # | Error | Change |
+|---|---|---|
+| B1 | Chart 11 lead-in promised a "schedule" point | "Four things in the data argue against him." |
+| B2 | "Stayed ... this summer" lost its anchor | Per ruling, exactly: "Meanwhile he has put together the best-rated league season of his career." (no new numbers) |
+| B3 | Chart 09 alt text not updated | "across his last three Eredivisie seasons, 2024/25 to 2026/27" |
+| B4 | Unit inconsistency | "4.60 shots a game" -> "4.60 shots per 90" |
+| B5 | Comma splice in kick-off audit | "Groningen have conceded 33 in his games; after each one they kick off, and a striker touches the ball at nearly every kick-off." |
+| B6 | "the other bright zone" had no referent | "But the brightest zone after the centre circle is in the left half-space short of the box" |

@@ -15,7 +15,7 @@ Monday night in Sevilla, the 85th minute. Isaac Romero made it 6-1.
 
 Málaga had actually been level after 13 minutes, thanks to a Sevilla own goal. All night they managed one shot on target and 0.37 expected goals, against Sevilla's 2.35.
 
-Two days later, [Andalucía Información](https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html) reported that Málaga and Funes had parted ways and that Francis Bravo would take charge on an interim basis. [101TV](https://www.101tv.es/malagacf/francis-bravo-se-sentara-en-el-banquillo-del-malaga-cf-ante-el-barcelona-y-el-club-suena-con-convencer-a-javi-gracia/) reported that Francis Bravo, the reserve-team coach, will sit on the bench against Barça. [Futeros](https://futeros.com/con-el-despido-de-funes-a-punto-el-malaga-suma-pretendientes-a-su-banquillo/) said the exit was not yet official because the termination of his contract was still being negotiated. And the match data, as pulled late on Thursday, still lists Funes as Málaga's manager.
+Two days later, [Andalucía Información](https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html) reported that Málaga and Funes had parted ways and that Francis Bravo would take charge on an interim basis. [101TV](https://www.101tv.es/malagacf/francis-bravo-se-sentara-en-el-banquillo-del-malaga-cf-ante-el-barcelona-y-el-club-suena-con-convencer-a-javi-gracia/) reported that Bravo, the reserve-team coach, will sit on the bench against Barça. [Futeros](https://futeros.com/con-el-despido-de-funes-a-punto-el-malaga-suma-pretendientes-a-su-banquillo/) said the exit was not yet official because the termination of his contract was still being negotiated. And the match data, as pulled late on Thursday, still lists Funes as Málaga's manager.
 
 So Barça go to La Rosaleda on Saturday, 17:30 UTC, 18:30 in Málaga, to face a club that may not know who its coach is. The questions are simple. Can a bottom side with no league win hold a first-place team for a half? And can a Barça side missing three of its best players stop letting the last quarter of an hour turn into a race against its own legs?
 
@@ -37,7 +37,7 @@ The form guide confirms what the table says, and then adds a detail.
 
 Barça have won nine in a row in all competitions, 32-11 across the last ten. Málaga have won twice in that span, both times in the Copa, at Sporting de Alcázar and CD Coria. Their last five league games are five defeats.
 
-That run of wins hides something we should not ignore: Barça have not kept a clean sheet in seven matches (all competitions).
+That run of wins hides something easy to miss: Barça have not kept a clean sheet in seven matches (all competitions).
 
 ## How Málaga Play: Half The Ball, Few Real Chances
 
@@ -99,7 +99,7 @@ A pure finisher, then. The comparison set is small, nine players, and it include
 
 Seven from 4.07 is also exactly the kind of number that comes back down. Chupete, the other striker, has a similar xG total, 4.21, but over 1,025 minutes, and one goal from it. Seven goals against one from a similar total. Finishing at Niño's rate over 730 minutes is talent, or a hot streak, or both. Barça should not plan on it stopping on Saturday.
 
-![Per-90 matrix for Málaga's four main attackers: Niño leads goals, xG, shots on target and box touches; Larrubia leads dribbles and tackles; Pablo Martínez leads key passes and xA](charts/09-malaga-matrix.png)
+![Per-90 matrix for four Málaga attackers pulled for this preview: Niño leads goals, xG, shots on target and box touches; Larrubia leads dribbles and tackles; Pablo Martínez leads key passes and xA](charts/09-malaga-matrix.png)
 *Four Málaga attackers pulled for this preview, LaLiga 26/27, per 90. Minutes in brackets.*
 
 Around him, two players do the work. David Larrubia has 36 successful dribbles and 46 tackles in 1,211 minutes, the profile of a winger who carries the ball forward and then chases back for it. He has no goals yet. Pablo Martínez makes 2.97 key passes per 90, the most of the nine attackers in the set, Raphinha included.

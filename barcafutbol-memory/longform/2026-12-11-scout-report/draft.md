@@ -73,9 +73,9 @@ So a presser who lives on the last defender's shoulder? Not quite. He does not s
 ![Side-by-side season heatmaps of Thom van Bergen and Gabriel Jesus, both attacking upward](charts/06-heatmaps.png)
 *Van Bergen's touches run from the penalty spot back to both half-spaces and the centre circle; Jesus has fewer touches and leans left. Eredivisie and LaLiga 2026/27.*
 
-There is a hot spot around the penalty spot, which is where the ten goals came from — every one of them inside the box<!-- src: derived.json:vb_season.goalsFromInsideTheBox=10, goalsFromOutsideTheBox=0 -->. But the other bright zone, almost as hot as the centre circle, is in the left half-space short of the box, and 30.4% of his heatmap points are in his own half<!-- src: derived.json:heatmap[1413536].own_half_pct=30.4 (x<50 of 876 points) -->. That is the "anchor play" tag in pictures — a No.9 who drops to receive, sets the ball and spins back in. Jesus, on 181 points from 308 minutes, has 22.7% in his own half<!-- src: derived.json:heatmap[794839].points=181, own_half_pct=22.7 -->.
+There is a hot spot around the penalty spot, which is where the ten goals came from — every one of them inside the box<!-- src: derived.json:vb_season.goalsFromInsideTheBox=10, goalsFromOutsideTheBox=0 -->. But the brightest zone after the centre circle is in the left half-space short of the box, and 30.4% of his heatmap points are in his own half<!-- src: derived.json:heatmap[1413536].own_half_pct=30.4 (x<50 of 876 points) -->. That is the "anchor play" tag in pictures — a No.9 who drops to receive, sets the ball and spins back in. Jesus, on 181 points from 308 minutes, has 22.7% in his own half<!-- src: derived.json:heatmap[794839].points=181, own_half_pct=22.7 -->.
 
-One audit on that pitch. The hot spot in the centre circle is partly kick-offs. Groningen have conceded 33 in his games<!-- src: derived.json:groningen_gf_ga_in_his_games[1]=33 -->, the side that concedes kicks off, and a striker touches the ball at nearly every kick-off. Treat the centre-circle numbers with that in mind.
+One audit on that pitch. The hot spot in the centre circle is partly kick-offs. Groningen have conceded 33 in his games<!-- src: derived.json:groningen_gf_ga_in_his_games[1]=33 -->; after each one they kick off, and a striker touches the ball at nearly every kick-off. Treat the centre-circle numbers with that in mind.
 
 The press needs legs, and he has them. He covers 10.61km per 90<!-- src: derived.json:vb_season.kilometersCoveredPer90=10.614 --> with 16.7 sprints<!-- src: derived.json:vb_season.numberOfSprintsPer90=16.699 -->, the 84th and 90th percentiles of the pool<!-- src: derived.json:vb_pool_pct.km_p90=84.1, sprints_p90=90.2 -->.
 
@@ -83,7 +83,7 @@ The press needs legs, and he has them. He covers 10.61km per 90<!-- src: derived
 *Above both medians, though not alone out there. Physical per-90 figures over his 1,245 tracked minutes of 1,330. Pool: 133 strikers, 600+ league minutes, six leagues, 2026/27.*
 <!-- src: derived.json:vb_season.tracked_minutes_implied=1245 (146.83 km / 10.614 x 90) -->
 
-That one is worth being honest about. The running is good, not freakish. Plenty of strikers run more. Very few of them run like that and also take 4.60 shots a game. His top speed this season is 34.41km/h<!-- src: raw/shortlist-profile-attributes-seasonStatistics.json:items[id=1413536].seasonStatistics.statistics.topSpeed=34.41 -->, and he has been fouled 38 times<!-- src: same wasFouled=38 -->, about two and a half times per 90<!-- src: 38 x 90 / 1330 = 2.57 -->.
+That one is worth being honest about. The running is good, not freakish. Plenty of strikers run more. Very few of them run like that and also take 4.60 shots per 90. His top speed this season is 34.41km/h<!-- src: raw/shortlist-profile-attributes-seasonStatistics.json:items[id=1413536].seasonStatistics.statistics.topSpeed=34.41 -->, and he has been fouled 38 times<!-- src: same wasFouled=38 -->, about two and a half times per 90<!-- src: 38 x 90 / 1330 = 2.57 -->.
 
 ## Ten Goals From 11.13 xG, and Three Seasons Below the Line
 
@@ -99,7 +99,7 @@ The shot selection is better than the raw volume suggests, too. His average shot
 
 Then you widen the lens.
 
-![Thom van Bergen's xG per 90, non-penalty goals per 90, shots per 90 and goals below xG across three Eredivisie seasons](charts/09-three-seasons.png)
+![Thom van Bergen's xG per 90, non-penalty goals per 90, shots per 90 and goals below xG across his last three Eredivisie seasons, 2024/25 to 2026/27](charts/09-three-seasons.png)
 *xG per 90 from 0.30 to 0.52 to 0.75; goals below xG in all three seasons, by 8.17 in 2025/26. Eredivisie league games only, 2024/25 to 2026/27.*
 <!-- src: derived.json:vb_eredivisie_seasons xG_p90 0.30/0.519/0.753; goals_minus_xG -3.30/-8.17/-1.13 -->
 
@@ -125,7 +125,7 @@ Discount the Eredivisie numbers by whatever you think the league gap is. The pre
 
 ## The Risks: Aerials, First Touch and the Step Up
 
-Three things in the data argue against him, and one in the schedule.
+Four things in the data argue against him.
 
 ![Percentile bars for Thom van Bergen's weaker metrics, with ground duels (91st) for contrast, against the 133-striker pool, including aerial duels at the 20th and big chances missed at the 9th](charts/11-risks.png)
 *Aerial duels won 30.5%, 20th percentile; big chances missed 0.88 per 90, 9th percentile with the scale inverted. Pool: 133 strikers, 600+ league minutes, six leagues, 2026/27.*
@@ -157,7 +157,7 @@ If the data had pointed elsewhere, this piece would have followed it. Diakité i
 
 The contract matters here as much as the football. Groningen have him until June 2028<!-- src: raw/shortlist-profile-attributes-seasonStatistics.json:items[id=1413536].contractUntil=2028-06-30 -->, which gives them no reason to sell cheaply this winter and every reason to sell next summer, with one year left and a season like this behind him. That is the window to watch.
 
-He stayed at Groningen this summer, and has since put together the best-rated league season of his career<!-- src: raw/player-1413536-career-ratings-lastMatches.json:careerStatistics league ratings 22/23 Eredivisie 6.65, 23/24 Eerste Divisie 7.02, 24/25 Eredivisie 6.86, 25/26 Eredivisie 6.76, 26/27 Eredivisie 7.56 -->.
+Meanwhile he has put together the best-rated league season of his career<!-- src: raw/player-1413536-career-ratings-lastMatches.json:careerStatistics league ratings 22/23 Eredivisie 6.65, 23/24 Eerste Divisie 7.02, 24/25 Eredivisie 6.86, 25/26 Eredivisie 6.76, 26/27 Eredivisie 7.56 -->.
 
 My verdict: one to watch. Not a priority signing, and certainly not "not for Barça". The pressing profile is the rarest thing in this screen and it is exactly what Flick's front line demands. His estimated market value is under a fifth of Tresoldi's<!-- src: 7200000 / 38000000 = 18.9% -->. But three seasons of finishing below his chances, an aerial record at the 20th percentile and a first touch that the data flags twice are too much to stake a No.9 slot on after 15 games. Watch the second half of his Eredivisie season. If the conversion holds — if the 1.13 gap stays small while the shots keep coming — he becomes the most interesting cheap striker in these six leagues.
 
