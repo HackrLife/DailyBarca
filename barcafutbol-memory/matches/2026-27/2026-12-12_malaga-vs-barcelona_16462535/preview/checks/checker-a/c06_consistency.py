@@ -8,6 +8,7 @@ def norm(s):
 h = open(f'{D}/malaga-vs-barcelona-match-preview.html').read()
 hb = re.sub(r'<style.*?</style>|<script.*?</script>', '', h, flags=re.S)
 alts = re.findall(r'alt="([^"]*)"', hb)
+hb = re.sub(r'</?(a|em|strong|b|i)\b[^>]*>', '', hb)
 ht = norm(re.sub(r'<[^>]+>', ' ', hb))
 def mdtext(p):
     s = open(p).read()

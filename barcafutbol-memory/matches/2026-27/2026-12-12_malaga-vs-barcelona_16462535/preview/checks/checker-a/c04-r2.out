@@ -1,0 +1,100 @@
+== players loaded: 17
+  827606   Rodri                  team FC Barcelona age 30 pos M | LaLiga 26/27 apps 13 min 882 G 1 A 1 xG 1.0808 rating 7.68
+  827212   Jules Koundé           team FC Barcelona age 28 pos D | LaLiga 26/27 apps 10 min 564 G 1 A 1 xG 0.8137 rating 6.89
+  1402913  Pau Cubarsí            team FC Barcelona age 19 pos D | LaLiga 26/27 apps 12 min 1052 G 0 A 2 xG 0.6448 rating 7.31
+  940054   Karim Adeyemi          team FC Barcelona age 24 pos F | LaLiga 26/27 apps 16 min 630 G 2 A 3 xG 6.3739 rating 6.92
+  794839   Gabriel Jesus          team FC Barcelona age 29 pos F | LaLiga 26/27 apps 9 min 308 G 3 A 1 xG 1.8793 rating 6.72
+  1913386  Chupete                team Málaga CF age 22 pos F | LaLiga 26/27 apps 15 min 1025 G 1 A 0 xG 4.2126 rating 6.45
+  1103693  Gavi                   team FC Barcelona age 22 pos M | LaLiga 26/27 apps 9 min 261 G 1 A 0 xG 0.262 rating 6.85
+  1153270  Fermín López           team FC Barcelona age 23 pos M | LaLiga 26/27 apps 13 min 934 G 8 A 6 xG 4.6151 rating 7.6
+  997035   Alejandro Balde        team FC Barcelona age 23 pos D | LaLiga 26/27 apps 3 min 100 G 0 A 0 xG None rating 6.6
+  1402927  Adrián Niño            team Málaga CF age 22 pos F | LaLiga 26/27 apps 11 min 730 G 7 A 1 xG 4.0721 rating 7.05
+  914902   Anthony Gordon         team FC Barcelona age 25 pos F | LaLiga 26/27 apps 15 min 947 G 3 A 5 xG 4.2065 rating 7.15
+  927066   Pablo Martínez         team Málaga CF age 28 pos M | LaLiga 26/27 apps 11 min 698 G 1 A 2 xG 0.8156 rating 6.78
+  876214   Eric García            team FC Barcelona age 25 pos D | LaLiga 26/27 apps 13 min 939 G 1 A 0 xG 1.9515 rating 6.98
+  1002405  David Larrubia         team Málaga CF age 24 pos M | LaLiga 26/27 apps 15 min 1211 G 0 A 1 xG 1.0145 rating 6.73
+  831005   Raphinha               team FC Barcelona age 29 pos M | LaLiga 26/27 apps 15 min 1117 G 21 A 3 xG 15.4488 rating 8.17
+  930267   Joan García            team FC Barcelona age 25 pos G | LaLiga 26/27 apps 15 min 1305 G 0 A 0 xG None rating 6.94
+  857671   Jens-Lys Cajuste       team Málaga CF age 27 pos M | LaLiga 26/27 apps 5 min 170 G 1 A 0 xG 0.1411 rating 7
+== set minutes: {'Adrián Niño': 730, 'Chupete': 1025, 'David Larrubia': 1211, 'Pablo Martínez': 698, 'Raphinha': 1117, 'Fermín López': 934, 'Anthony Gordon': 947, 'Karim Adeyemi': 630, 'Gabriel Jesus': 308}
+   other pulled players minutes: {'Rodri': 882, 'Jules Koundé': 564, 'Pau Cubarsí': 1052, 'Gavi': 261, 'Alejandro Balde': 100, 'Eric García': 939, 'Joan García': 1305, 'Jens-Lys Cajuste': 170}
+== Niño facts
+   goals 7
+   minutesPlayed 730
+   expectedGoals 4.0721
+   shotsOnTarget 15
+   totalShots 28
+   aerialDuelsWon 12
+   aerialLost 17
+   aerialDuelsWonPercentage 41.379310344828
+   keyPasses 6
+   appearances 11
+   age 22 dob 2004-06-19
+== Pizza (percentile = (below + 0.5*equal)/8*100)
+  Goals            Niño 0.863 pct 75.0 [70+]  rank order: Raphinha 1.69, Jesus 0.88, Niño 0.86, López 0.77, Adeyemi 0.29, Gordon 0.29, Martínez 0.13, Chupete 0.09, Larrubia 0.00
+  xG               Niño 0.502 pct 62.5 [50-69]  rank order: Raphinha 1.24, Adeyemi 0.91, Jesus 0.55, Niño 0.50, López 0.44, Gordon 0.40, Chupete 0.37, Martínez 0.11, Larrubia 0.08
+  Shots            Niño 3.452 pct 75.0 [70+]  rank order: Raphinha 4.11, Adeyemi 3.71, Niño 3.45, Gordon 3.23, López 2.89, Chupete 2.72, Jesus 2.63, Martínez 1.81, Larrubia 1.26
+  Shots on target  Niño 1.849 pct 87.5 [70+]  rank order: Raphinha 2.18, Niño 1.85, Gordon 1.71, López 1.54, Adeyemi 1.29, Jesus 0.88, Chupete 0.79, Martínez 0.52, Larrubia 0.30
+  Box touches      Niño 5.301 pct 50.0 [50-69]  rank order: Adeyemi 10.00, Gordon 8.08, Raphinha 6.45, Jesus 5.55, Niño 5.30, López 5.30, Larrubia 4.24, Chupete 3.95, Martínez 2.19
+  Aerials won      Niño 1.479 pct 87.5 [70+]  rank order: Chupete 1.67, Niño 1.48, López 0.67, Adeyemi 0.57, Raphinha 0.32, Martínez 0.26, Gordon 0.19, Larrubia 0.15, Jesus 0.00
+  Key passes       Niño 0.740 pct 12.5 [<50]  rank order: Martínez 2.97, Adeyemi 2.57, López 2.51, Raphinha 2.26, Gordon 2.09, Larrubia 1.56, Jesus 1.46, Niño 0.74, Chupete 0.53
+  Dribbles         Niño 0.863 pct 25.0 [<50]  rank order: Adeyemi 3.14, Larrubia 2.68, Gordon 2.28, López 1.54, Raphinha 1.53, Jesus 1.17, Niño 0.86, Chupete 0.53, Martínez 0.52
+  Goals minus xG   Niño 0.361 pct 87.5 [70+]  rank order: Raphinha 0.45, Niño 0.36, Jesus 0.33, López 0.33, Martínez 0.02, Larrubia -0.08, Gordon -0.11, Chupete -0.28, Adeyemi -0.62
+== Málaga matrix (chart 09)
+  Adrián Niño        (730') G 0.86 | xG 0.50 | SoT 1.85 | BoxT 5.30 | KP 0.74 | xA 0.02 | Drb 0.86 | Tkl 0.25 | Aer 1.48
+  Chupete            (1025') G 0.09 | xG 0.37 | SoT 0.79 | BoxT 3.95 | KP 0.53 | xA 0.04 | Drb 0.53 | Tkl 0.61 | Aer 1.67
+  David Larrubia     (1211') G 0.00 | xG 0.08 | SoT 0.30 | BoxT 4.24 | KP 1.56 | xA 0.14 | Drb 2.68 | Tkl 3.42 | Aer 0.15
+  Pablo Martínez     (698') G 0.13 | xG 0.11 | SoT 0.52 | BoxT 2.19 | KP 2.97 | xA 0.17 | Drb 0.52 | Tkl 1.16 | Aer 0.26
+    leader G: Adrián Niño
+    leader xG: Adrián Niño
+    leader SoT: Adrián Niño
+    leader BoxT: Adrián Niño
+    leader KP: Pablo Martínez
+    leader xA: Pablo Martínez
+    leader Drb: David Larrubia
+    leader Tkl: David Larrubia
+    leader Aer: Chupete
+== Barça matrix (chart 10)
+  Raphinha           (1117') G 1.69 | xG 1.24 | xA 0.22 | KP 2.26 | SoT 2.18 | BoxT 6.45 | Drb 1.53 | BCM 0.73
+  Fermín López       (934') G 0.77 | xG 0.44 | xA 0.25 | KP 2.51 | SoT 1.54 | BoxT 5.30 | Drb 1.54 | BCM 0.19
+  Anthony Gordon     (947') G 0.29 | xG 0.40 | xA 0.18 | KP 2.09 | SoT 1.71 | BoxT 8.08 | Drb 2.28 | BCM 0.76
+  Karim Adeyemi      (630') G 0.29 | xG 0.91 | xA 0.27 | KP 2.57 | SoT 1.29 | BoxT 10.00 | Drb 3.14 | BCM 1.71
+  Gabriel Jesus      (308') G 0.88 | xG 0.55 | xA 0.13 | KP 1.46 | SoT 0.88 | BoxT 5.55 | Drb 1.17 | BCM 0.88
+    leader G: Raphinha
+    leader xG: Raphinha
+    leader xA: Karim Adeyemi
+    leader KP: Karim Adeyemi
+    leader SoT: Raphinha
+    leader BoxT: Karim Adeyemi
+    leader Drb: Karim Adeyemi
+    leader BCM: Karim Adeyemi
+   Cajuste minutes: 170
+  David Larrubia: goals 0 assists 1 min 1211 xG 1.0145 dribbles 36 tackles 46 BCM 0 keyPasses 21 apps 15
+  Raphinha: goals 21 assists 3 min 1117 xG 15.4488 dribbles 19 tackles 6 BCM 9 keyPasses 28 apps 15
+  Fermín López: goals 8 assists 6 min 934 xG 4.6151 dribbles 16 tackles 15 BCM 2 keyPasses 26 apps 13
+  Karim Adeyemi: goals 2 assists 3 min 630 xG 6.3739 dribbles 22 tackles 5 BCM 12 keyPasses 18 apps 16
+  Chupete: goals 1 assists 0 min 1025 xG 4.2126 dribbles 6 tackles 7 BCM 4 keyPasses 6 apps 15
+  Pablo Martínez: goals 1 assists 2 min 698 xG 0.8156 dribbles 4 tackles 9 BCM 3 keyPasses 23 apps 11
+== Niño v Cubarsí (chart 12)
+  Niño G 0.86
+  Niño SoT 1.85
+  Niño BoxT 5.30
+  Niño xG 0.50
+  Niño Aer 1.48
+  Cubarsí Int 1.45
+  Cubarsí Tkl 1.20
+  Cubarsí Clr 4.02
+  Cubarsí Rec 3.08
+  Cubarsí Aer 2.65
+  Adrián Niño aerials 12/29 = 41.4% (raw pct 41.379310344828) min 730
+  Pau Cubarsí aerials 31/41 = 75.6% (raw pct 75.609756097561) min 1052
+== Rodri v Pablo Martínez (chart 13)
+  KP    Rodri 1.327  Pablo 2.966
+  xA    Rodri 0.142  Pablo 0.170
+  F3    Rodri 24.694  Pablo 9.284
+  Pass  Rodri 104.388  Pablo 34.169
+  Rec   Rodri 6.224  Pablo 3.868
+  Tkl   Rodri 2.653  Pablo 1.160
+  Int   Rodri 1.327  Pablo 0.645
+  Lost  Rodri 6.939  Pablo 14.183
+  Rodri pass % 94.897959183673 min 882  Pablo min 698

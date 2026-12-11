@@ -305,3 +305,34 @@ for k, v in out.items():
     if k in ('band_values',):
         continue
     print(k, '=>', json.dumps(v, ensure_ascii=False, default=str)[:3000])
+
+# ---- round 2 additions ----
+import math
+bcm = sorted(r['bigChancesMissed_p90'] for r in pool)
+put('r2_bcm_rank_from_highest', 1 + sum(1 for r in pool if r['bigChancesMissed_p90'] > vb['bigChancesMissed_p90']))
+put('r2_bcm_ties', sum(1 for r in pool if r['bigChancesMissed_p90'] == vb['bigChancesMissed_p90']))
+h, a = sp['home'], sp['away']
+put('r2_home_away', dict(home_xg90=h['expectedGoals']*90/h['minutesPlayed'], away_xg90=a['expectedGoals']*90/a['minutesPlayed'],
+    home_g90=h['goals']*90/h['minutesPlayed'], away_g90=a['goals']*90/a['minutesPlayed'],
+    home_g_per_xg=h['goals']/h['expectedGoals'], away_g_per_xg=a['goals']/a['expectedGoals']))
+put('r2_vb_ere_2223', [s for s in seasons if s['year'] == '22/23' and 'Eredivisie' in s['comp']])
+# heatmap smoothed density peaks (sigma 6 grid units), zones in Sofascore coords
+def kde_peaks(name):
+    for f in ['shortlist-heatmap-o0-l3.json', 'shortlist-heatmap-o3-l3.json']:
+        for it in items(f):
+            if it['name'] == name:
+                pts = it['seasonHeatmap']['points']
+    s2 = 2 * 6.0 ** 2
+    grid = {}
+    for gx in range(0, 101, 2):
+        for gy in range(0, 101, 2):
+            grid[(gx, gy)] = sum(p['count'] * math.exp(-((p['x']-gx)**2 + (p['y']-gy)**2) / s2) for p in pts)
+    peaks = []
+    for (gx, gy), v in grid.items():
+        nb = [grid.get((gx+dx, gy+dy), -1) for dx in (-2, 0, 2) for dy in (-2, 0, 2) if dx or dy]
+        if v >= max(nb):
+            peaks.append((round(v, 1), gx, gy))
+    return sorted(peaks, reverse=True)[:5]
+put('r2_heat_peaks_vb(dens,x,y)', kde_peaks('Thom van Bergen'))
+put('r2_heat_peaks_jesus(dens,x,y)', kde_peaks('Gabriel Jesus'))
+print('R2', {k: v for k, v in out.items() if k.startswith('r2_')})

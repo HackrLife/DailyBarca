@@ -1,0 +1,54 @@
+== 16421117 2026-11-22T17:30:00Z R13 Osasuna 1-0 Málaga CF HT (1, 0)
+   Málaga formation (details) 4-4-2; lineups formation 4-4-2
+   xG Mál 0.64 v opp 1.23; big chances (2, 2); shots (5, 11); shots on target (0, 2)
+   goals: [(20, None, 'Ante Budimir', 'regular', True)]
+   conceded goal minutes: [20]
+   shotmap xG sum Mál 0.638 opp 1.346; shotmap n Mál 5 opp 11
+   Málaga starters: ['Alfonso Herrero', 'Diego Murillo', 'Álex Pastor', 'Ángel Recio', 'Jose Salinas', 'Joaquín Muñoz', 'Rafa Rodríguez', 'Pablo Martínez', 'David Larrubia', 'Carlos Dotor', 'Adrián Niño']
+   averagePositions keys: ['home', 'away', 'substitutions']
+== 16421128 2026-11-28T15:15:00Z R14 Málaga CF 3-4 Athletic Club HT (1, 4)
+   Málaga formation (details) 4-2-3-1; lineups formation 4-2-3-1
+   xG Mál 1.92 v opp 3.41; big chances (4, 8); shots (18, 15); shots on target (5, 8)
+   goals: [(27, None, 'Oihan Sancet', 'regular', False), (34, None, 'Álex Berenguer', 'regular', False), (36, None, 'Jens-Lys Cajuste', 'regular', True), (38, None, 'Nico Williams', 'regular', False), (44, None, 'Hugo Rincón', 'regular', False), (49, None, 'Adrián Niño', 'regular', True), (82, None, 'Adrián Niño', 'regular', True)]
+   conceded goal minutes: [27, 34, 38, 44]
+   shotmap xG sum Mál 1.949 opp 3.576; shotmap n Mál 18 opp 15
+   Málaga starters: ['Alfonso Herrero', 'Carlos Puga', 'Diego Murillo', 'Ángel Recio', 'Jose Salinas', 'Izan Merino', 'Dani Lorenzo', 'David Larrubia', 'Jens-Lys Cajuste', 'Joaquín Muñoz', 'Adrián Niño']
+   averagePositions keys: ['home', 'away', 'substitutions']
+== 16462511 2026-12-07T20:00:00Z R15 Sevilla 6-1 Málaga CF HT (2, 1)
+   Málaga formation (details) 3-5-2; lineups formation 3-5-2
+   xG Mál 0.37 v opp 2.35; big chances (0, 6); shots (9, 17); shots on target (1, 9)
+   goals: [(8, None, 'Rubén Vargas', 'regular', True), (13, None, 'Kike Salas', 'ownGoal', False), (30, None, 'Gabriel Suazo', 'regular', True), (50, None, 'Youssouf Fofana', 'regular', True), (68, None, 'Rubén Vargas', 'regular', True), (81, None, 'Peque Fernández', 'regular', True), (85, None, 'Isaac Romero', 'regular', True)]
+   conceded goal minutes: [8, 30, 50, 68, 81, 85]
+   shotmap xG sum Mál 0.374 opp 2.347; shotmap n Mál 10 opp 17
+   Málaga starters: ['Alfonso Herrero', 'Carlos Puga', 'Diego Murillo', 'Ángel Recio', 'David Larrubia', 'Jens-Lys Cajuste', 'Izan Merino', 'Pablo Martínez', 'Joaquín Muñoz', 'Chupete', 'Adrián Niño']
+   averagePositions keys: ['home', 'away', 'substitutions']
+== TOTALS {'mx': 2.93, 'ox': 6.99, 'mb': 6, 'ob': 16, 'mg': 4, 'og': 11, 'msh': 32, 'osh': 43}  opp goals 16-45: 6
+== shots taken: all 33, with xG 32, xG sum 2.9614, goals 4
+   inside box (x<=15.7, 20.35<=y<=79.65): 16
+   inside box (x<=17, 21<=y<=79): 17
+   inside box (x<=16.5, 20<=y<=80): 17
+   inside box (x<=18, 19<=y<=81): 17
+   borderline shots (x,y): [(14, 63.8), (14.2, 67.3), (14.3, 68.8), (16, 28.2), (18.6, 49.2)]
+== shots conceded: all 43, with xG 43, xG sum 7.2688, goals 11
+   inside box (x<=15.7, 20.35<=y<=79.65): 35
+   inside box (x<=17, 21<=y<=79): 36
+   inside box (x<=16.5, 20<=y<=80): 36
+   inside box (x<=18, 19<=y<=81): 36
+   borderline shots (x,y): [(14.1, 41.7), (15.1, 41.5), (16, 37.2)]
+== conceded goal shot locations (x = % of length from goal, y = % width)
+   16421117 x 8.7 y 50.6 xg 0.14 six-yard False near-spot(8-13) True
+   16421128 x 7.3 y 54.3 xg 0.86 six-yard False near-spot(8-13) False
+   16421128 x 8.1 y 44.7 xg 0.36 six-yard False near-spot(8-13) True
+   16421128 x 4.6 y 49.1 xg 0.55 six-yard True near-spot(8-13) False
+   16421128 x 6.7 y 47.4 xg 0.57 six-yard False near-spot(8-13) False
+   16462511 x 5.1 y 52.0 xg 0.36 six-yard False near-spot(8-13) False
+   16462511 x 5.0 y 31.4 xg 0.03 six-yard False near-spot(8-13) False
+   16462511 x 12.0 y 39.9 xg 0.12 six-yard False near-spot(8-13) False
+   16462511 x 7.0 y 47.6 xg 0.19 six-yard False near-spot(8-13) False
+   16462511 x 15.1 y 41.5 xg 0.11 six-yard False near-spot(8-13) False
+   16462511 x 11.4 y 70.1 xg 0.07 six-yard False near-spot(8-13) False
+   Málaga goals with xG: 3  all shotmap goals: 4
+== chart 06 shirt numbers and avg positions (Málaga starters)
+   16421117 [('A. Herrero', 1, (8.8, 49.4)), ('D. Murillo', 16, (35.1, 22.6)), ('Á. Pastor', 5, (24.7, 43.3)), ('Á. Recio', 15, (35.3, 69.6)), ('J. Salinas', 12, (46.5, 81.8)), ('J. Muñoz', 11, (57.8, 51.0)), ('R. Rodríguez', 14, (46.5, 46.0)), ('P. Martínez', 18, (46.5, 58.8)), ('D. Larrubia', 10, (55.5, 39.6)), ('C. Dotor', 8, (55.8, 43.6)), ('A. Niño', 21, (64.4, 58.7))]
+   16421128 [('A. Herrero', 1, (9.0, 46.4)), ('C. Puga', 3, (48.9, 20.1)), ('D. Murillo', 16, (31.9, 37.3)), ('Á. Recio', 15, (40.1, 72.6)), ('J. Salinas', 12, (38.5, 78.5)), ('I. Merino', 23, (44.8, 43.1)), ('D. Lorenzo', 22, (41.9, 58.6)), ('D. Larrubia', 10, (56.9, 28.2)), ('J. Cajuste', 2, (49.1, 44.7)), ('J. Muñoz', 11, (61.1, 81.7)), ('A. Niño', 21, (64.3, 48.1))]
+   16462511 [('A. Herrero', 1, (10.7, 50.0)), ('C. Puga', 3, (38.2, 19.8)), ('D. Murillo', 16, (28.5, 36.9)), ('Á. Recio', 15, (35.8, 76.6)), ('D. Larrubia', 10, (47.0, 29.4)), ('J. Cajuste', 2, (49.2, 39.5)), ('I. Merino', 23, (43.3, 59.0)), ('P. Martínez', 18, (50.9, 53.5)), ('J. Muñoz', 11, (50.6, 62.0)), ('Chupete', 9, (62.9, 48.0)), ('A. Niño', 21, (63.7, 60.7))]
