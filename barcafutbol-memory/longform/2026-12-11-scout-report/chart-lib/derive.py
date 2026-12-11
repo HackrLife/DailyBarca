@@ -27,7 +27,11 @@ def j(name):
 
 
 def r(v, n=2):
-    return None if v is None else round(v, n)
+    """ROUND_HALF_UP on the decimal repr (Python round() is half-to-even)."""
+    if v is None:
+        return None
+    from decimal import Decimal, ROUND_HALF_UP
+    return float(Decimal(repr(float(v))).quantize(Decimal(1).scaleb(-n), rounding=ROUND_HALF_UP))
 
 
 def p90(v, m):
@@ -292,11 +296,11 @@ def inc_row(st):
     m = st["minutesPlayed"]
     g = lambda k: st.get(k, 0) or 0
     return {"minutes": m, "goals": g("goals"), "penaltyGoals": g("penaltyGoals"), "xG": r(g("expectedGoals"), 2),
-            "np_goals_p90": r(p90(g("goals") - g("penaltyGoals"), m), 3), "xG_p90": r(p90(g("expectedGoals"), m), 3),
-            "shots_p90": r(p90(g("totalShots"), m), 3), "xA_p90": r(p90(g("expectedAssists"), m), 3),
-            "keyPasses_p90": r(p90(g("keyPasses"), m), 3), "touchesInOppBox_p90": r(p90(g("touchesInOppBox"), m), 3),
-            "possWonAttThird_p90": r(p90(g("possessionWonAttThird"), m), 3),
-            "ballRecovery_p90": r(p90(g("ballRecovery"), m), 3), "aerialWonPct": r(g("aerialDuelsWonPercentage"), 1),
+            "np_goals_p90": r(p90(g("goals") - g("penaltyGoals"), m), 6), "xG_p90": r(p90(g("expectedGoals"), m), 6),
+            "shots_p90": r(p90(g("totalShots"), m), 6), "xA_p90": r(p90(g("expectedAssists"), m), 6),
+            "keyPasses_p90": r(p90(g("keyPasses"), m), 6), "touchesInOppBox_p90": r(p90(g("touchesInOppBox"), m), 6),
+            "possWonAttThird_p90": r(p90(g("possessionWonAttThird"), m), 6),
+            "ballRecovery_p90": r(p90(g("ballRecovery"), m), 6), "aerialWonPct": r(g("aerialDuelsWonPercentage"), 1),
             "aerialDuelsWon": g("aerialDuelsWon"), "aerialLost": g("aerialLost"),
             "groundWonPct": r(g("groundDuelsWonPercentage"), 1), "passPct": r(g("accuratePassesPercentage"), 1),
             "rating": r(g("rating"), 2), "km_p90": r(g("kilometersCoveredPer90"), 2),

@@ -966,7 +966,7 @@
   "conceded_goal_locations": {
     "goals": 11,
     "inside_six_yard": 2,
-    "central_within_12_6m": 10
+    "within_12_6m_of_goal_line": 10
   },
   "skipped_no_xg": [
     {
@@ -976,5 +976,5 @@
       "isHome": false
     }
   ],
-  "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m) and 20.35 <= y_raw <= 79.65 (central)"
+  "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m from the goal line, any width)"
 }

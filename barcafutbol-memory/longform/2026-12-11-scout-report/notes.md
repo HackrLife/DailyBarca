@@ -26,7 +26,7 @@ Charts are numbered in article order 01-13.
 - Every number recomputed from raw/ by chart-lib/derive.py (writes derived.json); data.json and scrape-log.md were used only as a map, then cross-checked. Reproduced: pool 133, 77 past the output bar, 34 aged 18-23, Van Bergen percentiles (e.g. xG 92.4, shots 98.5, recoveries 99.2).
 - Percentile = (others below + 0.5 x ties) / 132 x 100, pool-only. Inverted for "fewer is better" metrics in chart 11.
 - Physical per-90s are the provider's own figures over tracked minutes (1,245 of 1,330 for Van Bergen), stated in chart 09's note and the text.
-- Van Bergen is the featured colour (grana #a50044); Jesus #8a8a8a and Raphinha #E8B000 per design_system.md player colours.
+- Van Bergen is the featured colour (grana #a50044); Jesus #8a8a8a and Raphinha #E8B000 per design_system.md player colours, in charts 01 and 10 alike (round 1).
 - Provider never named in text, headings, captions or chart titles; charts carry "Data: Sofascore" small in #3a3a3a bottom left and "Dev Das · BarcaFutbol · @HackrLife" bottom right. All 13 charts passed the house validator plus the in-canvas check; all PNGs opened and checked.
 - League mapping for chart text: league counts in the pool from raw/feeder-leagues-teams.json — Eredivisie 26, Primeira Liga 18, Belgian Pro League 27, Austrian Bundesliga 21, Swiss Super League 19, Danish Superliga 22.
 
@@ -43,7 +43,10 @@ Charts are numbered in article order 01-13.
 - Heatmap "own half" share (30.4%) uses x<50 on the 0-100 heatmap grid; centre-circle hot spot partly kick-offs (flagged in text). Left/right orientation uses the same transform as the 9 Dec Fermín profile (x across = 100 - y).
 - xG includes penalties (no npxG in raw); Van Bergen took 2 penalties (1 scored).
 - No league-strength coefficient in raw; the "Eredivisie per 90 is not LaLiga per 90" caveat is qualitative only.
-- **Quote:** FCUpdate June 2026 headline "Thom van Bergen spreekt transferwens uit: 'Maar ik ga geen oorlog maken'" is SNIPPET-level in sweep.md (page never opened; host blocked). Quoted verbatim with link; the English gloss ("voiced a wish to leave, but would not go to war over it") is my translation. VERIFY before publishing or cut the paragraph.
+- **Quote (round 1):** the FCUpdate headline quote was CUT (page cannot be opened; orchestrator ruling). The piece now has no quotes. Replacement line: "He stayed at Groningen this summer, and has since put together the best-rated league season of his career."
 - No Barça interest implied; AZ / Villarreal / unnamed CL-club reports in sweep.md deliberately NOT used (snippet-level, no original). No fee or wage figures used. Tresoldi–Barça Sport report NOT used (original not located).
 - Abdelkarim injury date comes from the Málaga preview raw (matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/lineups-headToHeadMatches.json), not this folder.
 - "Barça play half their games away from home" and "Flick's Barça press from the front" are general football statements, not data claims.
+
+## Round 1 (checks A and B)
+All open errors fixed except B25 ("Barca" without accent in the headline is house style; rejected by the orchestrator). See fixes-r1.md. derive.py now rounds half-up and keeps incumbent per-90s unrounded (Raphinha xG/90 1.244756 -> 1.24).

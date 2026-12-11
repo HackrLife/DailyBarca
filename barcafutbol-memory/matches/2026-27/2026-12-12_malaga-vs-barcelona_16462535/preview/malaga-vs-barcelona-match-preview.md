@@ -13,11 +13,11 @@ tags: ["Preview", "LaLiga", "Málaga vs Barca", "Adrián Niño", "Raphinha", "Pa
 
 Monday night in Sevilla, the 85th minute. Isaac Romero made it 6-1.
 
-Málaga had actually been level after 13 minutes, thanks to a Sevilla own goal. All night they managed one shot on target and 0.37 expected goals, against Sevilla's 2.35. Funes apologised to the fans afterwards, by [Canal Sur's](https://www.canalsur.es/noticias/deportes/futbol/sevilla-malaga-minuto_1_1459339.html) account, with the home crowd chanting about relegation.
+Málaga had actually been level after 13 minutes, thanks to a Sevilla own goal. All night they managed one shot on target and 0.37 expected goals, against Sevilla's 2.35.
 
-Two days later, [Andalucía Información](https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html) ran the headline «El Málaga CF y Funes separan sus caminos... y Bravo asume el cargo de forma interina» ("Málaga CF and Funes part ways… and Bravo takes over on an interim basis"). [101TV](https://www.101tv.es/malagacf/francis-bravo-se-sentara-en-el-banquillo-del-malaga-cf-ante-el-barcelona-y-el-club-suena-con-convencer-a-javi-gracia/) reported that Francis Bravo, the reserve-team coach, will sit on the bench against Barça. [Futeros](https://futeros.com/con-el-despido-de-funes-a-punto-el-malaga-suma-pretendientes-a-su-banquillo/) said the exit was not yet official because the termination of his contract was still being negotiated. And the match data we pulled late on Thursday still lists Funes as Málaga's manager.
+Two days later, [Andalucía Información](https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html) reported that Málaga and Funes had parted ways and that Francis Bravo would take charge on an interim basis. [101TV](https://www.101tv.es/malagacf/francis-bravo-se-sentara-en-el-banquillo-del-malaga-cf-ante-el-barcelona-y-el-club-suena-con-convencer-a-javi-gracia/) reported that Francis Bravo, the reserve-team coach, will sit on the bench against Barça. [Futeros](https://futeros.com/con-el-despido-de-funes-a-punto-el-malaga-suma-pretendientes-a-su-banquillo/) said the exit was not yet official because the termination of his contract was still being negotiated. And the match data, as pulled late on Thursday, still lists Funes as Málaga's manager.
 
-So Barça go to La Rosaleda on Saturday, 17:30 UTC, 18:30 in Málaga, to face a club that may not know who its coach is. The questions are simple. Can a bottom side with no league win hold a first-place team for a half? And can a Barça side missing three of its best players stop treating every second half as a race against its own legs?
+So Barça go to La Rosaleda on Saturday, 17:30 UTC, 18:30 in Málaga, to face a club that may not know who its coach is. The questions are simple. Can a bottom side with no league win hold a first-place team for a half? And can a Barça side missing three of its best players stop letting the last quarter of an hour turn into a race against its own legs?
 
 ## First Against Last: Forty Points Between Them
 
@@ -39,7 +39,7 @@ Barça have won nine in a row in all competitions, 32-11 across the last ten. M�
 
 That run of wins hides something we should not ignore: Barça have not kept a clean sheet in seven matches (all competitions).
 
-## How Málaga Play: Half The Ball, Very Little In The Box
+## How Málaga Play: Half The Ball, Few Real Chances
 
 Málaga are not a side that sits in a low block and hopes. They have 50 per cent of the ball on average, tenth in the league, and only two teams complete more dribbles. The problem is what happens after the dribble.
 
@@ -72,17 +72,17 @@ The Athletic game is the one worth studying. Málaga were 4-1 down at half-time,
 
 That is the pattern from the season chart, played out in one afternoon.
 
-![Málaga's starters' average positions in their last three league games: a flat 4-4-2 at Osasuna, a 4-2-3-1 against Athletic, a back three with Puga high on the right at Sevilla](charts/06-malaga-shapes.png)
+![Málaga's starters' average positions in their last three league games: listed as 4-4-2 at Osasuna with Pastor the deepest defender, a 4-2-3-1 against Athletic, a back three with Puga high on the right at Sevilla](charts/06-malaga-shapes.png)
 *Average positions of Málaga's starters, LaLiga rounds 13 to 15. Listed formation above each pitch.*
 
 The back three at Sevilla did not fix the first half either. Sevilla scored in the 8th and 30th minutes before half-time. And the predicted line-up for Saturday has a back three again, this time a 3-4-2-1. Whoever picks the team, the shape will be new to someone.
 
 Where the shots come from tells the rest.
 
-![Shots in Málaga's last three games: Málaga's own shots spread outside the box with few big chances; the shots they conceded clustered close to goal, with most of the goals from inside the six-yard area and penalty spot](charts/07-malaga-shotmaps.png)
-*All shots with an xG value in Málaga's last three LaLiga matches. Circle size is the xG of the shot.*
+![Shots in Málaga's last three games: Málaga's own shots split almost evenly between inside and outside the box; the shots they conceded clustered close to goal, with ten of the 11 goals scored from within about 12.6 metres of the goal line](charts/07-malaga-shotmaps.png)
+*All shots with an xG value in Málaga's last three LaLiga matches, for location only. Circle size is the xG of the shot.*
 
-Half of Málaga's 32 shots came from outside the box. Opponents took 35 of their 43 from inside it.
+Fifteen of Málaga's 32 shots came from outside the box. Opponents took 36 of their 43 from inside it.
 
 Now the audit, because the totals on these two charts do not quite agree. Add up the xG of every shot Málaga conceded and you get 7.27; the official match totals add up to 6.99. Against Athletic alone the shot-by-shot sum is 3.58 against a listed 3.41. The match figure is what I quote in the text. The shot map is there for location, not for the sum. And three games is a thin sample to build a whole theory of a team on. It happens to agree with the season numbers, which is the only reason I trust it.
 
@@ -97,12 +97,12 @@ Niño has seven goals in 730 minutes from 4.07 xG, with 15 of his 28 shots on ta
 
 A pure finisher, then. The comparison set is small, nine players, and it includes Raphinha, who distorts everything he is put next to.
 
-Seven from 4.07 is also exactly the kind of number that comes back down. Chupete, the other striker, has the same expected output, 4.21 xG, and one goal from it. Same chances, seven goals against one. Finishing at Niño's rate over 730 minutes is talent, or a hot streak, or both. Barça should not plan on it stopping on Saturday.
+Seven from 4.07 is also exactly the kind of number that comes back down. Chupete, the other striker, has a similar xG total, 4.21, but over 1,025 minutes, and one goal from it. Seven goals against one from a similar total. Finishing at Niño's rate over 730 minutes is talent, or a hot streak, or both. Barça should not plan on it stopping on Saturday.
 
 ![Per-90 matrix for Málaga's four main attackers: Niño leads goals, xG, shots on target and box touches; Larrubia leads dribbles and tackles; Pablo Martínez leads key passes and xA](charts/09-malaga-matrix.png)
-*Málaga's four most-used attackers, LaLiga 26/27, per 90. Minutes in brackets.*
+*Four Málaga attackers pulled for this preview, LaLiga 26/27, per 90. Minutes in brackets.*
 
-Around him, two players do the work. David Larrubia has 36 successful dribbles and 46 tackles in 1,211 minutes, the profile of a winger who carries the ball forward and then chases back for it. He has no goals yet. Pablo Martínez makes 2.97 key passes per 90, the most of the nine attackers in our set, Raphinha included.
+Around him, two players do the work. David Larrubia has 36 successful dribbles and 46 tackles in 1,211 minutes, the profile of a winger who carries the ball forward and then chases back for it. He has no goals yet. Pablo Martínez makes 2.97 key passes per 90, the most of the nine attackers in the set, Raphinha included.
 
 These are the players nobody outside Málaga will write about this weekend. Larrubia in particular is worth watching against Barça's left side.
 
@@ -110,13 +110,13 @@ These are the players nobody outside Málaga will write about this weekend. Larr
 
 The list of absentees is long. Lamine Yamal and Pedri are out with muscle injuries, Frenkie de Jong with a calf problem, Roony Bardghji with a cruciate ligament injury, Xavi Espart with an ankle injury and Hamza Abdelkarim with a thigh problem. Jordi Pesquer is listed as away with a national team, and Andreas Christensen is doubtful with physical discomfort.
 
-The good news is in [FútbolFantasy's](https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona) report: «Marc Bernal y João Cancelo ya están disponibles tras regresar a la convocatoria frente al City» ("Marc Bernal and João Cancelo are now available after returning to the squad against City"). The same report raised the possibility of a rest for Dani Olmo.
+The good news is in [FútbolFantasy's](https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona) report, which said Marc Bernal and João Cancelo are available again after returning to the squad against City. The same report raised the possibility of a rest for Dani Olmo.
 
-Rotation is the real question. Barça beat City on Tuesday and play Real Zaragoza in the Copa next Tuesday, per [beIN Sports](https://www.beinsports.com/es-us/football/copa-del-rey/articles/as%C3%AD-qued%C3%B3-el-sorteo-de-los-dieciseisavos-de-final-de-la-copa-del-rey-2026-12-04). After City, Flick told reporters, in [Barça Blaugranes'](https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city) English version: "There is a long way to go, but we made a big step forwards." His pre-Málaga press conference had not taken place when this was written.
+Rotation is the real question. Barça beat City on Tuesday and play Real Zaragoza in the Copa next Tuesday, per [beIN Sports](https://www.beinsports.com/es-us/football/copa-del-rey/articles/as%C3%AD-qued%C3%B3-el-sorteo-de-los-dieciseisavos-de-final-de-la-copa-del-rey-2026-12-04). After City, Flick said his side had taken a big step forward but still had a long way to go, according to [Barça Blaugranes](https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city). His pre-Málaga press conference had not taken place when this was written.
 
 With two creators out, the goals have to come from somewhere.
 
-![Per-90 matrix for five Barça attackers: Raphinha leads goals, xG and shots on target; Fermín leads key passes alongside Adeyemi; Adeyemi leads box touches, dribbles and big chances missed](charts/10-barca-matrix.png)
+![Per-90 matrix for five Barça attackers: Raphinha leads goals, xG and shots on target; Adeyemi leads key passes, xA, box touches, dribbles and big chances missed, with Fermín close behind on key passes and xA](charts/10-barca-matrix.png)
 *Barça attackers, LaLiga 26/27, per 90. Minutes in brackets. Gabriel Jesus has 308 minutes.*
 
 Raphinha has 21 league goals in 1,117 minutes, from 15.45 xG. He is in the predicted XI. Fermín López has eight goals and six assists in 934 minutes.
@@ -148,9 +148,9 @@ Niño has won 12 of his 29 aerial duels, 41.4 per cent. Cubarsí has won 31 of 4
 
 Pablo Martínez creates more, 2.97 key passes per 90 to Rodri's 1.33. Rodri does almost everything else: 104.4 passes completed per 90 at 94.9 per cent, 6.22 recoveries, and he loses the ball 6.9 times per 90 to Pablo Martínez's 14.2. If Rodri wins the ball back in Málaga's half, Pablo Martínez never gets to pick his pass.
 
-**Larrubia against Barça's left side.** We do not have the numbers for Cancelo or Gerard Martín to make a fair comparison, so this stays in words. Larrubia's 36 dribbles and 46 tackles say he will run at whoever plays left-back and then chase him back down the line. Whoever plays there has to be willing to defend first.
+**Larrubia against Barça's left side.** There are no season numbers for Cancelo or Gerard Martín in this data set to make a fair comparison, so this stays in words. Larrubia's 36 dribbles and 46 tackles say he will run at whoever plays left-back and then chase him back down the line. Whoever plays there has to be willing to defend first.
 
-## Predicted Line-ups: Olmo, Bernal And Cancelo In, Chupete Out
+## Predicted Line-ups: A Back Three For Málaga, Chupete On The Bench
 
 No line-ups have been confirmed. The predicted XIs below are exactly that, predicted.
 
@@ -165,7 +165,7 @@ Málaga are without Carlos Dotor, Julen Lobete and Rafa Garrido. Adam Aznou and 
 
 You start fast and you keep going until half-time. That is where Málaga break: 16 goals conceded between minutes 16 and 45, and in the last three games, six of the 11 they conceded fell in that window. If Barça go in at half-time two goals up, the rotation for Zaragoza makes itself.
 
-You keep the ball off Larrubia's feet. Málaga have 50 per cent of the ball because they can carry it. Counter-press when it is lost, and Málaga's dribbling ends with a shot from outside the box, which is where half their shots come from anyway.
+You keep the ball off Larrubia's feet. Málaga have 50 per cent of the ball because they can carry it. Counter-press when it is lost, and Málaga's dribbling ends with a shot from outside the box, which is where almost half their shots come from anyway.
 
 You make Niño win headers. He wins 41.4 per cent of them; Cubarsí wins 75.6. The danger is Niño on the ground, so the centre-backs stay tight and Rodri screens the pass into him.
 

@@ -314,10 +314,10 @@ if run("07"):
         for k, a, b, t in (("malaga", mi, mo, mt), ("opponents", oi, oo, ot)):
             box[k]["inside"] += a; box[k]["outside"] += b; box[k]["total"] += t
     assert box["malaga"]["total"] == am["shots"] and box["opponents"]["total"] == ac["shots"]
-    # Goals conceded by shot location (for alt text): six-yard box = x <= 5.24 (5.5 m), penalty spot depth = x <= 10.48 (11 m), central = 20.35 <= y <= 79.65
+    # Goals conceded by shot location (for alt text): six-yard box = x <= 5.24 (5.5 m) and 36.5 <= y <= 63.5; depth x <= 12.0 = 12.6 m
     cg = [s for s in conc if s["goal"]]
     conc_goal_loc = dict(goals=len(cg), inside_six_yard=sum(1 for s in cg if s["x_raw"] <= 5.24 and 36.5 <= s["y_raw"] <= 63.5),
-                         central_within_12_6m=sum(1 for s in cg if s["x_raw"] <= 12.0 and 20.35 <= s["y_raw"] <= 79.65))
+                         within_12_6m_of_goal_line=sum(1 for s in cg if s["x_raw"] <= 12.0))
     nino = [s for s in mine if s["player"] == "Adrián Niño"]
     an = agg(nino)
     data = {"chart": "Málaga shots taken and conceded, last three LaLiga matches",
@@ -325,7 +325,7 @@ if run("07"):
             "taken": mine, "conceded": conc, "totals": {"taken": am, "conceded": ac, "nino": an},
             "box_from_match_statistics": box, "conceded_goal_locations": conc_goal_loc,
             "skipped_no_xg": skipped,
-            "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m) and 20.35 <= y_raw <= 79.65 (central)"}
+            "formula": "xg_sum = sum of shot-level xG (differs from the official match xG in 05). Inside/outside box = sum over the three matches of statistics[period=ALL] totalShotsInsideBox / totalShotsOutsideBox (Málaga side by venue); the shot map is used for location only. conceded_goal_locations: x_raw <= 5.24 and 36.5 <= y_raw <= 63.5 (six-yard box); x_raw <= 12.0 (12.6 m from the goal line, any width)"}
     png, dj = P("07", "malaga-shotmaps")
     mc.shots_two([(f"MÁLAGA'S SHOTS\n{am['shots']} shots · {am['goals']} goals", mc.MAL, mc.MAL_TXT, mine),
                   (f"SHOTS MÁLAGA CONCEDED\n{ac['shots']} shots · {ac['goals']} goals", "#c9d1da", TEXT, conc)],
@@ -501,8 +501,8 @@ if run("14"):
     bp = [short(p["player"]["name"]) for p in REF["away"]["players"]]
     mp_ = [short(p["player"]["name"]) for p in REF["home"]["players"]]
     assert REF["away"]["formation"] == "4-3-3" and REF["home"]["formation"] == "3-4-2-1" and not REF["confirmed"]
-    bx = [(6, 34), (20, 9), (20, 25), (20, 43), (20, 59), (31, 14), (31, 34), (31, 54), (42, 10), (44, 34, "up"), (42, 58)]
-    mx = [(99, 34), (86, 55), (86, 34), (86, 13), (75, 63), (75, 44), (75, 24), (75, 5), (65, 46), (65, 22), (58, 34, "up")]
+    bx = [(9, 34), (20, 9), (20, 25), (20, 43), (20, 59), (31, 14), (31, 34), (31, 54), (42, 10), (44, 34, "up"), (42, 58)]
+    mx = [(96, 34), (86, 55), (86, 34), (86, 13), (75, 63), (75, 44), (75, 24), (75, 5), (65, 46), (65, 22), (58, 34, "up")]
     home = [(n_,) + c for n_, c in zip(bp, bx)]
     away = [(n_,) + c for n_, c in zip(mp_, mx)]
     data = {"chart": "Predicted line-ups, not confirmed",

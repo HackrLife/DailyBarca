@@ -22,21 +22,21 @@ xG 2.93 for, 6.99 against. Big chances 6 made, 16 conceded.
 
 Spanish outlets report Funes is on his way out, with reserve-team coach Francis Bravo expected on the bench.
 
-## Post 3/5 · 283 chars · image: charts-x/x-12-nino-cubarsi.png
+## Post 3/5 · 300 chars · image: charts-x/x-12-nino-cubarsi.png
 
 The Málaga player to watch: Adrián Niño, 22.
 
-7 league goals in 730 minutes from 4.07 xG, 15 of his 28 shots on target. Chupete has 4.21 xG and one goal.
+7 league goals in 730 minutes from 4.07 xG, 15 of his 28 shots on target. Chupete has 4.21 xG in 1,025 minutes and one goal.
 
 In the air Niño wins 41.4% of his duels. Cubarsí wins 75.6%. The threat is Niño running into the box on the ground, not crosses.
 
-## Post 4/5 · 337 chars · image: no image
+## Post 4/5 · 341 chars · image: no image
 
 Barça are without Lamine Yamal, Pedri, De Jong, Bardghji, Espart and Abdelkarim. Christensen is doubtful.
 
 → Raphinha: 21 league goals in 1,117 minutes
 → Adeyemi: 2 goals from 6.37 xG, 12 big chances missed
-→ 9 straight wins (all competitions), but 7 games without a clean sheet
+→ 9 straight wins and 7 games without a clean sheet (both all competitions)
 → 6 of 18 league goals conceded came after the 75th minute
 
 ## Post 5/5 · 335 chars · image: charts-x/x-14-predicted-xis.png

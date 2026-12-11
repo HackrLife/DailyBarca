@@ -685,7 +685,7 @@ def goal_card(g, path, line1, line2, data=None, data_path=None, team_col=BARCA):
     return save(fig, path, data, data_path)
 
 
-def hbar_groups(groups, path, line1, line2, size=(12, 8), data=None, data_path=None, note=None):
+def hbar_groups(groups, path, line1, line2, size=(12, 8), data=None, data_path=None, note=None, row_colors=None):
     """Side-by-side horizontal bar panels sharing one player axis.
     groups: [(panel_title, {player: value}, fmt)] ; order from first panel."""
     fig = new_fig(*size)
@@ -700,10 +700,17 @@ def hbar_groups(groups, path, line1, line2, size=(12, 8), data=None, data_path=N
         ys = np.arange(len(order))[::-1]
         v = [vals.get(p, 0) for p in order]
         m = max(v) or 1
-        ax.barh(ys, v, color=[BARCA if x == m else "#6d2343" for x in v], height=0.62)
-        for yy, x in zip(ys, v):
-            ax.text(x + m * 0.03, yy, hu(fmt, x), va="center", fontsize=9.5, fontweight="bold",
-                    color=BARCA_TXT if x == m else DIM)
+        if row_colors:
+            cols_ = [row_colors.get(p, "#55606e") for p in order]
+            ax.barh(ys, v, color=cols_, height=0.62)
+            for yy, x, c in zip(ys, v, cols_):
+                ax.text(x + m * 0.03, yy, hu(fmt, x) if "f}" in fmt else fmt.format(x), va="center", fontsize=9.5,
+                        fontweight="bold", color=BARCA_TXT if c == BARCA else (c if c != "#55606e" else DIM))
+        else:
+            ax.barh(ys, v, color=[BARCA if x == m else "#6d2343" for x in v], height=0.62)
+            for yy, x in zip(ys, v):
+                ax.text(x + m * 0.03, yy, hu(fmt, x), va="center", fontsize=9.5, fontweight="bold",
+                        color=BARCA_TXT if x == m else DIM)
         ax.set_xlim(0, m * 1.35)
         ax.set_ylim(-0.6, len(order) - 0.4)
         ax.set_yticks(ys if gi == 0 else [])

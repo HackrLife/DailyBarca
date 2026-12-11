@@ -14,11 +14,11 @@ Written 10-11 Dec 2026. Inputs: raw/*.json (authority), data.json (exploration o
 
 ## Structure
 
-Displaced opening (Sevilla 6-1 on Monday 7 Dec, then the Funes/Bravo headlines) -> table and form -> how Málaga play (season profile, goal timing) -> last three games (xG, three shapes, shot maps, self-audit) -> Niño and the unsung Málaga players (Larrubia, Pablo Martínez) -> Barça team news and attackers -> head to head -> three duels -> predicted line-ups -> what Barça must do (second person) -> close loops Sevilla.
+Displaced opening (Sevilla 6-1 on Monday 7 Dec, then the Funes/Bravo reports) -> table and form -> how Málaga play (season profile, goal timing) -> last three games (xG, three shapes, shot maps, self-audit) -> Niño and the unsung Málaga players (Larrubia, Pablo Martínez) -> Barça team news and attackers -> head to head -> three duels -> predicted line-ups -> what Barça must do (second person) -> close loops Sevilla.
 
 Thesis: Málaga concede 16 of 34 between minutes 16 and 45 (6 of 11 in that window over the last three); Barça must win the game in that window, keep the ball off Larrubia, make Niño compete in the air, and manage the last 15 (6 of 18 conceded after 75').
 
-Word count (HTML body incl. captions): 2,208. Charts: 14.
+Word count (HTML body incl. captions): 2,183 after round 1. Charts: 14.
 
 ## Charts (preview/charts, 300 dpi, solid #0d1117; data in preview/chart-data/NN-name.json)
 
@@ -36,19 +36,13 @@ Word count (HTML body incl. captions): 2,208. Charts: 14.
 1. Shot-level xG sums v official match xG: conceded 7.27 (shot sum) v 6.99 (match totals); Athletic 3.58 v 3.41. Article uses the match totals in text and says the shot map is for location.
 2. Sample size: three games for the shot maps; nine-player set for the pizza; Niño's 7 goals from 4.07 xG over 730 minutes flagged as a likely overperformance, set against Chupete's 1 goal from 4.21 xG.
 
-## Quotes used (all from sweep.md; every sweep item is SNIPPET, nothing VERIFIED; check on the page before publishing)
+## Quotes (round 1 ruling: no direct quotation ships)
 
-| Quote | Speaker / type | Outlet + link | Sweep |
-|---|---|---|---|
-| "There is a long way to go, but we made a big step forwards." | Hansi Flick, after City | Barça Blaugranes, https://www.barcablaugranes.com/barcelona-uefa-champions-league/140420/hansi-flick-reacts-win-over-man-city | #21 |
-| «El Málaga CF y Funes separan sus caminos... y Bravo asume el cargo de forma interina» | headline | Andalucía Información, https://www.andaluciainformacion.es/malaga/malaga-deportes/malaga-cf-funes-separan-caminos-bravo-asume-cargo-forma-interina/202612091537093560977.html | #25 |
-| «Marc Bernal y João Cancelo ya están disponibles tras regresar a la convocatoria frente al City» | report text | FútbolFantasy, https://www.futbolfantasy.com/laliga/noticias/156972-posibles-alineaciones-y-previa-fantasy-del-malaga-barcelona | #5 |
-
-Translations of the two Spanish quotes are the sweep writer's, given in brackets.
+No page could be opened to confirm wording, so the piece contains no direct quotes. Flick (Barça Blaugranes, sweep #21), Andalucía Información (#25) and FútbolFantasy (#5) are attributed paraphrases with links. The Canal Sur / Funes apology sentence was cut. See fixes-r1.md.
 
 ## Press items paraphrased (attributed and linked)
 
-Funes apologised / relegation chants (Canal Sur, #29); Bravo on the bench (101TV, #26); not yet official (Futeros, #25); Olmo might rest and Chupete at risk of the bench (FútbolFantasy, #13/#14/#39); Zaragoza Copa tie next Tuesday (beIN, #11); Aarón Ochoa out (LiveScore matchday-16 page, #36; not in the match data).
+Bravo on the bench (101TV, #26); not yet official (Futeros, #25); Olmo might rest and Chupete at risk of the bench (FútbolFantasy, #13/#14/#39); Zaragoza Copa tie next Tuesday (beIN, #11); Aarón Ochoa out (LiveScore matchday-16 page, #36; not in the match data).
 
 ## Numbers deliberately not used
 
@@ -72,3 +66,6 @@ Press figures in the sweep; injury expectedEndDate values; pregame average ratin
 - **tags:** Preview, LaLiga, Málaga vs Barca, Adrián Niño, Raphinha, Pau Cubarsí, Rodri, David Larrubia
 - **slug:** malaga-vs-barcelona-match-preview
 - Images: the HTML uses relative charts/NN-name.png; the orchestrator must upload and rewrite src before posting.
+
+## Round 1
+Box-shot counts now come from the match statistics (Málaga 17 of 32 inside; opponents 36 of 43 inside), and the shot map is used for location only. Chart 06 now has a shirt-number key. Full list in fixes-r1.md.

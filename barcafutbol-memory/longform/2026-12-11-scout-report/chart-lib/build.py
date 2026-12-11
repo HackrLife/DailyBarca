@@ -37,13 +37,14 @@ GREY_HI = "#cfd6de"
 # 01 ─ the need ──────────────────────────────────────────────────────────────
 need = sorted(D["barca_st_listed"], key=lambda q: -q["laliga_minutes"])
 lbl = {q["name"]: f'{q["name"]} ({q["age_on_2026_12_11"]})' for q in need}
-groups = [("LaLiga minutes", {lbl[q["name"]]: q["laliga_minutes"] for q in need}, "{:.0f}"),
+groups = [("LaLiga minutes", {lbl[q["name"]]: q["laliga_minutes"] for q in need}, "{:,.0f}"),
           ("LaLiga goals", {lbl[q["name"]]: q["laliga_goals"] for q in need}, "{:.0f}"),
           ("LaLiga xG", {lbl[q["name"]]: q["laliga_xG"] for q in need}, "{:.2f}")]
 p, dp = out("01-the-need")
 sc.SUB = "Every player listed as a striker (ST) in Barça's squad · LaLiga 2026/27 · data pulled 10 Dec 2026"
 sc.hbar_groups(groups, p, "WHO PLAYS NO.9 FOR BARÇA?", "Four players carry the ST tag. One of them does the scoring",
                size=(12.5, 6.2), note="Raphinha is listed LW and ST · age as of 11 Dec 2026 in brackets",
+               row_colors={lbl["Raphinha"]: sc.RAPH, lbl["Gabriel Jesus"]: sc.JESUS},
                data=meta({"rows": need, "src": "raw/team-2817-squad.json (positionsDetailed, dateOfBirthTimestamp); raw/team-2817-playerStatistics-laliga.json (minutesPlayed, goals, expectedGoals)"}),
                data_path=dp)
 
@@ -134,8 +135,8 @@ groups = [("xG per 90", {rl[s["season"]]: s["xG_p90"] for s in ss}, "{:.2f}"),
 groups[3] = ("Goals below xG", {k: abs(v) for k, v in groups[3][1].items()}, "{:.2f}")
 p, dp = out("09-three-seasons")
 sc.SUB = "Thom van Bergen · FC Groningen · Eredivisie league games only · 24/25, 25/26, 26/27 (to 4 Dec 2026)"
-sc.hbar_groups(groups, p, "THREE EREDIVISIE SEASONS", "The chances have climbed every year. The finishing has lagged every year",
-               size=(13, 5.6), note="Goals below xG = xG minus goals (he scored fewer than his xG in all three seasons)",
+sc.hbar_groups(groups, p, "HIS LAST THREE EREDIVISIE SEASONS", "The chances have climbed every year. The finishing has lagged every year",
+               size=(13, 5.6), note="Goals below xG = xG minus goals (fewer goals than xG in all three) · 2022/23 (12 apps, 361 min, no xG) not shown",
                data=meta({"seasons": ss, "src": "raw/player-1413536-career-ratings-lastMatches.json:items[0].careerStatistics[VriendenLoterij Eredivisie]"}),
                data_path=dp)
 
@@ -195,7 +196,7 @@ rk = {"aerialWonPct": ("Aerial duels won %", "{:.1f}%"), "groundWonPct": ("Groun
 prow = [(rk[k][0], sc.hu(rk[k][1].replace("%", ""), vb[k]) + ("%" if "%" in rk[k][1] else ""), D["vb_pool_pct"][k]) for k, _ in dv.RISK]
 p, dp = out("11-risks")
 sc.SUB = POOL_SUB
-sc.pct_bars(prow, p, "WHERE HE FALLS SHORT", "Van Bergen's weaker numbers against the 133-striker pool",
+sc.pct_bars(prow, p, "WHERE HE FALLS SHORT", "Five numbers to worry about, with ground duels and key passes for contrast",
             note="Percentile: share of the other 132 strikers he beats, ties count half · 'fewer is better' metrics inverted",
             size=(12.5, 7.8),
             data=meta({"metrics": [{"metric": k, "inverted": inv, "value": round(vb[k], 3), "percentile": D["vb_pool_pct"][k],

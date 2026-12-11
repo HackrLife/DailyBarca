@@ -52,7 +52,7 @@
       "laliga_starts": 0,
       "laliga_goals": 0,
       "laliga_penaltyGoals": 0,
-      "laliga_xG": 0
+      "laliga_xG": 0.0
     },
     {
       "id": 1539491,
@@ -69,7 +69,7 @@
       "laliga_starts": 0,
       "laliga_goals": 0,
       "laliga_penaltyGoals": 0,
-      "laliga_xG": 0
+      "laliga_xG": 0.0
     }
   ],
   "src": "raw/team-2817-squad.json (positionsDetailed, dateOfBirthTimestamp); raw/team-2817-playerStatistics-laliga.json (minutesPlayed, goals, expectedGoals)"
