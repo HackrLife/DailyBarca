@@ -1,4 +1,4 @@
-# The Week Barça Answered the Big-Team Question: The Five Best Reads
+# Barça beat City and Málaga in one week. The five best reads on the big-team question
 
 **Standfirst:** Manchester City beaten, Málaga swept aside, and an October doubt put on trial. The week's best Barça writing, from an analytics column to a City fan's lament, read and tested against the numbers
 
@@ -21,13 +21,13 @@ https://www.espn.co.uk/football/story/_/id/50717378/champions-league-arsenal-bar
 
 O'Hanlon goes through the Champions League contenders and gives each one a single weakness. Barça's comes as a question in the heading of its section: does it work against good teams? He takes the attack seriously. The piece projects Barça's scoring rate over a full league season and sets it beside the best totals in the Big Five leagues. He accepts that a leaky defence is a fair price for that against ordinary opponents, where the gap in talent covers the risk.
 
-The trouble starts when the talent evens out. The piece cites the record against PSG, Real Madrid and Atlético, and says that in two of those games Barça were not unlucky but "outplayed". His sentence on the trade-off is the one to keep: "The trade-offs certainly seem worth it when you're the better team, but it's less clear once the talent starts to even out." Then he leaves it hanging, which is the honest thing to do on the day of the City match: "Were those matches just a blip or a sign of an inherent weakness to Barça's lopsided approach?"
+The trouble starts against the best. The piece cites the record against PSG, Real Madrid and Atlético, and says Barça were "outplayed" in two of them, by PSG and Real Madrid. His sentence on the trade-off is the one to keep: "The trade-offs certainly seem worth it when you're the better team, but it's less clear once the talent starts to even out." Then he leaves it hanging, which is the honest thing to do on the day of the City match: "Were those matches just a blip or a sign of an inherent weakness to Barça's lopsided approach?"
 
 It is the best piece on this list because it asks the question the week then had to answer.
 
 **The BarcaFutbol number.** Take the four opponents that count as elite this season: PSG, Real Madrid, Atlético and City. Barça have now played them 5 times. They won 3 and lost 2. Goals: 9 scored, 9 conceded. All three wins were by a single goal.
 
-On Tuesday Barça had 1.34 expected goals to City's 0.82 and 16 shots to 8. That is a better team, not a lucky one. But City hit the woodwork twice. For now the answer to O'Hanlon's question leans towards blip. Over a season, a goal difference of zero against the best is a warning, not a reply.
+On Tuesday Barça had 1.34 expected goals to City's 0.82 and 16 shots to 8. That is the better team on the night, though not a comfortable one: City hit the woodwork twice and Joan García had to make 5 saves. For now the answer to O'Hanlon's question leans towards blip. Over a season, a goal difference of zero against the best is a warning, not a reply.
 
 ---
 
@@ -36,13 +36,13 @@ On Tuesday Barça had 1.34 expected goals to City's 0.82 and 16 shots to 8. That
 **"Barcelona vs Manchester City: The tactics board - Flick's left-side plan and Raphinha's strike sink Maresca"** — GOAL — Moataz Elgammal — published after the match (exact date not shown on the page)
 https://www.goal.com/en/news/barcelona-vs-manchester-city-the-tactics-board-flick-s-left-side-plan-and-raphinha-s-strike-sink-maresca/blt5038e2be7b353bdc
 
-The most useful match analysis of the week, because it draws the shapes instead of describing the mood. Elgammal's Barça is lopsided by design. Rodri and Olmo sat at the base, Fermín played as the No. 10, Raphinha went up front, and the two full-backs did different jobs. Koundé held his position on the right. Gerard Martín pushed up on the left, and that flank became the main way into City's half.
+The most useful match analysis of the week, because it explains the shapes instead of describing the mood. Elgammal's Barça is lopsided by design. Rodri and Olmo sat at the base, Fermín played as the No. 10, Raphinha went up front, and the two full-backs did different jobs. Koundé held his position on the right. Gerard Martín pushed up on the left, and that flank became the main way into City's half.
 
-The piece is just as clear about City. Most of their danger came from dead balls, including the equaliser, and Maresca's changes after the break made them a better side. Elgammal is not writing a victory lap. His verdict is balanced. Barça "were the better team for long spells despite missing three key players, and García's saves outweighed his part in the equaliser." And his summary works as a headline in its own right: "Barcelona won the ground battle and City won the air."
+He is just as clear-eyed about the visitors. In his account City threatened mainly from set pieces, the equaliser among them, and improved once Maresca changed things at half-time. Elgammal is not writing a victory lap. His verdict is balanced. Barça "were the better team for long spells despite missing three key players, and García's saves outweighed his part in the equaliser." (García there is the goalkeeper, Joan.) And his summary works as a headline in its own right: "Barcelona won the ground battle and City won the air."
 
 **The BarcaFutbol number.** His summary checks out, and the air was the bigger gap. On the ground Barça won 44 of 85 duels, a narrow edge. In the air they won 2 of 10, a rout.
 
-The left-side plan is harder to see in the numbers. Against City, Martín made 0 key passes and attempted 0 crosses. He won 8 duels, which is a defender's night. His push forward pulled City across and made space for others. Duel and pass counts cannot measure that. Four days later, against a side that let him run, he made 6 key passes, the most on the pitch, and set up Fermín's headed second goal. The plan was there both nights. Only one of them was easy to count.
+The left-side plan is harder to see in the numbers. Against City, Martín made 0 key passes and attempted 0 crosses. He won 8 duels, which is a defender's night. His average position was higher than Koundé's, so the push forward was real. If it pulled City across and made space for others, duel and pass counts cannot show it. Four days later, against a weaker side, he made 6 key passes, the most on the pitch, and set up Fermín's headed second goal. The plan was there both nights. Only one of them was easy to count.
 
 ---
 
@@ -53,13 +53,13 @@ https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260821/fermin-ol
 
 Barça's midfield debate has often been framed as either-or: Fermín or Olmo, never both. Polo's contracrónica argues that Flick has settled it. On Tuesday he started them together. Olmo dropped deeper to sit beside Rodri and Fermín played just behind Raphinha. Polo reports that Flick tried the pairing in the final training session, liked it, and kept faith with it ahead of a Gavi in good form.
 
-His case rests on Olmo, whose technique, Polo argues, let him play as an interior from deeper than usual without losing his effect on the game. Polo frames the result as a reality check for the doubters. When the demands are highest, he writes, "todos los jugadores de calidad, y a estos dos les sobra, son importantes cuando la exigencia es total". In other words, quality players matter most when the stakes are highest, and these two have quality to spare. His conclusion is blunt: "Conclusión final: Olmo y Fermín son compatibles juntos y Flick la clavó al ponerlo en práctica." Flick got it right.
+His case rests on Olmo, whose technique, Polo argues, let him play as an interior from deeper than usual without losing his effect on the game. Polo frames the result as a reality check for the doubters. When the demands are highest, he writes, "todos los jugadores de calidad, y a estos dos les sobra, son importantes cuando la exigencia es total". In other words, quality players are important when the demands are total, and these two have quality to spare. His conclusion is blunt: "Conclusión final: Olmo y Fermín son compatibles juntos y Flick la clavó al ponerlo en práctica." Flick got it right.
 
 **The BarcaFutbol number.** Against City the pairing produced both goals. Fermín scored the first and made 3 key passes. Olmo laid on Raphinha's winner and created 2 big chances.
 
 Then came the second test. Flick started all 11 again at Málaga, and the two were even better. Fermín scored twice in 58 minutes from 5 shots worth 1.22 expected goals. Olmo had 141 touches, more than anyone on the pitch, and completed 113 of 116 passes.
 
-The audit: Málaga are bottom of the table and still without a league win after 16 games. Saturday doesn't prove Polo right. City does. Saturday only shows the pairing was no one-off. And the cost of it has a name. Gavi, the player Polo says was left out in good form, got 16 minutes at Málaga, coming on for Raphinha. A coach who has found his midfield does not rotate it lightly, which is exactly the worry of the next piece.
+The audit: Málaga are bottom of the table and still without a league win after 16 games. Saturday doesn't prove Polo right, and neither does one night against City. Together they show the pairing was no one-off. And the cost of it has a name. Gavi, the player Polo says was left out in good form, got 16 minutes at Málaga, coming on for Raphinha. A coach who has found his midfield does not rotate it lightly, which is exactly the worry of the next piece.
 
 ---
 
@@ -70,30 +70,30 @@ https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140221/hansi-fli
 
 Shah zooms out from City to the whole project, and he starts by defending the defence. Given how little the club has spent and how much it relies on La Masia, he says, Flick's back line gets less credit than it deserves. The piece uses league goals-against figures to make the case. Then comes the ledger. On one side, what works: the summer signings (Rodri, Adeyemi, Gordon, Jesus and Cancelo), the attack, and the academy. On the other, what needs work: more rotation to cut the injury count, more caution in the closing minutes, and one specific gap in the squad.
 
-His verdict on the back line is fair: "I think Barca under Flick are still good in defence, but not excellent, which is what we should be striving for." His prescription is just as direct: "Barcelona should have signed a left-footed center-back in the summer when the Julian Alvarez deal didn’t go ahead." He never quite explains why a failed move for a striker should have led to a centre-back. Presumably the money was freed up, but he doesn't say so. The point stands anyway.
+His verdict on the back line is fair: "I think Barca under Flick are still good in defence, but not excellent, which is what we should be striving for." His prescription is just as direct: "Barcelona should have signed a left-footed center-back in the summer when the Julian Alvarez deal didn’t go ahead." The jump from a striker who never arrived to a centre-back who should have is left for the reader to make. The point stands anyway.
 
-**The BarcaFutbol number.** Good but not excellent is exactly what the table says. After Málaga, Barça have conceded 18 goals in 17 league games. Real Madrid have conceded 14, and Athletic Club and Espanyol 16 each, all having played fewer matches.
+**The BarcaFutbol number.** Good but not excellent is exactly what the table says. After Málaga, Barça have conceded 18 goals in 17 league games. That is just over one a game: level with Athletic Club and Espanyol (16 in 15) and well behind Real Madrid (14 in 16). Second-best in the league, and still a goal a game.
 
 Even the 6-0 had holes. The bottom side created 3 big chances, missed all 3, hit the woodwork once, and finished on 1.00 expected goals. A clean sheet, but not a closed door.
 
-On rotation, Flick met Shah halfway. He started the same eleven four days after City, but took Rodri off at half-time and Fermín, Gordon and Eric García off just before the hour. The signings Shah praised then did the rest. Cancelo set up Jesus's first goal, Adeyemi his second, and Balde found Adeyemi for the sixth.
+On rotation, Flick met Shah halfway. He started the same eleven four days after City, but took Rodri off at half-time and Fermín, Gordon and Eric García off just before the hour. The signings and academy players Shah praised then did the rest. Cancelo set up Jesus's first goal, Adeyemi his second, and Balde, from La Masia, found Adeyemi for the sixth.
 
 ---
 
-## The View From the Other Dressing Room
+## The View From the Other End
 
 **"What this Manchester City side isn't stood out against Barcelona"** — Esteemed Kompany (Manchester City fan site, via Yahoo Sports; no individual byline shown) — 10 December 2026
 https://sports.yahoo.com/soccer/articles/manchester-city-side-isn-t-060000631.html
 
 Every compilation needs one piece written by the people who lost. This one is honest and a little painful. The writer argues that Tuesday showed a gap in technical quality, above all in the first half, when Barça's midfield of Rodri, Olmo and Fermín was simply better on the ball than City's. The conclusion goes beyond one night. Maresca's squad, the piece says, is not built for a possession game: "This City squad isn't built for that."
 
-The interesting part is the alternative. City's best spell, the writer notes, came when they stopped trying to out-pass Barça and started pressing and winning duels. Maresca, the piece suggests, should build around that. It is generous to Barça without saying so. And there is an irony in Rodri, a former City midfielder, being one of the three who made the point for him.
+The interesting part is the alternative. In the writer's telling, City only looked like themselves once they gave up the passing contest and went after the ball, and that, rather than possession, is what Maresca has to work with. It is generous to Barça without saying so. And there is an irony in Rodri, a former City midfielder, being one of the three who made the writer's point.
 
 **The BarcaFutbol number.** Split the match at half-time and the writer's two halves appear. In the first, Barça had 10 shots to City's 2, and 0.79 expected goals to 0.13. In the second, the shots were level at 6 each, City edged the expected goals 0.69 to 0.55, and they won 54% of the duels.
 
 Look at what did not change: possession. Barça had 58% before the break and 57% after it. City got back into the game without getting more of the ball. They did it by contesting it, which is exactly the writer's point.
 
-So the City writer is right about his own team. The worry for us is the second half. City were the better side after the break, and the one moment that decided the night still belonged to Olmo and Raphinha.
+So the City writer is right about their own team. The worry for us is the second half. City had the better of the second half, and the one moment that decided the night still belonged to Olmo and Raphinha.
 
 ---
 

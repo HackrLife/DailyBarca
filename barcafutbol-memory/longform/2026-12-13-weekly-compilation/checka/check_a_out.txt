@@ -1,0 +1,125 @@
+0 | City lineups used are post-match: statistics.json lineups == lineups.json (review pull) | PASS | equal | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json vs lineups.json; runs-review.md
+0 | fresh-match-lineups.json is the PRE-match (7 Dec) file, not used | PASS | differs from post-match lineups (preview file) | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/runs.md
+0 | City meta is finished match | PASS | finished | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/meta.json
+0 | Málaga meta is finished match | PASS | finished | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+0 | Barça played Málaga as away team | PASS | FC Barcelona | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+1 | Lost 4-2 to PSG, in October (PSG home => Paris) | PASS | Paris Saint-Germain 4-2 FC Barcelona 2026-10-20 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json lastMatches[16938793]
+2 | five days later | PASS | 5 days (20 Oct -> 25 Oct) | same, lastMatches 16938793/16421080
+3 | Real Madrid won 2-1 at our place | PASS | FC Barcelona 1-2 Real Madrid | same, lastMatches[16421080]
+4 | No Lamine, no Pedri, no De Jong v City | PASS | [('Frenkie de Jong', 'missing'), ('Lamine Yamal', 'missing'), ('Pedri', 'missing')] | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json home.missingPlayers
+5 | Barça won 2-1 v City | PASS | 2-1 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/meta.json
+6 | Same eleven at Málaga (11/11) | PASS | overlap 11/11 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json + /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json
+7 | La Rosaleda | PASS | La Rosaleda | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+8 | Won 6-0 at Málaga | PASS | 0-6 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+9 | Fermín scored two at Málaga | PASS | 2 goals | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json incidents/lineups
+10 | Jesus came off the bench and scored two | PASS | substitute=True, goals=2 | same
+11 | Played the four elite opponents 5 times this season | PASS | 5: [('Paris Saint-Germain', (4, 2), 'FC Barcelona'), ('FC Barcelona', (1, 2), 'Real Madrid'), ('Atlético Madrid', (1, 2), 'FC Barcelona'), ('FC Barcelona', (2, 1), 'Atlético Madrid'), ('FC Barcelona', (2, 1), 'Manchester City')] | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json lastMatches (season from Jul 2026)
+12 | Won 3, lost 2 | PASS | W3 L2 | derived, same 5
+13 | 9 scored, 9 conceded | PASS | 9-9 | derived
+14 | All three wins by a single goal | PASS | [1, 1, 1] | derived
+15 | xG 1.34 v 0.82 | PASS | 1.34/0.82 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json ALL expectedGoals
+16 | 16 shots to 8 | PASS | 16/8 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json ALL totalShotsOnGoal
+17 | City hit the woodwork twice | PASS | 2 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json ALL hitWoodwork
+18 | "On Tuesday" = City match day | PASS | Tuesday 08 Dec 21:00 CET | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/meta.json startTimestamp
+19 | Goal difference of zero against the best | PASS | 0 | derived
+20 | ESPN piece "on the day of the City match" (8 Dec) | PASS | sweep #1 date 8 Dec 2026; match 2026-12-08 | sweep.md #1 + meta.json
+21 | Ground duels 44 of 85 | PASS | 44/85 (52%) | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json ALL groundDuelsPercentage
+22 | Aerial duels 2 of 10 | PASS | 2/10 (20%) | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json ALL aerialDuelsPercentage
+23 | Martín 0 key passes v City | PASS | 0 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json home Gerard Martín keyPass (absent)
+24 | Martín 0 crosses attempted v City | PASS | 0 | same, totalCross
+25 | Martín won 8 duels v City | PASS | 8 | same, duelWon
+26 | "Four days later" (8 Dec -> 12 Dec) | PASS | 4 calendar days (3d 21.5h) | both meta.json
+27 | Martín 6 key passes at Málaga | PASS | 6 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json lineups.away Gerard Martín
+28 | ... the most on the pitch | PASS | max 6; next ('Karim Adeyemi', 5) | same, both teams
+29 | Martín set up Fermín's headed second goal | PASS | 33' assist Gerard Martín, bodyPart head, 0-2 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/incidents + shotmap
+30 | v City: Fermín scored the first | PASS | [(78, 'Raphinha', 'Dani Olmo'), (34, 'Fermín López', None)] | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json
+31 | Fermín 3 key passes v City | PASS | 3 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json Fermín keyPass
+32 | Olmo laid on Raphinha's winner | PASS | 78' Raphinha assist Dani Olmo | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json
+33 | Olmo 2 big chances created v City | PASS | 2 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json Olmo bigChanceCreated
+34 | "pairing produced both goals" (Fermín goal + Olmo assist) | PASS | 2 Barça goals | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json
+35 | Started all 11 again | PASS | 11/11 | see #6
+36 | Fermín 58 minutes at Málaga | PASS | 58 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.away Fermín
+37 | Fermín 5 shots | PASS | lineup 5, shotmap 5 | lineups + shotmap
+38 | Fermín 1.22 xG | PASS | 1.216 / shotmap sum 1.2160 | same
+39 | Olmo 141 touches | PASS | 141 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.away Olmo touches
+40 | ... more than anyone on the pitch | PASS | next ('Pau Cubarsí', 121) | both teams
+41 | Olmo 113 of 116 passes | PASS | 113/116 | same
+42 | Málaga bottom of the table | PASS | pos 20 of 20 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json standings.tables[0]
+43 | Málaga without a league win after 16 games | PASS | P16 W0 D5 L11 | same
+44 | standings are post-Málaga (Barça P17 incl. 6-0) | PASS | 17 | same
+45 | Gavi 16 minutes at Málaga | PASS | 16 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.away Gavi
+46 | Gavi came on for Raphinha | PASS | 74' for Raphinha | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/incidents substitution
+47 | Barça conceded 18 in 17 league games | PASS | 18 in 17 | standings
+48 | Real Madrid conceded 14 | PASS | 14 in 16 | standings
+49 | Athletic and Espanyol 16 each | PASS | Ath 16 in 15, Esp 16 in 15 | standings
+50 | "all having played fewer matches" | PASS | 16,15,15 | standings
+51 | Only those three teams have conceded fewer than 18 in total | PASS | [('Real Madrid', 14, 16), ('Athletic Club', 16, 15), ('Espanyol', 16, 15)] | standings
+52 | Implied comparison holds per game (Athletic/Espanyol concede fewer per game than Barça) | FAIL | Barça 1.059/game; teams better per game: [('Real Madrid', 0.875)]; Athletic 1.067, Espanyol 1.067 | standings, derived
+53 | Málaga 3 big chances | PASS | 3 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics ALL bigChanceCreated
+54 | missed all 3 | PASS | missed 3, scored 0 | bigChanceMissed/Scored
+55 | Málaga hit the woodwork once | PASS | 1 | hitWoodwork
+56 | Málaga 1.00 xG | PASS | 1.00 | expectedGoals
+57 | Clean sheet | PASS | 0 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+58 | Rodri off at half-time | PASS | [(46, 'Rodri', 'Marc Bernal')] | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/incidents substitutions
+59 | Fermín, Gordon and Eric García off just before the hour (58') | PASS | ['Anthony Gordon', 'Eric García', 'Fermín López'] | same
+60 | Cancelo set up Jesus's first goal | PASS | [(76, 'João Cancelo'), (80, 'Karim Adeyemi')] | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/incidents goals
+61 | Adeyemi set up his second | PASS | see above | same
+62 | Balde found Adeyemi for the sixth | PASS | 85' Karim Adeyemi assist Alejandro Balde | same
+63 | "four days after City" (same eleven) | PASS | see #26 | 
+64 | 1st half Barça 10 shots | PASS | 1ST totalShotsOnGoal home=10 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 1ST totalShotsOnGoal
+65 | City 2 | PASS | 1ST totalShotsOnGoal away=2 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 1ST totalShotsOnGoal
+66 | 1st half xG 0.79 | PASS | 1ST expectedGoals home=0.79 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 1ST expectedGoals
+67 | v 0.13 | PASS | 1ST expectedGoals away=0.13 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 1ST expectedGoals
+68 | 2nd half shots 6 each (home) | PASS | 2ND totalShotsOnGoal home=6 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND totalShotsOnGoal
+69 | (away) | PASS | 2ND totalShotsOnGoal away=6 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND totalShotsOnGoal
+70 | City 2nd-half xG 0.69 | PASS | 2ND expectedGoals away=0.69 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND expectedGoals
+71 | Barça 0.55 | PASS | 2ND expectedGoals home=0.55 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND expectedGoals
+72 | City won 54% of 2nd-half duels | PASS | 2ND duelWonPercent away=54% | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND duelWonPercent
+73 | possession 58% before break | PASS | 1ST ballPossession home=58% | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 1ST ballPossession
+74 | 57% after | PASS | 2ND ballPossession home=57% | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND ballPossession
+75 | Rodri, Olmo, Fermín midfield v City (all started) | PASS | all in XI | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json
+76 | Decisive moment belonged to Olmo and Raphinha (78' winner) | PASS | see #32 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json
+77 | Five games v the best, level on goals, last three won | PASS | last3 ['2026-11-08', '2026-12-02', '2026-12-08'] won=[True, True, True] | derived
+78 | Lamine is still out (Málaga) | PASS | missing | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.away.missingPlayers
+79 | Next: Real Zaragoza v Barça, Copa del Rey | PASS | Real Zaragoza v FC Barcelona (Copa del Rey) | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json nextMatches[0]
+80 | Tuesday night (CET) | PASS | Tue 15 Dec 21:00 CET | same startTimestamp
+81 | Wednesday morning in Sydney | PASS | Wed 16 Dec 07:00 AEDT | same
+82 | "Saturday" = Málaga match day | PASS | Sat 12 Dec 18:30 CET / Sun 04:30 Syd | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+100 | Title exact in sweep: Drawbacks for every Champions League favorite: From Arsenal  | PASS | found | sweep.md
+101 | Quote substring of sweep: "outplayed" | PASS | found | sweep.md
+102 | Quote substring of sweep: "The trade-offs certainly seem worth it when you're the better team, bu" | PASS | found | sweep.md
+103 | Quote substring of sweep: "Were those matches just a blip or a sign of an inherent weakness to Ba" | PASS | found | sweep.md
+104 | Title exact in sweep: Barcelona vs Manchester City: The tactics board - Flick's le | PASS | found | sweep.md
+105 | Quote substring of sweep: "were the better team for long spells despite missing three key players" | PASS | found | sweep.md
+106 | Quote substring of sweep: "Barcelona won the ground battle and City won the air." | PASS | found | sweep.md
+107 | Title exact in sweep: Fermín y Olmo callan bocas y dan la razón a Flick | PASS | found | sweep.md
+108 | Quote substring of sweep: "todos los jugadores de calidad, y a estos dos les sobra, son important" | PASS | found | sweep.md
+109 | Quote substring of sweep: "Conclusión final: Olmo y Fermín son compatibles juntos y Flick la clav" | PASS | found | sweep.md
+110 | Title exact in sweep: Barcelona under Hansi Flick: Europe's most exciting attack a | PASS | found | sweep.md
+111 | Quote substring of sweep: "I think Barca under Flick are still good in defence, but not excellent" | PASS | found | sweep.md
+112 | Quote substring of sweep: "Barcelona should have signed a left-footed center-back in the summer w" | PASS | found | sweep.md
+113 | Title exact in sweep: What this Manchester City side isn't stood out against Barce | PASS | found | sweep.md
+114 | Quote substring of sweep: "This City squad isn't built for that." | PASS | found | sweep.md
+115 | #1 author/outlet/URL match sweep (Ryan O'Hanlon, ESPN) | PASS | ok | sweep.md ### 1
+116 | #1 date (8 Dec 2026) in sweep block | PASS | ok | sweep.md ### 1
+117 | #1 quote in correct block and in clean: outplayed | PASS | ok | sweep.md ### 1
+118 | #1 quote in correct block and in clean: The trade-offs certainly seem worth it when you're | PASS | ok | sweep.md ### 1
+119 | #1 quote in correct block and in clean: Were those matches just a blip or a sign of an inh | PASS | ok | sweep.md ### 1
+120 | #3 author/outlet/URL match sweep (Moataz Elgammal, GOAL) | PASS | ok | sweep.md ### 3
+121 | #3 quote in correct block and in clean: were the better team for long spells despite missi | PASS | ok | sweep.md ### 3
+122 | #3 quote in correct block and in clean: Barcelona won the ground battle and City won the a | PASS | ok | sweep.md ### 3
+123 | #4 author/outlet/URL match sweep (Fernando Polo, Mundo Deportivo) | PASS | ok | sweep.md ### 4
+124 | #4 date (09/12/2026) in sweep block | PASS | ok | sweep.md ### 4
+125 | #4 quote in correct block and in clean: todos los jugadores de calidad, y a estos dos les  | PASS | ok | sweep.md ### 4
+126 | #4 quote in correct block and in clean: Conclusión final: Olmo y Fermín son compatibles ju | PASS | ok | sweep.md ### 4
+127 | #6 author/outlet/URL match sweep (Aaditya Shah, Barca Blaugranes) | PASS | ok | sweep.md ### 6
+128 | #6 date (9 Dec 2026) in sweep block | PASS | ok | sweep.md ### 6
+129 | #6 quote in correct block and in clean: I think Barca under Flick are still good in defenc | PASS | ok | sweep.md ### 6
+130 | #6 quote in correct block and in clean: Barcelona should have signed a left-footed center- | PASS | ok | sweep.md ### 6
+131 | #13 author/outlet/URL match sweep (Esteemed Kompany, Esteemed Kompany) | PASS | ok | sweep.md ### 13
+132 | #13 date (10 Dec 2026) in sweep block | PASS | ok | sweep.md ### 13
+133 | #13 quote in correct block and in clean: This City squad isn't built for that. | PASS | ok | sweep.md ### 13
+134 | No mention of sofascore | PASS | absent | clean.md
+135 | No mention of dkostanjsak | PASS | absent | clean.md
+136 | No mention of nealgardner | PASS | absent | clean.md
+137 | No mention of robypoto | PASS | absent | clean.md
