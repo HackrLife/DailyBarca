@@ -55,7 +55,7 @@ Fifteen of the 21 came from inside the box, and all six goals did. The 41 touche
 
 ## Three Before the Break: The First-Half Column
 
-The consequence first: by half-time Barça had 2.38 xG to Málaga's 0.29 and a three-goal lead. Here is how the line got there.
+The consequence first: by half-time Barça had 2.38 xG to Málaga's 0.29 and a three-goal lead. Here is how they built it.
 
 ![Cumulative xG race: Barcelona's line climbs in steps through both halves to 4.41 with six goal markers, Málaga's stays near zero until a jump after the hour and finishes at 1.00](charts/02-xg-race.png)
 *Cumulative xG race. Málaga 0-6 Barcelona, LaLiga 26/27, round 16, 12 Dec 2026.*
