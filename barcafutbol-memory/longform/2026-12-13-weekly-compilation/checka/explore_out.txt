@@ -1,0 +1,344 @@
+===== CITY
+('ALL', 'ballPossession') ('58%', '42%', 58, 42, None, None)
+('ALL', 'expectedGoals') ('1.34', '0.82', 1.34, 0.82, None, None)
+('ALL', 'bigChanceCreated') ('4', '3', 4, 3, None, None)
+('ALL', 'totalShotsOnGoal') ('16', '8', 16, 8, None, None)
+('ALL', 'goalkeeperSaves') ('5', '4', 5, 4, None, None)
+('ALL', 'cornerKicks') ('5', '4', 5, 4, None, None)
+('ALL', 'fouls') ('14', '18', 14, 18, None, None)
+('ALL', 'passes') ('556', '402', 556, 402, None, None)
+('ALL', 'totalTackle') ('18', '23', 18, 23, None, None)
+('ALL', 'freeKicks') ('18', '14', 18, 14, None, None)
+('ALL', 'yellowCards') ('0', '2', 0, 2, None, None)
+('ALL', 'avgRating') ('7.10', '6.75', 7.1, 6.75, None, None)
+('ALL', 'shotsOnGoal') ('6', '6', 6, 6, None, None)
+('ALL', 'expectedGoalsOnTarget') ('1.77', '1.49', 1.77, 1.49, None, None)
+('ALL', 'hitWoodwork') ('0', '2', 0, 2, None, None)
+('ALL', 'shotsOffGoal') ('6', '2', 6, 2, None, None)
+('ALL', 'blockedScoringAttempt') ('4', '0', 4, 0, None, None)
+('ALL', 'totalShotsInsideBox') ('13', '6', 13, 6, None, None)
+('ALL', 'totalShotsOutsideBox') ('3', '2', 3, 2, None, None)
+('ALL', 'bigChanceScored') ('2', '1', 2, 1, None, None)
+('ALL', 'bigChanceMissed') ('2', '2', 2, 2, None, None)
+('ALL', 'accurateThroughBall') ('2', '1', 2, 1, None, None)
+('ALL', 'touchesInOppBox') ('20', '20', 20, 20, None, None)
+('ALL', 'fouledFinalThird') ('3', '1', 3, 1, None, None)
+('ALL', 'offsides') ('2', '2', 2, 2, None, None)
+('ALL', 'accuratePasses') ('491', '339', 491, 339, None, None)
+('ALL', 'throwIns') ('13', '17', 13, 17, None, None)
+('ALL', 'finalThirdEntries') ('42', '30', 42, 30, None, None)
+('ALL', 'finalThirdPhaseStatistic') ('88/115 (77%)', '46/70 (66%)', 88, 46, 115, 70)
+('ALL', 'accurateLongBalls') ('18/44 (41%)', '26/52 (50%)', 18, 26, 44, 52)
+('ALL', 'accurateCross') ('0/7 (0%)', '2/12 (17%)', 0, 2, 7, 12)
+('ALL', 'duelWonPercent') ('48%', '52%', 48, 52, None, None)
+('ALL', 'dispossessed') ('9', '7', 9, 7, None, None)
+('ALL', 'groundDuelsPercentage') ('44/85 (52%)', '41/85 (48%)', 44, 41, 85, 85)
+('ALL', 'aerialDuelsPercentage') ('2/10 (20%)', '8/10 (80%)', 2, 8, 10, 10)
+('ALL', 'dribblesPercentage') ('9/23 (39%)', '4/15 (27%)', 9, 4, 23, 15)
+('ALL', 'wonTacklePercent') ('61%', '61%', 11, 14, 18, 23)
+('ALL', 'interceptionWon') ('7', '5', 7, 5, None, None)
+('ALL', 'ballRecovery') ('54', '53', 54, 53, None, None)
+('ALL', 'totalClearance') ('21', '17', 21, 17, None, None)
+('ALL', 'errorsLeadToShot') ('2', '0', 2, 0, None, None)
+('ALL', 'goalsPrevented') ('0.49', '-0.23', 0.4879, -0.228, None, None)
+('ALL', 'diveSaves') ('2', '2', 2, 2, None, None)
+('ALL', 'highClaims') ('0', '1', 0, 1, None, None)
+('ALL', 'punches') ('0', '3', 0, 3, None, None)
+('ALL', 'goalKicks') ('6', '9', 6, 9, None, None)
+('1ST', 'ballPossession') ('58%', '42%', 58, 42, None, None)
+('1ST', 'expectedGoals') ('0.79', '0.13', 0.79, 0.13, None, None)
+('1ST', 'bigChanceCreated') ('3', '1', 3, 1, None, None)
+('1ST', 'totalShotsOnGoal') ('10', '2', 10, 2, None, None)
+('1ST', 'goalkeeperSaves') ('2', '3', 2, 3, None, None)
+('1ST', 'cornerKicks') ('3', '3', 3, 3, None, None)
+('1ST', 'fouls') ('7', '9', 7, 9, None, None)
+('1ST', 'passes') ('250', '174', 250, 174, None, None)
+('1ST', 'totalTackle') ('6', '9', 6, 9, None, None)
+('1ST', 'freeKicks') ('9', '7', 9, 7, None, None)
+('1ST', 'yellowCards') ('0', '2', 0, 2, None, None)
+('1ST', 'shotsOnGoal') ('4', '2', 4, 2, None, None)
+('1ST', 'expectedGoalsOnTarget') ('1.21', '0.35', 1.21, 0.35, None, None)
+('1ST', 'hitWoodwork') ('0', '1', 0, 1, None, None)
+('1ST', 'shotsOffGoal') ('3', '0', 3, 0, None, None)
+('1ST', 'blockedScoringAttempt') ('3', '0', 3, 0, None, None)
+('1ST', 'totalShotsInsideBox') ('8', '2', 8, 2, None, None)
+('1ST', 'totalShotsOutsideBox') ('2', '0', 2, 0, None, None)
+('1ST', 'bigChanceScored') ('1', '0', 1, 0, None, None)
+('1ST', 'bigChanceMissed') ('2', '1', 2, 1, None, None)
+('1ST', 'accurateThroughBall') ('0', '0', 0, 0, None, None)
+('1ST', 'fouledFinalThird') ('3', '0', 3, 0, None, None)
+('1ST', 'offsides') ('1', '2', 1, 2, None, None)
+('1ST', 'accuratePasses') ('218', '145', 218, 145, None, None)
+('1ST', 'throwIns') ('7', '8', 7, 8, None, None)
+('1ST', 'finalThirdEntries') ('23', '14', 23, 14, None, None)
+('1ST', 'accurateLongBalls') ('7/21 (33%)', '18/31 (58%)', 7, 18, 21, 31)
+('1ST', 'accurateCross') ('0/5 (0%)', '1/9 (11%)', 0, 1, 5, 9)
+('1ST', 'duelWonPercent') ('51%', '49%', 51, 49, None, None)
+('1ST', 'dispossessed') ('3', '1', 3, 1, None, None)
+('1ST', 'groundDuelsPercentage') ('23/41 (56%)', '18/41 (44%)', 23, 18, 41, 41)
+('1ST', 'aerialDuelsPercentage') ('1/6 (17%)', '5/6 (83%)', 1, 5, 6, 6)
+('1ST', 'dribblesPercentage') ('8/14 (57%)', '2/7 (29%)', 8, 2, 14, 7)
+('1ST', 'wonTacklePercent') ('50%', '78%', 3, 7, 6, 9)
+('1ST', 'interceptionWon') ('4', '4', 4, 4, None, None)
+('1ST', 'ballRecovery') ('25', '24', 25, 24, None, None)
+('1ST', 'totalClearance') ('12', '10', 12, 10, None, None)
+('1ST', 'goalKicks') ('2', '5', 2, 5, None, None)
+('2ND', 'ballPossession') ('57%', '43%', 57, 43, None, None)
+('2ND', 'expectedGoals') ('0.55', '0.69', 0.55, 0.69, None, None)
+('2ND', 'bigChanceCreated') ('1', '2', 1, 2, None, None)
+('2ND', 'totalShotsOnGoal') ('6', '6', 6, 6, None, None)
+('2ND', 'goalkeeperSaves') ('3', '1', 3, 1, None, None)
+('2ND', 'cornerKicks') ('2', '1', 2, 1, None, None)
+('2ND', 'fouls') ('7', '9', 7, 9, None, None)
+('2ND', 'passes') ('306', '228', 306, 228, None, None)
+('2ND', 'totalTackle') ('12', '14', 12, 14, None, None)
+('2ND', 'freeKicks') ('9', '7', 9, 7, None, None)
+('2ND', 'yellowCards') ('0', '0', 0, 0, None, None)
+('2ND', 'shotsOnGoal') ('2', '4', 2, 4, None, None)
+('2ND', 'expectedGoalsOnTarget') ('0.56', '1.14', 0.56, 1.14, None, None)
+('2ND', 'hitWoodwork') ('0', '1', 0, 1, None, None)
+('2ND', 'shotsOffGoal') ('3', '2', 3, 2, None, None)
+('2ND', 'blockedScoringAttempt') ('1', '0', 1, 0, None, None)
+('2ND', 'totalShotsInsideBox') ('5', '4', 5, 4, None, None)
+('2ND', 'totalShotsOutsideBox') ('1', '2', 1, 2, None, None)
+('2ND', 'bigChanceScored') ('1', '1', 1, 1, None, None)
+('2ND', 'bigChanceMissed') ('0', '1', 0, 1, None, None)
+('2ND', 'accurateThroughBall') ('2', '1', 2, 1, None, None)
+('2ND', 'fouledFinalThird') ('0', '1', 0, 1, None, None)
+('2ND', 'offsides') ('1', '0', 1, 0, None, None)
+('2ND', 'accuratePasses') ('273', '194', 273, 194, None, None)
+('2ND', 'throwIns') ('6', '9', 6, 9, None, None)
+('2ND', 'finalThirdEntries') ('19', '16', 19, 16, None, None)
+('2ND', 'accurateLongBalls') ('11/23 (48%)', '8/21 (38%)', 11, 8, 23, 21)
+('2ND', 'accurateCross') ('0/2 (0%)', '1/3 (33%)', 0, 1, 2, 3)
+('2ND', 'duelWonPercent') ('46%', '54%', 46, 54, None, None)
+('2ND', 'dispossessed') ('6', '6', 6, 6, None, None)
+('2ND', 'groundDuelsPercentage') ('21/44 (48%)', '23/44 (52%)', 21, 23, 44, 44)
+('2ND', 'aerialDuelsPercentage') ('1/4 (25%)', '3/4 (75%)', 1, 3, 4, 4)
+('2ND', 'dribblesPercentage') ('1/9 (11%)', '2/8 (25%)', 1, 2, 9, 8)
+('2ND', 'wonTacklePercent') ('67%', '50%', 8, 7, 12, 14)
+('2ND', 'interceptionWon') ('3', '1', 3, 1, None, None)
+('2ND', 'ballRecovery') ('29', '29', 29, 29, None, None)
+('2ND', 'totalClearance') ('9', '7', 9, 7, None, None)
+('2ND', 'goalKicks') ('4', '4', 4, 4, None, None)
+===== MALAGA
+('ALL', 'ballPossession') ('20%', '80%', 20, 80, None, None)
+('ALL', 'expectedGoals') ('1.00', '4.41', 1, 4.41, None, None)
+('ALL', 'bigChanceCreated') ('3', '7', 3, 7, None, None)
+('ALL', 'totalShotsOnGoal') ('7', '21', 7, 21, None, None)
+('ALL', 'goalkeeperSaves') ('5', '2', 5, 2, None, None)
+('ALL', 'cornerKicks') ('2', '5', 2, 5, None, None)
+('ALL', 'fouls') ('15', '6', 15, 6, None, None)
+('ALL', 'passes') ('214', '897', 214, 897, None, None)
+('ALL', 'totalTackle') ('26', '15', 26, 15, None, None)
+('ALL', 'freeKicks') ('6', '14', 6, 14, None, None)
+('ALL', 'yellowCards') ('4', '0', 4, 0, None, None)
+('ALL', 'avgRating') ('6.10', '8.33', 6.1, 8.33, None, None)
+('ALL', 'shotsOnGoal') ('2', '12', 2, 12, None, None)
+('ALL', 'expectedGoalsOnTarget') ('0.41', '4.18', 0.41, 4.18, None, None)
+('ALL', 'hitWoodwork') ('1', '0', 1, 0, None, None)
+('ALL', 'shotsOffGoal') ('3', '6', 3, 6, None, None)
+('ALL', 'blockedScoringAttempt') ('2', '3', 2, 3, None, None)
+('ALL', 'totalShotsInsideBox') ('4', '15', 4, 15, None, None)
+('ALL', 'totalShotsOutsideBox') ('3', '6', 3, 6, None, None)
+('ALL', 'bigChanceScored') ('0', '6', 0, 6, None, None)
+('ALL', 'bigChanceMissed') ('3', '1', 3, 1, None, None)
+('ALL', 'accurateThroughBall') ('0', '1', 0, 1, None, None)
+('ALL', 'touchesInOppBox') ('14', '41', 14, 41, None, None)
+('ALL', 'fouledFinalThird') ('0', '3', 0, 3, None, None)
+('ALL', 'offsides') ('7', '2', 7, 2, None, None)
+('ALL', 'accuratePasses') ('160', '846', 160, 846, None, None)
+('ALL', 'throwIns') ('6', '17', 6, 17, None, None)
+('ALL', 'finalThirdEntries') ('26', '63', 26, 63, None, None)
+('ALL', 'finalThirdPhaseStatistic') ('46/68 (68%)', '173/205 (84%)', 46, 173, 68, 205)
+('ALL', 'accurateLongBalls') ('14/41 (34%)', '15/25 (60%)', 14, 15, 41, 25)
+('ALL', 'accurateCross') ('2/8 (25%)', '4/12 (33%)', 2, 4, 8, 12)
+('ALL', 'duelWonPercent') ('43%', '57%', 43, 57, None, None)
+('ALL', 'dispossessed') ('7', '12', 7, 12, None, None)
+('ALL', 'groundDuelsPercentage') ('42/94 (45%)', '52/94 (55%)', 42, 52, 94, 94)
+('ALL', 'aerialDuelsPercentage') ('2/9 (22%)', '7/9 (78%)', 2, 7, 9, 9)
+('ALL', 'dribblesPercentage') ('10/18 (56%)', '22/36 (61%)', 10, 22, 18, 36)
+('ALL', 'wonTacklePercent') ('65%', '60%', 17, 9, 26, 15)
+('ALL', 'interceptionWon') ('9', '9', 9, 9, None, None)
+('ALL', 'ballRecovery') ('50', '50', 50, 50, None, None)
+('ALL', 'totalClearance') ('16', '13', 16, 13, None, None)
+('ALL', 'errorsLeadToShot') ('0', '1', 0, 1, None, None)
+('ALL', 'goalsPrevented') ('-1.82', '0.41', -1.8241, 0.4149, None, None)
+('ALL', 'diveSaves') ('2', '0', 2, 0, None, None)
+('ALL', 'punches') ('0', '1', 0, 1, None, None)
+('ALL', 'goalKicks') ('8', '4', 8, 4, None, None)
+('1ST', 'ballPossession') ('20%', '80%', 20, 80, None, None)
+('1ST', 'expectedGoals') ('0.29', '2.38', 0.29, 2.38, None, None)
+('1ST', 'bigChanceCreated') ('1', '3', 1, 3, None, None)
+('1ST', 'totalShotsOnGoal') ('3', '11', 3, 11, None, None)
+('1ST', 'goalkeeperSaves') ('3', '1', 3, 1, None, None)
+('1ST', 'cornerKicks') ('1', '2', 1, 2, None, None)
+('1ST', 'fouls') ('8', '3', 8, 3, None, None)
+('1ST', 'passes') ('113', '471', 113, 471, None, None)
+('1ST', 'totalTackle') ('11', '8', 11, 8, None, None)
+('1ST', 'freeKicks') ('3', '7', 3, 7, None, None)
+('1ST', 'yellowCards') ('2', '0', 2, 0, None, None)
+('1ST', 'shotsOnGoal') ('1', '6', 1, 6, None, None)
+('1ST', 'expectedGoalsOnTarget') ('0.08', '2.66', 0.08, 2.66, None, None)
+('1ST', 'hitWoodwork') ('0', '0', 0, 0, None, None)
+('1ST', 'shotsOffGoal') ('1', '3', 1, 3, None, None)
+('1ST', 'blockedScoringAttempt') ('1', '2', 1, 2, None, None)
+('1ST', 'totalShotsInsideBox') ('2', '8', 2, 8, None, None)
+('1ST', 'totalShotsOutsideBox') ('1', '3', 1, 3, None, None)
+('1ST', 'bigChanceScored') ('0', '3', 0, 3, None, None)
+('1ST', 'bigChanceMissed') ('1', '0', 1, 0, None, None)
+('1ST', 'accurateThroughBall') ('0', '0', 0, 0, None, None)
+('1ST', 'fouledFinalThird') ('0', '2', 0, 2, None, None)
+('1ST', 'offsides') ('2', '2', 2, 2, None, None)
+('1ST', 'accuratePasses') ('85', '446', 85, 446, None, None)
+('1ST', 'throwIns') ('1', '8', 1, 8, None, None)
+('1ST', 'finalThirdEntries') ('14', '41', 14, 41, None, None)
+('1ST', 'accurateLongBalls') ('6/21 (29%)', '11/15 (73%)', 6, 11, 21, 15)
+('1ST', 'accurateCross') ('0/3 (0%)', '3/9 (33%)', 0, 3, 3, 9)
+('1ST', 'duelWonPercent') ('41%', '59%', 41, 59, None, None)
+('1ST', 'dispossessed') ('3', '4', 3, 4, None, None)
+('1ST', 'groundDuelsPercentage') ('18/41 (44%)', '23/41 (56%)', 18, 23, 41, 41)
+('1ST', 'aerialDuelsPercentage') ('0/3 (0%)', '3/3 (100%)', 0, 3, 3, 3)
+('1ST', 'dribblesPercentage') ('4/9 (44%)', '7/14 (50%)', 4, 7, 9, 14)
+('1ST', 'wonTacklePercent') ('55%', '88%', 6, 7, 11, 8)
+('1ST', 'interceptionWon') ('4', '6', 4, 6, None, None)
+('1ST', 'ballRecovery') ('29', '27', 29, 27, None, None)
+('1ST', 'totalClearance') ('8', '3', 8, 3, None, None)
+('1ST', 'goalKicks') ('4', '2', 4, 2, None, None)
+('2ND', 'ballPossession') ('20%', '80%', 20, 80, None, None)
+('2ND', 'expectedGoals') ('0.71', '2.04', 0.71, 2.04, None, None)
+('2ND', 'bigChanceCreated') ('2', '4', 2, 4, None, None)
+('2ND', 'totalShotsOnGoal') ('4', '10', 4, 10, None, None)
+('2ND', 'goalkeeperSaves') ('2', '1', 2, 1, None, None)
+('2ND', 'cornerKicks') ('1', '3', 1, 3, None, None)
+('2ND', 'fouls') ('7', '3', 7, 3, None, None)
+('2ND', 'passes') ('101', '426', 101, 426, None, None)
+('2ND', 'totalTackle') ('15', '7', 15, 7, None, None)
+('2ND', 'freeKicks') ('3', '7', 3, 7, None, None)
+('2ND', 'yellowCards') ('2', '0', 2, 0, None, None)
+('2ND', 'shotsOnGoal') ('1', '6', 1, 6, None, None)
+('2ND', 'expectedGoalsOnTarget') ('0.34', '1.51', 0.34, 1.51, None, None)
+('2ND', 'hitWoodwork') ('1', '0', 1, 0, None, None)
+('2ND', 'shotsOffGoal') ('2', '3', 2, 3, None, None)
+('2ND', 'blockedScoringAttempt') ('1', '1', 1, 1, None, None)
+('2ND', 'totalShotsInsideBox') ('2', '7', 2, 7, None, None)
+('2ND', 'totalShotsOutsideBox') ('2', '3', 2, 3, None, None)
+('2ND', 'bigChanceScored') ('0', '3', 0, 3, None, None)
+('2ND', 'bigChanceMissed') ('2', '1', 2, 1, None, None)
+('2ND', 'accurateThroughBall') ('0', '1', 0, 1, None, None)
+('2ND', 'fouledFinalThird') ('0', '1', 0, 1, None, None)
+('2ND', 'offsides') ('5', '0', 5, 0, None, None)
+('2ND', 'accuratePasses') ('75', '400', 75, 400, None, None)
+('2ND', 'throwIns') ('5', '9', 5, 9, None, None)
+('2ND', 'finalThirdEntries') ('12', '22', 12, 22, None, None)
+('2ND', 'accurateLongBalls') ('8/20 (40%)', '4/10 (40%)', 8, 4, 20, 10)
+('2ND', 'accurateCross') ('2/5 (40%)', '1/3 (33%)', 2, 1, 5, 3)
+('2ND', 'duelWonPercent') ('44%', '56%', 44, 56, None, None)
+('2ND', 'dispossessed') ('4', '8', 4, 8, None, None)
+('2ND', 'groundDuelsPercentage') ('24/53 (45%)', '29/53 (55%)', 24, 29, 53, 53)
+('2ND', 'aerialDuelsPercentage') ('2/6 (33%)', '4/6 (67%)', 2, 4, 6, 6)
+('2ND', 'dribblesPercentage') ('6/9 (67%)', '15/22 (68%)', 6, 15, 9, 22)
+('2ND', 'wonTacklePercent') ('73%', '29%', 11, 2, 15, 7)
+('2ND', 'interceptionWon') ('5', '3', 5, 3, None, None)
+('2ND', 'ballRecovery') ('21', '23', 21, 23, None, None)
+('2ND', 'totalClearance') ('8', '10', 8, 10, None, None)
+('2ND', 'goalKicks') ('4', '2', 4, 2, None, None)
+--- lineups home formation 4-3-3
+0 Joan García G XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 0, 'touches': 59, 'accuratePass': 34, 'totalPass': 43, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00034501, 'aerialWon': 0, 'aerialLost': 0}
+1 Jules Koundé D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 3, 'touches': 71, 'accuratePass': 45, 'totalPass': 48, 'totalShots': 1, 'expectedGoals': 0.0895, 'bigChanceCreated': 0, 'expectedAssists': 0.00673646, 'aerialWon': 1, 'aerialLost': 1}
+2 Pau Cubarsí D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 4, 'duelLost': 2, 'touches': 79, 'accuratePass': 66, 'totalPass': 69, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00890749, 'aerialWon': 1, 'aerialLost': 2}
+3 Eric García D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 2, 'touches': 87, 'accuratePass': 70, 'totalPass': 74, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0213912, 'aerialWon': 0, 'aerialLost': 1}
+4 Gerard Martín D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 8, 'duelLost': 6, 'touches': 73, 'accuratePass': 48, 'totalPass': 53, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00747787, 'aerialWon': 0, 'aerialLost': 0}
+5 Fermín López M XI {'minutesPlayed': 84, 'goals': 1, 'goalAssist': 0, 'keyPass': 3, 'totalCross': 2, 'accurateCross': 0, 'duelWon': 8, 'duelLost': 10, 'touches': 74, 'accuratePass': 43, 'totalPass': 52, 'totalShots': 2, 'expectedGoals': 0.3003, 'bigChanceCreated': 0, 'expectedAssists': 0.0438049, 'aerialWon': 0, 'aerialLost': 0}
+6 Rodri M XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 2, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 3, 'touches': 83, 'accuratePass': 64, 'totalPass': 69, 'totalShots': 1, 'expectedGoals': 0.0371, 'bigChanceCreated': 0, 'expectedAssists': 0.0858701, 'aerialWon': 0, 'aerialLost': 0}
+7 Dani Olmo M XI {'minutesPlayed': 89, 'goals': 0, 'goalAssist': 1, 'keyPass': 2, 'totalCross': 2, 'accurateCross': 0, 'duelWon': 6, 'duelLost': 5, 'touches': 63, 'accuratePass': 46, 'totalPass': 50, 'totalShots': 1, 'expectedGoals': 0.057, 'bigChanceCreated': 2, 'expectedAssists': 0.434332, 'aerialWon': 0, 'aerialLost': 3}
+8 Karim Adeyemi F XI {'minutesPlayed': 84, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 7, 'duelLost': 8, 'touches': 48, 'accuratePass': 20, 'totalPass': 27, 'totalShots': 3, 'expectedGoals': 0.1754, 'bigChanceCreated': 0, 'expectedAssists': 0.168734, 'aerialWon': 0, 'aerialLost': 0}
+9 Raphinha F XI {'minutesPlayed': 90, 'goals': 1, 'goalAssist': 0, 'keyPass': 2, 'totalCross': 3, 'accurateCross': 0, 'duelWon': 4, 'duelLost': 4, 'touches': 54, 'accuratePass': 19, 'totalPass': 27, 'totalShots': 7, 'expectedGoals': 0.5534, 'bigChanceCreated': 1, 'expectedAssists': 0.305451, 'aerialWon': 0, 'aerialLost': 0}
+10 Anthony Gordon F XI {'minutesPlayed': 70, 'goals': 0, 'goalAssist': 0, 'keyPass': 2, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 5, 'touches': 35, 'accuratePass': 22, 'totalPass': 26, 'totalShots': 1, 'expectedGoals': 0.1269, 'bigChanceCreated': 0, 'expectedAssists': 0.0368948, 'aerialWon': 0, 'aerialLost': 1}
+11 Marc Bernal M sub {'minutesPlayed': 20, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 1, 'touches': 15, 'accuratePass': 6, 'totalPass': 8, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00110714, 'aerialWon': 0, 'aerialLost': 0}
+12 Alejandro Balde D sub {'minutesPlayed': 10, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 0, 'touches': 3, 'accuratePass': 1, 'totalPass': 2, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00160194, 'aerialWon': 0, 'aerialLost': 0}
+13 Gabriel Jesus F sub {'minutesPlayed': 10, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 0, 'touches': 9, 'accuratePass': 6, 'totalPass': 7, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00670918, 'aerialWon': 0, 'aerialLost': 0}
+14 Gavi M sub {'minutesPlayed': 1, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 0, 'touches': 2, 'accuratePass': 1, 'totalPass': 1, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 3.602e-05, 'aerialWon': 0, 'aerialLost': 0}
+15 Wojciech Szczęsny G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+16 Dominik Livaković G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+17 João Cancelo D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+18 Guillem Víctor D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+19 Àlex Campos D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+20 Brian Fariñas M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+21 Jesse Bisiwu F sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+22 Orian Goren M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+missing [('Jordi Pesquer', 'missing', 4), ('Frenkie de Jong', 'missing', 1), ('Hamza Abdelkarim', 'missing', 1), ('Lamine Yamal', 'missing', 1), ('Pedri', 'missing', 1), ('Roony Bardghji', 'missing', 1), ('Xavi Espart', 'missing', 1), ('Andreas Christensen', 'doubtful', 1)]
+--- lineups away formation 4-2-3-1
+0 Gianluigi Donnarumma G XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 0, 'touches': 53, 'accuratePass': 32, 'totalPass': 37, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00158237, 'aerialWon': 0, 'aerialLost': 0}
+1 Matheus Nunes D XI {'minutesPlayed': 66, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 2, 'touches': 34, 'accuratePass': 21, 'totalPass': 25, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0193763, 'aerialWon': 0, 'aerialLost': 0}
+2 Marc Guéhi D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 4, 'duelLost': 1, 'touches': 70, 'accuratePass': 53, 'totalPass': 61, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00276394, 'aerialWon': 1, 'aerialLost': 0}
+3 Abdukodir Khusanov D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 3, 'touches': 59, 'accuratePass': 47, 'totalPass': 51, 'totalShots': 1, 'expectedGoals': 0.0508, 'bigChanceCreated': 0, 'expectedAssists': 0.00623851, 'aerialWon': 0, 'aerialLost': 0}
+4 Joško Gvardiol D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 8, 'duelLost': 6, 'touches': 61, 'accuratePass': 28, 'totalPass': 34, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0042237, 'aerialWon': 1, 'aerialLost': 0}
+5 Elliot Anderson M XI {'minutesPlayed': 50, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 3, 'accurateCross': 1, 'duelWon': 4, 'duelLost': 7, 'touches': 31, 'accuratePass': 15, 'totalPass': 20, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 1, 'expectedAssists': 0.171979, 'aerialWon': 1, 'aerialLost': 0}
+6 Ayyoub Bouaddi M XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 5, 'duelLost': 2, 'touches': 53, 'accuratePass': 32, 'totalPass': 37, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00407241, 'aerialWon': 1, 'aerialLost': 0}
+7 Iliman Ndiaye M XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 10, 'duelLost': 5, 'touches': 54, 'accuratePass': 21, 'totalPass': 27, 'totalShots': 1, 'expectedGoals': 0.1827, 'bigChanceCreated': 0, 'expectedAssists': 0.0594944, 'aerialWon': 1, 'aerialLost': 0}
+8 Enzo Fernández M XI {'minutesPlayed': 66, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 3, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 8, 'touches': 31, 'accuratePass': 14, 'totalPass': 19, 'totalShots': 1, 'expectedGoals': 0.0207, 'bigChanceCreated': 0, 'expectedAssists': 0.00401055, 'aerialWon': 0, 'aerialLost': 0}
+9 Jérémy Doku M XI {'minutesPlayed': 66, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 5, 'duelLost': 4, 'touches': 30, 'accuratePass': 12, 'totalPass': 15, 'totalShots': 1, 'expectedGoals': 0.1096, 'bigChanceCreated': 0, 'expectedAssists': 0.0688172, 'aerialWon': 0, 'aerialLost': 1}
+10 Erling Haaland F XI {'minutesPlayed': 90, 'goals': 1, 'goalAssist': 0, 'keyPass': 2, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 2, 'touches': 24, 'accuratePass': 14, 'totalPass': 19, 'totalShots': 2, 'expectedGoals': 0.3586, 'bigChanceCreated': 0, 'expectedAssists': 0.103745, 'aerialWon': 2, 'aerialLost': 1}
+11 Nico O'Reilly D sub {'minutesPlayed': 40, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 4, 'touches': 19, 'accuratePass': 11, 'totalPass': 12, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00357049, 'aerialWon': 1, 'aerialLost': 0}
+12 Rico Lewis D sub {'minutesPlayed': 24, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 5, 'duelLost': 1, 'touches': 22, 'accuratePass': 10, 'totalPass': 13, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00723632, 'aerialWon': 0, 'aerialLost': 0}
+13 Rayan Cherki M sub {'minutesPlayed': 24, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 1, 'touches': 27, 'accuratePass': 19, 'totalPass': 22, 'totalShots': 2, 'expectedGoals': 0.0967, 'bigChanceCreated': 0, 'expectedAssists': 0.009812, 'aerialWon': 0, 'aerialLost': 0}
+14 Antoine Semenyo F sub {'minutesPlayed': 24, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 3, 'accurateCross': 1, 'duelWon': 1, 'duelLost': 0, 'touches': 16, 'accuratePass': 10, 'totalPass': 10, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 1, 'expectedAssists': 0.186785, 'aerialWon': 0, 'aerialLost': 0}
+15 Marcus Bettinelli G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+16 Gerónimo Rulli G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+17 Rúben Dias D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+18 Rayan Aït-Nouri D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+19 Vitor Reis D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+20 Allan F sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+21 Phil Foden M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+22 Floyd Samba M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+missing [('Mateo Kovačić', 'doubtful', 1)]
+--- lineups away formation 4-3-3
+0 Joan García G XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 0, 'touches': 42, 'accuratePass': 30, 'totalPass': 33, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00011929, 'aerialWon': 1, 'aerialLost': 0}
+1 Jules Koundé D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 1, 'duelWon': 2, 'duelLost': 0, 'touches': 112, 'accuratePass': 94, 'totalPass': 98, 'totalShots': 1, 'expectedGoals': 0.0284, 'bigChanceCreated': 0, 'expectedAssists': 0.069941, 'aerialWon': 0, 'aerialLost': 0}
+2 Pau Cubarsí D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 4, 'duelLost': 2, 'touches': 121, 'accuratePass': 110, 'totalPass': 112, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0124477, 'aerialWon': 3, 'aerialLost': 1}
+3 Eric García D XI {'minutesPlayed': 58, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 0, 'touches': 89, 'accuratePass': 82, 'totalPass': 86, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0191758, 'aerialWon': 1, 'aerialLost': 0}
+4 Gerard Martín D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 1, 'keyPass': 6, 'totalCross': 2, 'accurateCross': 1, 'duelWon': 3, 'duelLost': 3, 'touches': 98, 'accuratePass': 78, 'totalPass': 84, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 1, 'expectedAssists': 0.438313, 'aerialWon': 1, 'aerialLost': 0}
+5 Fermín López M XI {'minutesPlayed': 58, 'goals': 2, 'goalAssist': 0, 'keyPass': None, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 9, 'touches': 66, 'accuratePass': 45, 'totalPass': 50, 'totalShots': 5, 'expectedGoals': 1.216, 'bigChanceCreated': 0, 'expectedAssists': 0.0247047, 'aerialWon': 0, 'aerialLost': 0}
+6 Rodri M XI {'minutesPlayed': 45, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 2, 'touches': 87, 'accuratePass': 78, 'totalPass': 81, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.116782, 'aerialWon': 0, 'aerialLost': 0}
+7 Dani Olmo M XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 8, 'duelLost': 3, 'touches': 141, 'accuratePass': 113, 'totalPass': 116, 'totalShots': 5, 'expectedGoals': 0.3694, 'bigChanceCreated': 1, 'expectedAssists': 0.0964829, 'aerialWon': 0, 'aerialLost': 0}
+8 Karim Adeyemi F XI {'minutesPlayed': 90, 'goals': 1, 'goalAssist': 1, 'keyPass': 5, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 9, 'duelLost': 4, 'touches': 70, 'accuratePass': 42, 'totalPass': 47, 'totalShots': 2, 'expectedGoals': 0.9488, 'bigChanceCreated': 1, 'expectedAssists': 0.52238, 'aerialWon': 0, 'aerialLost': 0}
+9 Raphinha F XI {'minutesPlayed': 74, 'goals': 1, 'goalAssist': 1, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 2, 'touches': 40, 'accuratePass': 20, 'totalPass': 29, 'totalShots': 2, 'expectedGoals': 0.8794, 'bigChanceCreated': 1, 'expectedAssists': 0.0580278, 'aerialWon': 0, 'aerialLost': 0}
+10 Anthony Gordon F XI {'minutesPlayed': 58, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 3, 'accurateCross': 1, 'duelWon': 7, 'duelLost': 4, 'touches': 44, 'accuratePass': 19, 'totalPass': 22, 'totalShots': 2, 'expectedGoals': 0.0594, 'bigChanceCreated': 0, 'expectedAssists': 0.16521, 'aerialWon': 0, 'aerialLost': 0}
+11 Marc Bernal M sub {'minutesPlayed': 45, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 4, 'touches': 65, 'accuratePass': 60, 'totalPass': 62, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0215295, 'aerialWon': 0, 'aerialLost': 1}
+12 João Cancelo D sub {'minutesPlayed': 32, 'goals': 0, 'goalAssist': 1, 'keyPass': 3, 'totalCross': 1, 'accurateCross': 1, 'duelWon': 3, 'duelLost': 4, 'touches': 30, 'accuratePass': 21, 'totalPass': 21, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 1, 'expectedAssists': 0.166716, 'aerialWon': 0, 'aerialLost': 0}
+13 Alejandro Balde D sub {'minutesPlayed': 32, 'goals': 0, 'goalAssist': 1, 'keyPass': 2, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 8, 'duelLost': 4, 'touches': 36, 'accuratePass': 21, 'totalPass': 22, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 1, 'expectedAssists': 0.128581, 'aerialWon': 1, 'aerialLost': 0}
+14 Gabriel Jesus F sub {'minutesPlayed': 32, 'goals': 2, 'goalAssist': 0, 'keyPass': None, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 1, 'touches': 18, 'accuratePass': 7, 'totalPass': 7, 'totalShots': 4, 'expectedGoals': 0.9114, 'bigChanceCreated': 0, 'expectedAssists': 0.00820251, 'aerialWon': 0, 'aerialLost': 0}
+15 Gavi M sub {'minutesPlayed': 16, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 2, 'touches': 30, 'accuratePass': 26, 'totalPass': 27, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00550093, 'aerialWon': 0, 'aerialLost': 0}
+16 Wojciech Szczęsny G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+17 Dominik Livaković G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+18 Àlex Campos D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+19 Orian Goren M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+20 Jesse Bisiwu F sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+21 Brian Fariñas M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+missing [('Jordi Pesquer', 'missing', 4), ('Andreas Christensen', 'missing', 1), ('Frenkie de Jong', 'missing', 1), ('Hamza Abdelkarim', 'missing', 1), ('Lamine Yamal', 'missing', 1), ('Pedri', 'missing', 1), ('Roony Bardghji', 'missing', 1), ('Xavi Espart', 'missing', 1)]
+--- lineups home formation 4-4-2
+0 Alfonso Herrero G XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 2, 'touches': 33, 'accuratePass': 8, 'totalPass': 23, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00134159, 'aerialWon': 0, 'aerialLost': 0}
+1 Carlos Puga D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 6, 'duelLost': 6, 'touches': 35, 'accuratePass': 12, 'totalPass': 18, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00305829, 'aerialWon': 0, 'aerialLost': 0}
+2 Ángel Recio D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 2, 'touches': 34, 'accuratePass': 19, 'totalPass': 22, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00155373, 'aerialWon': 0, 'aerialLost': 0}
+3 Juan Berrocal D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 6, 'duelLost': 2, 'touches': 35, 'accuratePass': 18, 'totalPass': 21, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00271691, 'aerialWon': 0, 'aerialLost': 0}
+4 Óscar González D XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 5, 'duelLost': 6, 'touches': 29, 'accuratePass': 10, 'totalPass': 16, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00240225, 'aerialWon': 0, 'aerialLost': 0}
+5 Juan Cruz M XI {'minutesPlayed': 55, 'goals': 0, 'goalAssist': 0, 'keyPass': 2, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 4, 'touches': 21, 'accuratePass': 11, 'totalPass': 13, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0135843, 'aerialWon': 0, 'aerialLost': 0}
+6 Rafa Rodríguez M XI {'minutesPlayed': 55, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 4, 'touches': 28, 'accuratePass': 14, 'totalPass': 18, 'totalShots': 1, 'expectedGoals': 0.0129, 'bigChanceCreated': 0, 'expectedAssists': 0.0195264, 'aerialWon': 0, 'aerialLost': 0}
+7 Pablo Martínez M XI {'minutesPlayed': 79, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 4, 'touches': 36, 'accuratePass': 24, 'totalPass': 26, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0201288, 'aerialWon': 0, 'aerialLost': 0}
+8 Dani Lorenzo M XI {'minutesPlayed': 45, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 3, 'touches': 14, 'accuratePass': 5, 'totalPass': 7, 'totalShots': 1, 'expectedGoals': 0.1325, 'bigChanceCreated': 0, 'expectedAssists': 0.00522433, 'aerialWon': 0, 'aerialLost': 0}
+9 Chupete F XI {'minutesPlayed': 90, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 6, 'touches': 33, 'accuratePass': 13, 'totalPass': 17, 'totalShots': 1, 'expectedGoals': 0.1406, 'bigChanceCreated': 1, 'expectedAssists': 0.302305, 'aerialWon': 0, 'aerialLost': 3}
+10 Adrián Niño F XI {'minutesPlayed': 72, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 2, 'duelLost': 4, 'touches': 15, 'accuratePass': 9, 'totalPass': 10, 'totalShots': 1, 'expectedGoals': 0.561, 'bigChanceCreated': 1, 'expectedAssists': 0.0431476, 'aerialWon': 0, 'aerialLost': 2}
+11 Joaquín Muñoz F sub {'minutesPlayed': 45, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 4, 'accurateCross': 1, 'duelWon': 3, 'duelLost': 2, 'touches': 17, 'accuratePass': 4, 'totalPass': 5, 'totalShots': 1, 'expectedGoals': 0.0137, 'bigChanceCreated': 0, 'expectedAssists': 0.0138654, 'aerialWon': 1, 'aerialLost': 1}
+12 David Larrubia F sub {'minutesPlayed': 35, 'goals': 0, 'goalAssist': 0, 'keyPass': 1, 'totalCross': 1, 'accurateCross': 1, 'duelWon': 5, 'duelLost': 11, 'touches': 22, 'accuratePass': 4, 'totalPass': 7, 'totalShots': 2, 'expectedGoals': 0.1399, 'bigChanceCreated': 1, 'expectedAssists': 0.1429, 'aerialWon': 0, 'aerialLost': 0}
+13 Jens-Lys Cajuste M sub {'minutesPlayed': 35, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 3, 'duelLost': 1, 'touches': 7, 'accuratePass': 3, 'totalPass': 3, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.00155685, 'aerialWon': 0, 'aerialLost': 0}
+14 Eneko Jauregi F sub {'minutesPlayed': 18, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 1, 'duelLost': 2, 'touches': 5, 'accuratePass': 2, 'totalPass': 3, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 6.863e-05, 'aerialWon': 1, 'aerialLost': 1}
+15 Izan Merino M sub {'minutesPlayed': 11, 'goals': 0, 'goalAssist': 0, 'keyPass': None, 'totalCross': 0, 'accurateCross': 0, 'duelWon': 0, 'duelLost': 0, 'touches': 5, 'accuratePass': 4, 'totalPass': 5, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': 0, 'expectedAssists': 0.0105854, 'aerialWon': 0, 'aerialLost': 0}
+16 Carlos Lopez G sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+17 Einar Galilea D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+18 Adam Aznou D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+19 Fernando Calero D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+20 Álex Pastor D sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+21 Ramón Enríquez M sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+22 Juan Fernández F sub {'minutesPlayed': None, 'goals': None, 'goalAssist': None, 'keyPass': None, 'totalCross': None, 'accurateCross': None, 'duelWon': None, 'duelLost': None, 'touches': None, 'accuratePass': None, 'totalPass': None, 'totalShots': 0, 'expectedGoals': None, 'bigChanceCreated': None, 'expectedAssists': None, 'aerialWon': None, 'aerialLost': None}
+missing [('Carlos Dotor', 'missing', 1), ('Diego Murillo', 'missing', 1), ('Julen Lobete', 'missing', 1), ('Rafa Garrido', 'missing', 1)]

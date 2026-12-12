@@ -1,0 +1,96 @@
+=== RESULTS ===
+Barça v City score: 2-1    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/meta.json items[0].homeScore/awayScore]
+Málaga v Barça score: 0-6    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json items[0].homeScore/awayScore]
+Málaga v Barça half-time: 0-3    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json items[0].homeScoreHalftime/awayScoreHalftime]
+City kick-off UTC: 2026-12-08T20:00:00+00:00    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/meta.json startTimestamp]
+Málaga kick-off UTC: 2026-12-12T17:30:00+00:00    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json startTimestamp]
+Calendar days between the two (UTC dates): 4    [src: derived]
+
+=== GOALS (incidents) ===
+City goal: 34' Fermín López (regular) assist=None score=1-0    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json items[0].incidents[goal]]
+City goal: 73' Erling Haaland (regular) assist=None score=1-1    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json items[0].incidents[goal]]
+City goal: 78' Raphinha (regular) assist=Dani Olmo score=2-1    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json items[0].incidents[goal]]
+Málaga goal: 15' Fermín López (regular) assist=Raphinha score=0-1    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Málaga goal: 33' Fermín López (regular) assist=Gerard Martín score=0-2    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Málaga goal: 45'+4 Raphinha (penalty) assist=None score=0-3    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Málaga goal: 76' Gabriel Jesus (regular) assist=João Cancelo score=0-4    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Málaga goal: 80' Gabriel Jesus (regular) assist=Karim Adeyemi score=0-5    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Málaga goal: 85' Karim Adeyemi (regular) assist=Alejandro Balde score=0-6    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].incidents[goal]]
+Gabriel Jesus goal minutes / gap: [76, 80] gap=4 min    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/items[0].incidents]
+
+=== PICK 1 (O'Hanlon, ESPN): record v PSG, Real Madrid, Atlético, City this season ===
+  match: 2026-10-20 Paris Saint-Germain 4-2 FC Barcelona (UEFA Champions League)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].lastMatches[id=16938793]]
+  match: 2026-10-25 FC Barcelona 1-2 Real Madrid (LaLiga)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].lastMatches[id=16421080]]
+  match: 2026-11-08 Atlético Madrid 1-2 FC Barcelona (LaLiga)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].lastMatches[id=16421101]]
+  match: 2026-12-02 FC Barcelona 2-1 Atlético Madrid (LaLiga)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].lastMatches[id=16462558]]
+  match: 2026-12-08 FC Barcelona 2-1 Manchester City (UEFA Champions League)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].lastMatches[id=16938782]]
+Matches: 5    [src: derived]
+W-D-L: 3-0-2    [src: derived]
+Goals for-against: 9-9    [src: derived]
+Winning margins: [1, 1, 1]    [src: derived]
+City match xG Barça v City: 1.34 v 0.82    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].statistics[ALL].expectedGoals]
+City match shots: 16 v 8    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].totalShotsOnGoal]
+City hit woodwork: 2    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].hitWoodwork.away]
+City xG on target: 1.49    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].expectedGoalsOnTarget.away]
+
+=== PICK 2 (Elgammal, GOAL): ground v air; Gerard Martín ===
+Ground duels (Barça / City): 44/85 (52%) / 41/85 (48%)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].groundDuelsPercentage]
+Aerial duels (Barça / City): 2/10 (20%) / 8/10 (80%)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].aerialDuelsPercentage]
+Martín v City keyPass / totalCross / duelWon / duelLost: 0 / 0 / 8 / 6    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.players[4].statistics]
+Martín v Málaga keyPass / goalAssist / bigChanceCreated: 6 / 1 / 1    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].lineups.away.players[4].statistics]
+Most key passes v Málaga (top 3, both teams): [(6, 'Gerard Martín'), (5, 'Karim Adeyemi'), (3, 'João Cancelo')]    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/items[0].lineups.*.players[].statistics.keyPass]
+
+=== PICK 3 (Polo, Mundo Deportivo): Fermín and Olmo ===
+Fermín v City goals / keyPass / minutes: 1 / 3 / 84    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.players[5].statistics]
+Olmo v City goalAssist / bigChanceCreated: 1 / 2    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.players[7].statistics]
+City XI: ['Joan García', 'Jules Koundé', 'Pau Cubarsí', 'Eric García', 'Gerard Martín', 'Fermín López', 'Rodri', 'Dani Olmo', 'Karim Adeyemi', 'Raphinha', 'Anthony Gordon']    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json lineups.home.players[substitute=False]]
+Málaga XI: ['Joan García', 'Jules Koundé', 'Pau Cubarsí', 'Eric García', 'Gerard Martín', 'Fermín López', 'Rodri', 'Dani Olmo', 'Karim Adeyemi', 'Raphinha', 'Anthony Gordon']    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json lineups.away.players[substitute=False]]
+Same starters (count of overlap / size): 11 / 11    [src: derived]
+Fermín v Málaga goals / minutes / shots / xG: 2 / 58 / 5 / 1.216 (rounded 1.22)    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].lineups.away.players[5].statistics]
+Olmo v Málaga accuratePass / totalPass / touches: 113 / 116 / 141    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].lineups.away.players[7].statistics]
+Most touches in the match (top 2, both teams): [(141, 'Dani Olmo'), (121, 'Pau Cubarsí')]    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.*.players[].statistics.touches]
+Málaga table row: pos / played / W-D-L / pts: 20 / 16 / 0-5-11 / 5    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json standings.tables[0].rows[Málaga CF]]
+
+=== PICK 4 (Shah, Barca Blaugranes): the defence; rotation ===
+Barça table row: pos / played / W-D-L / GF / GA / pts: 1 / 17 / 16-0-1 / 68 / 18 / 48    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json standings.tables[0].rows[FC Barcelona]]
+Teams that have conceded fewer (name, GA, played): [('Real Madrid', 14, 16), ('Athletic Club', 16, 15), ('Espanyol', 16, 15)]    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/standings.tables[0].rows[].scoresAgainst]
+Málaga xG: 1.00    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].statistics[ALL].expectedGoals.home]
+Málaga big chances / missed: 3 / 3    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics[ALL].bigChanceCreated/bigChanceMissed.home]
+Málaga hit woodwork: 1    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics[ALL].hitWoodwork.home]
+Joan García saves v Málaga: 2    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json items[0].lineups.away.players[0].statistics.saves]
+Rodri minutes v Málaga: 45    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/lineups.away.players[6].statistics.minutesPlayed]
+Barça substitutions (out, minute): [('Raphinha', 74), ('Eric García', 58), ('Anthony Gordon', 58), ('Fermín López', 58), ('Rodri', 46)]    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/items[0].incidents[substitution, isHome=False]]
+
+=== PICK 5 (Esteemed Kompany): half by half v City ===
+1ST shots: 10 v 2    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [1ST].totalShotsOnGoal]
+1ST xG: 0.79 v 0.13    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [1ST].expectedGoals]
+1ST possession: 58% v 42%    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [1ST].ballPossession]
+1ST duels won %: 51% v 49%    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [1ST].duelWonPercent]
+2ND shots: 6 v 6    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [2ND].totalShotsOnGoal]
+2ND xG: 0.55 v 0.69    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [2ND].expectedGoals]
+2ND possession: 57% v 43%    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [2ND].ballPossession]
+2ND duels won %: 46% v 54%    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [2ND].duelWonPercent]
+Passes overall: 556 v 402    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json [ALL].passes]
+City goal: 73' Erling Haaland    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json items[0].incidents[goal, isHome=False]]
+City substitution minutes: [50, 66]    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json items[0].incidents[substitution, isHome=False]]
+
+=== NEXT MATCH ===
+Next match: Real Zaragoza v FC Barcelona (Copa del Rey) 2026-12-15T20:00:00+00:00 = Sydney (UTC+11) Wed 16 Dec 07:00    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json items[0].nextMatches[0]]
+
+=== EXTRA CHECKS ===
+City match Barça missing/doubtful: Jordi Pesquer (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Frenkie de Jong (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Hamza Abdelkarim (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Lamine Yamal (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Pedri (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Roony Bardghji (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Xavi Espart (missing)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+City match Barça missing/doubtful: Andreas Christensen (doubtful)    [src: matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json items[0].lineups.home.missingPlayers]
+Málaga shotmap goal: 85' Karim Adeyemi bodyPart=left-foot situation=assisted    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+Málaga shotmap goal: 80' Gabriel Jesus bodyPart=right-foot situation=assisted    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+Málaga shotmap goal: 77' Gabriel Jesus bodyPart=right-foot situation=assisted    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+Málaga shotmap goal: 45' Raphinha bodyPart=left-foot situation=penalty    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+Málaga shotmap goal: 33' Fermín López bodyPart=head situation=assisted    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+Málaga shotmap goal: 15' Fermín López bodyPart=right-foot situation=assisted    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/shotmap-momentum-averagePositions-bestPlayers.json items[0].shotmap[shotType=goal]]
+NOTE: Gabriel Jesus's first goal is 76' in incidents but 77' in shotmap; the draft gives no minute or gap for it.
+Days from PSG (16938793) to Real Madrid (16421080): 5    [src: matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/team-2817-postmatch-noSquad.json lastMatches startTimestamp]

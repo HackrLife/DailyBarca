@@ -197,3 +197,6 @@ Picking note: picks 1 and 5 are both ESPN, but they have different authors and d
 
 ## Orchestrator note (12 Dec prep)
 The picks repeat ESPN (two picks), and most Spanish and Catalan outlets did not turn up in this window. On 13 Dec, before writing: search again for Spanish and Catalan analysis (SPORT, AS, El País, La Vanguardia, Ara, Relevo) and for any Málaga v Barça analysis published overnight. Replace one ESPN pick so that all five outlets differ. Candidates from the sweep's own list: Batlle (Barca Blaugranes), Sid Lowe (Guardian, if it can be fetched).
+
+## Writer note (13 Dec, Reviewer-writer)
+Searched for a post-match Málaga 0-6 Barça analysis (WebSearch found ESPN report 401882770, Yahoo "Three talking points from Malaga 0-6 Barcelona...", Barca Blaugranes winners/losers 140748, beIN, GOAL). None could be FETCHED: WebFetch could not resolve sports.yahoo.com or www.espn.com, the Apify MCP server failed to connect, and api.apify.com was blocked by the proxy. Status of all: SNIPPET only; not used. Final picks: #1, #3, #4, #6, #13 (see notes.md).
