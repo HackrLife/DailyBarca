@@ -1,0 +1,65 @@
+{
+  "chart": "Match statistics",
+  "rows": [
+    {
+      "label": "Possession %",
+      "barcelona": 80,
+      "malaga": 20,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=ballPossession].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "xG",
+      "barcelona": 4.41,
+      "malaga": 1,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=expectedGoals].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Big chances",
+      "barcelona": 7,
+      "malaga": 3,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=bigChanceCreated].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Total shots",
+      "barcelona": 21,
+      "malaga": 7,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=totalShotsOnGoal].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Shots on target",
+      "barcelona": 12,
+      "malaga": 2,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=shotsOnGoal].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "GK saves",
+      "barcelona": 2,
+      "malaga": 5,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=goalkeeperSaves].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Passes",
+      "barcelona": 897,
+      "malaga": 214,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=passes].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Touches in box",
+      "barcelona": 41,
+      "malaga": 14,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=touchesInOppBox].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Tackles",
+      "barcelona": 15,
+      "malaga": 26,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=totalTackle].awayValue(Barcelona)/homeValue(Málaga)"
+    },
+    {
+      "label": "Fouls",
+      "barcelona": 6,
+      "malaga": 15,
+      "src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=fouls].awayValue(Barcelona)/homeValue(Málaga)"
+    }
+  ]
+}

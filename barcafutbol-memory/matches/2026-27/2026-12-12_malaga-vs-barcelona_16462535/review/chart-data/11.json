@@ -1,0 +1,93 @@
+{
+  "actions": [
+    [
+      "pass",
+      32.8,
+      52.1,
+      34,
+      73.2,
+      "Pau Cubarsí",
+      false
+    ],
+    [
+      "pass",
+      34.900000000000006,
+      76.5,
+      41.8,
+      93.8,
+      "Gerard Martín",
+      false
+    ],
+    [
+      "pass",
+      42.2,
+      93.4,
+      49.4,
+      97.6,
+      "Alejandro Balde",
+      false
+    ],
+    [
+      "pass",
+      51.6,
+      97.5,
+      56.2,
+      84.6,
+      "João Cancelo",
+      false
+    ],
+    [
+      "pass",
+      80.3,
+      70.5,
+      91.8,
+      66.4,
+      "Alejandro Balde",
+      true
+    ]
+  ],
+  "shot": [
+    91.8,
+    66.4
+  ],
+  "gk": [
+    94.7,
+    61
+  ],
+  "shot_m": 14.088974554594104,
+  "carry_m": 0,
+  "xg": 0.29991382360458,
+  "xgot": 0.18882545828819,
+  "goal_mouth": [
+    4.000148698884758,
+    0.7746999999999999
+  ],
+  "body": "left-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 49.5,
+    "z": 12.7
+  },
+  "goal_mouth_location": "low-centre",
+  "n_actions": 7,
+  "timeSeconds": 5060,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "ball-movement",
+    "pass",
+    "goal"
+  ],
+  "minute_label": "85'",
+  "scorer": "Karim Adeyemi",
+  "score": "0-6",
+  "how": "Left foot · assisted by Alejandro Balde",
+  "fact": "Cubarsí, Gerard Martín, Balde and Cancelo worked the left side. Balde's pass found Adeyemi, who finished from about 14 metres.",
+  "edit": "Adeyemi's goal came two minutes after a 0.65 xG chance of his was blocked off the line.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=85].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Karim Adeyemi,time=85]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

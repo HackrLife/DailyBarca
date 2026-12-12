@@ -1,0 +1,92 @@
+{
+  "actions": [
+    [
+      "pass",
+      68.8,
+      68.8,
+      74.4,
+      32.599999999999994,
+      "Rodri",
+      false
+    ],
+    [
+      "pass",
+      78.4,
+      30.400000000000006,
+      75.4,
+      49.8,
+      "Jules Koundé",
+      false
+    ],
+    [
+      "pass",
+      74.6,
+      51.2,
+      77.3,
+      74.3,
+      "Rodri",
+      false
+    ],
+    [
+      "pass",
+      77.5,
+      74.3,
+      89.4,
+      52.1,
+      "Gerard Martín",
+      false
+    ],
+    [
+      "miss",
+      89.4,
+      52.1,
+      null,
+      null,
+      "Raphinha",
+      false
+    ]
+  ],
+  "shot": [
+    92.4,
+    47.2
+  ],
+  "gk": [
+    99.7,
+    48.7
+  ],
+  "shot_m": 8.203999999999994,
+  "carry_m": 0,
+  "xg": 0.54766744375229,
+  "xgot": 0.73573154211044,
+  "goal_mouth": [
+    3.864089219330853,
+    1.8177999999999999
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 49.7,
+    "z": 29.8
+  },
+  "goal_mouth_location": "high-centre",
+  "n_actions": 6,
+  "timeSeconds": 899,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "cross",
+    "miss",
+    "goal"
+  ],
+  "minute_label": "15'",
+  "scorer": "Fermín López",
+  "score": "0-1",
+  "how": "Right foot · assisted by Raphinha",
+  "fact": "Rodri, Koundé and Rodri again moved it across the edge of the box, Gerard Martín crossed from the left, and Raphinha's header went across goal instead of on target. Fermín was there from about eight metres.",
+  "edit": "The first of seven big chances Barça made. They scored six of them.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=15].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Fermín López,time=15]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

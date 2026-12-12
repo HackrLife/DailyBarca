@@ -1,0 +1,105 @@
+{
+  "chart": "Goal timeline",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal|substitution].time,addedTime,isHome,player/playerIn/playerOut",
+  "goals": [
+    {
+      "minute": 15,
+      "mlabel": "15",
+      "team": "home",
+      "scorer": "Fermín"
+    },
+    {
+      "minute": 33,
+      "mlabel": "33",
+      "team": "home",
+      "scorer": "Fermín"
+    },
+    {
+      "minute": 45,
+      "mlabel": "45+4",
+      "team": "home",
+      "scorer": "Raphinha"
+    },
+    {
+      "minute": 76,
+      "mlabel": "76",
+      "team": "home",
+      "scorer": "Jesus"
+    },
+    {
+      "minute": 80,
+      "mlabel": "80",
+      "team": "home",
+      "scorer": "Jesus"
+    },
+    {
+      "minute": 85,
+      "mlabel": "85",
+      "team": "home",
+      "scorer": "Adeyemi"
+    }
+  ],
+  "note": "Raphinha's penalty (45+4') is placed at minute 45",
+  "subs": [
+    {
+      "minute": 46,
+      "team": "Barcelona",
+      "on": "Marc Bernal",
+      "off": "Rodri"
+    },
+    {
+      "minute": 46,
+      "team": "Málaga",
+      "on": "Joaquín Muñoz",
+      "off": "Dani Lorenzo"
+    },
+    {
+      "minute": 55,
+      "team": "Málaga",
+      "on": "Jens-Lys Cajuste",
+      "off": "Rafa Rodríguez"
+    },
+    {
+      "minute": 55,
+      "team": "Málaga",
+      "on": "David Larrubia",
+      "off": "Juan Cruz"
+    },
+    {
+      "minute": 58,
+      "team": "Barcelona",
+      "on": "Alejandro Balde",
+      "off": "Eric García"
+    },
+    {
+      "minute": 58,
+      "team": "Barcelona",
+      "on": "Gabriel Jesus",
+      "off": "Anthony Gordon"
+    },
+    {
+      "minute": 58,
+      "team": "Barcelona",
+      "on": "João Cancelo",
+      "off": "Fermín López"
+    },
+    {
+      "minute": 72,
+      "team": "Málaga",
+      "on": "Eneko Jauregi",
+      "off": "Adrián Niño"
+    },
+    {
+      "minute": 74,
+      "team": "Barcelona",
+      "on": "Gavi",
+      "off": "Raphinha"
+    },
+    {
+      "minute": 79,
+      "team": "Málaga",
+      "on": "Izan Merino",
+      "off": "Pablo Martínez"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "MÁLAGA 0-6 BARCELONA",
+  "line2": "Fermín twice, Raphinha from the spot, Jesus twice, Adeyemi",
+  "venue_line": "La Rosaleda  |  Half-time 0-3  |  Fermín 15', 33' · Raphinha 45+4' (pen) · Jesus 76', 80' · Adeyemi 85'",
+  "score": "0-6",
+  "stats": [
+    [
+      "4.41",
+      "Barcelona xG"
+    ],
+    [
+      "21",
+      "Shots"
+    ],
+    [
+      "7",
+      "Big chances"
+    ],
+    [
+      "80%",
+      "Possession"
+    ]
+  ],
+  "source": "raw/review/meta.json (score, half-time, venue); goals raw/review/statistics-incidents-lineups.json incidents; raw/review/statistics-incidents-lineups.json statistics ALL expectedGoals, totalShotsOnGoal, bigChanceCreated, ballPossession (awayValue = Barcelona)"
+}

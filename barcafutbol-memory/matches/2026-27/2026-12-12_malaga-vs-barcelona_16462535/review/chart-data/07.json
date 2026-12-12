@@ -1,0 +1,92 @@
+{
+  "actions": [
+    [
+      "pass",
+      85.8,
+      8,
+      83.4,
+      3.5,
+      "Dani Olmo",
+      false
+    ],
+    [
+      "pass",
+      83.4,
+      3.5,
+      84.4,
+      9.200000000000003,
+      "Jules Koundé",
+      false
+    ],
+    [
+      "pass",
+      79.3,
+      24.700000000000003,
+      72.4,
+      32.7,
+      "Dani Olmo",
+      false
+    ],
+    [
+      "pass",
+      75.9,
+      30.900000000000006,
+      89.5,
+      69.1,
+      "Rodri",
+      false
+    ],
+    [
+      "pass",
+      92,
+      71.8,
+      95.2,
+      47.2,
+      "Gerard Martín",
+      true
+    ]
+  ],
+  "shot": [
+    95.2,
+    47.2
+  ],
+  "gk": [
+    99.5,
+    49.5
+  ],
+  "shot_m": 5.387654034920947,
+  "carry_m": 0,
+  "xg": 0.51946032047272,
+  "xgot": 0.87769275903702,
+  "goal_mouth": [
+    1.6871375464684035,
+    0.6161
+  ],
+  "body": "head",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 52.9,
+    "z": 10.1
+  },
+  "goal_mouth_location": "low-left",
+  "n_actions": 6,
+  "timeSeconds": 1966,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "goal"
+  ],
+  "minute_label": "33'",
+  "scorer": "Fermín López",
+  "score": "0-2",
+  "how": "Header · assisted by Gerard Martín",
+  "fact": "Olmo and Koundé worked it on the right, Rodri switched it to Gerard Martín on the left, and Martín's pass from the left of the box found Fermín's head about five metres out.",
+  "edit": "His two goals carried 1.07 xG between them. Fermín was off in the 58th minute.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=33].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Fermín López,time=33]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

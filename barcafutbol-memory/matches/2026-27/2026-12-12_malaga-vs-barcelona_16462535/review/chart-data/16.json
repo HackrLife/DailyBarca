@@ -1,0 +1,44 @@
+{
+  "chart": "Creators",
+  "source": "raw/review/statistics-incidents-lineups.json:lineups.away.players[].statistics.{expectedAssists,keyPass,bigChanceCreated}",
+  "rule": "players with a key pass, a big chance created, or xA >= 0.05",
+  "xA": {
+    "Adeyemi": 0.52238,
+    "G. Martín": 0.438313,
+    "Cancelo": 0.166716,
+    "Gordon": 0.16521,
+    "Balde": 0.128581,
+    "Rodri": 0.116782,
+    "Olmo": 0.0964829,
+    "Koundé": 0.069941,
+    "Raphinha": 0.0580278,
+    "Bernal": 0.0215295
+  },
+  "keyPasses": {
+    "Adeyemi": 5,
+    "G. Martín": 6,
+    "Cancelo": 3,
+    "Gordon": 1,
+    "Balde": 2,
+    "Rodri": 1,
+    "Olmo": 1,
+    "Koundé": 1,
+    "Raphinha": 1,
+    "Bernal": 1
+  },
+  "bigChancesCreated": {
+    "Adeyemi": 1,
+    "G. Martín": 1,
+    "Cancelo": 1,
+    "Gordon": 0,
+    "Balde": 1,
+    "Rodri": 0,
+    "Olmo": 1,
+    "Koundé": 0,
+    "Raphinha": 1,
+    "Bernal": 0
+  },
+  "team_xA_sum": 1.8541,
+  "team_keyPass_sum": 22,
+  "adeyemi_martin_share_of_team_xA": 0.5181
+}

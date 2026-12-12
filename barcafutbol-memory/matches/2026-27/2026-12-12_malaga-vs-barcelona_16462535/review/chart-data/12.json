@@ -1,0 +1,296 @@
+{
+  "chart": "Average positions",
+  "source": "raw/review/shotmap-momentum-averagePositions-bestPlayers.json:averagePositions.{away=Barcelona,home=Málaga}[].averageX/averageY/pointsCount; starter flag and shirt from raw/review/statistics-incidents-lineups.json:lineups",
+  "barcelona": [
+    {
+      "name": "Gabriel Jesus",
+      "label": "Jesus",
+      "x": 70.342105263158,
+      "y": 52.668421052632,
+      "starter": false,
+      "shirt": 9,
+      "points": 19
+    },
+    {
+      "name": "João Cancelo",
+      "label": "Cancelo",
+      "x": 63.564705882353,
+      "y": 86.758823529412,
+      "starter": false,
+      "shirt": 2,
+      "points": 34
+    },
+    {
+      "name": "Gavi",
+      "label": "Gavi",
+      "x": 46.910810810811,
+      "y": 56.635135135135,
+      "starter": false,
+      "shirt": 6,
+      "points": 37
+    },
+    {
+      "name": "Gerard Martín",
+      "label": "G. Martín",
+      "x": 43.277981651376,
+      "y": 78.591743119266,
+      "starter": true,
+      "shirt": 18,
+      "points": 109
+    },
+    {
+      "name": "Fermín López",
+      "label": "Fermín",
+      "x": 57.658904109589,
+      "y": 43.294520547945,
+      "starter": true,
+      "shirt": 7,
+      "points": 73
+    },
+    {
+      "name": "Pau Cubarsí",
+      "label": "Cubarsí",
+      "x": 34.570992366412,
+      "y": 41.440458015267,
+      "starter": true,
+      "shirt": 5,
+      "points": 131
+    },
+    {
+      "name": "Marc Bernal",
+      "label": "Bernal",
+      "x": 44.544285714286,
+      "y": 45.75,
+      "starter": false,
+      "shirt": 22,
+      "points": 70
+    },
+    {
+      "name": "Dani Olmo",
+      "label": "Olmo",
+      "x": 55.041891891892,
+      "y": 59.936486486486,
+      "starter": true,
+      "shirt": 20,
+      "points": 148
+    },
+    {
+      "name": "Jules Koundé",
+      "label": "Koundé",
+      "x": 43.901724137931,
+      "y": 20.912068965517,
+      "starter": true,
+      "shirt": 23,
+      "points": 116
+    },
+    {
+      "name": "Rodri",
+      "label": "Rodri",
+      "x": 48.76170212766,
+      "y": 53.405319148936,
+      "starter": true,
+      "shirt": 16,
+      "points": 94
+    },
+    {
+      "name": "Raphinha",
+      "label": "Raphinha",
+      "x": 64.408510638298,
+      "y": 41.155319148936,
+      "starter": true,
+      "shirt": 11,
+      "points": 47
+    },
+    {
+      "name": "Eric García",
+      "label": "Eric García",
+      "x": 40.876842105263,
+      "y": 74.701052631579,
+      "starter": true,
+      "shirt": 24,
+      "points": 95
+    },
+    {
+      "name": "Anthony Gordon",
+      "label": "Gordon",
+      "x": 70.579591836735,
+      "y": 79.348979591837,
+      "starter": true,
+      "shirt": 17,
+      "points": 49
+    },
+    {
+      "name": "Joan García",
+      "label": "Joan García",
+      "x": 12.475471698113,
+      "y": 56.709433962264,
+      "starter": true,
+      "shirt": 1,
+      "points": 53
+    },
+    {
+      "name": "Karim Adeyemi",
+      "label": "Adeyemi",
+      "x": 67.384507042254,
+      "y": 19.550704225352,
+      "starter": true,
+      "shirt": 14,
+      "points": 71
+    },
+    {
+      "name": "Alejandro Balde",
+      "label": "Balde",
+      "x": 46.69,
+      "y": 78.3,
+      "starter": false,
+      "shirt": 3,
+      "points": 40
+    }
+  ],
+  "malaga": [
+    {
+      "name": "Ángel Recio",
+      "label": "Recio",
+      "x": 27.335897435897,
+      "y": 35.948717948718,
+      "starter": true,
+      "shirt": 15,
+      "points": 39
+    },
+    {
+      "name": "Joaquín Muñoz",
+      "label": "Muñoz",
+      "x": 54.639130434783,
+      "y": 73.247826086957,
+      "starter": false,
+      "shirt": 11,
+      "points": 23
+    },
+    {
+      "name": "Dani Lorenzo",
+      "label": "Lorenzo",
+      "x": 56.410526315789,
+      "y": 75.336842105263,
+      "starter": true,
+      "shirt": 22,
+      "points": 19
+    },
+    {
+      "name": "Jens-Lys Cajuste",
+      "label": "Cajuste",
+      "x": 52.811111111111,
+      "y": 52.222222222222,
+      "starter": false,
+      "shirt": 2,
+      "points": 9
+    },
+    {
+      "name": "Adrián Niño",
+      "label": "Niño",
+      "x": 71.375,
+      "y": 51.235,
+      "starter": true,
+      "shirt": 21,
+      "points": 20
+    },
+    {
+      "name": "David Larrubia",
+      "label": "Larrubia",
+      "x": 58.706060606061,
+      "y": 18.263636363636,
+      "starter": false,
+      "shirt": 10,
+      "points": 33
+    },
+    {
+      "name": "Juan Cruz",
+      "label": "J. Cruz",
+      "x": 42.877777777778,
+      "y": 17.874074074074,
+      "starter": true,
+      "shirt": 19,
+      "points": 27
+    },
+    {
+      "name": "Rafa Rodríguez",
+      "label": "Rafa R.",
+      "x": 43.445,
+      "y": 39.755,
+      "starter": true,
+      "shirt": 14,
+      "points": 40
+    },
+    {
+      "name": "Eneko Jauregi",
+      "label": "Jauregi",
+      "x": 57.022222222222,
+      "y": 46.988888888889,
+      "starter": false,
+      "shirt": 17,
+      "points": 9
+    },
+    {
+      "name": "Izan Merino",
+      "label": "Merino",
+      "x": 65.18,
+      "y": 67.1,
+      "starter": false,
+      "shirt": 23,
+      "points": 5
+    },
+    {
+      "name": "Juan Berrocal",
+      "label": "Berrocal",
+      "x": 29.459523809524,
+      "y": 59.383333333333,
+      "starter": true,
+      "shirt": 25,
+      "points": 42
+    },
+    {
+      "name": "Pablo Martínez",
+      "label": "P. Martínez",
+      "x": 46.123913043478,
+      "y": 53.560869565217,
+      "starter": true,
+      "shirt": 18,
+      "points": 46
+    },
+    {
+      "name": "Alfonso Herrero",
+      "label": "Herrero",
+      "x": 8.4565217391304,
+      "y": 50.895652173913,
+      "starter": true,
+      "shirt": 1,
+      "points": 46
+    },
+    {
+      "name": "Óscar González",
+      "label": "Ó. González",
+      "x": 30.7425,
+      "y": 81.625,
+      "starter": true,
+      "shirt": 26,
+      "points": 40
+    },
+    {
+      "name": "Carlos Puga",
+      "label": "Puga",
+      "x": 38.869387755102,
+      "y": 15.371428571429,
+      "starter": true,
+      "shirt": 3,
+      "points": 49
+    },
+    {
+      "name": "Chupete",
+      "label": "Chupete",
+      "x": 60.127906976744,
+      "y": 43.813953488372,
+      "starter": true,
+      "shirt": 9,
+      "points": 43
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "chart": "Adeyemi pizza",
+  "set": "Barcelona outfield players who played (n=15), raw match totals, not per 90",
+  "percentile_formula": "(players below + 0.5*players equal, including Adeyemi) / n * 100",
+  "source": "raw/review/statistics-incidents-lineups.json:lineups.away.players[].statistics.{goals,goalAssist,expectedAssists,keyPass,wonContest,progressiveBallCarriesCount,duelWon,expectedGoals,bigChanceCreated,rating}",
+  "metrics": {
+    "Goals + assists": {
+      "adeyemi": 2,
+      "percentile": 87,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 1,
+        "Fermín López": 2,
+        "Rodri": 0,
+        "Dani Olmo": 0,
+        "Karim Adeyemi": 2,
+        "Raphinha": 2,
+        "Anthony Gordon": 0,
+        "Marc Bernal": 0,
+        "João Cancelo": 1,
+        "Alejandro Balde": 1,
+        "Gabriel Jesus": 2,
+        "Gavi": 0
+      }
+    },
+    "xA": {
+      "adeyemi": 0.52238,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 0.069941,
+        "Pau Cubarsí": 0.0124477,
+        "Eric García": 0.0191758,
+        "Gerard Martín": 0.438313,
+        "Fermín López": 0.0247047,
+        "Rodri": 0.116782,
+        "Dani Olmo": 0.0964829,
+        "Karim Adeyemi": 0.52238,
+        "Raphinha": 0.0580278,
+        "Anthony Gordon": 0.16521,
+        "Marc Bernal": 0.0215295,
+        "João Cancelo": 0.166716,
+        "Alejandro Balde": 0.128581,
+        "Gabriel Jesus": 0.00820251,
+        "Gavi": 0.00550093
+      }
+    },
+    "Key passes": {
+      "adeyemi": 5,
+      "percentile": 90,
+      "squad_values": {
+        "Jules Koundé": 1,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 6,
+        "Fermín López": 0,
+        "Rodri": 1,
+        "Dani Olmo": 1,
+        "Karim Adeyemi": 5,
+        "Raphinha": 1,
+        "Anthony Gordon": 1,
+        "Marc Bernal": 1,
+        "João Cancelo": 3,
+        "Alejandro Balde": 2,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Dribbles completed": {
+      "adeyemi": 6,
+      "percentile": 93,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 1,
+        "Fermín López": 1,
+        "Rodri": 1,
+        "Dani Olmo": 2,
+        "Karim Adeyemi": 6,
+        "Raphinha": 0,
+        "Anthony Gordon": 2,
+        "Marc Bernal": 1,
+        "João Cancelo": 2,
+        "Alejandro Balde": 6,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Progressive carries": {
+      "adeyemi": 8,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 2,
+        "Pau Cubarsí": 1,
+        "Eric García": 1,
+        "Gerard Martín": 0,
+        "Fermín López": 2,
+        "Rodri": 0,
+        "Dani Olmo": 3,
+        "Karim Adeyemi": 8,
+        "Raphinha": 3,
+        "Anthony Gordon": 5,
+        "Marc Bernal": 0,
+        "João Cancelo": 3,
+        "Alejandro Balde": 6,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Duels won": {
+      "adeyemi": 9,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 2,
+        "Pau Cubarsí": 4,
+        "Eric García": 1,
+        "Gerard Martín": 3,
+        "Fermín López": 2,
+        "Rodri": 3,
+        "Dani Olmo": 8,
+        "Karim Adeyemi": 9,
+        "Raphinha": 2,
+        "Anthony Gordon": 7,
+        "Marc Bernal": 1,
+        "João Cancelo": 3,
+        "Alejandro Balde": 8,
+        "Gabriel Jesus": 3,
+        "Gavi": 2
+      }
+    },
+    "xG": {
+      "adeyemi": 0.9488,
+      "percentile": 90,
+      "squad_values": {
+        "Jules Koundé": 0.0284,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 0,
+        "Fermín López": 1.216,
+        "Rodri": 0,
+        "Dani Olmo": 0.3694,
+        "Karim Adeyemi": 0.9488,
+        "Raphinha": 0.8794,
+        "Anthony Gordon": 0.0594,
+        "Marc Bernal": 0,
+        "João Cancelo": 0,
+        "Alejandro Balde": 0,
+        "Gabriel Jesus": 0.9114,
+        "Gavi": 0
+      }
+    },
+    "Big chances created": {
+      "adeyemi": 1,
+      "percentile": 80,
+      "squad_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 0,
+        "Eric García": 0,
+        "Gerard Martín": 1,
+        "Fermín López": 0,
+        "Rodri": 0,
+        "Dani Olmo": 1,
+        "Karim Adeyemi": 1,
+        "Raphinha": 1,
+        "Anthony Gordon": 0,
+        "Marc Bernal": 0,
+        "João Cancelo": 1,
+        "Alejandro Balde": 1,
+        "Gabriel Jesus": 0,
+        "Gavi": 0
+      }
+    },
+    "Match rating": {
+      "adeyemi": 9.6,
+      "percentile": 97,
+      "squad_values": {
+        "Jules Koundé": 8,
+        "Pau Cubarsí": 7.8,
+        "Eric García": 7.3,
+        "Gerard Martín": 7.9,
+        "Fermín López": 7.8,
+        "Rodri": 7.4,
+        "Dani Olmo": 8,
+        "Karim Adeyemi": 9.6,
+        "Raphinha": 7.5,
+        "Anthony Gordon": 7.3,
+        "Marc Bernal": 6.9,
+        "João Cancelo": 7.4,
+        "Alejandro Balde": 8.7,
+        "Gabriel Jesus": 8.4,
+        "Gavi": 6.6
+      }
+    }
+  }
+}

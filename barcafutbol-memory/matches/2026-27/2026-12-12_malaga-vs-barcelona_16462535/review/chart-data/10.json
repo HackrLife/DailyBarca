@@ -1,0 +1,73 @@
+{
+  "actions": [
+    [
+      "pass",
+      32.7,
+      45.1,
+      43.3,
+      33.599999999999994,
+      "Marc Bernal",
+      false
+    ],
+    [
+      "pass",
+      44.7,
+      32.400000000000006,
+      66.3,
+      12.900000000000006,
+      "Dani Olmo",
+      false
+    ],
+    [
+      "pass",
+      92,
+      39.9,
+      91.6,
+      48.8,
+      "Karim Adeyemi",
+      true
+    ]
+  ],
+  "shot": [
+    91.6,
+    48.8
+  ],
+  "gk": [
+    94.7,
+    49.1
+  ],
+  "shot_m": 8.857666509865908,
+  "carry_m": 0,
+  "xg": 0.30379855632782,
+  "xgot": 0.61487084627151,
+  "goal_mouth": [
+    1.8912267657992565,
+    0.2684
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 52.6,
+    "z": 4.4
+  },
+  "goal_mouth_location": "low-left",
+  "n_actions": 5,
+  "timeSeconds": 4743,
+  "event_types": [
+    "pass",
+    "pass",
+    "ball-movement",
+    "pass",
+    "goal"
+  ],
+  "minute_label": "80'",
+  "scorer": "Gabriel Jesus",
+  "score": "0-5",
+  "how": "Right foot · assisted by Karim Adeyemi",
+  "fact": "Bernal found Olmo, Olmo released Adeyemi on the right, and Adeyemi ran in and squared it for Jesus about nine metres out.",
+  "edit": "Three minutes after his first. Jesus had four shots in 32 minutes.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=80].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Gabriel Jesus,time=80]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

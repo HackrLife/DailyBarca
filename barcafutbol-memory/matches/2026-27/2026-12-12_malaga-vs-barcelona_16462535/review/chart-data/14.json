@@ -1,0 +1,41 @@
+{
+  "chart": "Team radar",
+  "axes": [
+    {
+      "label": "Possession %",
+      "barcelona": 80,
+      "malaga": 20
+    },
+    {
+      "label": "Shots on Target",
+      "barcelona": 12,
+      "malaga": 2
+    },
+    {
+      "label": "xG",
+      "barcelona": 4.41,
+      "malaga": 1
+    },
+    {
+      "label": "Final Third Entries",
+      "barcelona": 63,
+      "malaga": 26
+    },
+    {
+      "label": "Tackles",
+      "barcelona": 15,
+      "malaga": 26
+    },
+    {
+      "label": "Duel Win %",
+      "barcelona": 57,
+      "malaga": 43
+    },
+    {
+      "label": "Pass Accuracy %",
+      "barcelona": 94.3,
+      "malaga": 74.8
+    }
+  ],
+  "source": "raw/review/statistics-incidents-lineups.json statistics ALL: ballPossession, shotsOnGoal, expectedGoals, finalThirdEntries, totalTackle, duelWonPercent; pass accuracy = accuratePasses/passes*100 (Barcelona = awayValue)"
+}

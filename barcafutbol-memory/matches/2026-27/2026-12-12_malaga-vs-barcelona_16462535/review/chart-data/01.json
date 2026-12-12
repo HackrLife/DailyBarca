@@ -1,0 +1,64 @@
+{
+  "chart": "xG card",
+  "rows": [
+    {
+      "label": "xG",
+      "barcelona": 4.41,
+      "malaga": 1
+    },
+    {
+      "label": "xG on target",
+      "barcelona": 4.18,
+      "malaga": 0.41
+    },
+    {
+      "label": "Big chances",
+      "barcelona": 7,
+      "malaga": 3
+    },
+    {
+      "label": "Big chances missed",
+      "barcelona": 1,
+      "malaga": 3
+    },
+    {
+      "label": "Shots",
+      "barcelona": 21,
+      "malaga": 7
+    },
+    {
+      "label": "Shots on target",
+      "barcelona": 12,
+      "malaga": 2
+    },
+    {
+      "label": "Shots inside box",
+      "barcelona": 15,
+      "malaga": 4
+    },
+    {
+      "label": "Hit woodwork",
+      "barcelona": 0,
+      "malaga": 1
+    }
+  ],
+  "halves": [
+    [
+      "xG first half",
+      "2.38",
+      "0.29"
+    ],
+    [
+      "xG second half",
+      "2.04",
+      "0.71"
+    ],
+    [
+      "Goals minus xG",
+      "+1.59",
+      "-1.00"
+    ]
+  ],
+  "source": "raw/review/statistics-incidents-lineups.json statistics periods ALL/1ST/2ND keys expectedGoals, expectedGoalsOnTarget, bigChanceCreated, bigChanceMissed, totalShotsOnGoal, shotsOnGoal, totalShotsInsideBox, hitWoodwork (Barcelona = awayValue); goals from raw/review/meta.json",
+  "formula": "goals minus xG = score - expectedGoals (ALL)"
+}

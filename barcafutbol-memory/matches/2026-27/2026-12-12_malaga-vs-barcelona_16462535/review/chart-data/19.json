@@ -1,0 +1,202 @@
+{
+  "chart": "Midfield per-90 matrix",
+  "source": "raw/review/statistics-incidents-lineups.json:lineups.away.players[].statistics",
+  "formula": "per90 = raw * 90 / minutesPlayed (pass accuracy is raw accuratePass/totalPass*100)",
+  "players": {
+    "Rodri": {
+      "minutes": 45,
+      "Passes p90": {
+        "raw": 81,
+        "value": 162.0
+      },
+      "Pass acc. %": {
+        "raw": 96.29629629629629,
+        "value": 96.296
+      },
+      "Opp-half passes p90": {
+        "raw": 42,
+        "value": 84.0
+      },
+      "Recoveries p90": {
+        "raw": 6,
+        "value": 12.0
+      },
+      "Tackles p90": {
+        "raw": 2,
+        "value": 4.0
+      },
+      "Duels won p90": {
+        "raw": 3,
+        "value": 6.0
+      },
+      "Shots p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.116782,
+        "value": 0.234
+      },
+      "Poss. lost p90": {
+        "raw": 5,
+        "value": 10.0
+      }
+    },
+    "Marc Bernal": {
+      "minutes": 45,
+      "Passes p90": {
+        "raw": 62,
+        "value": 124.0
+      },
+      "Pass acc. %": {
+        "raw": 96.7741935483871,
+        "value": 96.774
+      },
+      "Opp-half passes p90": {
+        "raw": 23,
+        "value": 46.0
+      },
+      "Recoveries p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Tackles p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Duels won p90": {
+        "raw": 1,
+        "value": 2.0
+      },
+      "Shots p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.0215295,
+        "value": 0.043
+      },
+      "Poss. lost p90": {
+        "raw": 2,
+        "value": 4.0
+      }
+    },
+    "Dani Olmo": {
+      "minutes": 90,
+      "Passes p90": {
+        "raw": 116,
+        "value": 116.0
+      },
+      "Pass acc. %": {
+        "raw": 97.41379310344827,
+        "value": 97.414
+      },
+      "Opp-half passes p90": {
+        "raw": 73,
+        "value": 73.0
+      },
+      "Recoveries p90": {
+        "raw": 5,
+        "value": 5.0
+      },
+      "Tackles p90": {
+        "raw": 3,
+        "value": 3.0
+      },
+      "Duels won p90": {
+        "raw": 8,
+        "value": 8.0
+      },
+      "Shots p90": {
+        "raw": 5,
+        "value": 5.0
+      },
+      "xA p90": {
+        "raw": 0.0964829,
+        "value": 0.096
+      },
+      "Poss. lost p90": {
+        "raw": 8,
+        "value": 8.0
+      }
+    },
+    "Fermín López": {
+      "minutes": 58,
+      "Passes p90": {
+        "raw": 50,
+        "value": 77.586
+      },
+      "Pass acc. %": {
+        "raw": 90.0,
+        "value": 90.0
+      },
+      "Opp-half passes p90": {
+        "raw": 32,
+        "value": 49.655
+      },
+      "Recoveries p90": {
+        "raw": 2,
+        "value": 3.103
+      },
+      "Tackles p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "Duels won p90": {
+        "raw": 2,
+        "value": 3.103
+      },
+      "Shots p90": {
+        "raw": 5,
+        "value": 7.759
+      },
+      "xA p90": {
+        "raw": 0.0247047,
+        "value": 0.038
+      },
+      "Poss. lost p90": {
+        "raw": 10,
+        "value": 15.517
+      }
+    },
+    "Gavi": {
+      "minutes": 16,
+      "Passes p90": {
+        "raw": 27,
+        "value": 151.875
+      },
+      "Pass acc. %": {
+        "raw": 96.29629629629629,
+        "value": 96.296
+      },
+      "Opp-half passes p90": {
+        "raw": 12,
+        "value": 67.5
+      },
+      "Recoveries p90": {
+        "raw": 4,
+        "value": 22.5
+      },
+      "Tackles p90": {
+        "raw": 1,
+        "value": 5.625
+      },
+      "Duels won p90": {
+        "raw": 2,
+        "value": 11.25
+      },
+      "Shots p90": {
+        "raw": 0,
+        "value": 0.0
+      },
+      "xA p90": {
+        "raw": 0.00550093,
+        "value": 0.031
+      },
+      "Poss. lost p90": {
+        "raw": 1,
+        "value": 5.625
+      }
+    }
+  }
+}

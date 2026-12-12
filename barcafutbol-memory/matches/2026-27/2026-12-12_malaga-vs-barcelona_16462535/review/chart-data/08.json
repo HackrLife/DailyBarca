@@ -1,0 +1,41 @@
+{
+  "actions": [],
+  "shot": [
+    88.5,
+    50
+  ],
+  "gk": [
+    99.8,
+    49.8
+  ],
+  "shot_m": 12.075000000000001,
+  "carry_m": 0,
+  "xg": 0.7884,
+  "xgot": 0.85339403152466,
+  "goal_mouth": [
+    1.006840148698887,
+    0.2684
+  ],
+  "body": "left-foot",
+  "situation": "penalty",
+  "gm_raw": {
+    "x": 0,
+    "y": 53.9,
+    "z": 4.4
+  },
+  "goal_mouth_location": "low-left",
+  "n_actions": 1,
+  "timeSeconds": 2933,
+  "event_types": [
+    "goal"
+  ],
+  "minute_label": "45+4'",
+  "scorer": "Raphinha",
+  "score": "0-3",
+  "how": "Penalty · left foot",
+  "fact": "Herrero was booked in the second minute of stoppage time. Two minutes later Raphinha sent the penalty in low.",
+  "edit": "0-3 at half-time, from 2.38 xG to Málaga's 0.29.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=45].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Raphinha,time=45]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

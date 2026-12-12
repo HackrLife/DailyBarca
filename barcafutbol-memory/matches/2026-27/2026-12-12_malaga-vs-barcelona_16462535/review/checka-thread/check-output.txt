@@ -1,0 +1,156 @@
+[PASS] P0 | event id | claimed=16462535 | raw=16462535 | raw/review/meta.json
+[PASS] P0 | date | claimed=2026-12-12 | raw=2026-12-12 | raw/review/meta.json
+[PASS] P0 | teams | claimed=Málaga CF v FC Barcelona | raw=Málaga CF v FC Barcelona | raw/review/meta.json
+[PASS] P0 | competition/round | claimed=LaLiga 26/27 R16 | raw=LaLiga 26/27 R16 | raw/review/meta.json
+[PASS] P0 | final score | claimed=0-6 | raw=0-6 | raw/review/meta.json
+[PASS] P0 | half-time | claimed=0-3 | raw=0-3 | raw/review/meta.json
+[PASS] P0 | Barça away (isHome false on all Barça goals) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | score Málaga 0-6 Barça | claimed=0-6 | raw=0-6 | raw/review/meta.json
+[PASS] P1 | Barça xG | claimed=4.41 | raw=4.41 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Barça xG (shotmap sum) | claimed=4.41 | raw=4.41 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P1 | Barça shots | claimed=21 | raw=21 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Barça on target | claimed=12 | raw=12 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Barça big chances | claimed=7 | raw=7 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Barça big chances scored | claimed=6 | raw=6 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Málaga xG | claimed=1.00 | raw=1 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Málaga xG (shotmap sum) | claimed=1.00 | raw=1.0 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P1 | Málaga on target | claimed=2 | raw=2 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Málaga big chances | claimed=3 | raw=3 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | Málaga big chances scored (none) | claimed=0 | raw=0 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | top of table | claimed=1 | raw=1 | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P1 | points gap | claimed=11 | raw=11 | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P1 | Barça games played | claimed=17 | raw=17 | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P1 | Real Madrid games played | claimed=16 | raw=16 | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P2 | possession | claimed=80% | raw=80 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | passes | claimed=897 to 214 | raw=897 to 214 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | touches in box | claimed=41 to 14 | raw=41 to 14 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | 1st-half xG | claimed=2.38 to 0.29 | raw=2.38 to 0.29 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | HT score | claimed=0-3 | raw=0-3 | raw/review/meta.json
+[PASS] P2 | Herrero saves | claimed=5 | raw=5 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | Herrero goals prevented | claimed=-1.82 | raw=-1.82 | raw/review/statistics-incidents-lineups.json
+[PASS] P2 | 6 goals > 4.41 xG (finishing above chances) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | number of goals listed | claimed=6 | raw=6 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 15' minute (incidents) | claimed=15 | raw=15 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 15' scorer | claimed=Fermín López | raw=Fermín López | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 15' assister | claimed=Raphinha | raw=Raphinha | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 15' xG | claimed=0.55 | raw=0.55 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 15' inside box (x=7.6, y=52.8) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' minute (incidents) | claimed=33 | raw=33 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' scorer | claimed=Fermín López | raw=Fermín López | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' assister | claimed=Gerard Martín | raw=Gerard Martín | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' xG | claimed=0.52 | raw=0.52 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' header | claimed=head | raw=head | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 33' inside box (x=4.8, y=52.8) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' minute (incidents) | claimed=45+4 | raw=45+4 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' scorer | claimed=Raphinha | raw=Raphinha | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' assister | claimed=None | raw=None | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' xG | claimed=0.79 | raw=0.79 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' penalty | claimed=penalty | raw=penalty | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 45+4' inside box (x=11.5, y=50) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 76' minute (incidents) | claimed=76 | raw=76 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 76' scorer | claimed=Gabriel Jesus | raw=Gabriel Jesus | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 76' assister | claimed=João Cancelo | raw=João Cancelo | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 76' xG | claimed=0.38 | raw=0.38 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 76' inside box (x=5.5, y=57.9) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 80' minute (incidents) | claimed=80 | raw=80 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 80' scorer | claimed=Gabriel Jesus | raw=Gabriel Jesus | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 80' assister | claimed=Karim Adeyemi | raw=Karim Adeyemi | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 80' xG | claimed=0.3 | raw=0.3 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 80' inside box (x=8.4, y=51.2) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 85' minute (incidents) | claimed=85 | raw=85 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 85' scorer | claimed=Karim Adeyemi | raw=Karim Adeyemi | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 85' assister | claimed=Alejandro Balde | raw=Alejandro Balde | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 85' xG | claimed=0.3 | raw=0.3 | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | 85' inside box (x=8.2, y=33.6) | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P3 | shotmap goal minutes (info: 77 vs official 76 for Jesus 1st; thread uses 76) | claimed=15,33,45+4,76,80,85 | raw=15,33,45+4,77,80,85 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P3 | all six inside box (shotmap coords) | claimed=True | raw=True | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P4 | triple sub at 58' | claimed=Jesus, Cancelo, Balde | raw=[('Alejandro Balde', 'Eric García'), ('Gabriel Jesus', 'Anthony Gordon'), ('João Cancelo', 'Fermín López')] | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | manager Flick | claimed=Flick | raw=Hans-Dieter Flick | raw/review/meta.json
+[PASS] P4 | three subs combined goals/assists | claimed=2 goals, 2 assists | raw=2 goals, 2 assists | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | minutes played each | claimed=32 | raw=(32, 32, 32) | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | Jesus shots | claimed=4 | raw=4 | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | Jesus xG | claimed=0.91 | raw=0.91 | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | Balde dribbles | claimed=6 of 8 | raw=6 of 8 | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | Cancelo key passes | claimed=3 | raw=3 | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | score when subs came on | claimed=0-3 | raw=0-3 | raw/review/statistics-incidents-lineups.json
+[PASS] P4 | context: Barça xG 46-58 vs 58-FT | claimed=second half changed | raw=0.09 vs 1.95 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P5 | PotM | claimed=Karim Adeyemi | raw=Karim Adeyemi | raw/review/meta.json
+[PASS] P5 | Adeyemi rating | claimed=9.6 | raw=9.6 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Adeyemi goals/assists | claimed=1/1 | raw=1/1 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Adeyemi key passes | claimed=5 | raw=5 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Adeyemi xA | claimed=0.52 | raw=0.52 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Adeyemi dribbles | claimed=6 of 9 | raw=6 of 9 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Adeyemi progressive carries | claimed=8 | raw=8 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | 'other flank' (avg Y Adeyemi vs G. Martín) | claimed=opposite sides | raw=19.6 vs 78.6 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P5 | Gerard Martín key passes | claimed=6 | raw=6 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Gerard Martín assist for Fermín's 2nd (33') | claimed=True | raw=Gerard Martín | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Fermín goals | claimed=2 | raw=2 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Fermín shots | claimed=5 | raw=5 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Fermín xG | claimed=1.22 | raw=1.22 | raw/review/statistics-incidents-lineups.json
+[PASS] P5 | Fermín minutes | claimed=58 | raw=58 | raw/review/statistics-incidents-lineups.json
+[FAIL] P6 | Málaga xG 63'-78' (shotmap sum) | claimed=0.72 | raw=0.7145 -> 0.71 (David Larrubia 78 0.108, Joaquín Muñoz 78 0.014, David Larrubia 67 0.032, Adrián Niño 63 0.561) | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[FAIL] P6 | Málaga 2nd-half xG (stat, same four shots) | claimed=0.72 | raw=0.71 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | of their 1.00 xG | claimed=1.0 | raw=1 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | Niño hit post | claimed=post | raw=post | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P6 | Niño chance xG | claimed=0.56 | raw=0.56 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P6 | score at Niño's post (63') | claimed=0-3 | raw=0-3 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | Joan García saves | claimed=2 | raw=2 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | Joan García goals prevented | claimed=+0.41 | raw=0.41 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | tackles made (Total tackles) | claimed=26 to 15 | raw=26 to 15 | raw/review/statistics-incidents-lineups.json
+[PASS] P6 | info: tackles won (not used) | claimed=- | raw=17 to 9 | raw/review/statistics-incidents-lineups.json
+[FAIL] P6 | 'that spell is a goal' (P>=1 goal from those 4 shots) | claimed=certain | raw=0.63 | raw/review/shotmap-momentum-averagePositions-bestPlayers.json
+[PASS] P7 | next opponent/home | claimed=Real Zaragoza v Barça | raw=Real Zaragoza v FC Barcelona | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P7 | competition | claimed=Copa del Rey | raw=Copa del Rey | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P7 | weekday/date | claimed=Tuesday 15 Dec | raw=Tuesday 15 Dec | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P7 | kick-off CET | claimed=21:00 | raw=21:00 (UTC 2026-12-15T20:00:00Z) | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P7 | then Real Sociedad, home, LaLiga, 19 Dec | claimed=Barça home, LaLiga, 19 Dec | raw=FC Barcelona v Real Sociedad, LaLiga, 19 Dec (slug: real-sociedad-fc-barcelona) | raw/review/team-2817-postmatch-noSquad.json
+[PASS] P7 | Lamine Yamal missing | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P7 | Pedri missing | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P7 | Frenkie de Jong missing | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P7 | Andreas Christensen missing | claimed=True | raw=True | raw/review/statistics-incidents-lineups.json
+[PASS] P7 | bench scored/assisted in N of 6 goals | claimed=3 | raw=3 | raw/review/statistics-incidents-lineups.json
+[PASS] P1 | length <=500 (len / X-weighted) | claimed=<=500 | raw=316 / 317 | review/thread-posts.json
+[PASS] P1 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P1 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P1 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P1 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P1 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P2 | length <=500 (len / X-weighted) | claimed=<=500 | raw=303 / 307 | review/thread-posts.json
+[PASS] P2 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P2 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P2 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P2 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P2 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P3 | length <=500 (len / X-weighted) | claimed=<=500 | raw=249 / 249 | review/thread-posts.json
+[PASS] P3 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P3 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P3 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P3 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P3 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P4 | length <=500 (len / X-weighted) | claimed=<=500 | raw=322 / 322 | review/thread-posts.json
+[PASS] P4 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P4 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P4 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P4 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P4 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P5 | length <=500 (len / X-weighted) | claimed=<=500 | raw=291 / 295 | review/thread-posts.json
+[PASS] P5 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P5 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P5 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P5 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P5 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P6 | length <=500 (len / X-weighted) | claimed=<=500 | raw=310 / 310 | review/thread-posts.json
+[PASS] P6 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P6 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P6 | hashtags only in last post, max 3 | claimed=ok | raw=[] | review/thread-posts.json
+[PASS] P6 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P6 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P7 | length <=500 (len / X-weighted) | claimed=<=500 | raw=251 / 251 | review/thread-posts.json
+[PASS] P7 | no '!' | claimed=0 | raw=0 | review/thread-posts.json
+[PASS] P7 | no we/us/our | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P7 | hashtags only in last post, max 3 | claimed=ok | raw=['#LaLiga', '#CopaDelRey'] | review/thread-posts.json
+[PASS] P7 | 'Sofascore' absent | claimed=False | raw=False | review/thread-posts.json
+[PASS] P7 | no banned handles | claimed=[] | raw=[] | review/thread-posts.json
+[PASS] P0 | max 2 emoji (whole thread) | claimed=<=2 | raw=['🧵'] | review/thread-posts.json
+
+TOTAL 154 items, 151 PASS, 3 FAIL

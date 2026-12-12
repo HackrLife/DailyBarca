@@ -63,3 +63,18 @@ Overlapping pages (seasonRatings offset 5-4 / 14-3) repeat a player already in a
 | refresh-2026-12-11-details.json | 8AcUFX4YG2t2gJsSt | fields id,slug,startTimestamp,homeTeam,awayTeam,statusType,tournament,season,referee,venue,homeManager,awayManager | W |
 | refresh-2026-12-11-managers.json | 8AcUFX4YG2t2gJsSt | fields managers | W |
 | refresh-2026-12-11-lineups.json | 8AcUFX4YG2t2gJsSt | fields lineups | W |
+
+## Post-match (review) runs, 13 Dec 2026 run (Sydney 10:35), files in raw/review/
+| # | runId | datasetId | input | items |
+|---|---|---|---|---|
+| R1 | bYm9G31CNDFZwEn5J | 5QADQNf14ZkvBOaPG | matchIds ["16462535"], maxItems 1, matchSections [details,statistics,lineups,incidents,shotmap,managers,bestPlayers,momentum,averagePositions,heatmaps,playerDetails] | 1 |
+| R2 | u50EkCuoTZDHHDCxc | xBNi6WeY5fOzx0Pzw | teamIds ["2817"], teamSections [lastMatches,nextMatches,standings,seasonStatistics,squad], teamMatches "none", maxItems 5 | 1 |
+
+| file | dataset | read | how |
+|---|---|---|---|
+| review/meta.json | 5QADQNf14ZkvBOaPG | fields id,slug,date,startTimestamp,homeTeam,awayTeam,homeScore,awayScore,homeScoreHalftime,awayScoreHalftime,statusType,tournament,roundName,round,season,seasonId,homeFormation,awayFormation,homeManager,awayManager,referee,venue,attendance,playerOfTheMatch,playerOfTheMatchRating,url | W |
+| review/statistics-incidents-lineups.json | 5QADQNf14ZkvBOaPG | fields statistics,incidents,lineups | cp |
+| review/shotmap-momentum-averagePositions-bestPlayers.json | 5QADQNf14ZkvBOaPG | fields shotmap,momentum,averagePositions,bestPlayers | cp |
+| review/heatmaps.json | 5QADQNf14ZkvBOaPG | fields heatmaps | W (empty object: section not returned) |
+| (none) | 5QADQNf14ZkvBOaPG | fields playerDetails | refused >256KB (single item, cannot page) |
+| review/team-2817-postmatch-noSquad.json | xBNi6WeY5fOzx0Pzw | omit squad | cp |

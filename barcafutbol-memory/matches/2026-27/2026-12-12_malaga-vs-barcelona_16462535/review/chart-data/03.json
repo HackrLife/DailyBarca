@@ -1,0 +1,363 @@
+{
+  "chart": "Shot map",
+  "source": "raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[].playerCoordinates, xg, shotType, isHome",
+  "transform": "Barcelona (isHome false): X=(100-x)*1.05, Y=(100-y)*0.68 ; Málaga: X=x*1.05, Y=y*0.68 (Barcelona attack right)",
+  "shots": [
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 90,
+      "X": 84.84,
+      "Y": 33.93,
+      "xg": 0.063003353774548,
+      "goal": false,
+      "shotType": "save",
+      "label": "Olmo 90+2'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 90,
+      "X": 76.55,
+      "Y": 29.92,
+      "xg": 0.027798721566796,
+      "goal": false,
+      "shotType": "block",
+      "label": "Olmo 90+1'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Gabriel Jesus",
+      "minute": 88,
+      "X": 89.04,
+      "Y": 28.56,
+      "xg": 0.13412004709244,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Jesus 88'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 85,
+      "X": 96.39,
+      "Y": 45.15,
+      "xg": 0.29991382360458,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Adeyemi 85'",
+      "off": [
+        -9,
+        22
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Karim Adeyemi",
+      "minute": 83,
+      "X": 95.24,
+      "Y": 33.52,
+      "xg": 0.64892387390137,
+      "goal": false,
+      "shotType": "blocked-off-line",
+      "label": "Adeyemi 83'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Gabriel Jesus",
+      "minute": 80,
+      "X": 96.18,
+      "Y": 33.18,
+      "xg": 0.30379855632782,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Jesus 80'",
+      "off": [
+        -21,
+        13
+      ]
+    },
+    {
+      "team": "away",
+      "player": "David Larrubia",
+      "minute": 78,
+      "X": 8.72,
+      "Y": 43.93,
+      "xg": 0.10784252732992,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Larrubia 78'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Joaquín Muñoz",
+      "minute": 78,
+      "X": 21.73,
+      "Y": 20.88,
+      "xg": 0.013663959689438,
+      "goal": false,
+      "shotType": "block",
+      "label": "Muñoz 78'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Gabriel Jesus",
+      "minute": 77,
+      "X": 99.23,
+      "Y": 28.63,
+      "xg": 0.3776815533638,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Jesus 76'",
+      "off": [
+        -15,
+        -25
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Gabriel Jesus",
+      "minute": 73,
+      "X": 87.89,
+      "Y": 37.33,
+      "xg": 0.095819763839245,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Jesus 73'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "David Larrubia",
+      "minute": 67,
+      "X": 20.16,
+      "Y": 47.33,
+      "xg": 0.032038953155279,
+      "goal": false,
+      "shotType": "save",
+      "label": "Larrubia 67'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Adrián Niño",
+      "minute": 63,
+      "X": 8.09,
+      "Y": 30.53,
+      "xg": 0.56100070476532,
+      "goal": false,
+      "shotType": "post",
+      "label": "Niño 63'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 54,
+      "X": 88.2,
+      "Y": 38.42,
+      "xg": 0.050493594259024,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Fermín 54'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 53,
+      "X": 82.74,
+      "Y": 45.9,
+      "xg": 0.034729715436697,
+      "goal": false,
+      "shotType": "save",
+      "label": "Fermín 53'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 45,
+      "X": 92.92,
+      "Y": 34.0,
+      "xg": 0.7884,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Raphinha 45+4'",
+      "off": [
+        -24,
+        2
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 43,
+      "X": 79.7,
+      "Y": 47.6,
+      "xg": 0.016407188028097,
+      "goal": false,
+      "shotType": "block",
+      "label": "Olmo 43'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Dani Lorenzo",
+      "minute": 41,
+      "X": 14.38,
+      "Y": 24.14,
+      "xg": 0.13246789574623,
+      "goal": false,
+      "shotType": "save",
+      "label": "Lorenzo 41'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 33,
+      "X": 99.96,
+      "Y": 32.1,
+      "xg": 0.51946032047272,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Fermín 33'",
+      "off": [
+        -7,
+        -21
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Jules Koundé",
+      "minute": 29,
+      "X": 90.51,
+      "Y": 26.86,
+      "xg": 0.028375338762999,
+      "goal": false,
+      "shotType": "save",
+      "label": "Koundé 29'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 26,
+      "X": 76.55,
+      "Y": 42.3,
+      "xg": 0.01774818263948,
+      "goal": false,
+      "shotType": "save",
+      "label": "Gordon 26'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 23,
+      "X": 78.44,
+      "Y": 26.86,
+      "xg": 0.024019191041589,
+      "goal": false,
+      "shotType": "save",
+      "label": "Olmo 23'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 15,
+      "X": 97.02,
+      "Y": 32.1,
+      "xg": 0.54766744375229,
+      "goal": true,
+      "shotType": "goal",
+      "label": "Fermín 15'",
+      "off": [
+        -21,
+        -11
+      ]
+    },
+    {
+      "team": "home",
+      "player": "Raphinha",
+      "minute": 15,
+      "X": 93.87,
+      "Y": 35.43,
+      "xg": 0.090975627303123,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Raphinha 15'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Fermín López",
+      "minute": 13,
+      "X": 92.19,
+      "Y": 27.27,
+      "xg": 0.063654460012913,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Fermín 13'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Rafa Rodríguez",
+      "minute": 11,
+      "X": 23.31,
+      "Y": 48.35,
+      "xg": 0.012886134907603,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Rafa R. 11'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Dani Olmo",
+      "minute": 5,
+      "X": 96.5,
+      "Y": 38.22,
+      "xg": 0.23821207880974,
+      "goal": false,
+      "shotType": "block",
+      "label": "Olmo 5'",
+      "off": null
+    },
+    {
+      "team": "away",
+      "player": "Chupete",
+      "minute": 3,
+      "X": 14.91,
+      "Y": 31.48,
+      "xg": 0.14058518409729,
+      "goal": false,
+      "shotType": "block",
+      "label": "Chupete 3'",
+      "off": null
+    },
+    {
+      "team": "home",
+      "player": "Anthony Gordon",
+      "minute": 2,
+      "X": 92.3,
+      "Y": 41.34,
+      "xg": 0.041645690798759,
+      "goal": false,
+      "shotType": "miss",
+      "label": "Gordon 2'",
+      "off": null
+    }
+  ],
+  "barcelona_shots": 21,
+  "malaga_shots": 7
+}

@@ -1,0 +1,242 @@
+{
+  "chart": "Cumulative xG race",
+  "source": "raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[].timeSeconds, .xg, .shotType, .isHome (Barcelona = isHome false)",
+  "barcelona": [
+    {
+      "t": 1.37,
+      "xg": 0.041645690798759,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 2,
+      "addedTime": null
+    },
+    {
+      "t": 4.75,
+      "xg": 0.23821207880974,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 5,
+      "addedTime": null
+    },
+    {
+      "t": 12.42,
+      "xg": 0.063654460012913,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 13,
+      "addedTime": null
+    },
+    {
+      "t": 14.97,
+      "xg": 0.090975627303123,
+      "goal": false,
+      "player": "Raphinha",
+      "minute": 15,
+      "addedTime": null
+    },
+    {
+      "t": 14.98,
+      "xg": 0.54766744375229,
+      "goal": true,
+      "player": "Fermín López",
+      "minute": 15,
+      "addedTime": null
+    },
+    {
+      "t": 22.03,
+      "xg": 0.024019191041589,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 23,
+      "addedTime": null
+    },
+    {
+      "t": 25.98,
+      "xg": 0.01774818263948,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 26,
+      "addedTime": null
+    },
+    {
+      "t": 28.15,
+      "xg": 0.028375338762999,
+      "goal": false,
+      "player": "Jules Koundé",
+      "minute": 29,
+      "addedTime": null
+    },
+    {
+      "t": 32.77,
+      "xg": 0.51946032047272,
+      "goal": true,
+      "player": "Fermín López",
+      "minute": 33,
+      "addedTime": null
+    },
+    {
+      "t": 42.87,
+      "xg": 0.016407188028097,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 43,
+      "addedTime": null
+    },
+    {
+      "t": 48.88,
+      "xg": 0.7884,
+      "goal": true,
+      "player": "Raphinha",
+      "minute": 45,
+      "addedTime": 4
+    },
+    {
+      "t": 52.18,
+      "xg": 0.034729715436697,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 53,
+      "addedTime": null
+    },
+    {
+      "t": 53.97,
+      "xg": 0.050493594259024,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 54,
+      "addedTime": null
+    },
+    {
+      "t": 72.47,
+      "xg": 0.095819763839245,
+      "goal": false,
+      "player": "Gabriel Jesus",
+      "minute": 73,
+      "addedTime": null
+    },
+    {
+      "t": 76.0,
+      "xg": 0.3776815533638,
+      "goal": true,
+      "player": "Gabriel Jesus",
+      "minute": 77,
+      "addedTime": null
+    },
+    {
+      "t": 79.05,
+      "xg": 0.30379855632782,
+      "goal": true,
+      "player": "Gabriel Jesus",
+      "minute": 80,
+      "addedTime": null
+    },
+    {
+      "t": 82.47,
+      "xg": 0.64892387390137,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 83,
+      "addedTime": null
+    },
+    {
+      "t": 84.33,
+      "xg": 0.29991382360458,
+      "goal": true,
+      "player": "Karim Adeyemi",
+      "minute": 85,
+      "addedTime": null
+    },
+    {
+      "t": 87.4,
+      "xg": 0.13412004709244,
+      "goal": false,
+      "player": "Gabriel Jesus",
+      "minute": 88,
+      "addedTime": null
+    },
+    {
+      "t": 90.55,
+      "xg": 0.027798721566796,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 90,
+      "addedTime": 1
+    },
+    {
+      "t": 91.13,
+      "xg": 0.063003353774548,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 90,
+      "addedTime": 2
+    }
+  ],
+  "malaga": [
+    {
+      "t": 2.65,
+      "xg": 0.14058518409729,
+      "goal": false,
+      "player": "Chupete",
+      "minute": 3,
+      "addedTime": null
+    },
+    {
+      "t": 10.07,
+      "xg": 0.012886134907603,
+      "goal": false,
+      "player": "Rafa Rodríguez",
+      "minute": 11,
+      "addedTime": null
+    },
+    {
+      "t": 40.72,
+      "xg": 0.13246789574623,
+      "goal": false,
+      "player": "Dani Lorenzo",
+      "minute": 41,
+      "addedTime": null
+    },
+    {
+      "t": 62.3,
+      "xg": 0.56100070476532,
+      "goal": false,
+      "player": "Adrián Niño",
+      "minute": 63,
+      "addedTime": null
+    },
+    {
+      "t": 66.55,
+      "xg": 0.032038953155279,
+      "goal": false,
+      "player": "David Larrubia",
+      "minute": 67,
+      "addedTime": null
+    },
+    {
+      "t": 77.9,
+      "xg": 0.013663959689438,
+      "goal": false,
+      "player": "Joaquín Muñoz",
+      "minute": 78,
+      "addedTime": null
+    },
+    {
+      "t": 77.98,
+      "xg": 0.10784252732992,
+      "goal": false,
+      "player": "David Larrubia",
+      "minute": 78,
+      "addedTime": null
+    }
+  ],
+  "barcelona_total": 4.4128,
+  "malaga_total": 1.0005,
+  "barcelona_first_half": 2.3766,
+  "malaga_first_half": 0.2859,
+  "malaga_55_to_78": 0.7145,
+  "end_labels_official": [
+    4.41,
+    1
+  ],
+  "end_labels_src": "raw/review/statistics-incidents-lineups.json:statistics[period=ALL].statisticsItems[key=expectedGoals].awayValue(Barcelona)/homeValue(Málaga)"
+}

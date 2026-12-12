@@ -1,0 +1,80 @@
+{
+  "chart": "Bench impact",
+  "source": "subs from raw/review/statistics-incidents-lineups.json:incidents[incidentType=substitution,isHome=false]; minutes/xG/xA/goals/assists from raw/review/statistics-incidents-lineups.json:lineups.away.players[].statistics",
+  "formula": "value = expectedGoals + expectedAssists (missing = 0)",
+  "pairs": [
+    {
+      "minute": 46,
+      "off": "Rodri",
+      "off_mins": 45,
+      "off_xg": 0,
+      "off_xa": 0.116782,
+      "on": "Marc Bernal",
+      "on_mins": 45,
+      "on_xg": 0,
+      "on_xa": 0.0215295,
+      "on_goals": 0,
+      "on_assists": 0,
+      "on_rating": 6.9
+    },
+    {
+      "minute": 58,
+      "off": "Eric García",
+      "off_mins": 58,
+      "off_xg": 0,
+      "off_xa": 0.0191758,
+      "on": "Alejandro Balde",
+      "on_mins": 32,
+      "on_xg": 0,
+      "on_xa": 0.128581,
+      "on_goals": 0,
+      "on_assists": 1,
+      "on_rating": 8.7
+    },
+    {
+      "minute": 58,
+      "off": "Anthony Gordon",
+      "off_mins": 58,
+      "off_xg": 0.0594,
+      "off_xa": 0.16521,
+      "on": "Gabriel Jesus",
+      "on_mins": 32,
+      "on_xg": 0.9114,
+      "on_xa": 0.00820251,
+      "on_goals": 2,
+      "on_assists": 0,
+      "on_rating": 8.4
+    },
+    {
+      "minute": 58,
+      "off": "Fermín López",
+      "off_mins": 58,
+      "off_xg": 1.216,
+      "off_xa": 0.0247047,
+      "on": "João Cancelo",
+      "on_mins": 32,
+      "on_xg": 0,
+      "on_xa": 0.166716,
+      "on_goals": 0,
+      "on_assists": 1,
+      "on_rating": 7.4
+    },
+    {
+      "minute": 74,
+      "off": "Raphinha",
+      "off_mins": 74,
+      "off_xg": 0.8794,
+      "off_xa": 0.0580278,
+      "on": "Gavi",
+      "on_mins": 16,
+      "on_xg": 0,
+      "on_xa": 0.00550093,
+      "on_goals": 0,
+      "on_assists": 0,
+      "on_rating": 6.6
+    }
+  ],
+  "subs_goals": 2,
+  "subs_assists": 2,
+  "subs_on_sum": 1.2419
+}

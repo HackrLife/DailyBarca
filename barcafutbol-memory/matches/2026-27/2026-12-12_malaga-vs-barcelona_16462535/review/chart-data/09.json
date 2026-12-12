@@ -1,0 +1,93 @@
+{
+  "actions": [
+    [
+      "pass",
+      13.200000000000003,
+      34.400000000000006,
+      19.5,
+      21.5,
+      "Pau Cubarsí",
+      false
+    ],
+    [
+      "pass",
+      17.799999999999997,
+      35.400000000000006,
+      13,
+      71.7,
+      "Jules Koundé",
+      false
+    ],
+    [
+      "pass",
+      24.700000000000003,
+      76.5,
+      29.200000000000003,
+      94.9,
+      "Gerard Martín",
+      false
+    ],
+    [
+      "pass",
+      54.9,
+      74.3,
+      83,
+      82.9,
+      "Alejandro Balde",
+      false
+    ],
+    [
+      "pass",
+      84.4,
+      82.9,
+      92.5,
+      41.1,
+      "João Cancelo",
+      true
+    ]
+  ],
+  "shot": [
+    94.5,
+    42.1
+  ],
+  "gk": [
+    98.5,
+    46.8
+  ],
+  "shot_m": 7.887268792173878,
+  "carry_m": 0,
+  "xg": 0.3776815533638,
+  "xgot": 0.63002467155457,
+  "goal_mouth": [
+    4.272267657992565,
+    1.7385
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 49.1,
+    "z": 28.5
+  },
+  "goal_mouth_location": "high-centre",
+  "n_actions": 7,
+  "timeSeconds": 4560,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "ball-movement",
+    "pass",
+    "cross",
+    "goal"
+  ],
+  "minute_label": "76'",
+  "scorer": "Gabriel Jesus",
+  "score": "0-4",
+  "how": "Right foot · assisted by João Cancelo",
+  "fact": "Cubarsí, Koundé and Gerard Martín moved it across the back, Balde played Cancelo in down the left, and Cancelo crossed for Jesus to finish from about eight metres.",
+  "edit": "Balde, Cancelo and Jesus all came on in the 58th minute. All three touched this goal.",
+  "gk_label": "Herrero",
+  "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=76].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Gabriel Jesus,time=76]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}
