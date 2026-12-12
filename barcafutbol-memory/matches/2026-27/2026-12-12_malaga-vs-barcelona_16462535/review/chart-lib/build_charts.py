@@ -161,6 +161,8 @@ for g in goals_inc:
 
 def card(nn, slug, key, l1, l2, minute_label, score, how, fact, edit):
     c = dict(CARDS[key])
+    if c["situation"] == "penalty":
+        c["shot_m"] = 11.0   # penalty spot; raw coordinates put the kick at ~12 m (x=11.5), the spot is 11 m by law
     c.update(minute_label=minute_label, scorer=key[0], score=score, how=how, fact=fact, edit=edit, gk_label="Herrero")
     png, dj = P(nn, slug)
     data = {k: v for k, v in c.items()}
@@ -195,7 +197,7 @@ if run("08"):
          "Herrero was booked in the second minute of stoppage time. Two minutes later Raphinha sent the penalty in low.",
          "0-3 at half-time, from 2.38 xG to Málaga's 0.29.")
 if run("09"):
-    card("09", "goal-jesus-76", ("Gabriel Jesus", 76), "GOAL 4 · GABRIEL JESUS 76'", "Cancelo's cross from the left, Jesus at the near post",
+    card("09", "goal-jesus-76", ("Gabriel Jesus", 76), "GOAL 4 · GABRIEL JESUS 76'", "Cancelo's cross from the left, Jesus at the far post",
          "76'", "0-4", "Right foot · assisted by João Cancelo",
          "Cubarsí, Koundé and Gerard Martín moved it across the back, Balde played Cancelo in down the left, and Cancelo crossed for "
          "Jesus to finish from about eight metres.",
@@ -204,7 +206,7 @@ if run("10"):
     card("10", "goal-jesus-80", ("Gabriel Jesus", 80), "GOAL 5 · GABRIEL JESUS 80'", "Bernal, Olmo, Adeyemi down the right, a square ball for Jesus",
          "80'", "0-5", "Right foot · assisted by Karim Adeyemi",
          "Bernal found Olmo, Olmo released Adeyemi on the right, and Adeyemi ran in and squared it for Jesus about nine metres out.",
-         "Three minutes after his first. Jesus had four shots in 32 minutes.")
+         "Four minutes after his first. Jesus had four shots in 32 minutes.")
 if run("11"):
     card("11", "goal-adeyemi-85", ("Karim Adeyemi", 85), "GOAL 6 · KARIM ADEYEMI 85'", "Balde from the left, Adeyemi's left foot",
          "85'", "0-6", "Left foot · assisted by Alejandro Balde",
@@ -215,7 +217,10 @@ if run("11"):
 def race_inputs():
     hs, as_ = [], []
     for s in sorted(shots, key=lambda s: s["timeSeconds"]):
-        rec = dict(t=round(s["timeSeconds"] / 60.0, 2), xg=s["xg"], goal=s["shotType"] == "goal", player=s["player"]["name"],
+        t = s["timeSeconds"] / 60.0
+        if s.get("addedTime"):   # stoppage time placed at its clock minute (45 or 90), as the caption says
+            t = s["time"] + 0.3
+        rec = dict(t=round(t, 2), xg=s["xg"], goal=s["shotType"] == "goal", player=s["player"]["name"],
                    minute=s["time"], addedTime=s.get("addedTime"))
         (as_ if s["isHome"] else hs).append(rec)
     return hs, as_
@@ -272,7 +277,7 @@ if run("05"):
     data = {"chart": "Goal timeline", "source": f"{F1}:incidents[incidentType=goal|substitution].time,addedTime,isHome,player/playerIn/playerOut",
             "goals": gl, "note": "Raphinha's penalty (45+4') is placed at minute 45",
             "subs": [dict(minute=s["time"], team="Málaga" if s["isHome"] else "Barcelona", on=s["playerIn"]["name"], off=s["playerOut"]["name"]) for s in subs_inc]}
-    cc.goal_timeline(gl, sl, png, "GOAL TIMELINE", "Three before half-time, three in the last 13 minutes", data=data, data_path=dj, ymax=8)
+    cc.goal_timeline(gl, sl, png, "GOAL TIMELINE", "Three before half-time, three in the last 15 minutes", data=data, data_path=dj, ymax=8)
 
 # ── 12 average positions ─────────────────────────────────────────────────────
 FORCED_OFF = {}

@@ -38,7 +38,7 @@ https://www.goal.com/en/news/barcelona-vs-manchester-city-the-tactics-board-flic
 
 The most useful match analysis of the week, because it explains the shapes instead of describing the mood. Elgammal's Barça is lopsided by design. Rodri and Olmo sat at the base, Fermín played as the No. 10, Raphinha went up front, and the two full-backs did different jobs. Koundé held his position on the right. Gerard Martín pushed up on the left, and that flank became the main way into City's half.
 
-He is just as clear-eyed about the visitors. In his account City threatened mainly from set pieces, the equaliser among them, and improved once Maresca changed things at half-time. Elgammal is not writing a victory lap. His verdict is balanced. Barça "were the better team for long spells despite missing three key players, and García's saves outweighed his part in the equaliser." (García there is the goalkeeper, Joan.) And his summary works as a headline in its own right: "Barcelona won the ground battle and City won the air."
+He is just as clear-eyed about the visitors. In his account City threatened mainly from set pieces, the equaliser among them, and improved once Maresca made changes after the break. Elgammal is not writing a victory lap. His verdict is balanced. Barça "were the better team for long spells despite missing three key players, and García's saves outweighed his part in the equaliser." (García there is the goalkeeper, Joan.) And his summary works as a headline in its own right: "Barcelona won the ground battle and City won the air."
 
 **The BarcaFutbol number.** His summary checks out, and the air was the bigger gap. On the ground Barça won 44 of 85 duels, a narrow edge. In the air they won 2 of 10, a rout.
 
@@ -51,7 +51,7 @@ The left-side plan is harder to see in the numbers. Against City, Martín made 0
 **"Fermín y Olmo callan bocas y dan la razón a Flick"** — Mundo Deportivo — Fernando Polo — 9 December 2026
 https://www.mundodeportivo.com/futbol/fc-barcelona/20261209/1004260821/fermin-olmo-dan-razon-flick.html
 
-Barça's midfield debate has often been framed as either-or: Fermín or Olmo, never both. Polo's contracrónica argues that Flick has settled it. On Tuesday he started them together. Olmo dropped deeper to sit beside Rodri and Fermín played just behind Raphinha. Polo reports that Flick tried the pairing in the final training session, liked it, and kept faith with it ahead of a Gavi in good form.
+Barça's midfield debate has often been framed as either-or: Fermín or Olmo, never both. Polo's contracrónica argues that Flick has settled it. On Tuesday he started them together. Olmo dropped deeper to sit beside Rodri and Fermín played just behind Raphinha. Polo reports that Flick tried the pairing in the final training session and kept faith with it ahead of a Gavi in good form.
 
 His case rests on Olmo, whose technique, Polo argues, let him play as an interior from deeper than usual without losing his effect on the game. Polo frames the result as a reality check for the doubters. When the demands are highest, he writes, "todos los jugadores de calidad, y a estos dos les sobra, son importantes cuando la exigencia es total". In other words, quality players are important when the demands are total, and these two have quality to spare. His conclusion is blunt: "Conclusión final: Olmo y Fermín son compatibles juntos y Flick la clavó al ponerlo en práctica." Flick got it right.
 
@@ -72,7 +72,7 @@ Shah zooms out from City to the whole project, and he starts by defending the de
 
 His verdict on the back line is fair: "I think Barca under Flick are still good in defence, but not excellent, which is what we should be striving for." His prescription is just as direct: "Barcelona should have signed a left-footed center-back in the summer when the Julian Alvarez deal didn’t go ahead." The jump from a striker who never arrived to a centre-back who should have is left for the reader to make. The point stands anyway.
 
-**The BarcaFutbol number.** Good but not excellent is exactly what the table says. After Málaga, Barça have conceded 18 goals in 17 league games. That is just over one a game: level with Athletic Club and Espanyol (16 in 15) and well behind Real Madrid (14 in 16). Second-best in the league, and still a goal a game.
+**The BarcaFutbol number.** Good but not excellent is exactly what the table says. After Málaga, Barça have conceded 18 goals in 17 league games. That is just over one a game: fractionally better than Athletic Club and Espanyol (16 in 15) and well behind Real Madrid (14 in 16). Second-best in the league per game, and still a goal a game.
 
 Even the 6-0 had holes. The bottom side created 3 big chances, missed all 3, hit the woodwork once, and finished on 1.00 expected goals. A clean sheet, but not a closed door.
 

@@ -134,8 +134,12 @@ chk(50,'"all having played fewer matches"', all(r['matches']<17 for r in(rmr,ath
 fewer=[(n,r['scoresAgainst'],r['matches']) for n,r in rows.items() if r['scoresAgainst']<18]
 chk(51,'Only those three teams have conceded fewer than 18 in total', sorted(n for n,_,_ in fewer)==sorted(['Real Madrid','Athletic Club','Espanyol']), str(fewer), 'standings')
 pg=sorted(((r['scoresAgainst']/r['matches']),n) for n,r in rows.items())
-better_pg=[(n,round(v,3)) for v,n in pg if v<18/17]
-chk(52,'Implied comparison holds per game (Athletic/Espanyol concede fewer per game than Barça)', all(n in [b[0] for b in better_pg] for n in ['Athletic Club','Espanyol']), f"Barça {18/17:.3f}/game; teams better per game: {better_pg}; Athletic {16/15:.3f}, Espanyol {16/15:.3f}", 'standings, derived')
+rank=[n for _,n in pg].index('FC Barcelona')+1
+chk(52,'"just over one a game" (18/17)', 1<18/17<1.1, f"{18/17:.3f}", 'standings, derived')
+chk(52.1,'"Second-best in the league" (goals against per game)', rank==2, f"rank {rank}; top3 per game {[(n,round(v,3)) for v,n in pg[:4]]}", 'standings, derived')
+chk(52.2,'"level with Athletic Club and Espanyol (16 in 15)" per game', abs(18/17-16/15)<0.01, f"Barça {18/17:.3f} v {16/15:.3f} (Barça marginally better; level to 2 dp: {18/17:.2f} v {16/15:.2f})", 'standings, derived')
+chk(52.3,'"well behind Real Madrid (14 in 16)"', (rmr['scoresAgainst'],rmr['matches'])==(14,16), f"{rmr['scoresAgainst']} in {rmr['matches']} = {14/16:.3f}", 'standings')
+chk(52.4,'Athletic and Espanyol "16 in 15"', (ath['matches'],esp['matches'])==(15,15), f"{ath['matches']},{esp['matches']}", 'standings')
 x=S(msil['statistics'],'ALL','bigChanceCreated'); chk(53,'Málaga 3 big chances', x['homeValue']==3, x['home'], M+'statistics ALL bigChanceCreated')
 x=S(msil['statistics'],'ALL','bigChanceMissed'); y=S(msil['statistics'],'ALL','bigChanceScored'); chk(54,'missed all 3', x['homeValue']==3 and y['homeValue']==0, f"missed {x['home']}, scored {y['home']}", 'bigChanceMissed/Scored')
 x=S(msil['statistics'],'ALL','hitWoodwork'); chk(55,'Málaga hit the woodwork once', x['homeValue']==1, x['home'], 'hitWoodwork')
@@ -176,6 +180,28 @@ chk(79,'Next: Real Zaragoza v Barça, Copa del Rey', nm(nx['homeTeam'])=='Real Z
 chk(80,'Tuesday night (CET)', T(nx['startTimestamp'],CET).strftime('%A %H:%M')=='Tuesday 21:00', T(nx['startTimestamp'],CET).strftime('%a %d %b %H:%M CET'), 'same startTimestamp')
 chk(81,'Wednesday morning in Sydney', T(nx['startTimestamp'],SYD).strftime('%A %H:%M')=='Wednesday 07:00', T(nx['startTimestamp'],SYD).strftime('%a %d %b %H:%M AEDT'), 'same')
 chk(82,'"Saturday" = Málaga match day', T(mmeta['startTimestamp'],CET).strftime('%A')=='Saturday', T(mmeta['startTimestamp'],CET).strftime('%a %d %b %H:%M CET')+' / '+T(mmeta['startTimestamp'],SYD).strftime('%a %H:%M Syd'), M+'meta.json')
+
+# --- checks added for clean.md revision of 23:50Z ---
+jg=P(clu,'home','Joan García')
+chk(83,'Joan García had to make 5 saves v City', st(jg,'saves')==5 and S(cst['statistics'],'ALL','goalkeeperSaves')['homeValue']==5, f"player saves {st(jg,'saves')}, team {S(cst['statistics'],'ALL','goalkeeperSaves')['home']}", C+'lineups.json Joan García saves; statistics.json goalkeeperSaves')
+ap=L(C+'averagePositions.json')['averagePositions']['home']; apd={p['player']['name']:p for p in ap}
+chk(84,"Martín's average position higher than Koundé's", apd['Gerard Martín']['averageX']>apd['Jules Koundé']['averageX'], f"Martín X {apd['Gerard Martín']['averageX']:.1f} v Koundé X {apd['Jules Koundé']['averageX']:.1f}", C+'averagePositions.json home')
+csubs=sorted((i['time'],i['playerOut']['name'],i['playerIn']['name']) for i in cinc if i.get('incidentType')=='substitution' and not i['isHome'])
+chk(85,'"improved once Maresca changed things at half-time"', csubs[0][0]<=46, f"City subs: {csubs} (none at half-time; first at 50')", C+'incidents.json substitutions (away)')
+hl=[i for i in cinc if i.get('incidentType')=='goal' and not i['isHome']][0]
+hs=[s for s in csh if s['shotType']=='goal' and not s['isHome']][0]
+chk(86,'City equaliser from a set piece (consistent with Elgammal)', hs['situation']=='set-piece', f"{hl['time']}' {hl['player']['name']} {hs['bodyPart']} {hs['situation']}", C+'shotmap.json')
+chk(87,'"García there is the goalkeeper, Joan" (Barça GK = Joan García)', P(clu,'home','Joan García')['position']=='G', 'G', C+'lineups.json')
+x=S(cst['statistics'],'2ND','expectedGoals'); y=S(cst['statistics'],'2ND','duelWonPercent')
+chk(88,'"City had the better of the second half"', x['awayValue']>x['homeValue'] and y['awayValue']>y['homeValue'], f"2nd xG {x['home']}-{x['away']}, duels {y['home']}-{y['away']}", C+'statistics.json 2ND')
+chk(89,'"against a weaker side" (Málaga bottom)', mal['position']==20, '20th', 'standings')
+chk(90,'"Rodri, a former City midfielder" - in raw data?', False, 'NOT IN RAW (only sweep #2 ESPN headline "Rodri reminds Man City what they lost"); general knowledge true', 'sweep.md #2 (not a pick)')
+chk(91,'"Balde, from La Masia" - in raw data?', False, 'NOT IN RAW; general knowledge true', '-')
+
+# text binding: phrases checked above must still be present in clean.md
+phr=["4-2 to PSG","five days later","2-1 at our place","No Lamine, no Pedri, no De Jong","same eleven again at La Rosaleda","won 6-0","Fermín scored two","played them 5 times","won 3 and lost 2","9 scored, 9 conceded","All three wins were by a single goal","1.34 expected goals to City's 0.82 and 16 shots to 8","woodwork twice","5 saves","44 of 85 duels","2 of 10","0 key passes and attempted 0 crosses","won 8 duels","higher than Koundé's","6 key passes, the most on the pitch","headed second goal","3 key passes","2 big chances","all 11 again","twice in 58 minutes from 5 shots worth 1.22 expected goals","141 touches","113 of 116 passes","after 16 games","16 minutes at Málaga, coming on for Raphinha","18 goals in 17 league games","(16 in 15)","(14 in 16)","Second-best in the league","3 big chances, missed all 3","woodwork once","1.00 expected goals","Rodri off at half-time","Fermín, Gordon and Eric García off just before the hour","Cancelo set up Jesus's first goal, Adeyemi his second","found Adeyemi for the sixth","10 shots to City's 2","0.79 expected goals to 0.13","level at 6 each","0.69 to 0.55","54% of the duels","58% before the break and 57% after","Real Zaragoza v Barça, Copa del Rey, Tuesday night","Wednesday morning in Sydney","changed things at half-time"]
+for p in phr:
+    if p not in clean: print('PHRASE NOT IN CURRENT clean.md:',p)
 
 # Quotes
 quotes=re.findall(r'"([^"]+)"',clean)

@@ -66,7 +66,7 @@
   "score": "0-5",
   "how": "Right foot · assisted by Karim Adeyemi",
   "fact": "Bernal found Olmo, Olmo released Adeyemi on the right, and Adeyemi ran in and squared it for Jesus about nine metres out.",
-  "edit": "Three minutes after his first. Jesus had four shots in 32 minutes.",
+  "edit": "Four minutes after his first. Jesus had four shots in 32 minutes.",
   "gk_label": "Herrero",
   "source": "raw/review/statistics-incidents-lineups.json:incidents[incidentType=goal,time=80].footballPassingNetworkAction[]; xG/xGOT/goalMouthCoordinates/goalMouthLocation from raw/review/shotmap-momentum-averagePositions-bestPlayers.json:shotmap[player=Gabriel Jesus,time=80]",
   "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; a 'miss' event before the goal is drawn as a cross mark (the attempt the scorer followed up); goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"

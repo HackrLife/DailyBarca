@@ -54,7 +54,11 @@
 49 | Athletic and Espanyol 16 each | PASS | Ath 16 in 15, Esp 16 in 15 | standings
 50 | "all having played fewer matches" | PASS | 16,15,15 | standings
 51 | Only those three teams have conceded fewer than 18 in total | PASS | [('Real Madrid', 14, 16), ('Athletic Club', 16, 15), ('Espanyol', 16, 15)] | standings
-52 | Implied comparison holds per game (Athletic/Espanyol concede fewer per game than Barça) | FAIL | Barça 1.059/game; teams better per game: [('Real Madrid', 0.875)]; Athletic 1.067, Espanyol 1.067 | standings, derived
+52 | "just over one a game" (18/17) | PASS | 1.059 | standings, derived
+52.1 | "Second-best in the league" (goals against per game) | PASS | rank 2; top3 per game [('Real Madrid', 0.875), ('FC Barcelona', 1.059), ('Athletic Club', 1.067), ('Espanyol', 1.067)] | standings, derived
+52.2 | "level with Athletic Club and Espanyol (16 in 15)" per game | PASS | Barça 1.059 v 1.067 (Barça marginally better; level to 2 dp: 1.06 v 1.07) | standings, derived
+52.3 | "well behind Real Madrid (14 in 16)" | PASS | 14 in 16 = 0.875 | standings
+52.4 | Athletic and Espanyol "16 in 15" | PASS | 15,15 | standings
 53 | Málaga 3 big chances | PASS | 3 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics ALL bigChanceCreated
 54 | missed all 3 | PASS | missed 3, scored 0 | bigChanceMissed/Scored
 55 | Málaga hit the woodwork once | PASS | 1 | hitWoodwork
@@ -85,6 +89,15 @@
 80 | Tuesday night (CET) | PASS | Tue 15 Dec 21:00 CET | same startTimestamp
 81 | Wednesday morning in Sydney | PASS | Wed 16 Dec 07:00 AEDT | same
 82 | "Saturday" = Málaga match day | PASS | Sat 12 Dec 18:30 CET / Sun 04:30 Syd | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/meta.json
+83 | Joan García had to make 5 saves v City | PASS | player saves 5, team 5 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json Joan García saves; statistics.json goalkeeperSaves
+84 | Martín's average position higher than Koundé's | PASS | Martín X 42.4 v Koundé X 37.4 | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/averagePositions.json home
+85 | "improved once Maresca changed things at half-time" | FAIL | City subs: [(50, 'Elliot Anderson', "Nico O'Reilly"), (66, 'Enzo Fernández', 'Rayan Cherki'), (66, 'Jérémy Doku', 'Antoine Semenyo'), (66, 'Matheus Nunes', 'Rico Lewis')] (none at half-time; first at 50') | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json substitutions (away)
+86 | City equaliser from a set piece (consistent with Elgammal) | PASS | 73' Erling Haaland head set-piece | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/shotmap.json
+87 | "García there is the goalkeeper, Joan" (Barça GK = Joan García) | PASS | G | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json
+88 | "City had the better of the second half" | PASS | 2nd xG 0.55-0.69, duels 46%-54% | /home/user/DailyBarca/barcafutbol-memory/matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/statistics.json 2ND
+89 | "against a weaker side" (Málaga bottom) | PASS | 20th | standings
+90 | "Rodri, a former City midfielder" - in raw data? | FAIL | NOT IN RAW (only sweep #2 ESPN headline "Rodri reminds Man City what they lost"); general knowledge true | sweep.md #2 (not a pick)
+91 | "Balde, from La Masia" - in raw data? | FAIL | NOT IN RAW; general knowledge true | -
 100 | Title exact in sweep: Drawbacks for every Champions League favorite: From Arsenal  | PASS | found | sweep.md
 101 | Quote substring of sweep: "outplayed" | PASS | found | sweep.md
 102 | Quote substring of sweep: "The trade-offs certainly seem worth it when you're the better team, bu" | PASS | found | sweep.md
