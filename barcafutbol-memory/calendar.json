@@ -294,8 +294,8 @@
     "round": 16,
     "home": "Málaga CF",
     "away": "FC Barcelona",
-    "score": null,
-    "status": "notstarted",
+    "score": "0-6",
+    "status": "finished",
     "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
   },
   {
