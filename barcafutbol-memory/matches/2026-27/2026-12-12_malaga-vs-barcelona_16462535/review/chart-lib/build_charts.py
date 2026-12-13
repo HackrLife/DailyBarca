@@ -219,7 +219,7 @@ def race_inputs():
     for s in sorted(shots, key=lambda s: s["timeSeconds"]):
         t = s["timeSeconds"] / 60.0
         if s.get("addedTime"):   # stoppage time placed at its clock minute (45 or 90), as the caption says
-            t = s["time"] + 0.3
+            t = 44.9 if s["time"] <= 45 else s["time"] + 0.3   # first-half stoppage drawn just before the HT line
         rec = dict(t=round(t, 2), xg=s["xg"], goal=s["shotType"] == "goal", player=s["player"]["name"],
                    minute=s["time"], addedTime=s.get("addedTime"))
         (as_ if s["isHome"] else hs).append(rec)

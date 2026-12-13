@@ -1,5 +1,5 @@
 ---
-title: "Barca win 0-6 at Málaga. Six goals from seven big chances, and a 15-minute spell the scoreline forgets"
+title: "Barca win 6-0 at Málaga. Six goals from seven big chances, and a 15-minute spell the scoreline forgets"
 standfirst: "Fermín twice, Raphinha from the spot, Gabriel Jesus twice off the bench and Adeyemi to finish it. What the 0-6 says, what it hides, and who it flatters"
 meta_title: "Málaga 0-6 Barça: six goals from seven big chances"
 meta_description: "Málaga 0-6 Barcelona match review: 4.41 xG to 1.00, a bench that scored twice, Adeyemi's 9.6 and the spell after the hour the scoreline forgets."
@@ -37,7 +37,7 @@ CD NN.F         = review/chart-data/NN.json (each states its raw source and form
 SWEEP #         = review/sweep.md item (all SNIPPET status)
 -->
 
-# Barca win 0-6 at Málaga. Six goals from seven big chances, and a 15-minute spell the scoreline forgets
+# Barca win 6-0 at Málaga. Six goals from seven big chances, and a 15-minute spell the scoreline forgets
 
 **Standfirst:** Fermín twice, Raphinha from the spot, Gabriel Jesus twice off the bench and Adeyemi to finish it. What the 0-6 says, what it hides, and who it flatters
 
@@ -59,7 +59,7 @@ The number first. Barça carved out seven big chances and buried six of them<!--
 ![xG comparison card, Barcelona against Málaga: xG 4.41 to 1.00, xG on target 4.18 to 0.41, big chances 7 to 3, big chances missed 1 to 3, shots 21 to 7, shots on target 12 to 2, shots inside the box 15 to 4, woodwork 0 to 1; by half 2.38 to 0.29 and 2.04 to 0.71; goals minus xG +1.59 and -1.00](charts/01-xg-card.png)
 *xG comparison. Málaga 0-6 Barcelona, LaLiga 26/27, round 16, 12 Dec 2026.*
 
-The honest reading starts with the gap between six and 4.41. Barça scored 1.59 goals more than their chances were worth<!-- src: CD 01 halves "Goals minus xG" +1.59 = 6 - 4.41 -->. That is finishing above the chances, and a model would expect something nearer four or five goals from this night most of the time. But it is not a fluke either. Twelve shots on target from 21, and 4.18 xG on target<!-- src: ST[ALL].shotsOnGoal.b=12; expectedGoalsOnTarget.b=4.18 -->: the shots that reached the goal were good shots, well struck. Málaga's goalkeeper made five saves and still conceded 1.82 goals more than an average keeper would have been expected to<!-- src: ST[ALL].goalkeeperSaves.m=5; goalsPrevented.m=-1.8241 (LU.m.Alfonso Herrero.goalsPrevented=-1.8241) -->. That is a column on his side of the ledger, not ours.
+The honest reading starts with the gap between six and 4.41. Barça scored 1.59 goals more than their chances were worth<!-- src: CD 01 halves "Goals minus xG" +1.59 = 6 - 4.41 -->. That is finishing above the chances, and a model would expect fewer than six goals from this night most of the time. But it is not a fluke either. Twelve shots on target from 21, and 4.18 xG on target<!-- src: ST[ALL].shotsOnGoal.b=12; expectedGoalsOnTarget.b=4.18 -->: the shots that reached the goal were good shots, well struck. Málaga's goalkeeper made five saves and still conceded 1.82 goals more than an average keeper would have been expected to<!-- src: ST[ALL].goalkeeperSaves.m=5; goalsPrevented.m=-1.8241 (LU.m.Alfonso Herrero.goalsPrevented=-1.8241) -->. That is a column on his side of the ledger, not ours.
 
 Málaga's column reads the other way. Three big chances, none scored, one shot against the woodwork, and 0.41 xG on target from 1.00 xG<!-- src: ST[ALL].bigChanceCreated.m=3, bigChanceScored.m=0, bigChanceMissed.m=3, hitWoodwork.m=1, expectedGoalsOnTarget.m=0.41 -->. A side that makes three big chances usually scores one of them. Málaga did not.
 
@@ -96,7 +96,7 @@ The biggest single chance of the night was the one that needed no build-up at al
 ![Goal card for Raphinha's penalty in the fourth minute of first-half stoppage time, left foot, low, xG 0.79 and xG on target 0.85](charts/08-goal-raphinha-pen.png)
 *Goal 3, Raphinha 45+4' (penalty). Málaga 0-6 Barcelona, LaLiga 26/27, round 16, 12 Dec 2026.*
 
-At that point the game was settled: three goals inside 34 minutes, and 0.29 xG for Málaga at the other end. What the first half adds to the ledger is control: 471 Barça passes to Málaga's 113 before the interval, and 11 shots to three<!-- src: ST[1ST].passes b=471 m=113; totalShotsOnGoal b=11 m=3 -->.
+At that point the game was settled: three goals before the break, and 0.29 xG for Málaga at the other end. What the first half adds to the ledger is control: 471 Barça passes to Málaga's 113 before the interval, and 11 shots to three<!-- src: ST[1ST].passes b=471 m=113; totalShotsOnGoal b=11 m=3 -->.
 
 The second half did not undo any of that. Rodri did not come out for it; Marc Bernal did, and completed 60 of his 62 passes<!-- src: INC.sub[46] Marc Bernal for Rodri; LU.b.Marc Bernal accuratePass=60 totalPass=62, minutesPlayed=45 -->. Barça kept the same 80% of the ball after the break and added 2.04 xG to Málaga's 0.71<!-- src: ST[2ND].ballPossession b=80; ST[2ND].expectedGoals b=2.04 m=0.71 -->. Ten shots to four<!-- src: ST[2ND].totalShotsOnGoal b=10 m=4 -->. On paper, a second half almost as one-sided as the first.
 
@@ -120,7 +120,7 @@ At 0-3 it cost nothing. Against a side with a striker in form, that spell is pro
 
 There is a second sign in the data that Málaga were aiming at that space. They were caught offside seven times, five of them after the break<!-- src: ST[ALL].offsides m=7; ST[2ND].offsides m=5; ST[1ST].offsides m=2 -->. A side that runs in behind a high line will be flagged often, and it only needs to time one run right. Flick's back line held its nerve and its position. You would want it tested against a better finisher before calling it solved.
 
-Málaga also made 26 tackles to Barça's 15<!-- src: ST[ALL].totalTackle m=26 b=15 -->, the one count of the night they won.
+Málaga also made 26 tackles to Barça's 15<!-- src: ST[ALL].totalTackle m=26 b=15 -->, one of the few counts of the night they won.
 
 <!-- intro: one number (tackles) in close-up, then the chart that widens to the whole team -->
 ![Team performance radar, each axis normalised to the higher team: Barcelona ahead on possession 80 to 20, shots on target 12 to 2, xG 4.41 to 1, final third entries 63 to 26, duel win 57 to 43 and pass accuracy 94.3 to 74.8; Málaga ahead on tackles 26 to 15](charts/14-team-radar.png)
@@ -233,7 +233,7 @@ Yes, without much argument. Barça had 80% of the ball, 4.41 xG, 12 shots on tar
 ![Score card: Málaga 0-6 Barcelona, La Rosaleda, half-time 0-3, Fermín 15' and 33', Raphinha 45+4' penalty, Jesus 76' and 80', Adeyemi 85'; Barcelona xG 4.41, 21 shots, 7 big chances, 80% possession](charts/20-score-card.png)
 *Málaga 0-6 Barcelona. LaLiga 26/27, round 16, 12 Dec 2026.*
 
-What the ledger adds is the small print. A spell after the hour when Málaga created most of their chances, two of the best of them on the break, at 0-3<!-- src: see "The Spell" section traces -->. A midfielder who scored twice and lost most of his duels. A bench that did more than the starters it replaced in two of five cases<!-- src: CD 18 pairs: Balde 0.13 > Eric García 0.02; Jesus 0.92 > Gordon 0.22; other three subs lower -->. Flick was quoted on the EFE wire after the game as saying, in translation, that Barça are "putting pressure on Madrid and Atlético, but the road is long"<!-- quote: SWEEP #4, La Prensa headline (EFE), SNIPPET, translation of «Ponemos presión sobre Madrid y Atlético, pero el camino es largo» https://www.prensa.com/deportes/flick-ponemos-presion-sobre-madrid-y-atletico-pero-el-camino-es-largo/ -->. That is the coach's version of the same ledger.
+What the ledger adds is the small print. A spell after the hour when Málaga created most of their chances, the best of them, Niño's shot off the post, on the break at 0-3<!-- src: see "The Spell" section traces -->. A midfielder who scored twice and lost most of his duels. A bench that did more than the starters it replaced in two of five cases<!-- src: CD 18 pairs: Balde 0.13 > Eric García 0.02; Jesus 0.92 > Gordon 0.22; other three subs lower -->. Flick was quoted in the Spanish-language press after the game as saying, in translation, that Barça are "putting pressure on Madrid and Atlético, but the road is long"<!-- quote: SWEEP #4, La Prensa headline (EFE), SNIPPET, translation of «Ponemos presión sobre Madrid y Atlético, pero el camino es largo» https://www.prensa.com/deportes/flick-ponemos-presion-sobre-madrid-y-atletico-pero-el-camino-es-largo/ -->. That is the coach's version of the same ledger.
 
 Next is Real Zaragoza away in the Copa del Rey on Tuesday, then Real Sociedad at home in LaLiga on Saturday<!-- src: NEXT[0] Real Zaragoza v FC Barcelona, Copa del Rey, startTime 2026-12-15T20:00:00Z (Tuesday 21:00 CET); NEXT[1] FC Barcelona v Real Sociedad, LaLiga round 17, 2026-12-19T20:00:00Z (Saturday) -->. Lamine Yamal, Pedri, Frenkie de Jong and Andreas Christensen were all missing here<!-- src: LU.away.missingPlayers includes Lamine Yamal, Pedri, Frenkie de Jong, Andreas Christensen -->, and a cup tie on the road is where the bench's evening becomes an argument for starts. You give Jesus the shirt in Zaragoza. You give Balde the left side. You keep Adeyemi on the right and see whether Zaragoza can stop what Málaga could not.
 
