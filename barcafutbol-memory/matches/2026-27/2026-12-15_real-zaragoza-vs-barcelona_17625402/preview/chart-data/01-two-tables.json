@@ -1,0 +1,172 @@
+{
+  "chart": "League tables before the tie: LaLiga 26/27 top six; Primera Federación 26/27 Group 2 top six",
+  "source": "raw/teams-standings-lastMatches.json:items[id=2817].standings.tables[name='LaLiga 26/27',type=total].rows[0:6]; items[id=2815].standings.tables[name='Primera Federacion 26/27, Group 2',type=total].rows[0:6]",
+  "laliga": [
+    {
+      "pos": 1,
+      "team": "Barça",
+      "p": 17,
+      "w": 16,
+      "d": 0,
+      "l": 1,
+      "gf": 68,
+      "ga": 18,
+      "pts": 48,
+      "promotion": "Champions League",
+      "hl": "barca"
+    },
+    {
+      "pos": 2,
+      "team": "Real Madrid",
+      "p": 17,
+      "w": 13,
+      "d": 1,
+      "l": 3,
+      "gf": 44,
+      "ga": 14,
+      "pts": 40,
+      "promotion": "Champions League",
+      "hl": null
+    },
+    {
+      "pos": 3,
+      "team": "Atlético",
+      "p": 17,
+      "w": 11,
+      "d": 2,
+      "l": 4,
+      "gf": 37,
+      "ga": 22,
+      "pts": 35,
+      "promotion": "Champions League",
+      "hl": null
+    },
+    {
+      "pos": 4,
+      "team": "Betis",
+      "p": 16,
+      "w": 9,
+      "d": 4,
+      "l": 3,
+      "gf": 28,
+      "ga": 23,
+      "pts": 31,
+      "promotion": "Champions League",
+      "hl": null
+    },
+    {
+      "pos": 5,
+      "team": "Sevilla",
+      "p": 16,
+      "w": 7,
+      "d": 5,
+      "l": 4,
+      "gf": 28,
+      "ga": 23,
+      "pts": 26,
+      "promotion": "Europa League",
+      "hl": null
+    },
+    {
+      "pos": 6,
+      "team": "Real Sociedad",
+      "p": 17,
+      "w": 8,
+      "d": 1,
+      "l": 8,
+      "gf": 28,
+      "ga": 34,
+      "pts": 25,
+      "promotion": "Conference League Qualification",
+      "hl": null
+    }
+  ],
+  "primera_federacion_group2": [
+    {
+      "pos": 1,
+      "team": "Zaragoza",
+      "p": 16,
+      "w": 11,
+      "d": 4,
+      "l": 1,
+      "gf": 31,
+      "ga": 13,
+      "pts": 37,
+      "promotion": "Promotion",
+      "hl": "opp"
+    },
+    {
+      "pos": 2,
+      "team": "Cartagena",
+      "p": 16,
+      "w": 9,
+      "d": 4,
+      "l": 3,
+      "gf": 28,
+      "ga": 16,
+      "pts": 31,
+      "promotion": "Promotion Playoffs",
+      "hl": null
+    },
+    {
+      "pos": 3,
+      "team": "Alcorcón",
+      "p": 16,
+      "w": 7,
+      "d": 8,
+      "l": 1,
+      "gf": 32,
+      "ga": 15,
+      "pts": 29,
+      "promotion": "Promotion Playoffs",
+      "hl": null
+    },
+    {
+      "pos": 4,
+      "team": "Villarreal B",
+      "p": 16,
+      "w": 7,
+      "d": 7,
+      "l": 2,
+      "gf": 33,
+      "ga": 21,
+      "pts": 28,
+      "promotion": "Promotion Playoffs",
+      "hl": null
+    },
+    {
+      "pos": 5,
+      "team": "Ibiza",
+      "p": 16,
+      "w": 8,
+      "d": 3,
+      "l": 5,
+      "gf": 27,
+      "ga": 17,
+      "pts": 27,
+      "promotion": "Promotion Playoffs",
+      "hl": null
+    },
+    {
+      "pos": 6,
+      "team": "Real Murcia",
+      "p": 16,
+      "w": 8,
+      "d": 2,
+      "l": 6,
+      "gf": 20,
+      "ga": 17,
+      "pts": 26,
+      "promotion": null,
+      "hl": null
+    }
+  ],
+  "derived": {
+    "barca_lead_over_2nd": 8,
+    "zaragoza_lead_over_2nd": 6,
+    "barca_goals_per_game": 4.0,
+    "zaragoza_goals_per_game": 1.9375,
+    "formula": "lead = points difference to 2nd; goals per game = scoresFor / matches"
+  },
+  "not_shown": "xG / xGA columns deliberately omitted: Zaragoza's standings xG (29.48) conflicts with its seasonStatistics xG (14.77)"
+}

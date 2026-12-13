@@ -1,0 +1,126 @@
+{
+  "chart": "Real Zaragoza's Primera Federación 26/27 ranks (of 40 teams, both groups)",
+  "source": "raw/team-2815-seasonStatistics-squad.json:items[0].seasonStatistics.statistics / .ranks (rank, value, matches=16, of=40)",
+  "matches": 16,
+  "rows": [
+    {
+      "label": "Possession",
+      "key": "averageBallPossession",
+      "rank": 1,
+      "of": 40,
+      "value": 62.571428571429,
+      "per_game": 3.9107142857143127,
+      "display": "62.6%"
+    },
+    {
+      "label": "Passes completed",
+      "key": "accuratePasses",
+      "rank": 1,
+      "of": 40,
+      "value": 3085,
+      "per_game": 192.8125,
+      "display": "193 per game"
+    },
+    {
+      "label": "Shots",
+      "key": "shots",
+      "rank": 1,
+      "of": 40,
+      "value": 127,
+      "per_game": 7.9375,
+      "display": "7.9 per game"
+    },
+    {
+      "label": "Shots on target",
+      "key": "shotsOnTarget",
+      "rank": 1,
+      "of": 40,
+      "value": 49,
+      "per_game": 3.0625,
+      "display": "3.1 per game"
+    },
+    {
+      "label": "Key passes",
+      "key": "keyPasses",
+      "rank": 1,
+      "of": 40,
+      "value": 87,
+      "per_game": 5.4375,
+      "display": "5.4 per game"
+    },
+    {
+      "label": "Corners",
+      "key": "corners",
+      "rank": 2,
+      "of": 40,
+      "value": 45,
+      "per_game": 2.8125,
+      "display": "2.8 per game"
+    },
+    {
+      "label": "Goals scored",
+      "key": "goalsScored",
+      "rank": 3,
+      "of": 40,
+      "value": 31,
+      "per_game": 1.9375,
+      "display": "31 in 16"
+    },
+    {
+      "label": "Goals conceded (fewest)",
+      "key": "goalsConceded",
+      "rank": 2,
+      "of": 40,
+      "value": 13,
+      "per_game": 0.8125,
+      "display": "13 in 16"
+    },
+    {
+      "label": "Clean sheets",
+      "key": "cleanSheets",
+      "rank": 1,
+      "of": 40,
+      "value": 10,
+      "per_game": 0.625,
+      "display": "10 in 16"
+    },
+    {
+      "label": "Interceptions",
+      "key": "interceptions",
+      "rank": 17,
+      "of": 40,
+      "value": 65,
+      "per_game": 4.0625,
+      "display": "4.1 per game"
+    },
+    {
+      "label": "Tackles",
+      "key": "tackles",
+      "rank": 26,
+      "of": 40,
+      "value": 92,
+      "per_game": 5.75,
+      "display": "5.8 per game"
+    },
+    {
+      "label": "Clearances",
+      "key": "clearances",
+      "rank": 34,
+      "of": 40,
+      "value": 141,
+      "per_game": 8.8125,
+      "display": "8.8 per game"
+    },
+    {
+      "label": "Defensive contributions",
+      "key": "defensiveContributions",
+      "rank": 36,
+      "of": 40,
+      "value": 310,
+      "per_game": 19.375,
+      "display": "19.4 per game"
+    }
+  ],
+  "formula": "bar length = (41 - rank) / 40; per game = season total / 16",
+  "not_used": "expectedGoals rank (1st, 14.77) not shown: Zaragoza season xG conflicts with the standings figure (29.48)"
+}

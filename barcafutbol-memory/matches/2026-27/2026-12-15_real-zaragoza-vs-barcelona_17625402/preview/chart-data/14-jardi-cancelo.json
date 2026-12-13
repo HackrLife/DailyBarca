@@ -1,0 +1,75 @@
+{
+  "chart": "Jaume Jardí (Primera Federación) and João Cancelo (LaLiga), each in his own role",
+  "minutes": {
+    "jardi": 1149,
+    "cancelo": 702,
+    "balde": 132
+  },
+  "jardi": [
+    {
+      "label": "Goals p90",
+      "value": 0.4699738903394256
+    },
+    {
+      "label": "Assists p90",
+      "value": 0.39164490861618795
+    },
+    {
+      "label": "Shots p90",
+      "value": 2.898172323759791
+    },
+    {
+      "label": "Key passes p90",
+      "value": 2.1148825065274153
+    },
+    {
+      "label": "Big chances created p90",
+      "value": 0.4699738903394256
+    }
+  ],
+  "cancelo": [
+    {
+      "label": "Recoveries p90",
+      "value": 4.871794871794871
+    },
+    {
+      "label": "Tackles p90",
+      "value": 1.5384615384615385
+    },
+    {
+      "label": "Interceptions p90",
+      "value": 0.6410256410256411
+    },
+    {
+      "label": "Clearances p90",
+      "value": 2.3076923076923075
+    },
+    {
+      "label": "Dribbled past p90 (lower = better)",
+      "value": 1.2820512820512822
+    }
+  ],
+  "raw": {
+    "jardi": {
+      "goals": 6,
+      "penaltyGoals": 2,
+      "assists": 5,
+      "totalShots": 37,
+      "keyPasses": 27,
+      "bigChancesCreated": 6,
+      "expectedGoals": 3.7456,
+      "expectedAssists": 2.8483825
+    },
+    "cancelo": {
+      "ballRecovery": 38,
+      "tackles": 12,
+      "interceptions": 5,
+      "clearances": 18,
+      "dribbledPast": 10
+    }
+  },
+  "source": "raw/zaragoza-extra-players-seasonStatistics-subset.json:items[id=966558].seasonStatistics.statistics.* and raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=138892].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90",
+  "caution": "different leagues and jobs; Jardí's file is a field subset (no defensive or dribble data); Balde (132 LaLiga min) too few minutes to chart",
+  "side": "Jardí's average position is wide right in both league games (chart 06), so he meets Barça's left-back"
+}

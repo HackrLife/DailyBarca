@@ -1,0 +1,299 @@
+{
+  "chart": "Last 10 finished matches, all competitions, oldest to newest",
+  "source": "raw/teams-standings-lastMatches.json:items[id].lastMatches[] (statusType=finished, sorted by startTimestamp, last 10); score = homeScoreDetail/awayScoreDetail.display; result from winnerCode",
+  "barcelona": [
+    {
+      "eventId": 16421091,
+      "date": "31 Oct",
+      "res": "W",
+      "score": "6-1",
+      "opp": "v Alavés",
+      "comp": "LaLiga",
+      "mine": 6,
+      "theirs": 1
+    },
+    {
+      "eventId": 16938783,
+      "date": "3 Nov",
+      "res": "W",
+      "score": "3-0",
+      "opp": "v Aston Villa",
+      "comp": "Champions Lg.",
+      "mine": 3,
+      "theirs": 0
+    },
+    {
+      "eventId": 16421101,
+      "date": "8 Nov",
+      "res": "W",
+      "score": "2-1",
+      "opp": "at Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421113,
+      "date": "22 Nov",
+      "res": "W",
+      "score": "3-2",
+      "opp": "v Villarreal",
+      "comp": "LaLiga",
+      "mine": 3,
+      "theirs": 2
+    },
+    {
+      "eventId": 16939014,
+      "date": "25 Nov",
+      "res": "W",
+      "score": "4-1",
+      "opp": "at Sabah",
+      "comp": "Champions Lg.",
+      "mine": 4,
+      "theirs": 1
+    },
+    {
+      "eventId": 16421123,
+      "date": "29 Nov",
+      "res": "W",
+      "score": "5-1",
+      "opp": "at Deportivo",
+      "comp": "LaLiga",
+      "mine": 5,
+      "theirs": 1
+    },
+    {
+      "eventId": 16462558,
+      "date": "2 Dec",
+      "res": "W",
+      "score": "2-1",
+      "opp": "v Atlético",
+      "comp": "LaLiga",
+      "mine": 2,
+      "theirs": 1
+    },
+    {
+      "eventId": 16462494,
+      "date": "5 Dec",
+      "res": "W",
+      "score": "4-1",
+      "opp": "v Celta",
+      "comp": "LaLiga",
+      "mine": 4,
+      "theirs": 1
+    },
+    {
+      "eventId": 16938782,
+      "date": "8 Dec",
+      "res": "W",
+      "score": "2-1",
+      "opp": "v Man City",
+      "comp": "Champions Lg.",
+      "mine": 2,
+      "theirs": 1
+    },
+    {
+      "eventId": 16462535,
+      "date": "12 Dec",
+      "res": "W",
+      "score": "6-0",
+      "opp": "at Málaga",
+      "comp": "LaLiga",
+      "mine": 6,
+      "theirs": 0
+    }
+  ],
+  "zaragoza": [
+    {
+      "eventId": 16599975,
+      "date": "23 Oct",
+      "res": "W",
+      "score": "1-0",
+      "opp": "at CE Europa",
+      "comp": "Primera Fed.",
+      "mine": 1,
+      "theirs": 0
+    },
+    {
+      "eventId": 17259831,
+      "date": "27 Oct",
+      "res": "W",
+      "score": "4-0",
+      "opp": "at Tudelano",
+      "comp": "Copa del Rey",
+      "mine": 4,
+      "theirs": 0
+    },
+    {
+      "eventId": 16600019,
+      "date": "31 Oct",
+      "res": "D",
+      "score": "2-2",
+      "opp": "v Villarreal B",
+      "comp": "Primera Fed.",
+      "mine": 2,
+      "theirs": 2
+    },
+    {
+      "eventId": 16599515,
+      "date": "7 Nov",
+      "res": "W",
+      "score": "2-0",
+      "opp": "v Huesca",
+      "comp": "Primera Fed.",
+      "mine": 2,
+      "theirs": 0
+    },
+    {
+      "eventId": 16599709,
+      "date": "14 Nov",
+      "res": "W",
+      "score": "4-0",
+      "opp": "at Real Jaén",
+      "comp": "Primera Fed.",
+      "mine": 4,
+      "theirs": 0
+    },
+    {
+      "eventId": 16599774,
+      "date": "21 Nov",
+      "res": "W",
+      "score": "2-0",
+      "opp": "v R. Majadahonda",
+      "comp": "Primera Fed.",
+      "mine": 2,
+      "theirs": 0
+    },
+    {
+      "eventId": 16599801,
+      "date": "28 Nov",
+      "res": "D",
+      "score": "1-1",
+      "opp": "at Alcorcón",
+      "comp": "Primera Fed.",
+      "mine": 1,
+      "theirs": 1
+    },
+    {
+      "eventId": 17619885,
+      "date": "3 Dec",
+      "res": "W",
+      "score": "5-0",
+      "opp": "v Burgos",
+      "comp": "Copa del Rey",
+      "mine": 5,
+      "theirs": 0
+    },
+    {
+      "eventId": 16599873,
+      "date": "7 Dec",
+      "res": "W",
+      "score": "1-0",
+      "opp": "v Águilas",
+      "comp": "Primera Fed.",
+      "mine": 1,
+      "theirs": 0
+    },
+    {
+      "eventId": 16599841,
+      "date": "12 Dec",
+      "res": "W",
+      "score": "2-0",
+      "opp": "at RM Castilla",
+      "comp": "Primera Fed.",
+      "mine": 2,
+      "theirs": 0
+    }
+  ],
+  "teamStreaks_general": [
+    {
+      "name": "Wins",
+      "value": "3",
+      "team": "home"
+    },
+    {
+      "name": "Wins",
+      "value": "10",
+      "team": "away"
+    },
+    {
+      "name": "No losses",
+      "value": "17",
+      "team": "home"
+    },
+    {
+      "name": "No goals conceded",
+      "value": "3",
+      "team": "home"
+    },
+    {
+      "name": "More than 2.5 goals",
+      "value": "10/10",
+      "team": "away"
+    },
+    {
+      "name": "Less than 2.5 goals",
+      "value": "4/5",
+      "team": "home"
+    },
+    {
+      "name": "Both teams scoring",
+      "value": "7/8",
+      "team": "away"
+    },
+    {
+      "name": "First to score",
+      "value": "6/7",
+      "team": "home"
+    },
+    {
+      "name": "First to score",
+      "value": "6/6",
+      "team": "away"
+    },
+    {
+      "name": "First half winner",
+      "value": "6/7",
+      "team": "home"
+    },
+    {
+      "name": "First half winner",
+      "value": "6/6",
+      "team": "away"
+    },
+    {
+      "name": "Less than 4.5 cards",
+      "value": "5/6",
+      "team": "away"
+    },
+    {
+      "name": "Less than 10.5 corners",
+      "value": "8/8",
+      "team": "home"
+    },
+    {
+      "name": "Less than 10.5 corners",
+      "value": "6/8",
+      "team": "away"
+    }
+  ],
+  "derived": {
+    "barcelona_WDL_GF_GA": [
+      10,
+      0,
+      0,
+      37,
+      9
+    ],
+    "zaragoza_WDL_GF_GA": [
+      8,
+      2,
+      0,
+      24,
+      3
+    ],
+    "zaragoza_clean_sheets_last10": 8,
+    "barca_clean_sheets_last10": 2,
+    "formula": "counts of res over the 10 games; GF/GA = sums of display scores; clean sheets = games with theirs == 0"
+  }
+}

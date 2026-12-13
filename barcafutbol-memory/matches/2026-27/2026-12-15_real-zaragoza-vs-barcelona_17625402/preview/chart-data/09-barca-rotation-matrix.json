@@ -1,0 +1,156 @@
+{
+  "chart": "Barça rotation candidates per 90, LaLiga 26/27",
+  "formula": "per90 = season total / minutesPlayed * 90",
+  "rows": [
+    {
+      "player": "Gabriel Jesus",
+      "minutes": 340,
+      "appearances": 10,
+      "starts": 3,
+      "raw": {
+        "goals": 5,
+        "expectedGoals": 2.7525,
+        "assists": 1,
+        "expectedAssists": 0.4606303,
+        "keyPasses": 5,
+        "shotsOnTarget": 5,
+        "touchesInOppBox": 25
+      },
+      "per90": {
+        "goals": 1.3235294117647058,
+        "expectedGoals": 0.7286029411764706,
+        "assists": 0.2647058823529412,
+        "expectedAssists": 0.12193155,
+        "keyPasses": 1.3235294117647058,
+        "shotsOnTarget": 1.3235294117647058,
+        "touchesInOppBox": 6.61764705882353
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=794839].seasonStatistics.statistics"
+    },
+    {
+      "player": "Anthony Gordon",
+      "minutes": 1005,
+      "appearances": 16,
+      "starts": 12,
+      "raw": {
+        "goals": 3,
+        "expectedGoals": 4.2827,
+        "assists": 5,
+        "expectedAssists": 2.1030387,
+        "keyPasses": 23,
+        "shotsOnTarget": 19,
+        "touchesInOppBox": 90
+      },
+      "per90": {
+        "goals": 0.26865671641791045,
+        "expectedGoals": 0.3835253731343284,
+        "assists": 0.44776119402985076,
+        "expectedAssists": 0.188331823880597,
+        "keyPasses": 2.059701492537313,
+        "shotsOnTarget": 1.7014925373134326,
+        "touchesInOppBox": 8.059701492537313
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=914902].seasonStatistics.statistics"
+    },
+    {
+      "player": "Dani Olmo",
+      "minutes": 615,
+      "appearances": 14,
+      "starts": 6,
+      "raw": {
+        "goals": 2,
+        "expectedGoals": 2.2137,
+        "assists": 4,
+        "expectedAssists": 2.60856856,
+        "keyPasses": 23,
+        "shotsOnTarget": 10,
+        "touchesInOppBox": 30
+      },
+      "per90": {
+        "goals": 0.2926829268292683,
+        "expectedGoals": 0.32395609756097554,
+        "assists": 0.5853658536585366,
+        "expectedAssists": 0.3817417404878049,
+        "keyPasses": 3.3658536585365852,
+        "shotsOnTarget": 1.4634146341463417,
+        "touchesInOppBox": 4.390243902439025
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=789071].seasonStatistics.statistics"
+    },
+    {
+      "player": "Gavi",
+      "minutes": 277,
+      "appearances": 10,
+      "starts": 3,
+      "raw": {
+        "goals": 1,
+        "expectedGoals": 0.262,
+        "assists": 0,
+        "expectedAssists": 0.18215916,
+        "keyPasses": 3,
+        "shotsOnTarget": 3,
+        "touchesInOppBox": 6
+      },
+      "per90": {
+        "goals": 0.3249097472924188,
+        "expectedGoals": 0.08512635379061373,
+        "assists": 0.0,
+        "expectedAssists": 0.059185286642599276,
+        "keyPasses": 0.9747292418772563,
+        "shotsOnTarget": 0.9747292418772563,
+        "touchesInOppBox": 1.9494584837545126
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1103693].seasonStatistics.statistics"
+    },
+    {
+      "player": "Marc Bernal",
+      "minutes": 570,
+      "appearances": 12,
+      "starts": 5,
+      "raw": {
+        "goals": 0,
+        "expectedGoals": 0.8957,
+        "assists": 2,
+        "expectedAssists": 0.4447573,
+        "keyPasses": 9,
+        "shotsOnTarget": 1,
+        "touchesInOppBox": 7
+      },
+      "per90": {
+        "goals": 0.0,
+        "expectedGoals": 0.14142631578947368,
+        "assists": 0.3157894736842105,
+        "expectedAssists": 0.07022483684210526,
+        "keyPasses": 1.4210526315789473,
+        "shotsOnTarget": 0.15789473684210525,
+        "touchesInOppBox": 1.105263157894737
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1526618].seasonStatistics.statistics"
+    },
+    {
+      "player": "Rodri",
+      "minutes": 927,
+      "appearances": 14,
+      "starts": 11,
+      "raw": {
+        "goals": 1,
+        "expectedGoals": 1.0808,
+        "assists": 1,
+        "expectedAssists": 1.51223171,
+        "keyPasses": 14,
+        "shotsOnTarget": 2,
+        "touchesInOppBox": 16
+      },
+      "per90": {
+        "goals": 0.09708737864077668,
+        "expectedGoals": 0.10493203883495145,
+        "assists": 0.09708737864077668,
+        "expectedAssists": 0.14681861262135923,
+        "keyPasses": 1.3592233009708738,
+        "shotsOnTarget": 0.19417475728155337,
+        "touchesInOppBox": 1.553398058252427
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=827606].seasonStatistics.statistics"
+    }
+  ]
+}

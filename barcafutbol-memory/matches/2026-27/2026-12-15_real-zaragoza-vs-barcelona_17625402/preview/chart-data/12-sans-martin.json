@@ -1,0 +1,90 @@
+{
+  "chart": "Pau Sans (Primera Federación) and Gerard Martín (LaLiga), each in his own role",
+  "minutes": {
+    "sans": 585,
+    "gerard_martin": 1137
+  },
+  "sans": [
+    {
+      "label": "Goals p90",
+      "value": 0.6153846153846154
+    },
+    {
+      "label": "Shots p90",
+      "value": 3.8461538461538463
+    },
+    {
+      "label": "Shots on target p90",
+      "value": 2.0
+    },
+    {
+      "label": "Box touches p90",
+      "value": 5.230769230769231
+    },
+    {
+      "label": "Fouls won p90",
+      "value": 2.769230769230769
+    },
+    {
+      "label": "aerial win %",
+      "value": 20,
+      "won": 2,
+      "contested": 10
+    }
+  ],
+  "gerard_martin": [
+    {
+      "label": "Clearances p90",
+      "value": 5.145118733509235
+    },
+    {
+      "label": "Recoveries p90",
+      "value": 2.928759894459103
+    },
+    {
+      "label": "Tackles p90",
+      "value": 1.266490765171504
+    },
+    {
+      "label": "Interceptions p90",
+      "value": 0.9498680738786279
+    },
+    {
+      "label": "Aerials won p90",
+      "value": 1.5039577836411608
+    },
+    {
+      "label": "aerial win %",
+      "value": 63.333333333333,
+      "won": 19,
+      "contested": 30
+    }
+  ],
+  "raw": {
+    "sans": {
+      "goals": 4,
+      "penaltyGoals": 2,
+      "totalShots": 25,
+      "shotsOnTarget": 13,
+      "touchesInOppBox": 34,
+      "wasFouled": 18,
+      "aerialDuelsWon": 2,
+      "aerialLost": 8,
+      "aerialDuelsWonPercentage": 20,
+      "expectedGoals": 3.8426
+    },
+    "gerard_martin": {
+      "clearances": 65,
+      "ballRecovery": 37,
+      "tackles": 16,
+      "interceptions": 12,
+      "aerialDuelsWon": 19,
+      "aerialLost": 11,
+      "aerialDuelsWonPercentage": 63.333333333333,
+      "dribbledPast": 5
+    }
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=1469468].seasonStatistics.statistics and raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1094827].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90; aerial contested = aerialDuelsWon + aerialLost; win % as given",
+  "caution": "different leagues: Primera Federación per 90 is not LaLiga per 90"
+}

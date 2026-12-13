@@ -1,0 +1,194 @@
+{
+  "chart": "Zaragoza attackers per 90, Primera Federación 26/27",
+  "formula": "per90 = season total / minutesPlayed * 90",
+  "rows": [
+    {
+      "player": "Jaume Jardí",
+      "minutes": 1149,
+      "raw": {
+        "goals": 6,
+        "expectedGoals": 3.7456,
+        "totalShots": 37,
+        "assists": 5,
+        "expectedAssists": 2.8483825,
+        "keyPasses": 27,
+        "bigChancesCreated": 6
+      },
+      "per90": {
+        "goals": 0.4699738903394256,
+        "expectedGoals": 0.2933890339425587,
+        "totalShots": 2.898172323759791,
+        "assists": 0.39164490861618795,
+        "expectedAssists": 0.22311090078328982,
+        "keyPasses": 2.1148825065274153,
+        "bigChancesCreated": 0.4699738903394256
+      },
+      "source": "raw/zaragoza-extra-players-seasonStatistics-subset.json:items[id=966558].seasonStatistics.statistics.*"
+    },
+    {
+      "player": "Pau Sans",
+      "minutes": 585,
+      "raw": {
+        "goals": 4,
+        "expectedGoals": 3.8426,
+        "totalShots": 25,
+        "assists": 1,
+        "expectedAssists": 1.15570168,
+        "keyPasses": 9,
+        "bigChancesCreated": 1
+      },
+      "per90": {
+        "goals": 0.6153846153846154,
+        "expectedGoals": 0.5911692307692308,
+        "totalShots": 3.8461538461538463,
+        "assists": 0.15384615384615385,
+        "expectedAssists": 0.17780025846153846,
+        "keyPasses": 1.3846153846153846,
+        "bigChancesCreated": 0.15384615384615385
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=1469468].seasonStatistics.statistics"
+    },
+    {
+      "player": "Oscar Ureña",
+      "minutes": 759,
+      "raw": {
+        "goals": 4,
+        "expectedGoals": 3.6227,
+        "totalShots": 22,
+        "assists": 1,
+        "expectedAssists": 1.16880961,
+        "keyPasses": 14,
+        "bigChancesCreated": 5
+      },
+      "per90": {
+        "goals": 0.47430830039525695,
+        "expectedGoals": 0.42956916996047434,
+        "totalShots": 2.608695652173913,
+        "assists": 0.11857707509881424,
+        "expectedAssists": 0.13859402490118578,
+        "keyPasses": 1.6600790513833992,
+        "bigChancesCreated": 0.5928853754940712
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=1134431].seasonStatistics.statistics"
+    },
+    {
+      "player": "Eduardo Espiau",
+      "minutes": 518,
+      "raw": {
+        "goals": 4,
+        "expectedGoals": 4.0486,
+        "totalShots": 18,
+        "assists": 2,
+        "expectedAssists": 0.61860576,
+        "keyPasses": 4,
+        "bigChancesCreated": 1
+      },
+      "per90": {
+        "goals": 0.694980694980695,
+        "expectedGoals": 0.7034247104247106,
+        "totalShots": 3.1274131274131274,
+        "assists": 0.3474903474903475,
+        "expectedAssists": 0.10747976525096525,
+        "keyPasses": 0.694980694980695,
+        "bigChancesCreated": 0.17374517374517376
+      },
+      "source": "raw/zaragoza-extra-players-seasonStatistics-subset.json:items[id=943253].seasonStatistics.statistics.*"
+    },
+    {
+      "player": "Rubén Díez",
+      "minutes": 973,
+      "raw": {
+        "goals": 0,
+        "expectedGoals": 2.1758,
+        "totalShots": 16,
+        "assists": 5,
+        "expectedAssists": 2.9271619,
+        "keyPasses": 28,
+        "bigChancesCreated": 3
+      },
+      "per90": {
+        "goals": 0.0,
+        "expectedGoals": 0.20125590955806785,
+        "totalShots": 1.4799588900308325,
+        "assists": 0.4624871531346351,
+        "expectedAssists": 0.27075495477903394,
+        "keyPasses": 2.589928057553957,
+        "bigChancesCreated": 0.27749229188078106
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=904135].seasonStatistics.statistics"
+    },
+    {
+      "player": "Joaquin Delgado",
+      "minutes": 692,
+      "raw": {
+        "goals": 1,
+        "expectedGoals": 2.8404,
+        "totalShots": 23,
+        "assists": 0,
+        "expectedAssists": 0.29042771,
+        "keyPasses": 5,
+        "bigChancesCreated": 0
+      },
+      "per90": {
+        "goals": 0.13005780346820808,
+        "expectedGoals": 0.36941618497109824,
+        "totalShots": 2.991329479768786,
+        "assists": 0.0,
+        "expectedAssists": 0.03777239002890174,
+        "keyPasses": 0.6502890173410405,
+        "bigChancesCreated": 0.0
+      },
+      "source": "raw/zaragoza-extra-players-seasonStatistics-subset.json:items[id=1384639].seasonStatistics.statistics.*"
+    },
+    {
+      "player": "Yussif Saidu",
+      "minutes": 465,
+      "raw": {
+        "goals": 2,
+        "expectedGoals": 1.2013,
+        "totalShots": 9,
+        "assists": 0,
+        "expectedAssists": 0.09398322,
+        "keyPasses": 3,
+        "bigChancesCreated": 0
+      },
+      "per90": {
+        "goals": 0.3870967741935484,
+        "expectedGoals": 0.23250967741935485,
+        "totalShots": 1.7419354838709677,
+        "assists": 0.0,
+        "expectedAssists": 0.018190300645161292,
+        "keyPasses": 0.5806451612903226,
+        "bigChancesCreated": 0.0
+      },
+      "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=2058724].seasonStatistics.statistics"
+    },
+    {
+      "player": "Marcos Cuenca",
+      "minutes": 376,
+      "raw": {
+        "goals": 1,
+        "expectedGoals": 1.1126,
+        "totalShots": 12,
+        "assists": 1,
+        "expectedAssists": 0.87568487,
+        "keyPasses": 6,
+        "bigChancesCreated": 3
+      },
+      "per90": {
+        "goals": 0.23936170212765956,
+        "expectedGoals": 0.26631382978723406,
+        "totalShots": 2.8723404255319145,
+        "assists": 0.23936170212765956,
+        "expectedAssists": 0.20960542101063828,
+        "keyPasses": 1.4361702127659572,
+        "bigChancesCreated": 0.7180851063829786
+      },
+      "source": "raw/zaragoza-extra-players-seasonStatistics-subset.json:items[id=1164676].seasonStatistics.statistics.*"
+    }
+  ],
+  "goal_share": {
+    "listed_players_goals": 22,
+    "team_goals": 31
+  }
+}

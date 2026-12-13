@@ -1,0 +1,221 @@
+{
+  "chart": "Zaragoza starters' average positions, last two league matches",
+  "source": "raw/zaragoza-match-<id>-lineups-averagePositions.json:items[0].averagePositions.<side>[] (averageX, averageY, pointsCount); starters and shirtNumber from items[0].lineups.<side>.players[] (substitute=false); formation from items[0].lineups.<side>.formation; possession from raw/zaragoza-match-<id>-details-...json statistics[period=ALL] ballPossession",
+  "panels": [
+    {
+      "eventId": 16599873,
+      "formation": "4-2-3-1",
+      "side": "home",
+      "possession": 71,
+      "players": [
+        {
+          "name": "Joaquin Delgado",
+          "label": "Delgado",
+          "x": 69.115384615385,
+          "y": 56.938461538462,
+          "shirt": 20,
+          "starter": true,
+          "points": 13
+        },
+        {
+          "name": "Oscar Ureña",
+          "label": "Ureña",
+          "x": 65.702173913043,
+          "y": 59.823913043478,
+          "shirt": 23,
+          "starter": true,
+          "points": 46
+        },
+        {
+          "name": "Marco Sangalli",
+          "label": "Sangalli",
+          "x": 48.440336134454,
+          "y": 17.242857142857,
+          "shirt": 25,
+          "starter": true,
+          "points": 119
+        },
+        {
+          "name": "Diego González",
+          "label": "D. González",
+          "x": 30.191596638655,
+          "y": 32.511764705882,
+          "shirt": 21,
+          "starter": true,
+          "points": 119
+        },
+        {
+          "name": "Sergio Escudero",
+          "label": "Escudero",
+          "x": 54.249056603774,
+          "y": 79.098113207547,
+          "shirt": 18,
+          "starter": true,
+          "points": 53
+        },
+        {
+          "name": "Hugo Barrachina",
+          "label": "Barrachina",
+          "x": 35.854205607477,
+          "y": 71.78785046729,
+          "shirt": 4,
+          "starter": true,
+          "points": 107
+        },
+        {
+          "name": "Sem Westerveld",
+          "label": "Westerveld",
+          "x": 13.378481012658,
+          "y": 48.975949367089,
+          "shirt": 1,
+          "starter": true,
+          "points": 79
+        },
+        {
+          "name": "Lucas Terrer",
+          "label": "Terrer",
+          "x": 54.308536585366,
+          "y": 43.059756097561,
+          "shirt": 16,
+          "starter": true,
+          "points": 82
+        },
+        {
+          "name": "Ander Herrera",
+          "label": "Herrera",
+          "x": 47.382653061224,
+          "y": 49.414285714286,
+          "shirt": 8,
+          "starter": true,
+          "points": 98
+        },
+        {
+          "name": "Rubén Díez",
+          "label": "R. Díez",
+          "x": 53.844943820225,
+          "y": 42.502247191011,
+          "shirt": 19,
+          "starter": true,
+          "points": 89
+        },
+        {
+          "name": "Jaume Jardí",
+          "label": "Jardí",
+          "x": 61.860784313726,
+          "y": 21.813725490196,
+          "shirt": 11,
+          "starter": true,
+          "points": 51
+        }
+      ]
+    },
+    {
+      "eventId": 16599841,
+      "formation": "4-2-3-1",
+      "side": "away",
+      "possession": 46,
+      "players": [
+        {
+          "name": "Sergio Escudero",
+          "label": "Escudero",
+          "x": 41.897435897436,
+          "y": 74.133333333333,
+          "shirt": 18,
+          "starter": true,
+          "points": 39
+        },
+        {
+          "name": "Oscar Ureña",
+          "label": "Ureña",
+          "x": 62.535483870968,
+          "y": 38.596774193548,
+          "shirt": 23,
+          "starter": true,
+          "points": 31
+        },
+        {
+          "name": "Pau Sans",
+          "label": "Pau Sans",
+          "x": 50.222222222222,
+          "y": 62.019444444444,
+          "shirt": 9,
+          "starter": true,
+          "points": 36
+        },
+        {
+          "name": "Lucas Terrer",
+          "label": "Terrer",
+          "x": 46.093181818182,
+          "y": 38.622727272727,
+          "shirt": 16,
+          "starter": true,
+          "points": 44
+        },
+        {
+          "name": "Peter Ademo",
+          "label": "Ademo",
+          "x": 36.95,
+          "y": 48.321052631579,
+          "shirt": 6,
+          "starter": true,
+          "points": 38
+        },
+        {
+          "name": "Jaume Jardí",
+          "label": "Jardí",
+          "x": 64.3,
+          "y": 17.115,
+          "shirt": 11,
+          "starter": true,
+          "points": 40
+        },
+        {
+          "name": "Sem Westerveld",
+          "label": "Westerveld",
+          "x": 11.49358974359,
+          "y": 48.475641025641,
+          "shirt": 1,
+          "starter": true,
+          "points": 78
+        },
+        {
+          "name": "Marco Sangalli",
+          "label": "Sangalli",
+          "x": 38.649350649351,
+          "y": 16.583116883117,
+          "shirt": 25,
+          "starter": true,
+          "points": 77
+        },
+        {
+          "name": "Rubén Díez",
+          "label": "R. Díez",
+          "x": 51.583333333333,
+          "y": 42.890740740741,
+          "shirt": 19,
+          "starter": true,
+          "points": 54
+        },
+        {
+          "name": "Diego González",
+          "label": "D. González",
+          "x": 28.602222222222,
+          "y": 70.59,
+          "shirt": 21,
+          "starter": true,
+          "points": 90
+        },
+        {
+          "name": "Rubén Iranzo",
+          "label": "Iranzo",
+          "x": 29.738636363636,
+          "y": 35.159090909091,
+          "shirt": 14,
+          "starter": true,
+          "points": 88
+        }
+      ]
+    }
+  ],
+  "transform": "across = (100 - averageY) * 68 / 100; along = averageX * 105 / 100; attacking upward (Sangalli, the right-back, plots on the right)"
+}

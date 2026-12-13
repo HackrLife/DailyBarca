@@ -1,0 +1,174 @@
+{
+  "chart": "Last ten meetings",
+  "source": "raw/match-h2h-pregameForm-managers-teamStreaks-lineups.json:items[0].headToHeadMatches[] (statusType=finished, sorted by startTimestamp); teamDuel from items[0].headToHead.teamDuel",
+  "games": [
+    {
+      "eventId": 535659,
+      "date": "26 Sep 2007",
+      "home": "Barça",
+      "away": "Zaragoza",
+      "score": "4-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 4,
+      "zaragoza_goals": 1
+    },
+    {
+      "eventId": 557376,
+      "date": "16 Feb 2008",
+      "home": "Zaragoza",
+      "away": "Barça",
+      "score": "1-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 2,
+      "zaragoza_goals": 1
+    },
+    {
+      "eventId": 1106670,
+      "date": "25 Oct 2009",
+      "home": "Barça",
+      "away": "Zaragoza",
+      "score": "6-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 6,
+      "zaragoza_goals": 1
+    },
+    {
+      "eventId": 1106861,
+      "date": "21 Mar 2010",
+      "home": "Zaragoza",
+      "away": "Barça",
+      "score": "2-4",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 4,
+      "zaragoza_goals": 2
+    },
+    {
+      "eventId": 1424661,
+      "date": "23 Oct 2010",
+      "home": "Zaragoza",
+      "away": "Barça",
+      "score": "0-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 2,
+      "zaragoza_goals": 0
+    },
+    {
+      "eventId": 1424851,
+      "date": "5 Mar 2011",
+      "home": "Barça",
+      "away": "Zaragoza",
+      "score": "1-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 1,
+      "zaragoza_goals": 0
+    },
+    {
+      "eventId": 1795069,
+      "date": "19 Nov 2011",
+      "home": "Barça",
+      "away": "Zaragoza",
+      "score": "4-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 4,
+      "zaragoza_goals": 0
+    },
+    {
+      "eventId": 1795259,
+      "date": "7 Apr 2012",
+      "home": "Zaragoza",
+      "away": "Barça",
+      "score": "1-4",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 4,
+      "zaragoza_goals": 1
+    },
+    {
+      "eventId": 2834567,
+      "date": "17 Nov 2012",
+      "home": "Barça",
+      "away": "Zaragoza",
+      "score": "3-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 3,
+      "zaragoza_goals": 1
+    },
+    {
+      "eventId": 2834945,
+      "date": "14 Apr 2013",
+      "home": "Zaragoza",
+      "away": "Barça",
+      "score": "0-3",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "barca_goals": 3,
+      "zaragoza_goals": 0
+    }
+  ],
+  "teamDuel": {
+    "homeWins": 0,
+    "awayWins": 10,
+    "draws": 0
+  },
+  "derived": {
+    "barca_wins": 10,
+    "draws": 0,
+    "zaragoza_wins": 0,
+    "barca_goals": 33,
+    "zaragoza_goals": 7,
+    "all_listed": {
+      "n": 86,
+      "barca": 54,
+      "draws": 19,
+      "zaragoza": 13,
+      "first": "1969-12-07"
+    },
+    "copa_legs": [
+      {
+        "eventId": 17108958,
+        "date": "2006-01-26",
+        "round": "Quarterfinals",
+        "home": "Real Zaragoza",
+        "away": "FC Barcelona",
+        "score": "4-2"
+      },
+      {
+        "eventId": 17108961,
+        "date": "2006-02-01",
+        "round": "Quarterfinals",
+        "home": "FC Barcelona",
+        "away": "Real Zaragoza",
+        "score": "2-1"
+      },
+      {
+        "eventId": 17117802,
+        "date": "2007-01-31",
+        "round": "Quarterfinals",
+        "home": "FC Barcelona",
+        "away": "Real Zaragoza",
+        "score": "0-1"
+      },
+      {
+        "eventId": 17117806,
+        "date": "2007-02-28",
+        "round": "Quarterfinals",
+        "home": "Real Zaragoza",
+        "away": "FC Barcelona",
+        "score": "1-2"
+      }
+    ],
+    "copa_ties": [
+      "2005/06 QF: Zaragoza 4-2 Barça, Barça 2-1 Zaragoza -> Zaragoza through 5-4 on aggregate",
+      "2006/07 QF: Barça 0-1 Zaragoza, Zaragoza 1-2 Barça -> 2-2 on aggregate, Barça through on away goals (2 v 1)"
+    ]
+  },
+  "formula": "counts and goal sums over the listed games (display scores); aggregates = sums of the two legs"
+}

@@ -1,0 +1,84 @@
+{
+  "chart": "Rubén Díez (Primera Federación) v Gavi (LaLiga) per 90",
+  "minutes": {
+    "diez": 973,
+    "gavi": 277
+  },
+  "pass_accuracy_pct": {
+    "diez": 85.057471264368,
+    "gavi": 93.253968253968
+  },
+  "crosses": {
+    "diez_total": 57,
+    "diez_accurate": 17
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=904135].seasonStatistics.statistics and raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1103693].seasonStatistics.statistics",
+  "formula": "per90 = total / minutesPlayed * 90",
+  "rows": [
+    {
+      "label": "Key passes",
+      "key": "keyPasses",
+      "diez_raw": 28,
+      "gavi_raw": 3,
+      "diez_p90": 2.589928057553957,
+      "gavi_p90": 0.9747292418772563
+    },
+    {
+      "label": "xA",
+      "key": "expectedAssists",
+      "diez_raw": 2.9271619,
+      "gavi_raw": 0.18215916,
+      "diez_p90": 0.27075495477903394,
+      "gavi_p90": 0.059185286642599276
+    },
+    {
+      "label": "Crosses completed",
+      "key": "accurateCrosses",
+      "diez_raw": 17,
+      "gavi_raw": 0,
+      "diez_p90": 1.5724563206577593,
+      "gavi_p90": 0.0
+    },
+    {
+      "label": "Final-third passes",
+      "key": "accurateFinalThirdPasses",
+      "diez_raw": 135,
+      "gavi_raw": 47,
+      "diez_p90": 12.48715313463515,
+      "gavi_p90": 15.270758122743683
+    },
+    {
+      "label": "Passes completed",
+      "key": "accuratePasses",
+      "diez_raw": 444,
+      "gavi_raw": 235,
+      "diez_p90": 41.068859198355604,
+      "gavi_p90": 76.3537906137184
+    },
+    {
+      "label": "Recoveries",
+      "key": "ballRecovery",
+      "diez_raw": 42,
+      "gavi_raw": 23,
+      "diez_p90": 3.8848920863309355,
+      "gavi_p90": 7.472924187725631
+    },
+    {
+      "label": "Tackles",
+      "key": "tackles",
+      "diez_raw": 13,
+      "gavi_raw": 7,
+      "diez_p90": 1.2024665981500513,
+      "gavi_p90": 2.2743682310469313
+    },
+    {
+      "label": "Possession lost",
+      "key": "possessionLost",
+      "diez_raw": 151,
+      "gavi_raw": 29,
+      "diez_p90": 13.967112024665983,
+      "gavi_p90": 9.422382671480145
+    }
+  ],
+  "caution": "different leagues; Gavi's 277 minutes are a small sample"
+}

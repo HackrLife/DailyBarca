@@ -1,0 +1,84 @@
+{
+  "chart": "Goals scored and conceded by 15-minute block, each team's own league 26/27",
+  "source": "raw/team-2817-seasonStatistics-squad.json:items[0].seasonStatistics.goalDistributions[type=overall] (LaLiga 26/27); raw/team-2815-seasonStatistics-squad.json:items[0].seasonStatistics.goalDistributions[type=overall] (Primera Federación 26/27)",
+  "barcelona": [
+    {
+      "minutes": "1-15",
+      "scored": 9,
+      "conceded": 5
+    },
+    {
+      "minutes": "16-30",
+      "scored": 10,
+      "conceded": 3
+    },
+    {
+      "minutes": "31-45",
+      "scored": 11,
+      "conceded": 1
+    },
+    {
+      "minutes": "46-60",
+      "scored": 9,
+      "conceded": 2
+    },
+    {
+      "minutes": "61-75",
+      "scored": 13,
+      "conceded": 1
+    },
+    {
+      "minutes": "76-90",
+      "scored": 16,
+      "conceded": 6
+    }
+  ],
+  "zaragoza": [
+    {
+      "minutes": "1-15",
+      "scored": 1,
+      "conceded": 3
+    },
+    {
+      "minutes": "16-30",
+      "scored": 3,
+      "conceded": 0
+    },
+    {
+      "minutes": "31-45",
+      "scored": 6,
+      "conceded": 2
+    },
+    {
+      "minutes": "46-60",
+      "scored": 5,
+      "conceded": 1
+    },
+    {
+      "minutes": "61-75",
+      "scored": 4,
+      "conceded": 2
+    },
+    {
+      "minutes": "76-90",
+      "scored": 12,
+      "conceded": 5
+    }
+  ],
+  "derived": {
+    "zaragoza_scored_76_90": 12,
+    "zaragoza_scored_total": 31,
+    "zaragoza_scored_second_half": 21,
+    "zaragoza_conceded_1_15": 3,
+    "zaragoza_conceded_total": 13,
+    "zaragoza_conceded_first_half": 5,
+    "barca_scored_1_15": 9,
+    "barca_scored_first_half": 30,
+    "barca_scored_total": 68,
+    "barca_conceded_76_90": 6,
+    "barca_conceded_total": 18,
+    "barca_matches": 17,
+    "zaragoza_matches": 16,
+    "formula": "sums of the listed 15-minute blocks (the 46-60 to 76-90 blocks = second half)"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "chart": "Real Zaragoza's last three matches: xG for and against",
+  "source": "raw/zaragoza-match-16599873|16599841-details-statistics-incidents-shotmap-momentum.json:items[0].statistics[period=ALL] (expectedGoals, ballPossession, totalShotsOnGoal = total shots, bigChanceCreated), homeScore/awayScore, home/awayFormation; raw/zaragoza-match-17619885-core-details-statistics.json:items[0] (score, formation, expectedGoals only)",
+  "games": [
+    {
+      "eventId": 17619885,
+      "date": "2026-12-03",
+      "competition": "Copa del Rey",
+      "opp": "Burgos Club de Fútbol",
+      "venue": "H",
+      "mal_xg": 3.15,
+      "opp_xg": 0.77,
+      "zar_possession": null,
+      "zar_shots": null,
+      "opp_shots": null,
+      "zar_big": null,
+      "opp_big": null,
+      "score": "5-0",
+      "formation": "4-2-3-1",
+      "zar_xg": 3.15
+    },
+    {
+      "eventId": 16599873,
+      "date": "2026-12-07",
+      "competition": "Primera Federación",
+      "opp": "CDA Águilas FC",
+      "venue": "H",
+      "mal_xg": 2.21,
+      "opp_xg": 1.07,
+      "zar_possession": 71,
+      "zar_shots": 18,
+      "opp_shots": 9,
+      "zar_big": 4,
+      "opp_big": 1,
+      "score": "1-0",
+      "formation": "4-2-3-1",
+      "zar_xg": 2.21
+    },
+    {
+      "eventId": 16599841,
+      "date": "2026-12-12",
+      "competition": "Primera Federación",
+      "opp": "Real Madrid Castilla U21",
+      "venue": "A",
+      "mal_xg": 1.07,
+      "opp_xg": 0.91,
+      "zar_possession": 46,
+      "zar_shots": 15,
+      "opp_shots": 10,
+      "zar_big": 1,
+      "opp_big": 4,
+      "score": "2-0",
+      "formation": "4-2-3-1",
+      "zar_xg": 1.07
+    }
+  ],
+  "totals": {
+    "zar_xg": 6.43,
+    "opp_xg": 2.75,
+    "zar_goals": 8,
+    "opp_goals": 0
+  },
+  "formula": "totals = sums over the three games",
+  "caution": "Burgos (Copa R2) has match xG only; no shot, possession or player data"
+}

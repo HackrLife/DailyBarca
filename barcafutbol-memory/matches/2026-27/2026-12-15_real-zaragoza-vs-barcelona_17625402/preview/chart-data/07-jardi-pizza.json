@@ -1,0 +1,167 @@
+{
+  "chart": "Jaume Jardí percentile pizza within a stated set",
+  "comparison_set": "the ten Real Zaragoza outfield players pulled for this preview with 300+ Primera Federación 26/27 minutes: Jardí, Pau Sans, Ureña, Espiau, Rubén Díez, Delgado, Saidu, Ander Herrera, Cuenca, Diego González (Hugo Pinilla, 11 min, excluded)",
+  "minutes": {
+    "Jaume Jardí": 1149,
+    "Pau Sans": 585,
+    "Oscar Ureña": 759,
+    "Eduardo Espiau": 518,
+    "Rubén Díez": 973,
+    "Joaquin Delgado": 692,
+    "Yussif Saidu": 465,
+    "Ander Herrera": 430,
+    "Marcos Cuenca": 376,
+    "Diego González": 1310
+  },
+  "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset*.json and raw/zaragoza-extra-players-seasonStatistics-subset.json (Jardí's own figures come from the subset file)",
+  "formula": "per90 = total / minutesPlayed * 90; percentile = (others below + 0.5 * others equal) / 9 * 100",
+  "penalties": {
+    "jardi_penalty_goals": 2
+  },
+  "rows": [
+    {
+      "metric": "Goals",
+      "key": "goals",
+      "jardi_p90": 0.4699738903394256,
+      "percentile": 66.66666666666666,
+      "set_values": {
+        "Jaume Jardí": 0.4699738903394256,
+        "Pau Sans": 0.6153846153846154,
+        "Oscar Ureña": 0.47430830039525695,
+        "Eduardo Espiau": 0.694980694980695,
+        "Rubén Díez": 0.0,
+        "Joaquin Delgado": 0.13005780346820808,
+        "Yussif Saidu": 0.3870967741935484,
+        "Ander Herrera": 0.0,
+        "Marcos Cuenca": 0.23936170212765956,
+        "Diego González": 0.20610687022900764
+      }
+    },
+    {
+      "metric": "xG",
+      "key": "expectedGoals",
+      "jardi_p90": 0.2933890339425587,
+      "percentile": 55.55555555555556,
+      "set_values": {
+        "Jaume Jardí": 0.2933890339425587,
+        "Pau Sans": 0.5911692307692308,
+        "Oscar Ureña": 0.42956916996047434,
+        "Eduardo Espiau": 0.7034247104247106,
+        "Rubén Díez": 0.20125590955806785,
+        "Joaquin Delgado": 0.36941618497109824,
+        "Yussif Saidu": 0.23250967741935485,
+        "Ander Herrera": 0.1858813953488372,
+        "Marcos Cuenca": 0.26631382978723406,
+        "Diego González": 0.08073893129770993
+      }
+    },
+    {
+      "metric": "Shots",
+      "key": "totalShots",
+      "jardi_p90": 2.898172323759791,
+      "percentile": 66.66666666666666,
+      "set_values": {
+        "Jaume Jardí": 2.898172323759791,
+        "Pau Sans": 3.8461538461538463,
+        "Oscar Ureña": 2.608695652173913,
+        "Eduardo Espiau": 3.1274131274131274,
+        "Rubén Díez": 1.4799588900308325,
+        "Joaquin Delgado": 2.991329479768786,
+        "Yussif Saidu": 1.7419354838709677,
+        "Ander Herrera": 0.627906976744186,
+        "Marcos Cuenca": 2.8723404255319145,
+        "Diego González": 0.8244274809160306
+      }
+    },
+    {
+      "metric": "Assists",
+      "key": "assists",
+      "jardi_p90": 0.39164490861618795,
+      "percentile": 88.88888888888889,
+      "set_values": {
+        "Jaume Jardí": 0.39164490861618795,
+        "Pau Sans": 0.15384615384615385,
+        "Oscar Ureña": 0.11857707509881424,
+        "Eduardo Espiau": 0.3474903474903475,
+        "Rubén Díez": 0.4624871531346351,
+        "Joaquin Delgado": 0.0,
+        "Yussif Saidu": 0.0,
+        "Ander Herrera": 0.0,
+        "Marcos Cuenca": 0.23936170212765956,
+        "Diego González": 0.06870229007633588
+      }
+    },
+    {
+      "metric": "xA",
+      "key": "expectedAssists",
+      "jardi_p90": 0.22311090078328982,
+      "percentile": 88.88888888888889,
+      "set_values": {
+        "Jaume Jardí": 0.22311090078328982,
+        "Pau Sans": 0.17780025846153846,
+        "Oscar Ureña": 0.13859402490118578,
+        "Eduardo Espiau": 0.10747976525096525,
+        "Rubén Díez": 0.27075495477903394,
+        "Joaquin Delgado": 0.03777239002890174,
+        "Yussif Saidu": 0.018190300645161292,
+        "Ander Herrera": 0.10438255465116278,
+        "Marcos Cuenca": 0.20960542101063828,
+        "Diego González": 0.0252009906870229
+      }
+    },
+    {
+      "metric": "Key passes",
+      "key": "keyPasses",
+      "jardi_p90": 2.1148825065274153,
+      "percentile": 88.88888888888889,
+      "set_values": {
+        "Jaume Jardí": 2.1148825065274153,
+        "Pau Sans": 1.3846153846153846,
+        "Oscar Ureña": 1.6600790513833992,
+        "Eduardo Espiau": 0.694980694980695,
+        "Rubén Díez": 2.589928057553957,
+        "Joaquin Delgado": 0.6502890173410405,
+        "Yussif Saidu": 0.5806451612903226,
+        "Ander Herrera": 1.255813953488372,
+        "Marcos Cuenca": 1.4361702127659572,
+        "Diego González": 0.20610687022900764
+      }
+    },
+    {
+      "metric": "Big chances created",
+      "key": "bigChancesCreated",
+      "jardi_p90": 0.4699738903394256,
+      "percentile": 77.77777777777779,
+      "set_values": {
+        "Jaume Jardí": 0.4699738903394256,
+        "Pau Sans": 0.15384615384615385,
+        "Oscar Ureña": 0.5928853754940712,
+        "Eduardo Espiau": 0.17374517374517376,
+        "Rubén Díez": 0.27749229188078106,
+        "Joaquin Delgado": 0.0,
+        "Yussif Saidu": 0.0,
+        "Ander Herrera": 0.0,
+        "Marcos Cuenca": 0.7180851063829786,
+        "Diego González": 0.13740458015267176
+      }
+    },
+    {
+      "metric": "Goals minus xG",
+      "key": "goals - expectedGoals",
+      "jardi_p90": 0.17658485639686688,
+      "percentile": 100.0,
+      "set_values": {
+        "Jaume Jardí": 0.17658485639686688,
+        "Pau Sans": 0.02421538461538464,
+        "Oscar Ureña": 0.044739130434782615,
+        "Eduardo Espiau": -0.008444015444015518,
+        "Rubén Díez": -0.20125590955806785,
+        "Joaquin Delgado": -0.23935838150289016,
+        "Yussif Saidu": 0.15458709677419352,
+        "Ander Herrera": -0.1858813953488372,
+        "Marcos Cuenca": -0.0269521276595745,
+        "Diego González": 0.12536793893129772
+      }
+    }
+  ]
+}
