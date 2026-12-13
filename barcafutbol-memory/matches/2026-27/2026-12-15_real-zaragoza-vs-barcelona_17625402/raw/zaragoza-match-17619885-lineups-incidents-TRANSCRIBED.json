@@ -1,0 +1,26 @@
+{"_note":"Hand transcription (selected fields only) of dataset v8SzBhovLUle0kj9D item offset 0 (fields lineups, incidents), read inline 2026-12-13 ~23:38 UTC. Full response too long to copy verbatim; this is NOT the whole response. Lineups carry no player statistics for this cup match (hasEventPlayerStatistics false).",
+ "id":17619885,
+ "zaragozaFormation":"4-2-3-1","burgosFormation":"4-4-2","confirmed":true,
+ "zaragozaStartingXI":[
+  {"name":"Anartz Peña","id":2235100,"position":"G","shirt":13},
+  {"name":"Jokin Gabilondo","id":1012407,"position":"D","shirt":2},
+  {"name":"Rubén Iranzo","id":1167704,"position":"D","shirt":14},
+  {"name":"Hugo Barrachina","id":1580024,"position":"D","shirt":4},
+  {"name":"Raúl Pereira","id":1531213,"position":"D","shirt":3},
+  {"name":"Peter Ademo","id":1546895,"position":"M","shirt":6},
+  {"name":"Jaime Tobajas","id":2588597,"position":"M","shirt":31},
+  {"name":"Yussif Saidu","id":2058724,"position":"M","shirt":15},
+  {"name":"Pau Sans","id":1469468,"position":"F","shirt":9,"captain":true},
+  {"name":"Hugo Pinilla","id":2165565,"position":"M","shirt":10},
+  {"name":"Marcos Cuenca","id":1164676,"position":"F","shirt":7}],
+ "zaragozaBench":["Diego Monzón","Sergio Escudero","Ander Herrera","Joaquin Delgado","Eduardo Espiau","Sem Westerveld","Diego González","Lucas Terrer","Jaume Jardí","Marco Sangalli","Rubén Díez","Oscar Ureña"],
+ "zaragozaMissingPlayers":[],
+ "goals":[
+  {"minute":26,"team":"Real Zaragoza","player":"Yussif Saidu","assist":"Marcos Cuenca","score":"1-0"},
+  {"minute":33,"team":"Real Zaragoza","player":"Pau Sans","assist":"Marcos Cuenca","score":"2-0"},
+  {"minute":38,"team":"Real Zaragoza","player":"Pau Sans","assist":null,"score":"3-0"},
+  {"minute":54,"team":"Real Zaragoza","player":"Yussif Saidu","assist":"Hugo Pinilla","score":"4-0"},
+  {"minute":75,"team":"Real Zaragoza","player":"Eduardo Espiau","assist":null,"score":"5-0"}],
+ "cards":[{"minute":24,"team":"Burgos Club de Fútbol","player":"Jon Karrikaburu","card":"yellow"},{"minute":73,"team":"Burgos Club de Fútbol","player":"Pablo Galdames","card":"yellow"}],
+ "zaragozaSubs":[{"minute":51,"in":"Diego Monzón","out":"Peter Ademo"},{"minute":58,"in":"Ander Herrera","out":"Jaime Tobajas"},{"minute":58,"in":"Sergio Escudero","out":"Raúl Pereira"},{"minute":72,"in":"Eduardo Espiau","out":"Yussif Saidu"},{"minute":72,"in":"Joaquin Delgado","out":"Marcos Cuenca"}]
+}
