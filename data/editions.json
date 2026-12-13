@@ -1,11 +1,19 @@
 {
   "editions": [
     {
+      "date": "2026-12-14",
+      "number": 336,
+      "label": "14 December 2026",
+      "file": "2026-12-14.json",
+      "lead": "Squad recovers after M\u00e1laga as Espart returns to group training",
+      "tweets": 6
+    },
+    {
       "date": "2026-12-13",
       "number": 335,
       "label": "13 December 2026",
       "file": "2026-12-13.json",
-      "lead": "Barça thrash Málaga 0-6 as Fermín and Jesus bag braces",
+      "lead": "Bar\u00e7a thrash M\u00e1laga 0-6 as Ferm\u00edn and Jesus bag braces",
       "tweets": 12
     },
     {
@@ -13,7 +21,7 @@
       "number": 334,
       "label": "12 December 2026",
       "file": "2026-12-12.json",
-      "lead": "Flick names 22 for Málaga without six injured; Espart due back Monday",
+      "lead": "Flick names 22 for M\u00e1laga without six injured; Espart due back Monday",
       "tweets": 8
     },
     {
@@ -21,7 +29,7 @@
       "number": 333,
       "label": "11 December 2026",
       "file": "2026-12-11.json",
-      "lead": "Squad trains for Málaga as Laporta rules out winter business",
+      "lead": "Squad trains for M\u00e1laga as Laporta rules out winter business",
       "tweets": 11
     },
     {
@@ -29,7 +37,7 @@
       "number": 332,
       "label": "10 December 2026",
       "file": "2026-12-10.json",
-      "lead": "Squad recovers after City win with Thursday off before Málaga",
+      "lead": "Squad recovers after City win with Thursday off before M\u00e1laga",
       "tweets": 5
     },
     {
@@ -37,7 +45,7 @@
       "number": 331,
       "label": "9 December 2026",
       "file": "2026-12-09.json",
-      "lead": "Flick starts Olmo and Martín as Barça face City without Yamal and Pedri",
+      "lead": "Flick starts Olmo and Mart\u00edn as Bar\u00e7a face City without Yamal and Pedri",
       "tweets": 8
     },
     {
@@ -45,7 +53,7 @@
       "number": 330,
       "label": "8 December 2026",
       "file": "2026-12-08.json",
-      "lead": "Barça host Manchester City without Yamal and Pedri",
+      "lead": "Bar\u00e7a host Manchester City without Yamal and Pedri",
       "tweets": 10
     },
     {
@@ -61,7 +69,7 @@
       "number": 328,
       "label": "6 December 2026",
       "file": "2026-12-06.json",
-      "lead": "Flick rests Pedri and Raphinha as Barça host Celta without Yamal",
+      "lead": "Flick rests Pedri and Raphinha as Bar\u00e7a host Celta without Yamal",
       "tweets": 10
     },
     {
@@ -69,7 +77,7 @@
       "number": 327,
       "label": "5 December 2026",
       "file": "2026-12-05.json",
-      "lead": "Flick says Yamal out until early 2027 but not serious as Barça host Celta",
+      "lead": "Flick says Yamal out until early 2027 but not serious as Bar\u00e7a host Celta",
       "tweets": 10
     },
     {
@@ -77,7 +85,7 @@
       "number": 326,
       "label": "3 December 2026",
       "file": "2026-12-03.json",
-      "lead": "Flick starts Koundé at right-back and Rodri in midfield as Barça host Atlético with chance to go eight clear",
+      "lead": "Flick starts Kound\u00e9 at right-back and Rodri in midfield as Bar\u00e7a host Atl\u00e9tico with chance to go eight clear",
       "tweets": 5
     },
     {
@@ -85,7 +93,7 @@
       "number": 325,
       "label": "2 December 2026",
       "file": "2026-12-02.json",
-      "lead": "Flick calls De Jong injury hard to digest; Balde available as Atlético visit",
+      "lead": "Flick calls De Jong injury hard to digest; Balde available as Atl\u00e9tico visit",
       "tweets": 6
     },
     {
