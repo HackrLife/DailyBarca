@@ -141,7 +141,7 @@ Pau Sans has won two of his ten aerial duels this season, so he is not a target 
 ![Pau Sans's forward profile beside Gerard Martín's defensive profile: Sans 0.62 goals and 3.85 shots per 90; Martín 5.15 clearances per 90; Sans wins 2 of 10 aerial duels, Martín 19 of 30](charts/12-sans-martin.png)
 *Sans: Primera Federación 26/27, 585 minutes. Gerard Martín: LaLiga 26/27, 1,137 minutes. Per 90, different leagues.* <!-- src: chart-data/12-sans-martin.json -->
 
-Gerard Martín, also in ClaroSports' predicted side, has won 19 of 30. <!-- src: chart-data/12-sans-martin.json:gerard_martin[label=aerial win %] (19 of 30, 63.3) --> Crosses into Sans are unlikely to work; Martín's job is to stay on his feet near the area.
+Gerard Martín, also in ClaroSports' predicted side, has won 19 of his 30 aerial duels in LaLiga. <!-- src: chart-data/12-sans-martin.json:gerard_martin[label=aerial win %] (19 of 30, 63.3) --> Sans's threat is on the ground, not in the air; Martín's job is to stay on his feet near the area.
 
 ## The Predicted Line-up: One Outlet's Guess And An Injured Centre-Back
 
@@ -155,7 +155,7 @@ That Zaragoza list includes Barrachina. [Hoy Aragón](https://www.hoyaragon.es/r
 
 You take the ball off them early. Zaragoza concede three of their 13 in the first 15 minutes, and Barça score nine in that window. <!-- src: chart-data/04-goal-timing.json:zaragoza[0].conceded (3), derived.zaragoza_conceded_total (13), barca_scored_1_15 (9) --> A team that leads its league for possession has rarely had to chase.
 
-You crowd Rubén Díez. He is the one who turns possession into chances, 2.59 key passes per 90, and he takes risks with the ball: 14.0 losses per 90. Make every one of those risky near halfway and the counter is on, against a back four used to the ball being at the other end. <!-- src: chart-data/13-diez-gavi.json:rows[key=keyPasses].diez_p90, rows[key=possessionLost].diez_p90 -->
+You crowd Rubén Díez. He is the one who turns possession into chances, 2.59 key passes per 90, and he takes risks with the ball: 14.0 losses per 90. Force those risks near halfway and the counter is on, against a back four used to the ball being at the other end. <!-- src: chart-data/13-diez-gavi.json:rows[key=keyPasses].diez_p90, rows[key=possessionLost].diez_p90 -->
 
 You protect the left side. Jardí lives on Zaragoza's right, and whoever plays left-back needs help from the winger in front of him. <!-- src: chart-data/06-zaragoza-shapes.json:panels[].players[name=Jaume Jardí] -->
 
