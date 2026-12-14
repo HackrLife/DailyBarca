@@ -14,7 +14,7 @@ Headline: "Real Zaragoza vs Barca preview: the third-tier leaders keep the ball 
 
 Displaced opening (Castilla 0-2 Zaragoza on Saturday night, 82nd-minute Saidu goal from Díez, two and a half hours after Barça kicked off in Málaga) -> stakes: one leg at the lower-division side, Ibercaja Estadio (press), tables, form, rotation -> how Zaragoza play (rank profile, shapes, last three, self-audit) -> goal timing -> dangerous players (Jardí pizza, attackers matrix) and the unsung (Westerveld, Diego González, Herrera) -> Barça team news (who could start, rotation candidates, press on debuts) -> head to head -> three duels with the league caveat -> predicted XIs from press with the Barrachina flag -> what Barça must do (second person) -> close loops the 82nd minute.
 
-Word count (body incl. captions, excl. alt text): 2,295 after round 1 (build_html.py count of the HTML fragment).
+Word count (body incl. captions, excl. alt text): 2,321 after round 2 (build_html.py count of the HTML fragment).
 
 ## Charts (preview/charts, 300 dpi, solid #0d1117; data in preview/chart-data/NN-name.json)
 
@@ -83,3 +83,6 @@ No line-ups in the data (confirmed=false, empty players for both). Round 1: Khel
 
 ## Round 1
 All coordinator/checker fixes applied; see fixes-r1.md. Charts 03, 06, 13, 14, x-03, x-14 re-rendered and reopened. Thread recounted: 359/358/328/324/296.
+
+## Round 2
+See fixes-r2.md. Charts 10, 12, 14, x-14 re-rendered and reopened. Words 2,321; thread unchanged.

@@ -269,8 +269,8 @@ def depth_chart(columns, path, line1, line2, sub, size=(13, 8.4), data=None, dat
                                         fc=fc, ec=ec, lw=1.3))
             ax.text(0.5, y + 0.15, nm_, ha="center", va="center", fontsize=10, fontweight="bold", color=tc)
             ax.text(0.5, y - 0.2, detail, ha="center", va="center", fontsize=8.2, color=dc)
-    hs = [FancyBboxPatch((0, 0), 1, 1, fc="#3a0d22", ec=BARCA, label="Available · LaLiga 26/27 minutes shown"),
-          FancyBboxPatch((0, 0), 1, 1, fc=CARD_BG, ec=BORDER, label="Available · in squad list"),
+    hs = [FancyBboxPatch((0, 0), 1, 1, fc="#3a0d22", ec=BARCA, label="No injury flag · LaLiga 26/27 minutes shown"),
+          FancyBboxPatch((0, 0), 1, 1, fc=CARD_BG, ec=BORDER, label="No injury flag · in squad list"),
           FancyBboxPatch((0, 0), 1, 1, fc="#2a1216", ec=LOSS, label="Out")]
     fig.legend(handles=hs, loc="lower center", ncol=3, fontsize=9, facecolor=CARD_BG, edgecolor=BORDER, labelcolor=TEXT,
                bbox_to_anchor=(0.5, 0.065))

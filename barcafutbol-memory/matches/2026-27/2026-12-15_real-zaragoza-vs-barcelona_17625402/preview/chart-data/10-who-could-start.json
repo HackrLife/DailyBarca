@@ -6,13 +6,13 @@
       "id": 930267,
       "name": "Joan García",
       "position": "G",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 50490,
       "name": "Wojciech Szczęsny",
       "position": "G",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 45,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=50490].seasonStatistics.statistics.minutesPlayed"
     },
@@ -20,25 +20,25 @@
       "id": 190419,
       "name": "Dominik Livaković",
       "position": "G",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1402913,
       "name": "Pau Cubarsí",
       "position": "D",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 827212,
       "name": "Jules Koundé",
       "position": "D",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 138892,
       "name": "João Cancelo",
       "position": "D",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 702,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=138892].seasonStatistics.statistics.minutesPlayed"
     },
@@ -46,7 +46,7 @@
       "id": 997035,
       "name": "Alejandro Balde",
       "position": "D",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 132,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=997035].seasonStatistics.statistics.minutesPlayed"
     },
@@ -70,7 +70,7 @@
       "id": 876214,
       "name": "Eric García",
       "position": "D",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 997,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=876214].seasonStatistics.statistics.minutesPlayed"
     },
@@ -78,7 +78,7 @@
       "id": 1094827,
       "name": "Gerard Martín",
       "position": "D",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 1137,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1094827].seasonStatistics.statistics.minutesPlayed"
     },
@@ -86,19 +86,19 @@
       "id": 2128094,
       "name": "Jordi Pesquer",
       "position": "D",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1926117,
       "name": "Àlex Campos",
       "position": "D",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1590920,
       "name": "Guillem Víctor",
       "position": "D",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1402912,
@@ -112,7 +112,7 @@
       "id": 831005,
       "name": "Raphinha",
       "position": "M",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 992587,
@@ -126,7 +126,7 @@
       "id": 827606,
       "name": "Rodri",
       "position": "M",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 927,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=827606].seasonStatistics.statistics.minutesPlayed"
     },
@@ -134,7 +134,7 @@
       "id": 1103693,
       "name": "Gavi",
       "position": "M",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 277,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1103693].seasonStatistics.statistics.minutesPlayed"
     },
@@ -142,7 +142,7 @@
       "id": 1153270,
       "name": "Fermín López",
       "position": "M",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 795222,
@@ -156,7 +156,7 @@
       "id": 789071,
       "name": "Dani Olmo",
       "position": "M",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 615,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=789071].seasonStatistics.statistics.minutesPlayed"
     },
@@ -164,7 +164,7 @@
       "id": 1526618,
       "name": "Marc Bernal",
       "position": "M",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 570,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset9-8.json:items[id=1526618].seasonStatistics.statistics.minutesPlayed"
     },
@@ -172,25 +172,25 @@
       "id": 1506988,
       "name": "Jesse Bisiwu",
       "position": "M",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1544613,
       "name": "Brian Fariñas",
       "position": "M",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1973312,
       "name": "Orian Goren",
       "position": "M",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 914902,
       "name": "Anthony Gordon",
       "position": "F",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 1005,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=914902].seasonStatistics.statistics.minutesPlayed"
     },
@@ -206,7 +206,7 @@
       "id": 794839,
       "name": "Gabriel Jesus",
       "position": "F",
-      "status": "available",
+      "status": "no injury flag",
       "laliga_minutes": 340,
       "source": "raw/players-profile-attributes-characteristics-seasonStatistics-offset0-9.json:items[id=794839].seasonStatistics.statistics.minutesPlayed"
     },
@@ -214,7 +214,7 @@
       "id": 940054,
       "name": "Karim Adeyemi",
       "position": "F",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     },
     {
       "id": 1162107,
@@ -228,7 +228,7 @@
       "id": 1539491,
       "name": "Òscar Gistau",
       "position": "F",
-      "status": "available, no season figures pulled"
+      "status": "no injury flag, no season figures pulled"
     }
   ],
   "derived": {

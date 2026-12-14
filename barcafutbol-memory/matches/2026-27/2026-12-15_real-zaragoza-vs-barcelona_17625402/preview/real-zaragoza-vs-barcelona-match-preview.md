@@ -31,7 +31,7 @@ That one defeat came on the opening day, 2-0 at Gimnàstic de Tarragona on 30 Au
 ![Last ten results for each side: Barça ten wins in a row, 37-9; Zaragoza eight wins and two draws, 24-3, with eight clean sheets](charts/02-form.png)
 *Last ten finished matches, all competitions, oldest to newest.*
 
-Barça are 37-9 across their last ten, all won. Zaragoza are 24-3, eight wins and two draws with eight clean sheets, each side against its own level of opposition. Barça have kept two clean sheets in the same stretch.
+Each run came against its own level of opposition. Barça are 37-9 across their last ten, all won, against LaLiga and Champions League sides. Zaragoza are 24-3, eight wins and two draws with eight clean sheets, against third-tier league sides plus two Copa opponents. Barça have kept two clean sheets in the same stretch.
 
 Then there is rotation. [FútbolFantasy](https://www.futbolfantasy.com/laliga/noticias/157136-flick-se-guarda-las-rotaciones-para-el-zaragoza) reported that Flick kept his changes back for this game, and [Goal](https://www.goal.com/en/news/flick-defies-expectations-ahead-of-real-zaragoza-clash/blt50f015c5e206a905), citing Sport, that he wants almost all his available first-team players in the travelling squad anyway. It is Barça's first tie of this season's Copa.
 
@@ -48,12 +48,12 @@ The other end of the list matters more on Tuesday. Zaragoza are 26th for tackles
 
 On Tuesday they will.
 
-Barça average 69.3 per cent possession in LaLiga, more than anyone there. Each figure is against its own league, so the two do not compare directly. Still, one of them will have less of the ball than usual, and the evidence of how Zaragoza cope when it does is a single game.
+Barça average 69.3 per cent possession in LaLiga, more than anyone there. Each figure is against its own league, so the two do not compare directly. Still, one of them will have less of the ball than usual, and the evidence of how Zaragoza cope when they do is a single game.
 
 ![Average positions of Zaragoza's starters in their last two league games: a 4-2-3-1 both times, with Jardí wide on the right, Rubén Díez central and the full-backs higher against Águilas than at Castilla](charts/06-zaragoza-shapes.png)
 *Zaragoza starters' average positions, Primera Federación rounds 15 and 16, attacking upward.*
 
-Both games were a 4-2-3-1. Against Águilas, with 71 per cent of the ball, the full-backs Sangalli and Escudero pushed up to the halfway line. At Castilla, with 46 per cent, both sat deeper: Sangalli by 9.8 units on the data's 0-100 length scale, about ten metres on a 105-metre pitch, Escudero by 12.3, about 13. Peter Ademo held a position just in front of the centre-backs. Jaume Jardí, number 11, stayed wide on the right both times.
+Both games were a 4-2-3-1. Against Águilas, with 71 per cent of the ball, the full-backs Sangalli and Escudero pushed up to the halfway line. At Castilla, with 46 per cent, both sat deeper: Sangalli by 9.8 units on the data's 0-100 length scale, about ten metres on a 105-metre pitch, Escudero by 12.4, about 13. Peter Ademo held a position just in front of the centre-backs. Jaume Jardí, number 11, stayed wide on the right both times.
 
 ![Zaragoza's last three games: 3.15 xG to 0.77 against Burgos in the Copa, 2.21 to 1.07 against Águilas, 1.07 to 0.91 at Castilla; three wins, eight goals scored, none conceded](charts/05-zaragoza-last3-xg.png)
 *Zaragoza's last three matches: Copa del Rey round 2 and Primera Federación rounds 15 and 16.*
@@ -95,7 +95,7 @@ These are the players nobody outside Aragón will write about on Wednesday, so h
 
 The absentee list is long.
 
-![Barça's squad list by position: seven out (Christensen, Espart, De Jong, Lamine Yamal, Pedri, Abdelkarim, Bardghji); the other 25 available, with LaLiga minutes shown for the 11 rotation candidates](charts/10-who-could-start.png)
+![Barça's squad list by position: seven out (Christensen, Espart, De Jong, Lamine Yamal, Pedri, Abdelkarim, Bardghji); the other 25 with no injury flag in the data, LaLiga minutes shown for the 11 rotation candidates](charts/10-who-could-start.png)
 *FC Barcelona squad list before the Copa del Rey round of 32. No line-ups had been published.*
 
 Lamine Yamal and Pedri are out with muscle injuries, Frenkie de Jong with a calf injury, Hamza Abdelkarim with a thigh injury, Xavi Espart with an ankle injury and Roony Bardghji with a cruciate ligament injury. Andreas Christensen is also out, listed with physical discomfort. No one else on the 32-man list carries an injury flag. Reports differ on whether Pau Cubarsí goes to Turin on Monday to collect the Golden Boy award, which [Barça Universal](https://barcauniversal.com/hansi-flick-considering-barcelona-academy-debuts-for-copa-del-rey-clash-against-real-zaragoza-report/) said he was due to receive.
@@ -118,11 +118,11 @@ Ten meetings, ten Barça wins, 33 goals to seven. Across the 86 meetings in our 
 
 The cup is different. In the 2005/06 quarter-final Zaragoza won 4-2 at home, lost 2-1 away and went through. A year later Barça lost 1-0 at home and needed a 2-1 win in Zaragoza to go through on away goals. None of it decides Tuesday.
 
-## Three Duels: Jardí v The Left-Back, Díez v Gavi, Sans v Gerard Martín
+## Three Duels: Jardí v A Full-Back, Díez v Gavi, Sans v Gerard Martín
 
 A warning before the numbers. Primera Federación per 90 is not LaLiga per 90: a third-tier full-back is not João Cancelo, and a third-tier forward does not face Barça's centre-backs every week. Read each pair as two profiles, not a contest.
 
-Ten times in 702 LaLiga minutes, an opponent has dribbled past Cancelo. That is the side of the pitch Jaume Jardí plays on, and Cancelo is the left-back candidate with the minutes; Alejandro Balde has 132, too few to judge.
+Ten times in 702 LaLiga minutes, an opponent has dribbled past Cancelo. Cancelo is listed at both right-back and left-back, so he is one full-back who could face Jaume Jardí, who plays wide right; Alejandro Balde, a left-back, has 132 minutes, too few to judge.
 
 ![Jardí's attacking profile per 90 beside Cancelo's defensive profile: Jardí 0.47 goals, 0.39 assists and 2.11 key passes; Cancelo 4.87 recoveries and dribbled past 1.28 times per 90](charts/14-jardi-cancelo.png)
 *Jardí: Primera Federación 26/27, 1,149 minutes. Cancelo: LaLiga 26/27, 702 minutes. Per 90, different leagues.*
@@ -136,12 +136,12 @@ Who wins the middle when Zaragoza's passer meets a Barça midfielder short of mi
 
 Díez makes 2.59 key passes per 90 to Gavi's 0.97. Gavi wins the ball back 7.47 times per 90 to Díez's 3.88. Díez gives possession away 14.0 times per 90, but that count includes failed crosses and ambitious passes, and there is nothing in the data on how many came under pressure. It describes a risk-taker, not a player who folds when pressed.
 
-Two of ten. That is Pau Sans's record in aerial duels this season.
+Pau Sans has won two of his ten aerial duels this season, so he is not a target man. He gets into the box, 5.23 touches there per 90, and draws fouls, 2.77 per 90.
 
 ![Pau Sans's forward profile beside Gerard Martín's defensive profile: Sans 0.62 goals and 3.85 shots per 90; Martín 5.15 clearances per 90; Sans wins 2 of 10 aerial duels, Martín 19 of 30](charts/12-sans-martin.png)
 *Sans: Primera Federación 26/27, 585 minutes. Gerard Martín: LaLiga 26/27, 1,137 minutes. Per 90, different leagues.*
 
-Gerard Martín, also in ClaroSports' predicted side, has won 19 of 30. So Sans is not a target man. He gets into the box, 5.23 touches there per 90, and draws fouls, 2.77 per 90. Martín's job is to stay on his feet near the area.
+Gerard Martín, also in ClaroSports' predicted side, has won 19 of 30. Crosses into Sans are unlikely to work; Martín's job is to stay on his feet near the area.
 
 ## The Predicted Line-up: One Outlet's Guess And An Injured Centre-Back
 

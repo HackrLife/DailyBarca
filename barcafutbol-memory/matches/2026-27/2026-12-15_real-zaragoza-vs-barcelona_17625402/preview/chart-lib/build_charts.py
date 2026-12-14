@@ -434,10 +434,10 @@ if run("10"):
             elif pid in pulled:
                 mins = st(pid)["minutesPlayed"]
                 rows.append((sn, "pulled", f"{mins:,} LaLiga min", 0, -mins))
-                drows.append(dict(id=pid, name=name, position=code, status="available", laliga_minutes=mins, source=srcp(pid, "minutesPlayed")))
+                drows.append(dict(id=pid, name=name, position=code, status="no injury flag", laliga_minutes=mins, source=srcp(pid, "minutesPlayed")))
             else:
                 rows.append((sn, "listed", "in squad list", 1))
-                drows.append(dict(id=pid, name=name, position=code, status="available, no season figures pulled"))
+                drows.append(dict(id=pid, name=name, position=code, status="no injury flag, no season figures pulled"))
         rows.sort(key=lambda r: (r[3], r[4] if len(r) > 4 else 0, r[0]))
         cols.append((POS[code], [r[:3] for r in rows]))
     out_n = sum(d["status"] == "out" for d in drows)
@@ -451,7 +451,7 @@ if run("10"):
             "check": "squad injury flags and match missingPlayers name the same seven players",
             "not_shown": "expectedEndDate values (not used)"}
     png, dj = P("10", "who-could-start")
-    l1, l2 = "WHO COULD START", f"{out_n} out, including Lamine Yamal, Pedri and De Jong; the rest of the {len(drows)}-man list is available"
+    l1, l2 = "WHO COULD START", f"{out_n} out, including Lamine Yamal, Pedri and De Jong; no injury flag for the rest of the {len(drows)}-man list"
     sub = "FC Barcelona squad list before the Copa del Rey 26/27 round of 32 at Real Zaragoza · 15 Dec 2026"
     note = "No line-ups published. Minutes shown only for the 11 rotation candidates pulled for this preview."
     zc.depth_chart(cols, png, l1, l2, sub, data=data, data_path=dj, note=note, size=(13, 10.2))
@@ -517,7 +517,7 @@ if run("12"):
             "formula": "per90 = total / minutesPlayed * 90; aerial contested = aerialDuelsWon + aerialLost; win % as given",
             "caution": "different leagues: Primera Federación per 90 is not LaLiga per 90"}
     png, dj = P("12", "sans-martin")
-    l1, l2 = "PAU SANS v GERARD MARTÍN", "A third-tier finisher against a LaLiga centre-back, each in his own role"
+    l1, l2 = "PAU SANS v GERARD MARTÍN", "A third-tier finisher against a LaLiga defender, each in his own role"
     sub = f"Sans: {PFED}, {sa['minutesPlayed']} min · Gerard Martín: LaLiga 26/27, {sb['minutesPlayed']:,} min · per 90"
     note = "Different leagues and different jobs: read each panel on its own. Per-90 bars scaled within each panel."
     panels = [("PAU SANS · Zaragoza forward", pc.CITY_DK, arows, apct), ("GERARD MARTÍN · Barça defender", BARCA, brows, bpct)]
@@ -567,7 +567,7 @@ if run("14"):
             "caution": "different leagues and jobs; Jardí's file is a field subset (no defensive or dribble data); Balde (132 LaLiga min) too few minutes to chart",
             "side": "Jardí's average position is wide right in both league games (chart 06), so he meets Barça's left-back"}
     png, dj = P("14", "jardi-cancelo")
-    l1, l2 = "JARDÍ v BARÇA'S LEFT-BACK", "6 goals (2 penalties) and 5 assists; wide right in his last two league games"
+    l1, l2 = "JARDÍ v A BARÇA FULL-BACK", "6 goals (2 penalties) and 5 assists; wide right in his last two league games"
     sub = f"Jardí: {PFED}, {sa['minutesPlayed']:,} min · Cancelo: LaLiga 26/27, {sb['minutesPlayed']} min · per 90"
     note = "Different leagues and different jobs: read each panel on its own. Balde (132 LaLiga min) has too few minutes to chart."
     panels = [("JAUME JARDÍ · Zaragoza winger", pc.CITY_DK, arows, apct), ("JOÃO CANCELO · Barça full-back", BARCA, brows, bpct)]

@@ -1,0 +1,50 @@
+H2H finished listed: 86 all listed 87 first 1969-12-07 last 2013-04-14
+ALL W/D/L (Barca): {'B': 54, 'D': 19, 'Z': 13}
+   2007-09-26 LaLiga Primera Division 07/08 FC Barcelona 4 - 1 Real Zaragoza B 535659
+   2008-02-16 LaLiga Primera Division 07/08 Real Zaragoza 1 - 2 FC Barcelona B 557376
+   2009-10-25 LaLiga Liga BBVA 09/10 FC Barcelona 6 - 1 Real Zaragoza B 1106670
+   2010-03-21 LaLiga Liga BBVA 09/10 Real Zaragoza 2 - 4 FC Barcelona B 1106861
+   2010-10-23 LaLiga Liga BBVA 10/11 Real Zaragoza 0 - 2 FC Barcelona B 1424661
+   2011-03-05 LaLiga Liga BBVA 10/11 FC Barcelona 1 - 0 Real Zaragoza B 1424851
+   2011-11-19 LaLiga Primera Division 11/12 FC Barcelona 4 - 0 Real Zaragoza B 1795069
+   2012-04-07 LaLiga Primera Division 11/12 Real Zaragoza 1 - 4 FC Barcelona B 1795259
+   2012-11-17 LaLiga Primera Division 12/13 FC Barcelona 3 - 1 Real Zaragoza B 2834567
+   2013-04-14 LaLiga Primera Division 12/13 Real Zaragoza 0 - 3 FC Barcelona B 2834945
+LAST10 results ['B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B', 'B'] Barca goals 33 Zaragoza goals 7
+Copa meetings:
+   2006-01-26 Copa del Rey Copa del Rey 05/06 Quarterfinals Real Zaragoza 4 - 2 FC Barcelona 17108958 agg  None
+   2006-02-01 Copa del Rey Copa del Rey 05/06 Quarterfinals FC Barcelona 2 - 1 Real Zaragoza 17108961 agg  2
+   2007-01-31 Copa del Rey Copa del Rey 06/07 Quarterfinals FC Barcelona 0 - 1 Real Zaragoza 17117802 agg  None
+   2007-02-28 Copa del Rey Copa del Rey 06/07 Quarterfinals Real Zaragoza 1 - 2 FC Barcelona 17117806 agg  2
+Keys of an h2h item: ['id', 'customId', 'slug', 'url', 'sport', 'startTimestamp', 'startTime', 'tournament', 'tournamentId', 'uniqueTournament', 'uniqueTournamentId', 'category', 'country', 'seasonId', 'season', 'seasonYear', 'round', 'roundName', 'roundSlug', 'homeTeam', 'homeTeamId', 'awayTeam', 'awayTeamId', 'homeScore', 'awayScore', 'homeScoreDetail', 'awayScoreDetail', 'statusCode', 'statusType', 'statusDescription', 'winnerCode', 'winner', 'aggregatedWinnerCode', 'hasXg', 'hasEventPlayerStatistics']
+
+lineups confirmed False home players 0 away players 0
+  MISSING Andreas Christensen missing Physical Discomfort 1 2026-12-31T00:00:00+00:00
+  MISSING Frenkie de Jong missing Calf Injury 1 2027-01-10T00:00:00+00:00
+  MISSING Hamza Abdelkarim missing Thigh Injury 1 2027-01-10T00:00:00+00:00
+  MISSING Lamine Yamal missing Muscle Injury 1 2027-01-10T00:00:00+00:00
+  MISSING Pedri missing Muscle Injury 1 2026-12-20T00:00:00+00:00
+  MISSING Roony Bardghji missing Cruciate Ligament Injury 1 2027-02-28T00:00:00+00:00
+  MISSING Xavi Espart missing Ankle Injury 1 2027-01-10T00:00:00+00:00
+home missing []
+Barca squad size 32
+Barca squad injury flags [('Hamza Abdelkarim', 'Thigh Injury'), ('Roony Bardghji', 'Cruciate Ligament Injury'), ('Lamine Yamal', 'Muscle Injury'), ('Pedri', 'Muscle Injury'), ('Frenkie de Jong', 'Calf Injury'), ('Xavi Espart', 'Ankle Injury'), ('Andreas Christensen', 'Physical Discomfort')]
+Zaragoza squad size 35 injury flags []
+Zaragoza squad names [('Oscar Ureña', 'F'), ('Joaquin Delgado', 'F'), ('Pau Sans', 'F'), ('Eduardo Espiau', 'F'), ('Marcos Cuenca', 'F'), ('Iker Vadillo', 'F'), ('Rubén Díez', 'F'), ('Laken Torres', 'F'), ('Sergio Beltrán Santander', 'F'), ('Ander Herrera', 'M'), ('Yussif Saidu', 'M'), ('Peter Ademo', 'M'), ('Jaume Jardí', 'M'), ('Marco Sangalli', 'M'), ('Diego Monzón', 'M'), ('Rubén Díez', 'M'), ('Hugo Pinilla', 'M'), ('Lucas Terrer', 'M'), ('Jaime Tobajas', 'M'), ('Álvaro Palacio', 'M'), ('Sergio Escudero', 'D'), ('Diego González', 'D'), ('Rubén Iranzo', 'D'), ('Jokin Gabilondo', 'D'), ('Alberto Rodríguez', 'D'), ('Raúl Pereira', 'D'), ('Hugo Barrachina', 'D'), ('Lalo Arantegui', 'D'), ('Ignacio Indiano Vazquez', 'D'), ('Javi Berdejo', 'D'), ('David García', 'D'), ('Sem Westerveld', 'G'), ('Anartz Peña', 'G'), ('Marcos Marian Manolache', 'G'), ('Marcos Marian Manolache', 'G')]
+
+Percentile set 10 ['Oscar Ureña', 'Pau Sans', 'Ander Herrera', 'Yussif Saidu', 'Rubén Díez', 'Marcos Cuenca', 'Eduardo Espiau', 'Joaquin Delgado', 'Jaume Jardí', 'Diego González']
+  goals              Jardi p90 0.470 pct 66.7 rank 4/10 max other 0.695
+  expectedGoals      Jardi p90 0.293 pct 55.6 rank 5/10 max other 0.703
+  totalShots         Jardi p90 2.898 pct 66.7 rank 4/10 max other 3.846
+  assists            Jardi p90 0.392 pct 88.9 rank 2/10 max other 0.462
+  expectedAssists    Jardi p90 0.223 pct 88.9 rank 2/10 max other 0.271
+  keyPasses          Jardi p90 2.115 pct 88.9 rank 2/10 max other 2.590
+  bigChancesCreated  Jardi p90 0.470 pct 77.8 rank 3/10 max other 0.718
+  gmx                Jardi p90 0.177 pct 100.0 rank 1/10 max other 0.155
+   Gerard Martín 1137 {'ballRecovery': (37, 2.93), 'tackles': (16, 1.27), 'interceptions': (12, 0.95), 'clearances': (65, 5.15), 'dribbledPast': (5, 0.4)}
+   João Cancelo 702 {'ballRecovery': (38, 4.87), 'tackles': (12, 1.54), 'interceptions': (5, 0.64), 'clearances': (18, 2.31), 'dribbledPast': (10, 1.28)}
+   Pau Sans 585 {'shotsOnTarget': (13, 2.0), 'touchesInOppBox': (34, 5.23), 'wasFouled': (18, 2.77)}
+   Rubén Díez 973 {'accuratePasses': (444, 41.07), 'accurateFinalThirdPasses': (135, 12.49), 'tackles': (13, 1.2), 'accuratePassesPercentage': (85.057471264368, 7.87), 'expectedAssists': (2.9271619, 0.27)}
+   Gavi 277 {'accuratePasses': (235, 76.35), 'accurateFinalThirdPasses': (47, 15.27), 'tackles': (7, 2.27), 'accuratePassesPercentage': (93.253968253968, 30.3), 'expectedAssists': (0.18215916, 0.06), 'accurateCrosses': (0, 0.0)}
+  Marco Sangalli Aguilas x 48.4 Castilla x 38.6 diff 9.79 units = 10.28 m (105m pitch) / 9.79 m (100m pitch)
+  Sergio Escudero Aguilas x 54.2 Castilla x 41.9 diff 12.35 units = 12.97 m (105m pitch) / 12.35 m (100m pitch)
