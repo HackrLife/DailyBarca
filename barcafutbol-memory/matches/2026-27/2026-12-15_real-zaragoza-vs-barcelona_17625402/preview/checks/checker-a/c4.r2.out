@@ -1,0 +1,72 @@
+=== profiled players
+1134431 Oscar Ureña | team Real Zaragoza | age 23 h 171 pos F | season Primera Federacion 26/27 | apps 15 starts 9 min 759 G 4 A 1 pen 0 xG 3.6227 shots 22 KP 14 CS 0 saves 0
+1469468 Pau Sans | team Real Zaragoza | age 22 h 171 pos F | season Primera Federacion 26/27 | apps 15 starts 5 min 585 G 4 A 1 pen 2 xG 3.8426 shots 25 KP 9 CS 0 saves 0
+82474 Ander Herrera | team Real Zaragoza | age 37 h 182 pos M | season Primera Federacion 26/27 | apps 7 starts 6 min 430 G 0 A 0 pen 0 xG 0.8881 shots 3 KP 6 CS 1 saves 0
+789071 Dani Olmo | team FC Barcelona | age 28 h 182 pos M | season LaLiga 26/27 | apps 14 starts 6 min 615 G 2 A 4 pen 0 xG 2.2137 shots 26 KP 23 CS 1 saves 0
+794839 Gabriel Jesus | team FC Barcelona | age 29 h 175 pos F | season LaLiga 26/27 | apps 10 starts 3 min 340 G 5 A 1 pen 0 xG 2.7525 shots 13 KP 5 CS 0 saves 0
+914902 Anthony Gordon | team FC Barcelona | age 25 h 186 pos F | season LaLiga 26/27 | apps 16 starts 12 min 1005 G 3 A 5 pen 0 xG 4.2827 shots 36 KP 23 CS 0 saves 0
+827606 Rodri | team FC Barcelona | age 30 h 191 pos M | season LaLiga 26/27 | apps 14 starts 11 min 927 G 1 A 1 pen 0 xG 1.0808 shots 8 KP 14 CS 0 saves 0
+2058724 Yussif Saidu | team Real Zaragoza | age 21 h 184 pos M | season Primera Federacion 26/27 | apps 12 starts 3 min 465 G 2 A 0 pen 0 xG 1.2013 shots 9 KP 3 CS 1 saves 0
+1050825 Sem Westerveld | team Real Zaragoza | age 24 h 190 pos G | season Primera Federacion 26/27 | apps 15 starts 15 min 1350 G 0 A 0 pen 0 xG None shots 0 KP 0 CS 10 saves 27
+997035 Alejandro Balde | team FC Barcelona | age 23 h 177 pos D | season LaLiga 26/27 | apps 4 starts 0 min 132 G 0 A 1 pen 0 xG None shots 0 KP 3 CS 0 saves 0
+50490 Wojciech Szczęsny | team FC Barcelona | age 36 h 196 pos G | season LaLiga 26/27 | apps 1 starts 0 min 45 G 0 A 0 pen 0 xG None shots 0 KP 0 CS 0 saves 0
+1103693 Gavi | team FC Barcelona | age 22 h 173 pos M | season LaLiga 26/27 | apps 10 starts 3 min 277 G 1 A 0 pen 0 xG 0.262 shots 4 KP 3 CS 0 saves 0
+904135 Rubén Díez | team Real Zaragoza | age 33 h 166 pos M | season Primera Federacion 26/27 | apps 14 starts 12 min 973 G 0 A 5 pen 0 xG 2.1758 shots 16 KP 28 CS 4 saves 0
+1094827 Gerard Martín | team FC Barcelona | age 24 h 186 pos D | season LaLiga 26/27 | apps 16 starts 13 min 1137 G 1 A 1 pen 0 xG 0.3758 shots 4 KP 11 CS 5 saves 0
+138892 João Cancelo | team FC Barcelona | age 32 h 182 pos D | season LaLiga 26/27 | apps 14 starts 8 min 702 G 1 A 3 pen 0 xG 0.2665 shots 10 KP 16 CS 0 saves 0
+876214 Eric García | team FC Barcelona | age 25 h 182 pos D | season LaLiga 26/27 | apps 14 starts 12 min 997 G 1 A 0 pen 0 xG 1.9515 shots 11 KP 7 CS 2 saves 0
+1526618 Marc Bernal | team FC Barcelona | age 19 h 193 pos M | season LaLiga 26/27 | apps 12 starts 5 min 570 G 0 A 2 pen 0 xG 0.8957 shots 7 KP 9 CS 0 saves 0
+=== extra subset
+2165565 Hugo Pinilla Real Zaragoza 20 M Primera Federacion 26/27 {'appearances': 1, 'matchesStarted': 0, 'minutesPlayed': 11, 'goals': 0, 'assists': 1, 'expectedAssists': 0.0125383, 'rating': 6.8, 'totalShots': 0, 'keyPasses': 1, 'bigChancesCreated': 0, 'penaltyGoals': 0, 'headedGoals': 0}
+1164676 Marcos Cuenca Real Zaragoza 24 F Primera Federacion 26/27 {'appearances': 12, 'matchesStarted': 3, 'minutesPlayed': 376, 'goals': 1, 'assists': 1, 'expectedGoals': 1.1126, 'expectedAssists': 0.87568487, 'rating': 6.7583333333333, 'totalShots': 12, 'keyPasses': 6, 'bigChancesCreated': 3, 'penaltyGoals': 0, 'headedGoals': 0}
+943253 Eduardo Espiau Real Zaragoza 31 F Primera Federacion 26/27 {'appearances': 11, 'matchesStarted': 6, 'minutesPlayed': 518, 'goals': 4, 'assists': 2, 'expectedGoals': 4.0486, 'expectedAssists': 0.61860576, 'rating': 6.8727272727273, 'totalShots': 18, 'keyPasses': 4, 'bigChancesCreated': 1, 'penaltyGoals': 0, 'headedGoals': 1}
+1384639 Joaquin Delgado Real Zaragoza 24 F Primera Federacion 26/27 {'appearances': 13, 'matchesStarted': 7, 'minutesPlayed': 692, 'goals': 1, 'assists': 0, 'expectedGoals': 2.8404, 'expectedAssists': 0.29042771, 'rating': 6.5769230769231, 'totalShots': 23, 'keyPasses': 5, 'bigChancesCreated': 0, 'penaltyGoals': 0, 'headedGoals': 0}
+966558 Jaume Jardí Real Zaragoza 24 M Primera Federacion 26/27 {'appearances': 16, 'matchesStarted': 14, 'minutesPlayed': 1149, 'goals': 6, 'assists': 5, 'expectedGoals': 3.7456, 'expectedAssists': 2.8483825, 'rating': 7.15, 'totalShots': 37, 'keyPasses': 27, 'bigChancesCreated': 6, 'penaltyGoals': 2, 'headedGoals': 1}
+1010352 Diego González Real Zaragoza 27 D Primera Federacion 26/27 {'appearances': 15, 'matchesStarted': 15, 'minutesPlayed': 1310, 'goals': 3, 'assists': 1, 'expectedGoals': 1.1752, 'expectedAssists': 0.36681442, 'rating': 7.3933333333333, 'totalShots': 12, 'keyPasses': 3, 'bigChancesCreated': 2, 'penaltyGoals': 0, 'headedGoals': 2}
+
+=== article per-90 claims
+  Pau Sans           min 585 | totalShots 25 (p90 3.85), goals 4 (p90 0.62), penaltyGoals 2 (p90 0.31), touchesInOppBox 34 (p90 5.23), wasFouled 18 (p90 2.77), aerialDuelsWon 2 (p90 0.31), aerialLost 8 (p90 1.23)
+  Eduardo Espiau     min 518 | goals 4 (p90 0.69), totalShots 18 (p90 3.13), expectedGoals 4.0486 (p90 0.70)
+  Jaume Jardí        min 1149 | goals 6 (p90 0.47), assists 5 (p90 0.39), totalShots 37 (p90 2.90), keyPasses 27 (p90 2.11), penaltyGoals 2 (p90 0.16), expectedAssists 2.8483825 (p90 0.22), bigChancesCreated 6 (p90 0.47)
+  Rubén Díez         min 973 | goals 0 (p90 0.00), assists 5 (p90 0.46), keyPasses 28 (p90 2.59), totalCross 57 (p90 5.27), accurateCrosses 17 (p90 1.57), ballRecovery 42 (p90 3.88), possessionLost 151 (p90 13.97), expectedAssists 2.9271619 (p90 0.27)
+  Gavi               min 277 | keyPasses 3 (p90 0.97), ballRecovery 23 (p90 7.47), possessionLost 29 (p90 9.42), tackles 7 (p90 2.27), accuratePasses 235 (p90 76.35), accurateFinalThirdPasses 47 (p90 15.27)
+  Gabriel Jesus      min 340 | goals 5 (p90 1.32), expectedGoals 2.7525 (p90 0.73), appearances 10 (p90 2.65), matchesStarted 3 (p90 0.79)
+  Dani Olmo          min 615 | keyPasses 23 (p90 3.37), assists 4 (p90 0.59), expectedAssists 2.60856856 (p90 0.38)
+  Anthony Gordon     min 1005 | goals 3 (p90 0.27), assists 5 (p90 0.45), shotsOnTarget 19 (p90 1.70), touchesInOppBox 90 (p90 8.06)
+  João Cancelo       min 702 | dribbledPast 10 (p90 1.28), ballRecovery 38 (p90 4.87), tackles 12 (p90 1.54), interceptions 5 (p90 0.64)
+  Alejandro Balde    min 132 | dribbledPast 0 (p90 0.00)
+  Gerard Martín      min 1137 | clearances 65 (p90 5.15), aerialDuelsWon 19 (p90 1.50), aerialLost 11 (p90 0.87), aerialDuelsWonPercentage 63.333333333333 (p90 5.01)
+  Sem Westerveld     min 1350 | cleanSheet 10 (p90 0.67), saves 27 (p90 1.80), appearances 15 (p90 1.00)
+  aerial Pau Sans won 2 lost 8 pct 20 total 10
+  aerial Gerard Martín won 19 lost 11 pct 63.333333333333 total 30
+  Diego González goals 3 headed 2
+  Díez age 33 height 166
+  Herrera age 37 dob 1989-08-14
+  Espiau age 31
+
+=== Zaragoza players pulled, goals desc
+  Jaume Jardí          G 6 A 5 min 1149
+  Oscar Ureña          G 4 A 1 min 759
+  Pau Sans             G 4 A 1 min 585
+  Eduardo Espiau       G 4 A 2 min 518
+  Diego González       G 3 A 1 min 1310
+  Yussif Saidu         G 2 A 0 min 465
+  Marcos Cuenca        G 1 A 1 min 376
+  Joaquin Delgado      G 1 A 0 min 692
+  Ander Herrera        G 0 A 0 min 430
+  Sem Westerveld       G 0 A 0 min 1350
+  Rubén Díez           G 0 A 5 min 973
+  Hugo Pinilla         G 0 A 1 min 11
+
+=== Barca players pulled goals p90
+  Dani Olmo            G 2 min 615 p90 0.29 conv% 7.6923076923077 season LaLiga 26/27
+  Gabriel Jesus        G 5 min 340 p90 1.32 conv% 38.461538461538 season LaLiga 26/27
+  Anthony Gordon       G 3 min 1005 p90 0.27 conv% 8.3333333333333 season LaLiga 26/27
+  Rodri                G 1 min 927 p90 0.10 conv% 12.5 season LaLiga 26/27
+  Alejandro Balde      G 0 min 132 p90 0.00 conv% 0 season LaLiga 26/27
+  Wojciech Szczęsny    G 0 min 45 p90 0.00 conv% 0 season LaLiga 26/27
+  Gavi                 G 1 min 277 p90 0.32 conv% 25 season LaLiga 26/27
+  Gerard Martín        G 1 min 1137 p90 0.08 conv% 25 season LaLiga 26/27
+  João Cancelo         G 1 min 702 p90 0.13 conv% 10 season LaLiga 26/27
+  Eric García          G 1 min 997 p90 0.09 conv% 9.0909090909091 season LaLiga 26/27
+  Marc Bernal          G 0 min 570 p90 0.00 conv% 0 season LaLiga 26/27

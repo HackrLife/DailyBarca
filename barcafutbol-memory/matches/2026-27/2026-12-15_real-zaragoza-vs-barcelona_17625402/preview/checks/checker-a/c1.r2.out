@@ -1,0 +1,102 @@
+IDENTITY 17625402 Real Zaragoza 2815 v FC Barcelona 2817 Copa del Rey 26/27 Round of 32 2026-12-15T20:00:00Z 2026-12-15T20:00:00+00:00 venue None managers Ibai Gómez / Hans-Dieter Flick h2h 0 0 10
+
+== STANDINGS 2817 LaLiga 26/27
+ table: LaLiga 26/27 total 20
+    FC Barcelona {'position': 1, 'matches': 17, 'wins': 16, 'draws': 0, 'losses': 1, 'scoresFor': 68, 'scoresAgainst': 18, 'points': 48, 'expectedGoals': 56.26}
+    Real Madrid {'position': 2, 'matches': 17, 'wins': 13, 'draws': 1, 'losses': 3, 'scoresFor': 44, 'scoresAgainst': 14, 'points': 40, 'expectedGoals': 41.92}
+    Atlético Madrid {'position': 3, 'matches': 17, 'wins': 11, 'draws': 2, 'losses': 4, 'scoresFor': 37, 'scoresAgainst': 22, 'points': 35, 'expectedGoals': 30.27}
+    Real Betis {'position': 4, 'matches': 16, 'wins': 9, 'draws': 4, 'losses': 3, 'scoresFor': 28, 'scoresAgainst': 23, 'points': 31, 'expectedGoals': 26.21}
+    Sevilla {'position': 5, 'matches': 16, 'wins': 7, 'draws': 5, 'losses': 4, 'scoresFor': 28, 'scoresAgainst': 23, 'points': 26, 'expectedGoals': 19.85}
+    Real Sociedad {'position': 6, 'matches': 17, 'wins': 8, 'draws': 1, 'losses': 8, 'scoresFor': 28, 'scoresAgainst': 34, 'points': 25, 'expectedGoals': 25.39}
+  ME {'id': 2378349, 'team': {'name': 'FC Barcelona', 'slug': 'barcelona', 'shortName': 'Barcelona', 'gender': 'M', 'sport': {'name': 'Football', 'slug': 'football', 'id': 1}, 'userCount': 7626376, 'nameCode': 'BAR', 'disabled': False, 'national': False, 'type': 0, 'country': {'alpha2': 'ES', 'alpha3': 'ESP', 'name': 'Spain', 'slug': 'spain'}, 'id': 2817, 'teamColors': {'primary': '#154284', 'secondary': '#9d1009', 'text': '#9d1009'}}, 'descriptions': [], 'promotion': {'id': 804, 'text': 'Champions League'}, 'position': 1, 'matches': 17, 'wins': 16, 'losses': 1, 'draws': 0, 'scoresFor': 68, 'scoresAgainst': 18, 'points': 48, 'scoreDiffFormatted': '+50', 'avgRating': 7.56, 'avgRatingVersion': 2, 'expectedGoals': 56.26, 'expectedGoalsAgainst': 17.76}
+
+== STANDINGS 2815 Primera Federacion 26/27
+ table: Primera Federacion 26/27, Group 1 total 20
+    CD Lugo {'position': 1, 'matches': 16, 'wins': 11, 'draws': 3, 'losses': 2, 'scoresFor': 26, 'scoresAgainst': 14, 'points': 36, 'expectedGoals': 30.67}
+    UD Logroñés {'position': 2, 'matches': 16, 'wins': 8, 'draws': 5, 'losses': 3, 'scoresFor': 28, 'scoresAgainst': 19, 'points': 29, 'expectedGoals': 26.7}
+    Bilbao Athletic {'position': 3, 'matches': 16, 'wins': 8, 'draws': 4, 'losses': 4, 'scoresFor': 24, 'scoresAgainst': 16, 'points': 28, 'expectedGoals': 22.98}
+    Mérida AD {'position': 4, 'matches': 16, 'wins': 7, 'draws': 3, 'losses': 6, 'scoresFor': 24, 'scoresAgainst': 18, 'points': 24, 'expectedGoals': 20.48}
+    Real Avilés {'position': 5, 'matches': 16, 'wins': 7, 'draws': 3, 'losses': 6, 'scoresFor': 29, 'scoresAgainst': 23, 'points': 24, 'expectedGoals': 27.36}
+    Real Unión Club {'position': 6, 'matches': 16, 'wins': 6, 'draws': 6, 'losses': 4, 'scoresFor': 26, 'scoresAgainst': 21, 'points': 24, 'expectedGoals': 26.08}
+  ME None
+ table: Primera Federacion 26/27, Group 2 total 20
+    Real Zaragoza {'position': 1, 'matches': 16, 'wins': 11, 'draws': 4, 'losses': 1, 'scoresFor': 31, 'scoresAgainst': 13, 'points': 37, 'expectedGoals': 29.48}
+    FC Cartagena {'position': 2, 'matches': 16, 'wins': 9, 'draws': 4, 'losses': 3, 'scoresFor': 28, 'scoresAgainst': 16, 'points': 31, 'expectedGoals': 23.62}
+    AD Alcorcón {'position': 3, 'matches': 16, 'wins': 7, 'draws': 8, 'losses': 1, 'scoresFor': 32, 'scoresAgainst': 15, 'points': 29, 'expectedGoals': 31.46}
+    Villarreal B U23 {'position': 4, 'matches': 16, 'wins': 7, 'draws': 7, 'losses': 2, 'scoresFor': 33, 'scoresAgainst': 21, 'points': 28, 'expectedGoals': 28.78}
+    UD Ibiza {'position': 5, 'matches': 16, 'wins': 8, 'draws': 3, 'losses': 5, 'scoresFor': 27, 'scoresAgainst': 17, 'points': 27, 'expectedGoals': 20.28}
+    Real Murcia {'position': 6, 'matches': 16, 'wins': 8, 'draws': 2, 'losses': 6, 'scoresFor': 20, 'scoresAgainst': 17, 'points': 26, 'expectedGoals': 22.81}
+  ME {'id': 2384204, 'team': {'name': 'Real Zaragoza', 'slug': 'real-zaragoza', 'shortName': 'Real Zaragoza', 'gender': 'M', 'sport': {'name': 'Football', 'slug': 'football', 'id': 1}, 'userCount': 31664, 'nameCode': 'ZAR', 'disabled': False, 'national': False, 'type': 0, 'country': {'alpha2': 'ES', 'alpha3': 'ESP', 'name': 'Spain', 'slug': 'spain'}, 'id': 2815, 'teamColors': {'primary': '#ffffff', 'secondary': '#0000ff', 'text': '#0000ff'}}, 'descriptions': [], 'promotion': {'id': 11, 'text': 'Promotion'}, 'position': 1, 'matches': 16, 'wins': 11, 'losses': 1, 'draws': 4, 'scoresFor': 31, 'scoresAgainst': 13, 'points': 37, 'scoreDiffFormatted': '+18', 'expectedGoals': 29.48, 'expectedGoalsAgainst': 15.18}
+
+== LAST MATCHES 2817
+   2026-05-23T19:00 LaLiga 25/26 38 None Valencia 3 - 1 FC Barcelona id 14083739
+   2026-07-24T18:00 Club Friendly Games 2026 None None FC Barcelona 4 - 1 CE Europa id 16571361
+   2026-07-31T18:45 Club Friendly Games 2026 None None Birmingham City 5 - 4 FC Barcelona id 16357248
+   2026-08-08T19:00 Club Friendly Games 2026 None None FC Barcelona 1 - 0 Nottingham Forest id 16575707
+   2026-08-08T20:15 Club Friendly Games 2026 None None Udinese 1 - 0 FC Barcelona id 16575695
+   2026-08-16T14:30 Club Friendly Games 2026 None None Basel 2 - 5 FC Barcelona id 16834803
+   2026-08-19T18:00 Club Friendly Games 2026 None None FC Barcelona 2 - 1 Al Ahly FC id 16699448
+   2026-08-23T19:30 LaLiga 26/27 2 None Elche 0 - 5 FC Barcelona id 16416311
+   2026-08-27T19:00 LaLiga 26/27 1 None FC Barcelona 2 - 0 Athletic Club id 16421059
+   2026-08-31T19:30 LaLiga 26/27 3 None FC Barcelona 5 - 2 Rayo Vallecano id 16416295
+   2026-09-06T14:15 LaLiga 26/27 4 None Valencia 0 - 5 FC Barcelona id 16416325
+   2026-09-09T16:45 UEFA Champions League 26/27 1 None FC Barcelona 5 - 1 Feyenoord id 16938784
+   2026-09-13T14:15 LaLiga 26/27 5 None Levante UD 2 - 4 FC Barcelona id 16416329
+   2026-09-16T19:30 LaLiga 26/27 6 None FC Barcelona 7 - 2 Real Racing Club id 16416346
+   2026-09-19T19:00 LaLiga 26/27 7 None Sevilla 1 - 3 FC Barcelona id 16416349
+   2026-10-10T16:30 LaLiga 26/27 8 None FC Barcelona 3 - 0 Getafe id 16421060
+   2026-10-13T19:00 UEFA Champions League 26/27 2 None Galatasaray 1 - 4 FC Barcelona id 16938979
+   2026-10-17T16:30 LaLiga 26/27 9 None Real Betis 2 - 5 FC Barcelona id 16421068
+   2026-10-20T19:00 UEFA Champions League 26/27 3 None Paris Saint-Germain 4 - 2 FC Barcelona id 16938793
+   2026-10-25T20:00 LaLiga 26/27 10 None FC Barcelona 1 - 2 Real Madrid id 16421080
+   2026-10-31T20:00 LaLiga 26/27 11 None FC Barcelona 6 - 1 Deportivo Alavés id 16421091
+   2026-11-03T20:00 UEFA Champions League 26/27 4 None FC Barcelona 3 - 0 Aston Villa id 16938783
+   2026-11-08T20:00 LaLiga 26/27 12 None Atlético Madrid 1 - 2 FC Barcelona id 16421101
+   2026-11-22T13:00 LaLiga 26/27 13 None FC Barcelona 3 - 2 Villarreal id 16421113
+   2026-11-25T17:45 UEFA Champions League 26/27 5 None Sabah FK 1 - 4 FC Barcelona id 16939014
+   2026-11-29T15:15 LaLiga 26/27 14 None Deportivo de A Coruña 1 - 5 FC Barcelona id 16421123
+   2026-12-02T20:30 LaLiga 26/27 23 None FC Barcelona 2 - 1 Atlético Madrid id 16462558
+   2026-12-05T20:00 LaLiga 26/27 15 None FC Barcelona 4 - 1 Celta Vigo id 16462494
+   2026-12-08T20:00 UEFA Champions League 26/27 6 None FC Barcelona 2 - 1 Manchester City id 16938782
+   2026-12-12T17:30 LaLiga 26/27 16 None Málaga CF 0 - 6 FC Barcelona id 16462535
+  LAST10 W D L GF GA CS 10 0 0 37 9 2
+  RUN wins 10 no-loss 10
+  current season matches by comp: {'LaLiga 26/27': 17, 'UEFA Champions League 26/27': 6}
+
+== LAST MATCHES 2815
+   2026-05-01T19:00 LaLiga 2 25/26 38 None Real Zaragoza 0 - 1 Granada id 14081734
+   2026-05-09T16:30 LaLiga 2 25/26 39 None Real Valladolid 2 - 0 Real Zaragoza id 14081757
+   2026-05-17T19:15 LaLiga 2 25/26 40 None Real Zaragoza 1 - 3 Sporting Gijón id 14081767
+   2026-05-24T16:30 LaLiga 2 25/26 41 None UD Las Palmas 1 - 1 Real Zaragoza id 14081773
+   2026-05-31T16:30 LaLiga 2 25/26 42 None Real Zaragoza 0 - 2 Málaga CF id 14081788
+   2026-07-29T16:30 Club Friendly Games 2026 None None Real Zaragoza 2 - 0 Utebo FC id 16656886
+   2026-08-01T16:30 Club Friendly Games 2026 None None Real Zaragoza 1 - 2 Unión Deportiva Barbastro id 16667664
+   2026-08-06T16:30 Club Friendly Games 2026 None None Real Zaragoza 0 - 1 FC Andorra id 16711070
+   2026-08-08T17:30 Club Friendly Games 2026 None None Real Zaragoza 2 - 1 Real Sociedad B id 16739439
+   2026-08-14T17:15 Club Friendly Games 2026 None None UD Logroñés 1 - 2 Real Zaragoza id 16820224
+   2026-08-15T17:00 Club Friendly Games 2026 None None Villarreal B U23 0 - 2 Real Zaragoza id 16783183
+   2026-08-22T18:00 Club Friendly Games 2026 None None Numancia 2 - 1 Real Zaragoza id 16841606
+   2026-08-30T19:30 Primera Federacion 26/27 1 None Gimnàstic de Tarragona 2 - 0 Real Zaragoza id 16599367
+   2026-09-05T19:00 Primera Federacion 26/27 2 None Real Zaragoza 1 - 0 Antequera id 16599713
+   2026-09-13T14:00 Primera Federacion 26/27 3 None Juventud Torremolinos CF 3 - 4 Real Zaragoza id 16599877
+   2026-09-20T18:30 Primera Federacion 26/27 4 None Real Zaragoza 1 - 0 FC Cartagena id 16599923
+   2026-09-25T19:15 Primera Federacion 26/27 5 None UD Ibiza 0 - 2 Real Zaragoza id 16599962
+   2026-10-04T19:00 Primera Federacion 26/27 6 None Real Zaragoza 4 - 1 CD Teruel id 16599833
+   2026-10-11T19:00 Primera Federacion 26/27 7 None Atlético Madrileño 4 - 4 Real Zaragoza id 16599881
+   2026-10-18T16:15 Primera Federacion 26/27 8 None Real Murcia 0 - 0 Real Zaragoza id 16599931
+   2026-10-23T19:15 Primera Federacion 26/27 9 None CE Europa 0 - 1 Real Zaragoza id 16599975
+   2026-10-27T20:00 Copa del Rey 26/27 1 Round 1 CD Tudelano 0 - 4 Real Zaragoza id 17259831
+   2026-10-31T20:00 Primera Federacion 26/27 10 None Real Zaragoza 2 - 2 Villarreal B U23 id 16600019
+   2026-11-07T20:00 Primera Federacion 26/27 11 None Real Zaragoza 2 - 0 Huesca id 16599515
+   2026-11-14T20:00 Primera Federacion 26/27 12 None Real Jaén 0 - 4 Real Zaragoza id 16599709
+   2026-11-21T15:30 Primera Federacion 26/27 13 None Real Zaragoza 2 - 0 Rayo Majadahonda id 16599774
+   2026-11-28T17:45 Primera Federacion 26/27 14 None AD Alcorcón 1 - 1 Real Zaragoza id 16599801
+   2026-12-03T20:00 Copa del Rey 26/27 2 Round 2 Real Zaragoza 5 - 0 Burgos Club de Fútbol id 17619885
+   2026-12-07T19:30 Primera Federacion 26/27 15 None Real Zaragoza 1 - 0 CDA Águilas FC id 16599873
+   2026-12-12T20:00 Primera Federacion 26/27 16 None Real Madrid Castilla U21 0 - 2 Real Zaragoza id 16599841
+  LAST10 W D L GF GA CS 8 2 0 24 3 8
+  RUN wins 3 no-loss 17
+  current season matches by comp: {'Copa del Rey 26/27': 2, 'Primera Federacion 26/27': 16}
+
+STREAKS [('Wins', 'home', '3'), ('Wins', 'away', '10'), ('No losses', 'home', '17'), ('No goals conceded', 'home', '3'), ('More than 2.5 goals', 'away', '10/10'), ('Less than 2.5 goals', 'home', '4/5'), ('Both teams scoring', 'away', '7/8'), ('First to score', 'home', '6/7'), ('First to score', 'away', '6/6'), ('First half winner', 'home', '6/7'), ('First half winner', 'away', '6/6'), ('Less than 4.5 cards', 'away', '5/6'), ('Less than 10.5 corners', 'home', '8/8'), ('Less than 10.5 corners', 'away', '6/8')]
+TEAMDUEL {'teamDuel': {'homeWins': 0, 'awayWins': 10, 'draws': 0}, 'managerDuel': None}

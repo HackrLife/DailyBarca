@@ -1,0 +1,63 @@
+===== 16599841 2026-12-12T20:00:00Z Primera Federacion 26/27 round 16 Real Madrid Castilla U21 0 - 2 Real Zaragoza HT 0 1 form 4-2-3-1 4-2-3-1 venue None
+   ballPossession (54, 46) (home, away)
+   expectedGoals (0.91, 1.07) (home, away)
+   bigChanceCreated (4, 1) (home, away)
+   bigChanceMissed (4, 0) (home, away)
+   totalShotsOnGoal (10, 15) (home, away)
+   shotsOnGoal (5, 6) (home, away)
+   goalkeeperSaves (4, 5) (home, away)
+   GOAL 82 None away Yussif Saidu assist Rubén Díez regular
+   GOAL 18 None away Pau Sans assist Rubén Díez regular
+===== 16599873 2026-12-07T19:30:00Z Primera Federacion 26/27 round 15 Real Zaragoza 1 - 0 CDA Águilas FC HT 1 0 form 4-2-3-1 4-2-3-1 venue None
+   ballPossession (71, 29) (home, away)
+   expectedGoals (2.21, 1.07) (home, away)
+   bigChanceCreated (4, 1) (home, away)
+   bigChanceMissed (3, 1) (home, away)
+   totalShotsOnGoal (18, 9) (home, away)
+   shotsOnGoal (6, 2) (home, away)
+   goalkeeperSaves (2, 5) (home, away)
+   GOAL 8 None home Diego González assist None regular
+===== 17619885 2026-12-03T20:00:00Z Copa del Rey 26/27 2 Round 2 Real Zaragoza 5 0 Burgos Club de Fútbol HT 3 0 shotmap True form 4-2-3-1
+  Burgos stats keys ALL ['kilometersCoveredOutfieldPlayers', 'expectedGoals', 'numberOfSprints', 'yellowCards', 'redCards'] (3.15, 0.77)
+LAST3 totals xG for 6.43 against 2.75, GF 8 GA 0
+Burgos transcribed goals [{'minute': 26, 'team': 'Real Zaragoza', 'player': 'Yussif Saidu', 'assist': 'Marcos Cuenca', 'score': '1-0'}, {'minute': 33, 'team': 'Real Zaragoza', 'player': 'Pau Sans', 'assist': 'Marcos Cuenca', 'score': '2-0'}, {'minute': 38, 'team': 'Real Zaragoza', 'player': 'Pau Sans', 'assist': None, 'score': '3-0'}, {'minute': 54, 'team': 'Real Zaragoza', 'player': 'Yussif Saidu', 'assist': 'Hugo Pinilla', 'score': '4-0'}, {'minute': 75, 'team': 'Real Zaragoza', 'player': 'Eduardo Espiau', 'assist': None, 'score': '5-0'}]
+===== 16599841 zar side away formation 4-2-3-1 confirmed True
+  XI [('Sem Westerveld', 1, 'G', None), ('Marco Sangalli', 25, 'D', None), ('Rubén Iranzo', 14, 'D', None), ('Diego González', 21, 'D', None), ('Sergio Escudero', 18, 'D', True), ('Lucas Terrer', 16, 'M', None), ('Peter Ademo', 6, 'M', None), ('Jaume Jardí', 11, 'M', None), ('Rubén Díez', 19, 'M', None), ('Pau Sans', 9, 'M', None), ('Oscar Ureña', 23, 'F', None)]
+  bench ['Marcos Cuenca', 'Yussif Saidu', 'Raúl Pereira', 'Jaime Tobajas', 'Iker Vadillo', 'Anartz Peña', 'Ignacio Indiano Vazquez', 'Jokin Gabilondo', 'Ander Herrera', 'Diego Monzón', 'Joaquin Delgado', 'Eduardo Espiau']
+  missing []
+   AP Sergio Escudero        x=41.9 y=74.1 n=39
+   AP Oscar Ureña            x=62.5 y=38.6 n=31
+   AP Pau Sans               x=50.2 y=62.0 n=36
+   AP Lucas Terrer           x=46.1 y=38.6 n=44
+   AP Peter Ademo            x=37.0 y=48.3 n=38
+   AP Raúl Pereira           x=59.2 y=86.0 n=17
+   AP Jaume Jardí            x=64.3 y=17.1 n=40
+   AP Marcos Cuenca          x=55.0 y=24.5 n=9
+   AP Jaime Tobajas          x=46.7 y=68.1 n=28
+   AP Yussif Saidu           x=49.9 y=44.7 n=16
+   AP Iker Vadillo           x=69.5 y=82.9 n=7
+   AP Sem Westerveld         x=11.5 y=48.5 n=78
+   AP Marco Sangalli         x=38.6 y=16.6 n=77
+   AP Rubén Díez             x=51.6 y=42.9 n=54
+   AP Diego González         x=28.6 y=70.6 n=90
+   AP Rubén Iranzo           x=29.7 y=35.2 n=88
+===== 16599873 zar side home formation 4-2-3-1 confirmed True
+  XI [('Sem Westerveld', 1, 'G', None), ('Marco Sangalli', 25, 'D', None), ('Diego González', 21, 'D', None), ('Hugo Barrachina', 4, 'D', None), ('Sergio Escudero', 18, 'D', None), ('Lucas Terrer', 16, 'M', None), ('Ander Herrera', 8, 'M', True), ('Jaume Jardí', 11, 'M', None), ('Rubén Díez', 19, 'M', None), ('Oscar Ureña', 23, 'M', None), ('Joaquin Delgado', 20, 'F', None)]
+  bench ['Raúl Pereira', 'Yussif Saidu', 'Eduardo Espiau', 'Pau Sans', 'Marcos Cuenca', 'Anartz Peña', 'Ignacio Indiano Vazquez', 'Jokin Gabilondo', 'Jaime Tobajas', 'Diego Monzón', 'Hugo Pinilla', 'Peter Ademo']
+  missing []
+   AP Joaquin Delgado        x=69.1 y=56.9 n=13
+   AP Oscar Ureña            x=65.7 y=59.8 n=46
+   AP Raúl Pereira           x=49.1 y=86.5 n=32
+   AP Pau Sans               x=53.7 y=67.1 n=16
+   AP Marco Sangalli         x=48.4 y=17.2 n=119
+   AP Diego González         x=30.2 y=32.5 n=119
+   AP Yussif Saidu           x=54.1 y=27.5 n=41
+   AP Marcos Cuenca          x=48.7 y=20.3 n=16
+   AP Eduardo Espiau         x=67.0 y=58.8 n=10
+   AP Sergio Escudero        x=54.2 y=79.1 n=53
+   AP Hugo Barrachina        x=35.9 y=71.8 n=107
+   AP Sem Westerveld         x=13.4 y=49.0 n=79
+   AP Lucas Terrer           x=54.3 y=43.1 n=82
+   AP Ander Herrera          x=47.4 y=49.4 n=98
+   AP Rubén Díez             x=53.8 y=42.5 n=89
+   AP Jaume Jardí            x=61.9 y=21.8 n=51
