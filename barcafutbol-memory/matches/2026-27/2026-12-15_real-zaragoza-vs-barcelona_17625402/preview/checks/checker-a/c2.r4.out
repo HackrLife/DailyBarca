@@ -1,0 +1,24 @@
+ZAR season Primera Federacion 26/27 BAR season LaLiga 26/27
+ ZAR rank averageBallPossession {'rank': 1, 'value': 62.571428571429, 'matches': 16, 'of': 40}
+ ZAR rank accuratePasses {'rank': 1, 'value': 3085, 'matches': 16, 'of': 40}
+ ZAR rank shots {'rank': 1, 'value': 127, 'matches': 16, 'of': 40}
+ ZAR rank shotsOnTarget {'rank': 1, 'value': 49, 'matches': 16, 'of': 40}
+ ZAR rank keyPasses {'rank': 1, 'value': 87, 'matches': 16, 'of': 40}
+ ZAR rank cleanSheets {'rank': 1, 'value': 10, 'matches': 16, 'of': 40}
+ ZAR rank goalsConceded {'rank': 2, 'value': 13, 'matches': 16, 'of': 40}
+ ZAR rank goalsScored {'rank': 3, 'value': 31, 'matches': 16, 'of': 40}
+ ZAR rank tackles {'rank': 26, 'value': 92, 'matches': 16, 'of': 40}
+ ZAR rank clearances {'rank': 34, 'value': 141, 'matches': 16, 'of': 40}
+ ZAR rank defensiveContributions {'rank': 36, 'value': 310, 'matches': 16, 'of': 40}
+ ZAR rank expectedGoals {'rank': 1, 'value': 14.7701, 'matches': 16, 'of': 40}
+ ZAR rank interceptions {'rank': 17, 'value': 65, 'matches': 16, 'of': 40}
+ BAR possession {'rank': 1, 'value': 69.294117647059, 'matches': 17, 'of': 20} defContrib {'rank': 20, 'value': 733, 'matches': 17, 'of': 20}
+n PF teams 40
+ GA sorted asc first 5 [12, 13, 14, 14, 15] -> Zaragoza 13 position (fewest=1): 2
+ GF sorted desc first 5 [33, 32, 31, 31, 29] -> Zaragoza 31 position (most=1): 3
+ teams with GA<13: [('SD Ponferradina', 12)]
+ teams with GA==13: [('Real Zaragoza', 13)]
+ LaLiga GA asc [(14, 'Real Madrid'), (16, 'Espanyol'), (17, 'Athletic Club'), (18, 'Celta Vigo'), (18, 'FC Barcelona')] BAR GA rank given {'rank': 4, 'value': 18, 'matches': 17, 'of': 20}
+ZAR matches 16 scored by block [1, 3, 6, 5, 4, 12] 31 conceded [3, 0, 2, 1, 2, 5] 13 1H scored 10 2H scored 21 76-90 12 5 share 76-90 scored 38.7%
+BAR matches 17 scored by block [9, 10, 11, 9, 13, 16] 68 conceded [5, 3, 1, 2, 1, 6] 18 1H scored 30 2H scored 38 76-90 16 6 share 76-90 scored 23.5%
+Spain local kickoff 2026-12-15 21:00:00 weekday Tuesday Castilla date Saturday
