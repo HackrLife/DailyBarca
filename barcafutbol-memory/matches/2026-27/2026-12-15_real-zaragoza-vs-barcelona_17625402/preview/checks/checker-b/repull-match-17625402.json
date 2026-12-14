@@ -1,0 +1,97 @@
+{
+ "source": "run GOJMwW1GVKCIHT5bA / dataset adUahs8cwArPYlHwO, read 2026-12-13 ~23:57 UTC, fields id..url (see runs.md); transcribed by Checker B, missingPlayers condensed to name/description/expectedEndDate",
+ "id": 17625402,
+ "slug": "fc-barcelona-real-zaragoza",
+ "date": "2026-12-15",
+ "startTimestamp": 1797364800,
+ "startTime": "2026-12-15T20:00:00Z",
+ "homeTeam": "Real Zaragoza",
+ "awayTeam": "FC Barcelona",
+ "homeTeamId": 2815,
+ "awayTeamId": 2817,
+ "statusType": "notstarted",
+ "uniqueTournament": "Copa del Rey",
+ "uniqueTournamentId": 329,
+ "roundName": "Round of 32",
+ "round": 6,
+ "season": "Copa del Rey 26/27",
+ "seasonId": 104108,
+ "homeManager": "Ibai Gómez",
+ "awayManager": "Hans-Dieter Flick",
+ "homeManagerId": 805297,
+ "awayManagerId": 793676,
+ "referee": null,
+ "refereeId": null,
+ "refereeCountry": null,
+ "venue": null,
+ "venueId": null,
+ "venueCity": null,
+ "venueCapacity": null,
+ "lineupsConfirmed": false,
+ "homeFormation": null,
+ "awayFormation": null,
+ "headToHeadHomeWins": 0,
+ "headToHeadDraws": 0,
+ "headToHeadAwayWins": 10,
+ "headToHead": {
+  "teamDuel": {
+   "homeWins": 0,
+   "awayWins": 10,
+   "draws": 0
+  },
+  "managerDuel": null
+ },
+ "lineups": {
+  "confirmed": false,
+  "home": {
+   "players": [],
+   "missingPlayers": []
+  },
+  "away": {
+   "players": [],
+   "missingPlayers": [
+    [
+     "Andreas Christensen",
+     "Physical Discomfort",
+     "2026-12-31"
+    ],
+    [
+     "Frenkie de Jong",
+     "Calf Injury",
+     "2027-01-10"
+    ],
+    [
+     "Hamza Abdelkarim",
+     "Thigh Injury",
+     "2027-01-10"
+    ],
+    [
+     "Lamine Yamal",
+     "Muscle Injury",
+     "2027-01-10"
+    ],
+    [
+     "Pedri",
+     "Muscle Injury",
+     "2026-12-20"
+    ],
+    [
+     "Roony Bardghji",
+     "Cruciate Ligament Injury",
+     "2027-02-28"
+    ],
+    [
+     "Xavi Espart",
+     "Ankle Injury",
+     "2027-01-10"
+    ]
+   ]
+  }
+ },
+ "matchContext": {
+  "currentSeasonEventCount": 0,
+  "previousSeasonEventCount": 0,
+  "competitionType": 2
+ },
+ "url": "https://www.sofascore.com/football/match/fc-barcelona-real-zaragoza/pgbsrgb#id:17625402"
+}
