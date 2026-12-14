@@ -14,7 +14,7 @@ Headline: "Real Zaragoza vs Barca preview: the third-tier leaders keep the ball 
 
 Displaced opening (Castilla 0-2 Zaragoza on Saturday night, 82nd-minute Saidu goal from Díez, two and a half hours after Barça kicked off in Málaga) -> stakes: one leg at the lower-division side, Ibercaja Estadio (press), tables, form, rotation -> how Zaragoza play (rank profile, shapes, last three, self-audit) -> goal timing -> dangerous players (Jardí pizza, attackers matrix) and the unsung (Westerveld, Diego González, Herrera) -> Barça team news (who could start, rotation candidates, press on debuts) -> head to head -> three duels with the league caveat -> predicted XIs from press with the Barrachina flag -> what Barça must do (second person) -> close loops the 82nd minute.
 
-Word count (body incl. captions, excl. alt text): 2,131 (build_html.py count of the HTML fragment).
+Word count (body incl. captions, excl. alt text): 2,295 after round 1 (build_html.py count of the HTML fragment).
 
 ## Charts (preview/charts, 300 dpi, solid #0d1117; data in preview/chart-data/NN-name.json)
 
@@ -46,7 +46,7 @@ No direct quotation ships (same ruling as the Málaga preview: no page could be 
 
 ## Predicted line-ups
 
-No line-ups in the data (confirmed=false, empty players for both). The article prints ClaroSports' and Khelnow's predicted XIs as predictions, by outlet, from snippets (positions of ClaroSports' Barça XI are the sweep's ordering, unconfirmed). It flags that both include Hugo Barrachina, whom Ibai Gómez reportedly called injured (and who did not start at Castilla), and that the data has no Zaragoza injury list. Chart 10 is an availability depth chart, not an XI.
+No line-ups in the data (confirmed=false, empty players for both). Round 1: Khelnow dropped (betting site). The article prints ClaroSports' predicted XIs as names only, without positions, from a snippet, and says no confirmed XI exists. It flags that the prediction includes Hugo Barrachina, whom Ibai Gómez reportedly called injured (and who did not start at Castilla), and that the data has no Zaragoza injury list. Chart 10 is an availability depth chart, not an XI.
 
 ## Numbers deliberately not used
 
@@ -65,7 +65,7 @@ No line-ups in the data (confirmed=false, empty players for both). The article p
 - Referee not appointed (null).
 - Venue null in the match record; Ibercaja Estadio from press (snippet).
 - Zaragoza injury data empty; Tachi and Barrachina from one press snippet; Tachi is not in the squad list in the data at all.
-- Goalkeeper: Szczęsny (ClaroSports) v Livaković (Khelnow); Livaković is in the data squad list.
+- Goalkeeper: ClaroSports predicts Szczęsny; no confirmed XI. Livaković is in the data squad list.
 - Cubarsí's Golden Boy trip to Turin (14 Dec) and whether he plays: contradictory snippets; not used.
 - Sell-out: unconfirmed; the article avoids "full" or "sold out".
 - Zaragoza's six goals not covered by the player pull (25 of 31 accounted for): Jardí is "the most goals of any Zaragoza player pulled", not "top scorer".
@@ -74,9 +74,12 @@ No line-ups in the data (confirmed=false, empty players for both). The article p
 ## Proposed Ghost metadata
 
 - **title:** Real Zaragoza vs Barca preview: the third-tier leaders keep the ball and score late. Barca have to win it before the last quarter-hour
-- **custom_excerpt (244 chars):** Ten straight wins against a side unbeaten in 17. Zaragoza score 12 of their 31 league goals after the 75th minute and rank 36th of 40 for defensive contributions. Without Lamine, Pedri and De Jong, a rotated Barça have to make them defend early
+- **custom_excerpt (284 chars):** Barça arrive on ten straight wins in all competitions; Zaragoza are unbeaten in 17. The third-tier leaders score 12 of 31 league goals after the 75th minute and rank 36th of 40 for defensive contributions. Without Lamine, Pedri and De Jong, a rotated Barça must make them defend early
 - **meta_title (58 chars):** Real Zaragoza vs Barça preview: stats, team news, line-ups
 - **meta_description (156 chars):** Barça visit third-tier leaders Real Zaragoza in the Copa del Rey on 15 December. How Zaragoza play, Jardí, Sans and Díez, Barça team news and predicted XIs.
 - **tags:** Preview, Copa del Rey, Real Zaragoza vs Barca, Jaume Jardí, Pau Sans, Rubén Díez, Gabriel Jesus, Gavi
 - **slug:** real-zaragoza-vs-barcelona-match-preview
 - Images: the HTML uses relative charts/NN-name.png; the orchestrator must upload and rewrite src before posting.
+
+## Round 1
+All coordinator/checker fixes applied; see fixes-r1.md. Charts 03, 06, 13, 14, x-03, x-14 re-rendered and reopened. Thread recounted: 359/358/328/324/296.

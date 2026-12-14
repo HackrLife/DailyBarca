@@ -208,7 +208,7 @@ if run("03"):
     sub = f"Real Zaragoza · {PFED} · ranks among all 40 teams in both groups · {n} games"
     note = "Rank 1 = most (for goals conceded: fewest). Low defensive counts partly follow from having the ball: fewer chances to tackle."
     zc.ranks_chart(groups, png, l1, l2, sub, data=data, data_path=dj, note=note)
-    zc.ranks_chart(groups, os.path.join(OUTX, "x-03-zaragoza-ranks.png"), l1, "First of 40 with the ball; 34th for clearances, 36th for defensive contributions", sub, note=note, size=X169)
+    zc.ranks_chart(groups, os.path.join(OUTX, "x-03-zaragoza-ranks.png"), l1, "Top three of 40 on every attacking measure shown; 34th for clearances, 36th for defensive contributions", sub, note=note, size=X169)
 
 # ── 04 goal timing ───────────────────────────────────────────────────────────
 GT = {}
@@ -327,7 +327,7 @@ if run("06"):
             "source": "raw/zaragoza-match-<id>-lineups-averagePositions.json:items[0].averagePositions.<side>[] (averageX, averageY, pointsCount); starters and shirtNumber from items[0].lineups.<side>.players[] (substitute=false); formation from items[0].lineups.<side>.formation; possession from raw/zaragoza-match-<id>-details-...json statistics[period=ALL] ballPossession",
             "panels": dpan, "transform": "across = (100 - averageY) * 68 / 100; along = averageX * 105 / 100; attacking upward (Sangalli, the right-back, plots on the right)"}
     png, dj = P("06", "zaragoza-shapes")
-    zc.shapes_triple(panels, png, "THE SAME 4-2-3-1, WITH AND WITHOUT THE BALL", "71% of it against Águilas, 46% at Castilla; Jardí stays wide right in both",
+    zc.shapes_triple(panels, png, "THE SAME 4-2-3-1, WITH MORE AND LESS OF THE BALL", "71% possession against Águilas, 46% at Castilla; Jardí wide right in both",
                      f"Zaragoza starters' average positions · {PFED} · rounds 15-16 · 7 and 12 Dec 2026", data=data, data_path=dj,
                      note="Starters only · average position from touches · shirt-number key under each pitch · overlapping markers nudged apart · attacking upward",
                      size=(11.5, 10.6))
@@ -541,7 +541,7 @@ if run("13"):
             "source": f"{srcp(r_)} and {srcp(p_)}", "formula": "per90 = total / minutesPlayed * 90", "rows": drows,
             "caution": "different leagues; Gavi's 277 minutes are a small sample"}
     png, dj = P("13", "diez-gavi")
-    pc.paired(rows, png, "RUBÉN DÍEZ v GAVI", "Zaragoza's chance-maker against the midfielder both predicted Barça XIs include",
+    pc.paired(rows, png, "RUBÉN DÍEZ v GAVI", "Zaragoza's chance-maker against a Barça midfielder with 277 league minutes",
               f"Díez: {PFED}, {mr} min · Gavi: LaLiga 26/27, {mp} min · per 90",
               (f"Rubén Díez · {mr} min", f"Gavi · {mp} min"), colors=(pc.CITY_DK, BARCA), vcols=(pc.CITY, BARCA_TXT),
               data=data, data_path=dj, note="Different leagues: third-tier per 90 is not LaLiga per 90. Gavi's 277 minutes are a small sample. Possession lost: lower is better.")
@@ -567,7 +567,7 @@ if run("14"):
             "caution": "different leagues and jobs; Jardí's file is a field subset (no defensive or dribble data); Balde (132 LaLiga min) too few minutes to chart",
             "side": "Jardí's average position is wide right in both league games (chart 06), so he meets Barça's left-back"}
     png, dj = P("14", "jardi-cancelo")
-    l1, l2 = "JARDÍ v BARÇA'S LEFT-BACK", "Six goals and five assists from the right flank; Cancelo or Balde has to hold it"
+    l1, l2 = "JARDÍ v BARÇA'S LEFT-BACK", "6 goals (2 penalties) and 5 assists; wide right in his last two league games"
     sub = f"Jardí: {PFED}, {sa['minutesPlayed']:,} min · Cancelo: LaLiga 26/27, {sb['minutesPlayed']} min · per 90"
     note = "Different leagues and different jobs: read each panel on its own. Balde (132 LaLiga min) has too few minutes to chart."
     panels = [("JAUME JARDÍ · Zaragoza winger", pc.CITY_DK, arows, apct), ("JOÃO CANCELO · Barça full-back", BARCA, brows, bpct)]
