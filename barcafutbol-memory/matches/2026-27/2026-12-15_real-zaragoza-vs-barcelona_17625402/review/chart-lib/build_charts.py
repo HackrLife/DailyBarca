@@ -187,12 +187,14 @@ if run("03"):
 
 # ── 04 average positions ─────────────────────────────────────────────────────
 if run("04"):
+    LBL_OFF = {"Gabriel Jesus": (0, 3.4), "Orian Goren": (4.2, 0)}   # keep these labels clear of Bernal and Koundé
+
     def norm(side):
         res = []
         for p in avg[side]:
             n = p["player"]["name"]
             res.append(dict(name=n, label=short(n), x=p["averageX"], y=p["averageY"], starter=not PL[n]["sub"],
-                            shirt=PL[n]["shirt"], points=p.get("pointsCount")))
+                            shirt=PL[n]["shirt"], points=p.get("pointsCount"), off=LBL_OFF.get(n)))
         return res
     h, a = norm("away"), norm("home")
     png, dj = P("04", "average-positions")
@@ -204,7 +206,7 @@ if run("04"):
 if run("05"):
     hb, ha = hm["awayTeamHeatmap"]["playerPoints"], hm["homeTeamHeatmap"]["playerPoints"]
     png, dj = P("05", "team-heatmaps")
-    cc.team_heatmaps(hb, ha, png, "WHERE EACH TEAM HAD THE BALL", "Barça camped in Zaragoza's half; Zaragoza's touches sat deep",
+    cc.team_heatmaps(hb, ha, png, "WHERE EACH TEAM HAD THE BALL", "Barça camped in Zaragoza's half; Zaragoza's touches split almost evenly",
                      data={"chart": "Team heatmaps", "source": f"{F_HM}:{{awayTeamHeatmap (Barcelona), homeTeamHeatmap (Zaragoza)}}.playerPoints (outfield, x/y 0-100)",
                            "barcelona_points": len(hb), "zaragoza_points": len(ha),
                            "barcelona_share_in_opp_half": round(sum(1 for p in hb if p["x"] > 50) / len(hb), 4),
@@ -218,7 +220,7 @@ if run("06"):
             ("Interceptions", "interceptionWon", "{:g}"), ("Clearances", "totalClearance", "{:g}")]
     rows = [(l, *SV(k), f) for l, k, f in keys]
     png, dj = P("06", "match-statistics")
-    cc.paired_bars(rows, png, "MATCH STATISTICS COMPARISON", "Zaragoza shot more; Barça made all three big chances",
+    cc.paired_bars(rows, png, "MATCH STATISTICS COMPARISON", "Zaragoza shot more; Barça made three big chances to one",
                    labels=("Barcelona", "Zaragoza"),
                    data={"chart": "Match statistics", "rows": [dict(label=l, barcelona=a, zaragoza=b, src=src_stat(k)) for (l, k, f), (_, a, b, _) in zip(keys, rows)]},
                    data_path=dj, size=(11, 11.4))
@@ -317,10 +319,10 @@ def card(nn, slug, key, l1, l2, minute_label, score, how, fact, edit):
 
 
 if run("09"):
-    card("09", "goal-jesus-7", ("Gabriel Jesus", 7), "GOAL 1 · GABRIEL JESUS 7'", "Right side to left side in four passes, Cancelo's cross, Jesus's head",
+    card("09", "goal-jesus-7", ("Gabriel Jesus", 7), "GOAL 1 · GABRIEL JESUS 7'", "Right side to left side in three passes, Cancelo's cross, Jesus's head",
          "7'", "0-1", "Header · assisted by João Cancelo",
          "Fariñas found Adeyemi on the right, Adeyemi and Gavi moved it inside, Bernal swept it out to Cancelo on the left, "
-         "and Cancelo crossed from close to the byline for Jesus to head in from about two metres.",
+         "and Cancelo crossed from about seven metres short of the byline for Jesus to head in from about five metres.",
          "The first of Barça's three big chances. All three came from Cancelo's crosses.")
 if run("10"):
     card("10", "goal-adeyemi-12", ("Karim Adeyemi", 12), "GOAL 2 · KARIM ADEYEMI 12'", "The same switch: Olmo on the right, Gavi across, Cancelo's cross",

@@ -88,7 +88,7 @@
   "scorer": "Gabriel Jesus",
   "score": "0-1",
   "how": "Header · assisted by João Cancelo",
-  "fact": "Fariñas found Adeyemi on the right, Adeyemi and Gavi moved it inside, Bernal swept it out to Cancelo on the left, and Cancelo crossed from close to the byline for Jesus to head in from about two metres.",
+  "fact": "Fariñas found Adeyemi on the right, Adeyemi and Gavi moved it inside, Bernal swept it out to Cancelo on the left, and Cancelo crossed from about seven metres short of the byline for Jesus to head in from about five metres.",
   "edit": "The first of Barça's three big chances. All three came from Cancelo's crosses.",
   "gk_label": "Peña",
   "source": "raw/review/incidents.json:incidents[incidentType=goal,time=7].footballPassingNetworkAction[]; goalMouthCoordinates/goalMouthLocation/situation from raw/review/shotmap.json:shotmap[player=Gabriel Jesus,shotType=goal]",

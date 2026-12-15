@@ -9,7 +9,8 @@
       "y": 12.465,
       "starter": true,
       "shirt": 14,
-      "points": 40
+      "points": 40,
+      "off": null
     },
     {
       "name": "Dani Olmo",
@@ -18,7 +19,8 @@
       "y": 35.888888888889,
       "starter": true,
       "shirt": 20,
-      "points": 45
+      "points": 45,
+      "off": null
     },
     {
       "name": "Joan García",
@@ -27,7 +29,8 @@
       "y": 50.010204081633,
       "starter": true,
       "shirt": 1,
-      "points": 49
+      "points": 49,
+      "off": null
     },
     {
       "name": "Anthony Gordon",
@@ -36,7 +39,8 @@
       "y": 22.82,
       "starter": false,
       "shirt": 17,
-      "points": 35
+      "points": 35,
+      "off": null
     },
     {
       "name": "Gabriel Jesus",
@@ -45,7 +49,11 @@
       "y": 47.118,
       "starter": true,
       "shirt": 9,
-      "points": 50
+      "points": 50,
+      "off": [
+        0,
+        3.4
+      ]
     },
     {
       "name": "Brian Fariñas",
@@ -54,7 +62,8 @@
       "y": 17.289166666667,
       "starter": true,
       "shirt": 4,
-      "points": 120
+      "points": 120,
+      "off": null
     },
     {
       "name": "Gerard Martín",
@@ -63,7 +72,8 @@
       "y": 90.521428571429,
       "starter": false,
       "shirt": 18,
-      "points": 14
+      "points": 14,
+      "off": null
     },
     {
       "name": "Eric García",
@@ -72,7 +82,8 @@
       "y": 67.414150943396,
       "starter": true,
       "shirt": 24,
-      "points": 106
+      "points": 106,
+      "off": null
     },
     {
       "name": "Àlex Campos",
@@ -81,7 +92,8 @@
       "y": 39.4625,
       "starter": false,
       "shirt": 41,
-      "points": 8
+      "points": 8,
+      "off": null
     },
     {
       "name": "Fermín López",
@@ -90,7 +102,8 @@
       "y": 73.84,
       "starter": false,
       "shirt": 7,
-      "points": 10
+      "points": 10,
+      "off": null
     },
     {
       "name": "Gavi",
@@ -99,7 +112,8 @@
       "y": 71.117441860465,
       "starter": true,
       "shirt": 6,
-      "points": 86
+      "points": 86,
+      "off": null
     },
     {
       "name": "João Cancelo",
@@ -108,7 +122,8 @@
       "y": 81.779452054795,
       "starter": true,
       "shirt": 2,
-      "points": 73
+      "points": 73,
+      "off": null
     },
     {
       "name": "Marc Bernal",
@@ -117,7 +132,8 @@
       "y": 54.228048780488,
       "starter": true,
       "shirt": 22,
-      "points": 82
+      "points": 82,
+      "off": null
     },
     {
       "name": "Orian Goren",
@@ -126,7 +142,11 @@
       "y": 29.215384615385,
       "starter": false,
       "shirt": 32,
-      "points": 26
+      "points": 26,
+      "off": [
+        4.2,
+        0
+      ]
     },
     {
       "name": "Jules Koundé",
@@ -135,7 +155,8 @@
       "y": 36.273404255319,
       "starter": true,
       "shirt": 23,
-      "points": 94
+      "points": 94,
+      "off": null
     },
     {
       "name": "Alejandro Balde",
@@ -144,7 +165,8 @@
       "y": 86.815555555556,
       "starter": true,
       "shirt": 3,
-      "points": 90
+      "points": 90,
+      "off": null
     }
   ],
   "zaragoza": [
@@ -155,7 +177,8 @@
       "y": 56.584,
       "starter": true,
       "shirt": 10,
-      "points": 25
+      "points": 25,
+      "off": null
     },
     {
       "name": "Peter Ademo",
@@ -164,7 +187,8 @@
       "y": 43.42,
       "starter": true,
       "shirt": 6,
-      "points": 10
+      "points": 10,
+      "off": null
     },
     {
       "name": "Raúl Pereira",
@@ -173,7 +197,8 @@
       "y": 80.082692307692,
       "starter": true,
       "shirt": 3,
-      "points": 52
+      "points": 52,
+      "off": null
     },
     {
       "name": "Diego Monzón",
@@ -182,7 +207,8 @@
       "y": 52.46,
       "starter": false,
       "shirt": 26,
-      "points": 40
+      "points": 40,
+      "off": null
     },
     {
       "name": "Rubén Díez",
@@ -191,7 +217,8 @@
       "y": 50.637142857143,
       "starter": false,
       "shirt": 19,
-      "points": 35
+      "points": 35,
+      "off": null
     },
     {
       "name": "Pau Sans",
@@ -200,7 +227,8 @@
       "y": 74.26,
       "starter": true,
       "shirt": 9,
-      "points": 15
+      "points": 15,
+      "off": null
     },
     {
       "name": "Jaume Jardí",
@@ -209,7 +237,8 @@
       "y": 17.971428571429,
       "starter": false,
       "shirt": 11,
-      "points": 14
+      "points": 14,
+      "off": null
     },
     {
       "name": "Eduardo Espiau",
@@ -218,7 +247,8 @@
       "y": 58.46,
       "starter": false,
       "shirt": 22,
-      "points": 10
+      "points": 10,
+      "off": null
     },
     {
       "name": "Anartz Peña",
@@ -227,7 +257,8 @@
       "y": 49.581818181818,
       "starter": true,
       "shirt": 13,
-      "points": 44
+      "points": 44,
+      "off": null
     },
     {
       "name": "Diego González",
@@ -236,7 +267,8 @@
       "y": 68.267088607595,
       "starter": true,
       "shirt": 21,
-      "points": 79
+      "points": 79,
+      "off": null
     },
     {
       "name": "Jokin Gabilondo",
@@ -245,7 +277,8 @@
       "y": 16.260714285714,
       "starter": true,
       "shirt": 2,
-      "points": 56
+      "points": 56,
+      "off": null
     },
     {
       "name": "Marcos Cuenca",
@@ -254,7 +287,8 @@
       "y": 13.116666666667,
       "starter": true,
       "shirt": 7,
-      "points": 36
+      "points": 36,
+      "off": null
     },
     {
       "name": "Rubén Iranzo",
@@ -263,7 +297,8 @@
       "y": 37.205405405405,
       "starter": true,
       "shirt": 14,
-      "points": 74
+      "points": 74,
+      "off": null
     },
     {
       "name": "Yussif Saidu",
@@ -272,7 +307,8 @@
       "y": 23.678571428571,
       "starter": true,
       "shirt": 15,
-      "points": 56
+      "points": 56,
+      "off": null
     },
     {
       "name": "Iker Vadillo",
@@ -281,7 +317,8 @@
       "y": 82.210526315789,
       "starter": false,
       "shirt": 17,
-      "points": 19
+      "points": 19,
+      "off": null
     },
     {
       "name": "Jaime Tobajas",
@@ -290,7 +327,8 @@
       "y": 72.535714285714,
       "starter": true,
       "shirt": 31,
-      "points": 28
+      "points": 28,
+      "off": null
     }
   ]
 }
