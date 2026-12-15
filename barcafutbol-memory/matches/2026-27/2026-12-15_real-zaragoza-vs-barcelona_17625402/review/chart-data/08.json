@@ -1,0 +1,91 @@
+{
+  "chart": "Goal timeline",
+  "source": "raw/review/incidents.json:incidents[incidentType=goal|substitution|card].time,isHome,player/playerIn/playerOut,incidentClass",
+  "goals": [
+    {
+      "minute": 7,
+      "mlabel": "7",
+      "team": "home",
+      "scorer": "Jesus"
+    },
+    {
+      "minute": 12,
+      "mlabel": "12",
+      "team": "home",
+      "scorer": "Adeyemi"
+    },
+    {
+      "minute": 42,
+      "mlabel": "42",
+      "team": "home",
+      "scorer": "Jesus"
+    }
+  ],
+  "red_card": {
+    "minute": 66,
+    "player": "João Cancelo",
+    "reason": "Argument"
+  },
+  "subs": [
+    {
+      "minute": 46,
+      "team": "Barcelona",
+      "on": "Orian Goren",
+      "off": "Dani Olmo"
+    },
+    {
+      "minute": 46,
+      "team": "Barcelona",
+      "on": "Anthony Gordon",
+      "off": "Karim Adeyemi"
+    },
+    {
+      "minute": 46,
+      "team": "Zaragoza",
+      "on": "Diego Monzón",
+      "off": "Peter Ademo"
+    },
+    {
+      "minute": 46,
+      "team": "Zaragoza",
+      "on": "Iker Vadillo",
+      "off": "Pau Sans"
+    },
+    {
+      "minute": 60,
+      "team": "Zaragoza",
+      "on": "Rubén Díez",
+      "off": "Jaime Tobajas"
+    },
+    {
+      "minute": 60,
+      "team": "Zaragoza",
+      "on": "Eduardo Espiau",
+      "off": "Hugo Pinilla"
+    },
+    {
+      "minute": 74,
+      "team": "Barcelona",
+      "on": "Gerard Martín",
+      "off": "Gavi"
+    },
+    {
+      "minute": 76,
+      "team": "Zaragoza",
+      "on": "Jaume Jardí",
+      "off": "Marcos Cuenca"
+    },
+    {
+      "minute": 82,
+      "team": "Barcelona",
+      "on": "Àlex Campos",
+      "off": "Brian Fariñas"
+    },
+    {
+      "minute": 83,
+      "team": "Barcelona",
+      "on": "Fermín López",
+      "off": "Alejandro Balde"
+    }
+  ]
+}

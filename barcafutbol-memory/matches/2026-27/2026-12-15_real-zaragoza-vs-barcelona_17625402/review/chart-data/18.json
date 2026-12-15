@@ -1,0 +1,25 @@
+{
+  "title": "REAL ZARAGOZA 0-3 BARCELONA",
+  "line2": "Jesus twice and Adeyemi, all headers, all from Cancelo's deliveries",
+  "venue_line": "Estadio Ibercaja  |  Half-time 0-3  |  Jesus 7', 42' · Adeyemi 12' · Cancelo sent off 66'",
+  "score": "0-3",
+  "stats": [
+    [
+      "66%",
+      "Barcelona possession"
+    ],
+    [
+      "3",
+      "Barcelona big chances"
+    ],
+    [
+      "9",
+      "Barcelona shots"
+    ],
+    [
+      "14",
+      "Zaragoza shots"
+    ]
+  ],
+  "source": "raw/review/details.json (score, venue, half-time from homeScorePeriods/awayScorePeriods.period1); goals and red card raw/review/incidents.json; raw/review/statistics.json statistics ALL ballPossession, bigChanceCreated, totalShotsOnGoal"
+}

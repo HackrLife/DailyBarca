@@ -1,0 +1,82 @@
+{
+  "chart": "Back line matrix",
+  "source": "raw/review/lineups.json:lineups.away.players[].statistics.{minutesPlayed,totalClearance,interceptionWon,totalTackle,duelWon,duelLost,ballRecovery,accuratePass,totalPass,saves,rating}",
+  "formula": "pass acc. % = accuratePass/totalPass*100; all other columns raw match totals",
+  "players": {
+    "Eric García": {
+      "Minutes": 90,
+      "Clearances": 8,
+      "Interceptions": 0,
+      "Tackles": 1,
+      "Duels won-lost": {
+        "won": 3,
+        "lost": 2
+      },
+      "Recoveries": 2,
+      "Passes completed": 85,
+      "Pass acc. %": 98.83720930232558,
+      "Saves": 0,
+      "Rating": 8.2
+    },
+    "Jules Koundé": {
+      "Minutes": 90,
+      "Clearances": 4,
+      "Interceptions": 1,
+      "Tackles": 2,
+      "Duels won-lost": {
+        "won": 3,
+        "lost": 2
+      },
+      "Recoveries": 4,
+      "Passes completed": 72,
+      "Pass acc. %": 98.63013698630137,
+      "Saves": 0,
+      "Rating": 8
+    },
+    "Brian Fariñas": {
+      "Minutes": 82,
+      "Clearances": 2,
+      "Interceptions": 1,
+      "Tackles": 2,
+      "Duels won-lost": {
+        "won": 4,
+        "lost": 0
+      },
+      "Recoveries": 5,
+      "Passes completed": 92,
+      "Pass acc. %": 97.87234042553192,
+      "Saves": 0,
+      "Rating": 7.9
+    },
+    "Alejandro Balde": {
+      "Minutes": 83,
+      "Clearances": 3,
+      "Interceptions": 0,
+      "Tackles": 1,
+      "Duels won-lost": {
+        "won": 4,
+        "lost": 3
+      },
+      "Recoveries": 2,
+      "Passes completed": 60,
+      "Pass acc. %": 92.3076923076923,
+      "Saves": 0,
+      "Rating": 7.1
+    },
+    "Joan García": {
+      "Minutes": 90,
+      "Clearances": 3,
+      "Interceptions": 0,
+      "Tackles": 0,
+      "Duels won-lost": {
+        "won": 0,
+        "lost": 1
+      },
+      "Recoveries": 8,
+      "Passes completed": 15,
+      "Pass acc. %": 55.55555555555556,
+      "Saves": 3,
+      "Rating": 7.7
+    }
+  }
+}

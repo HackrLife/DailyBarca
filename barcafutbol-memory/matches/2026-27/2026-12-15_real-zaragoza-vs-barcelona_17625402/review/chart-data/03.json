@@ -1,0 +1,219 @@
+{
+  "chart": "Creator vs finisher (counts)",
+  "x": "keyPass",
+  "y": "totalShots",
+  "source": "raw/review/lineups.json:lineups.{away,home}.players[].statistics.{keyPass,totalShots}",
+  "players": [
+    {
+      "name": "Jokin Gabilondo",
+      "team": "away",
+      "xa": 0,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Rubén Iranzo",
+      "team": "away",
+      "xa": 0,
+      "xg": 1,
+      "mins": 90
+    },
+    {
+      "name": "Diego González",
+      "team": "away",
+      "xa": 0,
+      "xg": 1,
+      "mins": 90
+    },
+    {
+      "name": "Raúl Pereira",
+      "team": "away",
+      "xa": 1,
+      "xg": 1,
+      "mins": 90
+    },
+    {
+      "name": "Marcos Cuenca",
+      "team": "away",
+      "xa": 2,
+      "xg": 0,
+      "mins": 76
+    },
+    {
+      "name": "Yussif Saidu",
+      "team": "away",
+      "xa": 0,
+      "xg": 4,
+      "mins": 90
+    },
+    {
+      "name": "Peter Ademo",
+      "team": "away",
+      "xa": 0,
+      "xg": 1,
+      "mins": 45
+    },
+    {
+      "name": "Jaime Tobajas",
+      "team": "away",
+      "xa": 1,
+      "xg": 0,
+      "mins": 60
+    },
+    {
+      "name": "Hugo Pinilla",
+      "team": "away",
+      "xa": 0,
+      "xg": 1,
+      "mins": 60
+    },
+    {
+      "name": "Pau Sans",
+      "team": "away",
+      "xa": 1,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Diego Monzón",
+      "team": "away",
+      "xa": 0,
+      "xg": 2,
+      "mins": 45
+    },
+    {
+      "name": "Iker Vadillo",
+      "team": "away",
+      "xa": 1,
+      "xg": 1,
+      "mins": 45
+    },
+    {
+      "name": "Rubén Díez",
+      "team": "away",
+      "xa": 1,
+      "xg": 0,
+      "mins": 30
+    },
+    {
+      "name": "Eduardo Espiau",
+      "team": "away",
+      "xa": 1,
+      "xg": 1,
+      "mins": 30
+    },
+    {
+      "name": "Jaume Jardí",
+      "team": "away",
+      "xa": 1,
+      "xg": 1,
+      "mins": 14
+    },
+    {
+      "name": "Brian Fariñas",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 82
+    },
+    {
+      "name": "Jules Koundé",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Eric García",
+      "team": "home",
+      "xa": 0,
+      "xg": 1,
+      "mins": 90
+    },
+    {
+      "name": "Alejandro Balde",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 83
+    },
+    {
+      "name": "Dani Olmo",
+      "team": "home",
+      "xa": 0,
+      "xg": 1,
+      "mins": 45
+    },
+    {
+      "name": "Marc Bernal",
+      "team": "home",
+      "xa": 1,
+      "xg": 0,
+      "mins": 90
+    },
+    {
+      "name": "Gavi",
+      "team": "home",
+      "xa": 1,
+      "xg": 0,
+      "mins": 74
+    },
+    {
+      "name": "Karim Adeyemi",
+      "team": "home",
+      "xa": 1,
+      "xg": 1,
+      "mins": 45
+    },
+    {
+      "name": "Gabriel Jesus",
+      "team": "home",
+      "xa": 1,
+      "xg": 3,
+      "mins": 90
+    },
+    {
+      "name": "João Cancelo",
+      "team": "home",
+      "xa": 4,
+      "xg": 0,
+      "mins": 66
+    },
+    {
+      "name": "Orian Goren",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 45
+    },
+    {
+      "name": "Anthony Gordon",
+      "team": "home",
+      "xa": 0,
+      "xg": 3,
+      "mins": 45
+    },
+    {
+      "name": "Gerard Martín",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 16
+    },
+    {
+      "name": "Àlex Campos",
+      "team": "home",
+      "xa": 0,
+      "xg": 0,
+      "mins": 8
+    },
+    {
+      "name": "Fermín López",
+      "team": "home",
+      "xa": 1,
+      "xg": 0,
+      "mins": 7
+    }
+  ],
+  "jitter_note": "markers that share the same (key passes, shots) pair are offset by up to 0.18 for visibility; labels and data are the raw values"
+}

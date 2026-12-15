@@ -48,3 +48,16 @@ No tournament pull: standings come from run 2; topPlayers is in the >256KB size 
 Player item order in 5hGvnpVGUaempER3j: 1134431 Oscar Ureña, 1469468 Pau Sans, 82474 Ander Herrera, 789071 Dani Olmo, 794839 Gabriel Jesus, 914902 Anthony Gordon, 827606 Rodri, 2058724 Yussif Saidu, 1050825 Sem Westerveld, 997035 Alejandro Balde, 50490 Wojciech Szczęsny, 1103693 Gavi, 904135 Rubén Díez, 1094827 Gerard Martín, 138892 João Cancelo, 876214 Eric García, 1526618 Marc Bernal.
 Overlapping page (seasonRatings offset 7-4) repeats Yussif Saidu from offset 4-4; build_data.py takes the first occurrence.
 Item order in KFZC7JcaCtz2fX3H4: Hugo Pinilla, Marcos Cuenca, Eduardo Espiau, Joaquin Delgado, Jaume Jardí, Diego González.
+
+# Review scrape (2026-12-15 ~23:35 UTC, after the final whistle; final score Zaragoza 0-3 Barça)
+| # | runId | datasetId | input | items |
+|---|---|---|---|---|
+| R1 | rFCgUMlsKZ2i0mNHA | FKh7kUWvrZUKQdGXC | matchIds ["17625402"], maxItems 1, matchSections [details,statistics,lineups,incidents,shotmap,managers,bestPlayers,momentum,averagePositions,heatmaps,playerDetails] | 1 (returned details, statistics, incidents, lineups only; no shotmap/momentum/averagePositions/bestPlayers/heatmaps/playerDetails fields; hasXg null) |
+| R2 | B3yDyfdWeeAjwSKRe | U7H8vKa4nBMHQmHzH | matchIds ["17625402"], maxItems 1, matchSections [shotmap,momentum,averagePositions,heatmaps,bestPlayers,playerDetails] | 1 (returned shotmap without xG, momentum, averagePositions, bestPlayers, team heatmaps; NO playerDetails) |
+
+Reads (all in raw/review/, [cp] = harness-saved response copied untouched):
+- run1-details-statistics-incidents-lineups.json <- FKh7kUWvrZUKQdGXC fields id,slug,date,...,url,statistics,incidents,lineups [cp]
+- run2-averagePositions-shotmap-momentum-bestPlayers-teamHeatmaps.json <- U7H8vKa4nBMHQmHzH fields id,averagePositions,shotmap,momentum,bestPlayers,homeTeamHeatmap,awayTeamHeatmap [cp]
+- details.json, statistics.json, incidents.json, lineups.json, averagePositions.json, shotmap.json, momentum.json, bestPlayers.json, heatmaps.json: the same two responses split per part in code (json.load / json.dump, values unchanged).
+Gaps: no xG/xGOT anywhere for this match (hasXg null, shotmap has no xg field, player stats have no expectedGoals); no playerDetails (no player heatmaps, pass maps or action maps); attendance null.
+- R3 L5moYmv7PH7Q1NI49 / zCwYbYc2hbyUAgqCY: teamIds [2817], teamSections [nextMatches,lastMatches,standings]; read fields id,name,manager,nextMatches,lastMatches,standings -> raw/review/team-2817-next-last-standings.json [cp]

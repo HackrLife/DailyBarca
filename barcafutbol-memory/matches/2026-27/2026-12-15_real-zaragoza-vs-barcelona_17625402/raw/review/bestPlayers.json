@@ -1,0 +1,783 @@
+{
+ "id": 17625402,
+ "bestPlayers": {
+  "bestHomeTeamPlayers": [
+   {
+    "value": "7.0",
+    "label": "rating",
+    "player": {
+     "name": "Diego Monzón",
+     "firstName": "Diego Monzón",
+     "slug": "diego-monzon",
+     "shortName": "D. Monzón",
+     "position": "M",
+     "jerseyNumber": "26",
+     "height": 179,
+     "userCount": 78,
+     "gender": "M",
+     "sofascoreId": "sxf-rc9",
+     "id": 2082128,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1201996800,
+     "proposedMarketValueRaw": {
+      "value": 91000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "Real Zaragoza",
+     "slug": "real-zaragoza",
+     "shortName": "Real Zaragoza",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 32290,
+     "nameCode": "ZAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2815,
+     "teamColors": {
+      "primary": "#ffffff",
+      "secondary": "#0000ff",
+      "text": "#0000ff"
+     }
+    }
+   },
+   {
+    "value": "7.0",
+    "label": "rating",
+    "player": {
+     "name": "Rubén Díez",
+     "firstName": "Ruben",
+     "lastName": "Diez",
+     "slug": "ruben-diez",
+     "shortName": "R. Díez",
+     "position": "M",
+     "jerseyNumber": "19",
+     "height": 166,
+     "userCount": 59,
+     "gender": "M",
+     "sofascoreId": "66v-4fh",
+     "id": 904135,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 745632000,
+     "proposedMarketValueRaw": {
+      "value": 245000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "Real Zaragoza",
+     "slug": "real-zaragoza",
+     "shortName": "Real Zaragoza",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 32290,
+     "nameCode": "ZAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2815,
+     "teamColors": {
+      "primary": "#ffffff",
+      "secondary": "#0000ff",
+      "text": "#0000ff"
+     }
+    }
+   },
+   {
+    "value": "6.9",
+    "label": "rating",
+    "player": {
+     "name": "Marcos Cuenca",
+     "firstName": "Marcos Cuenca",
+     "slug": "marcos-cuenca",
+     "shortName": "M. Cuenca",
+     "position": "F",
+     "jerseyNumber": "7",
+     "height": 184,
+     "userCount": 51,
+     "gender": "M",
+     "sofascoreId": "q4c-9b6",
+     "id": 1164676,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1036627200,
+     "proposedMarketValueRaw": {
+      "value": 370000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "Real Zaragoza",
+     "slug": "real-zaragoza",
+     "shortName": "Real Zaragoza",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 32290,
+     "nameCode": "ZAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2815,
+     "teamColors": {
+      "primary": "#ffffff",
+      "secondary": "#0000ff",
+      "text": "#0000ff"
+     }
+    }
+   }
+  ],
+  "bestAwayTeamPlayers": [
+   {
+    "value": "8.8",
+    "label": "rating",
+    "player": {
+     "name": "Gabriel Jesus",
+     "firstName": "Gabriel",
+     "lastName": "Jesus",
+     "slug": "gabriel-jesus",
+     "shortName": "G. Jesus",
+     "position": "F",
+     "jerseyNumber": "9",
+     "height": 175,
+     "userCount": 137381,
+     "gender": "M",
+     "sofascoreId": "xsk-dxt",
+     "id": 794839,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 860025600,
+     "proposedMarketValueRaw": {
+      "value": 17600000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "8.5",
+    "label": "rating",
+    "player": {
+     "name": "João Cancelo",
+     "slug": "joao-cancelo",
+     "shortName": "J. Cancelo",
+     "position": "D",
+     "jerseyNumber": "2",
+     "height": 182,
+     "userCount": 130948,
+     "gender": "M",
+     "sofascoreId": "em4-b58",
+     "id": 138892,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 769996800,
+     "proposedMarketValueRaw": {
+      "value": 7500000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "8.2",
+    "label": "rating",
+    "player": {
+     "name": "Eric García",
+     "firstName": "Eric",
+     "lastName": "Garcia",
+     "slug": "eric-garcia",
+     "shortName": "E. García",
+     "position": "D",
+     "jerseyNumber": "24",
+     "height": 182,
+     "userCount": 81617,
+     "gender": "M",
+     "sofascoreId": "dzg-3df",
+     "id": 876214,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 978998400,
+     "proposedMarketValueRaw": {
+      "value": 44000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   }
+  ],
+  "leaderboard": [
+   {
+    "value": "8.8",
+    "label": "rating",
+    "player": {
+     "name": "Gabriel Jesus",
+     "firstName": "Gabriel",
+     "lastName": "Jesus",
+     "slug": "gabriel-jesus",
+     "shortName": "G. Jesus",
+     "position": "F",
+     "jerseyNumber": "9",
+     "height": 175,
+     "userCount": 137381,
+     "gender": "M",
+     "sofascoreId": "xsk-dxt",
+     "id": 794839,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 860025600,
+     "proposedMarketValueRaw": {
+      "value": 17600000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "8.5",
+    "label": "rating",
+    "player": {
+     "name": "João Cancelo",
+     "slug": "joao-cancelo",
+     "shortName": "J. Cancelo",
+     "position": "D",
+     "jerseyNumber": "2",
+     "height": 182,
+     "userCount": 130948,
+     "gender": "M",
+     "sofascoreId": "em4-b58",
+     "id": 138892,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 769996800,
+     "proposedMarketValueRaw": {
+      "value": 7500000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "8.2",
+    "label": "rating",
+    "player": {
+     "name": "Eric García",
+     "firstName": "Eric",
+     "lastName": "Garcia",
+     "slug": "eric-garcia",
+     "shortName": "E. García",
+     "position": "D",
+     "jerseyNumber": "24",
+     "height": 182,
+     "userCount": 81617,
+     "gender": "M",
+     "sofascoreId": "dzg-3df",
+     "id": 876214,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 978998400,
+     "proposedMarketValueRaw": {
+      "value": 44000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "8.0",
+    "label": "rating",
+    "player": {
+     "name": "Jules Koundé",
+     "firstName": "Jules",
+     "lastName": "Kounde",
+     "slug": "jules-kounde",
+     "shortName": "J. Koundé",
+     "position": "D",
+     "jerseyNumber": "23",
+     "height": 180,
+     "userCount": 134108,
+     "gender": "M",
+     "sofascoreId": "ec2-yu8",
+     "id": 827212,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 910828800,
+     "proposedMarketValueRaw": {
+      "value": 58000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.9",
+    "label": "rating",
+    "player": {
+     "name": "Brian Fariñas",
+     "firstName": "Brian Fariñas",
+     "slug": "brian-farinas",
+     "shortName": "B. Fariñas",
+     "position": "M",
+     "jerseyNumber": "4",
+     "height": 180,
+     "userCount": 32259,
+     "gender": "M",
+     "sofascoreId": "zbr-nya",
+     "id": 1544613,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1139443200,
+     "proposedMarketValueRaw": {
+      "value": 5500000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.7",
+    "label": "rating",
+    "player": {
+     "name": "Joan García",
+     "firstName": "Joan",
+     "lastName": "Garcia",
+     "slug": "joan-garcia",
+     "shortName": "J. García",
+     "position": "G",
+     "jerseyNumber": "1",
+     "height": 193,
+     "userCount": 135697,
+     "gender": "M",
+     "sofascoreId": "iw8-s8p",
+     "id": 930267,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 988934400,
+     "proposedMarketValueRaw": {
+      "value": 46000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.4",
+    "label": "rating",
+    "player": {
+     "name": "Karim Adeyemi",
+     "firstName": "",
+     "lastName": "",
+     "slug": "karim-adeyemi",
+     "shortName": "K. Adeyemi",
+     "position": "F",
+     "jerseyNumber": "14",
+     "height": 180,
+     "userCount": 122795,
+     "gender": "M",
+     "sofascoreId": "dqb-kah",
+     "id": 940054,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1011312000,
+     "proposedMarketValueRaw": {
+      "value": 41000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.4",
+    "label": "rating",
+    "player": {
+     "name": "Dani Olmo",
+     "firstName": "Dani",
+     "lastName": "Olmo",
+     "slug": "dani-olmo",
+     "shortName": "D. Olmo",
+     "position": "M",
+     "jerseyNumber": "20",
+     "height": 182,
+     "userCount": 158667,
+     "gender": "M",
+     "sofascoreId": "i6d-kce",
+     "id": 789071,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 894499200,
+     "proposedMarketValueRaw": {
+      "value": 58000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.1",
+    "label": "rating",
+    "player": {
+     "name": "Alejandro Balde",
+     "slug": "alejandro-balde",
+     "shortName": "A. Balde",
+     "position": "D",
+     "jerseyNumber": "3",
+     "height": 177,
+     "userCount": 117693,
+     "gender": "M",
+     "sofascoreId": "vun-9a4",
+     "id": 997035,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1066435200,
+     "proposedMarketValueRaw": {
+      "value": 44000000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "FC Barcelona",
+     "slug": "barcelona",
+     "shortName": "Barcelona",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 7626602,
+     "nameCode": "BAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2817,
+     "teamColors": {
+      "primary": "#154284",
+      "secondary": "#9d1009",
+      "text": "#9d1009"
+     }
+    }
+   },
+   {
+    "value": "7.0",
+    "label": "rating",
+    "player": {
+     "name": "Diego Monzón",
+     "firstName": "Diego Monzón",
+     "slug": "diego-monzon",
+     "shortName": "D. Monzón",
+     "position": "M",
+     "jerseyNumber": "26",
+     "height": 179,
+     "userCount": 78,
+     "gender": "M",
+     "sofascoreId": "sxf-rc9",
+     "id": 2082128,
+     "marketValueCurrency": "EUR",
+     "dateOfBirthTimestamp": 1201996800,
+     "proposedMarketValueRaw": {
+      "value": 91000,
+      "currency": "EUR"
+     }
+    },
+    "team": {
+     "name": "Real Zaragoza",
+     "slug": "real-zaragoza",
+     "shortName": "Real Zaragoza",
+     "gender": "M",
+     "sport": {
+      "name": "Football",
+      "slug": "football",
+      "id": 1
+     },
+     "userCount": 32290,
+     "nameCode": "ZAR",
+     "disabled": false,
+     "national": false,
+     "type": 0,
+     "id": 2815,
+     "teamColors": {
+      "primary": "#ffffff",
+      "secondary": "#0000ff",
+      "text": "#0000ff"
+     }
+    }
+   }
+  ],
+  "playerOfTheMatch": {
+   "value": "8.8",
+   "label": "rating",
+   "player": {
+    "name": "Gabriel Jesus",
+    "firstName": "Gabriel",
+    "lastName": "Jesus",
+    "slug": "gabriel-jesus",
+    "shortName": "G. Jesus",
+    "position": "F",
+    "jerseyNumber": "9",
+    "height": 175,
+    "userCount": 137381,
+    "gender": "M",
+    "sofascoreId": "xsk-dxt",
+    "id": 794839,
+    "marketValueCurrency": "EUR",
+    "dateOfBirthTimestamp": 860025600,
+    "proposedMarketValueRaw": {
+     "value": 17600000,
+     "currency": "EUR"
+    }
+   },
+   "team": {
+    "name": "FC Barcelona",
+    "slug": "barcelona",
+    "shortName": "Barcelona",
+    "gender": "M",
+    "sport": {
+     "name": "Football",
+     "slug": "football",
+     "id": 1
+    },
+    "userCount": 7626602,
+    "nameCode": "BAR",
+    "disabled": false,
+    "national": false,
+    "type": 0,
+    "id": 2817,
+    "teamColors": {
+     "primary": "#154284",
+     "secondary": "#9d1009",
+     "text": "#9d1009"
+    }
+   }
+  }
+ }
+}

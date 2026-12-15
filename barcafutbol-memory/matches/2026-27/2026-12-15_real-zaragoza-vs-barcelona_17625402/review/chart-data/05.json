@@ -1,0 +1,8 @@
+{
+  "chart": "Team heatmaps",
+  "source": "raw/review/heatmaps.json:{awayTeamHeatmap (Barcelona), homeTeamHeatmap (Zaragoza)}.playerPoints (outfield, x/y 0-100)",
+  "barcelona_points": 879,
+  "zaragoza_points": 549,
+  "barcelona_share_in_opp_half": 0.6451,
+  "zaragoza_share_in_opp_half": 0.4863
+}

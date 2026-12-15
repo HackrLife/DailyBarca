@@ -1,0 +1,46 @@
+{
+  "chart": "Two halves",
+  "source": "raw/review/statistics.json:statistics[period=1ST|2ND] keys ballPossession, passes, finalThirdEntries, totalShotsOnGoal, shotsOnGoal, bigChanceCreated, accurateCross (homeTotal/awayTotal = crosses attempted), totalClearance",
+  "rows": {
+    "Barça 1st half": {
+      "Possession %": 73,
+      "Passes": 375,
+      "Final-third entries": 57,
+      "Shots": 6,
+      "On target": 5,
+      "Big chances": 3,
+      "Crosses": 16,
+      "Clearances": 7
+    },
+    "Barça 2nd half": {
+      "Possession %": 58,
+      "Passes": 292,
+      "Final-third entries": 30,
+      "Shots": 3,
+      "On target": 1,
+      "Big chances": 0,
+      "Crosses": 2,
+      "Clearances": 20
+    },
+    "Zaragoza 1st half": {
+      "Possession %": 27,
+      "Passes": 139,
+      "Final-third entries": 10,
+      "Shots": 4,
+      "On target": 1,
+      "Big chances": 0,
+      "Crosses": 6,
+      "Clearances": 16
+    },
+    "Zaragoza 2nd half": {
+      "Possession %": 42,
+      "Passes": 194,
+      "Final-third entries": 34,
+      "Shots": 10,
+      "On target": 2,
+      "Big chances": 1,
+      "Crosses": 17,
+      "Clearances": 5
+    }
+  }
+}

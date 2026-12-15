@@ -1,0 +1,296 @@
+{
+  "chart": "Average positions",
+  "source": "raw/review/averagePositions.json:averagePositions.{away=Barcelona,home=Zaragoza}[].averageX/averageY/pointsCount; starter flag and shirt from raw/review/lineups.json",
+  "barcelona": [
+    {
+      "name": "Karim Adeyemi",
+      "label": "Adeyemi",
+      "x": 72.76,
+      "y": 12.465,
+      "starter": true,
+      "shirt": 14,
+      "points": 40
+    },
+    {
+      "name": "Dani Olmo",
+      "label": "Olmo",
+      "x": 60.04,
+      "y": 35.888888888889,
+      "starter": true,
+      "shirt": 20,
+      "points": 45
+    },
+    {
+      "name": "Joan García",
+      "label": "Joan García",
+      "x": 12.942857142857,
+      "y": 50.010204081633,
+      "starter": true,
+      "shirt": 1,
+      "points": 49
+    },
+    {
+      "name": "Anthony Gordon",
+      "label": "Gordon",
+      "x": 61.311428571429,
+      "y": 22.82,
+      "starter": false,
+      "shirt": 17,
+      "points": 35
+    },
+    {
+      "name": "Gabriel Jesus",
+      "label": "Jesus",
+      "x": 57.352,
+      "y": 47.118,
+      "starter": true,
+      "shirt": 9,
+      "points": 50
+    },
+    {
+      "name": "Brian Fariñas",
+      "label": "Fariñas",
+      "x": 53.43,
+      "y": 17.289166666667,
+      "starter": true,
+      "shirt": 4,
+      "points": 120
+    },
+    {
+      "name": "Gerard Martín",
+      "label": "G. Martín",
+      "x": 27.528571428571,
+      "y": 90.521428571429,
+      "starter": false,
+      "shirt": 18,
+      "points": 14
+    },
+    {
+      "name": "Eric García",
+      "label": "Eric García",
+      "x": 40.646226415094,
+      "y": 67.414150943396,
+      "starter": true,
+      "shirt": 24,
+      "points": 106
+    },
+    {
+      "name": "Àlex Campos",
+      "label": "Campos",
+      "x": 23.1125,
+      "y": 39.4625,
+      "starter": false,
+      "shirt": 41,
+      "points": 8
+    },
+    {
+      "name": "Fermín López",
+      "label": "Fermín",
+      "x": 56.51,
+      "y": 73.84,
+      "starter": false,
+      "shirt": 7,
+      "points": 10
+    },
+    {
+      "name": "Gavi",
+      "label": "Gavi",
+      "x": 58.672093023256,
+      "y": 71.117441860465,
+      "starter": true,
+      "shirt": 6,
+      "points": 86
+    },
+    {
+      "name": "João Cancelo",
+      "label": "Cancelo",
+      "x": 68.939726027397,
+      "y": 81.779452054795,
+      "starter": true,
+      "shirt": 2,
+      "points": 73
+    },
+    {
+      "name": "Marc Bernal",
+      "label": "Bernal",
+      "x": 53.468292682927,
+      "y": 54.228048780488,
+      "starter": true,
+      "shirt": 22,
+      "points": 82
+    },
+    {
+      "name": "Orian Goren",
+      "label": "Goren",
+      "x": 46.092307692308,
+      "y": 29.215384615385,
+      "starter": false,
+      "shirt": 32,
+      "points": 26
+    },
+    {
+      "name": "Jules Koundé",
+      "label": "Koundé",
+      "x": 41.942553191489,
+      "y": 36.273404255319,
+      "starter": true,
+      "shirt": 23,
+      "points": 94
+    },
+    {
+      "name": "Alejandro Balde",
+      "label": "Balde",
+      "x": 57.808888888889,
+      "y": 86.815555555556,
+      "starter": true,
+      "shirt": 3,
+      "points": 90
+    }
+  ],
+  "zaragoza": [
+    {
+      "name": "Hugo Pinilla",
+      "label": "Pinilla",
+      "x": 50.78,
+      "y": 56.584,
+      "starter": true,
+      "shirt": 10,
+      "points": 25
+    },
+    {
+      "name": "Peter Ademo",
+      "label": "Ademo",
+      "x": 28.43,
+      "y": 43.42,
+      "starter": true,
+      "shirt": 6,
+      "points": 10
+    },
+    {
+      "name": "Raúl Pereira",
+      "label": "Pereira",
+      "x": 40.990384615385,
+      "y": 80.082692307692,
+      "starter": true,
+      "shirt": 3,
+      "points": 52
+    },
+    {
+      "name": "Diego Monzón",
+      "label": "Monzón",
+      "x": 54.725,
+      "y": 52.46,
+      "starter": false,
+      "shirt": 26,
+      "points": 40
+    },
+    {
+      "name": "Rubén Díez",
+      "label": "R. Díez",
+      "x": 68.194285714286,
+      "y": 50.637142857143,
+      "starter": false,
+      "shirt": 19,
+      "points": 35
+    },
+    {
+      "name": "Pau Sans",
+      "label": "Sans",
+      "x": 64.086666666667,
+      "y": 74.26,
+      "starter": true,
+      "shirt": 9,
+      "points": 15
+    },
+    {
+      "name": "Jaume Jardí",
+      "label": "Jardí",
+      "x": 74.185714285714,
+      "y": 17.971428571429,
+      "starter": false,
+      "shirt": 11,
+      "points": 14
+    },
+    {
+      "name": "Eduardo Espiau",
+      "label": "Espiau",
+      "x": 74.59,
+      "y": 58.46,
+      "starter": false,
+      "shirt": 22,
+      "points": 10
+    },
+    {
+      "name": "Anartz Peña",
+      "label": "Peña",
+      "x": 9.4681818181818,
+      "y": 49.581818181818,
+      "starter": true,
+      "shirt": 13,
+      "points": 44
+    },
+    {
+      "name": "Diego González",
+      "label": "D. González",
+      "x": 38.225316455696,
+      "y": 68.267088607595,
+      "starter": true,
+      "shirt": 21,
+      "points": 79
+    },
+    {
+      "name": "Jokin Gabilondo",
+      "label": "Gabilondo",
+      "x": 44.008928571429,
+      "y": 16.260714285714,
+      "starter": true,
+      "shirt": 2,
+      "points": 56
+    },
+    {
+      "name": "Marcos Cuenca",
+      "label": "Cuenca",
+      "x": 52.513888888889,
+      "y": 13.116666666667,
+      "starter": true,
+      "shirt": 7,
+      "points": 36
+    },
+    {
+      "name": "Rubén Iranzo",
+      "label": "Iranzo",
+      "x": 33.308108108108,
+      "y": 37.205405405405,
+      "starter": true,
+      "shirt": 14,
+      "points": 74
+    },
+    {
+      "name": "Yussif Saidu",
+      "label": "Saidu",
+      "x": 53.017857142857,
+      "y": 23.678571428571,
+      "starter": true,
+      "shirt": 15,
+      "points": 56
+    },
+    {
+      "name": "Iker Vadillo",
+      "label": "Vadillo",
+      "x": 78.089473684211,
+      "y": 82.210526315789,
+      "starter": false,
+      "shirt": 17,
+      "points": 19
+    },
+    {
+      "name": "Jaime Tobajas",
+      "label": "Tobajas",
+      "x": 42.135714285714,
+      "y": 72.535714285714,
+      "starter": true,
+      "shirt": 31,
+      "points": 28
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+ "id": 17625402,
+ "averagePositions": {
+  "home": [
+   {
+    "player": {
+     "name": "Hugo Pinilla",
+     "firstName": "Hugo",
+     "lastName": "Pinilla",
+     "slug": "hugo-pinilla",
+     "shortName": "H. Pinilla",
+     "position": "M",
+     "jerseyNumber": "10",
+     "userCount": 55,
+     "gender": "M",
+     "sofascoreId": "kvz-ybw",
+     "id": 2165565
+    },
+    "averageX": 50.78,
+    "averageY": 56.584,
+    "pointsCount": 25
+   },
+   {
+    "player": {
+     "name": "Peter Ademo",
+     "firstName": "Peter",
+     "lastName": "Ademo",
+     "slug": "peter-ademo",
+     "shortName": "P. Ademo",
+     "position": "M",
+     "jerseyNumber": "6",
+     "userCount": 157,
+     "gender": "M",
+     "sofascoreId": "iw7-c76",
+     "id": 1546895
+    },
+    "averageX": 28.43,
+    "averageY": 43.42,
+    "pointsCount": 10
+   },
+   {
+    "player": {
+     "name": "Raúl Pereira",
+     "slug": "raul-pereira",
+     "shortName": "R. Pereira",
+     "position": "D",
+     "jerseyNumber": "3",
+     "userCount": 43,
+     "gender": "M",
+     "sofascoreId": "wra-d5w",
+     "id": 1531213
+    },
+    "averageX": 40.990384615385,
+    "averageY": 80.082692307692,
+    "pointsCount": 52
+   },
+   {
+    "player": {
+     "name": "Diego Monzón",
+     "firstName": "Diego Monzón",
+     "slug": "diego-monzon",
+     "shortName": "D. Monzón",
+     "position": "M",
+     "jerseyNumber": "26",
+     "userCount": 78,
+     "gender": "M",
+     "sofascoreId": "sxf-rc9",
+     "id": 2082128
+    },
+    "averageX": 54.725,
+    "averageY": 52.46,
+    "pointsCount": 40
+   },
+   {
+    "player": {
+     "name": "Rubén Díez",
+     "firstName": "Ruben",
+     "lastName": "Diez",
+     "slug": "ruben-diez",
+     "shortName": "R. Díez",
+     "position": "M",
+     "jerseyNumber": "19",
+     "userCount": 59,
+     "gender": "M",
+     "sofascoreId": "66v-4fh",
+     "id": 904135
+    },
+    "averageX": 68.194285714286,
+    "averageY": 50.637142857143,
+    "pointsCount": 35
+   },
+   {
+    "player": {
+     "name": "Pau Sans",
+     "firstName": "Pau Sans",
+     "slug": "sans-pau",
+     "shortName": "P. Sans",
+     "position": "F",
+     "jerseyNumber": "9",
+     "userCount": 197,
+     "gender": "M",
+     "sofascoreId": "hid-s8j",
+     "id": 1469468
+    },
+    "averageX": 64.086666666667,
+    "averageY": 74.26,
+    "pointsCount": 15
+   },
+   {
+    "player": {
+     "name": "Jaume Jardí",
+     "firstName": "",
+     "lastName": "",
+     "slug": "jaume-jardi",
+     "shortName": "J. Jardí",
+     "position": "M",
+     "jerseyNumber": "11",
+     "userCount": 139,
+     "gender": "M",
+     "sofascoreId": "p99-k5i",
+     "id": 966558
+    },
+    "averageX": 74.185714285714,
+    "averageY": 17.971428571429,
+    "pointsCount": 14
+   },
+   {
+    "player": {
+     "name": "Eduardo Espiau",
+     "firstName": "Eduardo",
+     "lastName": "Espiau",
+     "slug": "eduardo-espiau",
+     "shortName": "E. Espiau",
+     "position": "F",
+     "jerseyNumber": "22",
+     "userCount": 95,
+     "gender": "M",
+     "sofascoreId": "cei-qzz",
+     "id": 943253
+    },
+    "averageX": 74.59,
+    "averageY": 58.46,
+    "pointsCount": 10
+   },
+   {
+    "player": {
+     "name": "Anartz Peña",
+     "firstName": "Anartz Peña",
+     "slug": "anartz-pena",
+     "shortName": "A. Peña",
+     "position": "G",
+     "jerseyNumber": "13",
+     "userCount": 16,
+     "gender": "M",
+     "sofascoreId": "hen-g9g",
+     "id": 2235100
+    },
+    "averageX": 9.4681818181818,
+    "averageY": 49.581818181818,
+    "pointsCount": 44
+   },
+   {
+    "player": {
+     "name": "Diego González",
+     "slug": "diego-gonzalez",
+     "shortName": "D. González",
+     "position": "D",
+     "jerseyNumber": "21",
+     "userCount": 180,
+     "gender": "M",
+     "sofascoreId": "snx-m7u",
+     "id": 1010352
+    },
+    "averageX": 38.225316455696,
+    "averageY": 68.267088607595,
+    "pointsCount": 79
+   },
+   {
+    "player": {
+     "name": "Jokin Gabilondo",
+     "firstName": "",
+     "lastName": "",
+     "slug": "jokin-gabilondo",
+     "shortName": "J. Gabilondo",
+     "position": "D",
+     "jerseyNumber": "2",
+     "userCount": 77,
+     "gender": "M",
+     "sofascoreId": "xzd-xc9",
+     "id": 1012407
+    },
+    "averageX": 44.008928571429,
+    "averageY": 16.260714285714,
+    "pointsCount": 56
+   },
+   {
+    "player": {
+     "name": "Marcos Cuenca",
+     "firstName": "Marcos Cuenca",
+     "slug": "marcos-cuenca",
+     "shortName": "M. Cuenca",
+     "position": "F",
+     "jerseyNumber": "7",
+     "userCount": 51,
+     "gender": "M",
+     "sofascoreId": "q4c-9b6",
+     "id": 1164676
+    },
+    "averageX": 52.513888888889,
+    "averageY": 13.116666666667,
+    "pointsCount": 36
+   },
+   {
+    "player": {
+     "name": "Rubén Iranzo",
+     "firstName": "Rubo",
+     "lastName": "Iranzo",
+     "slug": "ruben-iranzo",
+     "shortName": "R. Iranzo",
+     "position": "D",
+     "jerseyNumber": "14",
+     "userCount": 93,
+     "gender": "M",
+     "sofascoreId": "5fa-4bn",
+     "id": 1167704
+    },
+    "averageX": 33.308108108108,
+    "averageY": 37.205405405405,
+    "pointsCount": 74
+   },
+   {
+    "player": {
+     "name": "Yussif Saidu",
+     "firstName": "Yussif Saidu",
+     "slug": "yussif-saidu",
+     "shortName": "Y. Saidu",
+     "position": "M",
+     "jerseyNumber": "15",
+     "userCount": 237,
+     "gender": "M",
+     "sofascoreId": "q9h-ack",
+     "id": 2058724
+    },
+    "averageX": 53.017857142857,
+    "averageY": 23.678571428571,
+    "pointsCount": 56
+   },
+   {
+    "player": {
+     "name": "Iker Vadillo",
+     "firstName": "Iker Vadillo",
+     "lastName": "Vadillo Nogues",
+     "slug": "iker-vadillo",
+     "shortName": "I. Vadillo",
+     "position": "F",
+     "jerseyNumber": "17",
+     "userCount": 24,
+     "gender": "M",
+     "sofascoreId": "nzc-qsw",
+     "id": 2330322
+    },
+    "averageX": 78.089473684211,
+    "averageY": 82.210526315789,
+    "pointsCount": 19
+   },
+   {
+    "player": {
+     "name": "Jaime Tobajas",
+     "firstName": "Jaime Tobajas",
+     "slug": "jaime-tobajas",
+     "shortName": "J. Tobajas",
+     "position": "M",
+     "jerseyNumber": "31",
+     "userCount": 22,
+     "gender": "M",
+     "sofascoreId": "c89-yqk",
+     "id": 2588597
+    },
+    "averageX": 42.135714285714,
+    "averageY": 72.535714285714,
+    "pointsCount": 28
+   }
+  ],
+  "away": [
+   {
+    "player": {
+     "name": "Karim Adeyemi",
+     "firstName": "",
+     "lastName": "",
+     "slug": "karim-adeyemi",
+     "shortName": "K. Adeyemi",
+     "position": "F",
+     "jerseyNumber": "14",
+     "userCount": 122795,
+     "gender": "M",
+     "sofascoreId": "dqb-kah",
+     "id": 940054
+    },
+    "averageX": 72.76,
+    "averageY": 12.465,
+    "pointsCount": 40
+   },
+   {
+    "player": {
+     "name": "Dani Olmo",
+     "firstName": "Dani",
+     "lastName": "Olmo",
+     "slug": "dani-olmo",
+     "shortName": "D. Olmo",
+     "position": "M",
+     "jerseyNumber": "20",
+     "userCount": 158667,
+     "gender": "M",
+     "sofascoreId": "i6d-kce",
+     "id": 789071
+    },
+    "averageX": 60.04,
+    "averageY": 35.888888888889,
+    "pointsCount": 45
+   },
+   {
+    "player": {
+     "name": "Joan García",
+     "firstName": "Joan",
+     "lastName": "Garcia",
+     "slug": "joan-garcia",
+     "shortName": "J. García",
+     "position": "G",
+     "jerseyNumber": "1",
+     "userCount": 135697,
+     "gender": "M",
+     "sofascoreId": "iw8-s8p",
+     "id": 930267
+    },
+    "averageX": 12.942857142857,
+    "averageY": 50.010204081633,
+    "pointsCount": 49
+   },
+   {
+    "player": {
+     "name": "Anthony Gordon",
+     "firstName": "Anthony",
+     "lastName": "Gordon",
+     "slug": "anthony-gordon",
+     "shortName": "A. Gordon",
+     "position": "F",
+     "jerseyNumber": "17",
+     "userCount": 165980,
+     "gender": "M",
+     "sofascoreId": "dds-bdf",
+     "id": 914902
+    },
+    "averageX": 61.311428571429,
+    "averageY": 22.82,
+    "pointsCount": 35
+   },
+   {
+    "player": {
+     "name": "Gabriel Jesus",
+     "firstName": "Gabriel",
+     "lastName": "Jesus",
+     "slug": "gabriel-jesus",
+     "shortName": "G. Jesus",
+     "position": "F",
+     "jerseyNumber": "9",
+     "userCount": 137381,
+     "gender": "M",
+     "sofascoreId": "xsk-dxt",
+     "id": 794839
+    },
+    "averageX": 57.352,
+    "averageY": 47.118,
+    "pointsCount": 50
+   },
+   {
+    "player": {
+     "name": "Brian Fariñas",
+     "firstName": "Brian Fariñas",
+     "slug": "brian-farinas",
+     "shortName": "B. Fariñas",
+     "position": "M",
+     "jerseyNumber": "4",
+     "userCount": 32259,
+     "gender": "M",
+     "sofascoreId": "zbr-nya",
+     "id": 1544613
+    },
+    "averageX": 53.43,
+    "averageY": 17.289166666667,
+    "pointsCount": 120
+   },
+   {
+    "player": {
+     "name": "Gerard Martín",
+     "firstName": "Gerard",
+     "slug": "gerard-martin",
+     "shortName": "G. Martín",
+     "position": "D",
+     "jerseyNumber": "18",
+     "userCount": 62619,
+     "gender": "M",
+     "sofascoreId": "vu5-ef3",
+     "id": 1094827
+    },
+    "averageX": 27.528571428571,
+    "averageY": 90.521428571429,
+    "pointsCount": 14
+   },
+   {
+    "player": {
+     "name": "Eric García",
+     "firstName": "Eric",
+     "lastName": "Garcia",
+     "slug": "eric-garcia",
+     "shortName": "E. García",
+     "position": "D",
+     "jerseyNumber": "24",
+     "userCount": 81617,
+     "gender": "M",
+     "sofascoreId": "dzg-3df",
+     "id": 876214
+    },
+    "averageX": 40.646226415094,
+    "averageY": 67.414150943396,
+    "pointsCount": 106
+   },
+   {
+    "player": {
+     "name": "Àlex Campos",
+     "firstName": "Alex Campos",
+     "slug": "alex-campos",
+     "shortName": "A. Campos",
+     "position": "D",
+     "jerseyNumber": "41",
+     "userCount": 9350,
+     "gender": "M",
+     "sofascoreId": "zqq-r2u",
+     "id": 1926117
+    },
+    "averageX": 23.1125,
+    "averageY": 39.4625,
+    "pointsCount": 8
+   },
+   {
+    "player": {
+     "name": "Fermín López",
+     "firstName": "Fermín López",
+     "slug": "fermin-lopez",
+     "shortName": "F. López",
+     "position": "M",
+     "jerseyNumber": "7",
+     "userCount": 203635,
+     "gender": "M",
+     "sofascoreId": "dq2-spy",
+     "id": 1153270
+    },
+    "averageX": 56.51,
+    "averageY": 73.84,
+    "pointsCount": 10
+   },
+   {
+    "player": {
+     "name": "Gavi",
+     "slug": "gavi",
+     "shortName": "Gavi",
+     "position": "M",
+     "jerseyNumber": "6",
+     "userCount": 218558,
+     "gender": "M",
+     "sofascoreId": "wru-rqj",
+     "id": 1103693
+    },
+    "averageX": 58.672093023256,
+    "averageY": 71.117441860465,
+    "pointsCount": 86
+   },
+   {
+    "player": {
+     "name": "João Cancelo",
+     "slug": "joao-cancelo",
+     "shortName": "J. Cancelo",
+     "position": "D",
+     "jerseyNumber": "2",
+     "userCount": 130948,
+     "gender": "M",
+     "sofascoreId": "em4-b58",
+     "id": 138892
+    },
+    "averageX": 68.939726027397,
+    "averageY": 81.779452054795,
+    "pointsCount": 73
+   },
+   {
+    "player": {
+     "name": "Marc Bernal",
+     "slug": "marc-bernal",
+     "shortName": "M. Bernal",
+     "position": "M",
+     "jerseyNumber": "22",
+     "userCount": 106622,
+     "gender": "M",
+     "sofascoreId": "tdk-4em",
+     "id": 1526618
+    },
+    "averageX": 53.468292682927,
+    "averageY": 54.228048780488,
+    "pointsCount": 82
+   },
+   {
+    "player": {
+     "name": "Orian Goren",
+     "firstName": "Orian Goren",
+     "slug": "orian-goren",
+     "shortName": "O. Goren",
+     "position": "M",
+     "jerseyNumber": "32",
+     "userCount": 10872,
+     "gender": "M",
+     "sofascoreId": "8rv-uzu",
+     "id": 1973312
+    },
+    "averageX": 46.092307692308,
+    "averageY": 29.215384615385,
+    "pointsCount": 26
+   },
+   {
+    "player": {
+     "name": "Jules Koundé",
+     "firstName": "Jules",
+     "lastName": "Kounde",
+     "slug": "jules-kounde",
+     "shortName": "J. Koundé",
+     "position": "D",
+     "jerseyNumber": "23",
+     "userCount": 134108,
+     "gender": "M",
+     "sofascoreId": "ec2-yu8",
+     "id": 827212
+    },
+    "averageX": 41.942553191489,
+    "averageY": 36.273404255319,
+    "pointsCount": 94
+   },
+   {
+    "player": {
+     "name": "Alejandro Balde",
+     "slug": "alejandro-balde",
+     "shortName": "A. Balde",
+     "position": "D",
+     "jerseyNumber": "3",
+     "userCount": 117693,
+     "gender": "M",
+     "sofascoreId": "vun-9a4",
+     "id": 997035
+    },
+    "averageX": 57.808888888889,
+    "averageY": 86.815555555556,
+    "pointsCount": 90
+   }
+  ],
+  "substitutions": [
+   {
+    "playerIn": {
+     "name": "Iker Vadillo",
+     "firstName": "Iker Vadillo",
+     "lastName": "Vadillo Nogues",
+     "slug": "iker-vadillo",
+     "shortName": "I. Vadillo",
+     "position": "F",
+     "jerseyNumber": "17",
+     "userCount": 24,
+     "gender": "M",
+     "sofascoreId": "nzc-qsw",
+     "id": 2330322
+    },
+    "playerOut": {
+     "name": "Pau Sans",
+     "firstName": "Pau Sans",
+     "slug": "sans-pau",
+     "shortName": "P. Sans",
+     "position": "F",
+     "jerseyNumber": "9",
+     "userCount": 197,
+     "gender": "M",
+     "sofascoreId": "hid-s8j",
+     "id": 1469468
+    },
+    "id": 127600065,
+    "time": 46,
+    "injury": false,
+    "isHome": true,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 45
+   },
+   {
+    "playerIn": {
+     "name": "Diego Monzón",
+     "firstName": "Diego Monzón",
+     "slug": "diego-monzon",
+     "shortName": "D. Monzón",
+     "position": "M",
+     "jerseyNumber": "26",
+     "userCount": 78,
+     "gender": "M",
+     "sofascoreId": "sxf-rc9",
+     "id": 2082128
+    },
+    "playerOut": {
+     "name": "Peter Ademo",
+     "firstName": "Peter",
+     "lastName": "Ademo",
+     "slug": "peter-ademo",
+     "shortName": "P. Ademo",
+     "position": "M",
+     "jerseyNumber": "6",
+     "userCount": 157,
+     "gender": "M",
+     "sofascoreId": "iw7-c76",
+     "id": 1546895
+    },
+    "id": 127600066,
+    "time": 46,
+    "injury": false,
+    "isHome": true,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 45
+   },
+   {
+    "playerIn": {
+     "name": "Anthony Gordon",
+     "firstName": "Anthony",
+     "lastName": "Gordon",
+     "slug": "anthony-gordon",
+     "shortName": "A. Gordon",
+     "position": "F",
+     "jerseyNumber": "17",
+     "userCount": 165980,
+     "gender": "M",
+     "sofascoreId": "dds-bdf",
+     "id": 914902
+    },
+    "playerOut": {
+     "name": "Karim Adeyemi",
+     "firstName": "",
+     "lastName": "",
+     "slug": "karim-adeyemi",
+     "shortName": "K. Adeyemi",
+     "position": "F",
+     "jerseyNumber": "14",
+     "userCount": 122795,
+     "gender": "M",
+     "sofascoreId": "dqb-kah",
+     "id": 940054
+    },
+    "id": 127600067,
+    "time": 46,
+    "injury": false,
+    "isHome": false,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 45
+   },
+   {
+    "playerIn": {
+     "name": "Orian Goren",
+     "firstName": "Orian Goren",
+     "slug": "orian-goren",
+     "shortName": "O. Goren",
+     "position": "M",
+     "jerseyNumber": "32",
+     "userCount": 10872,
+     "gender": "M",
+     "sofascoreId": "8rv-uzu",
+     "id": 1973312
+    },
+    "playerOut": {
+     "name": "Dani Olmo",
+     "firstName": "Dani",
+     "lastName": "Olmo",
+     "slug": "dani-olmo",
+     "shortName": "D. Olmo",
+     "position": "M",
+     "jerseyNumber": "20",
+     "userCount": 158667,
+     "gender": "M",
+     "sofascoreId": "i6d-kce",
+     "id": 789071
+    },
+    "id": 127600068,
+    "time": 46,
+    "injury": false,
+    "isHome": false,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 45
+   },
+   {
+    "playerIn": {
+     "name": "Eduardo Espiau",
+     "firstName": "Eduardo",
+     "lastName": "Espiau",
+     "slug": "eduardo-espiau",
+     "shortName": "E. Espiau",
+     "position": "F",
+     "jerseyNumber": "22",
+     "userCount": 95,
+     "gender": "M",
+     "sofascoreId": "cei-qzz",
+     "id": 943253
+    },
+    "playerOut": {
+     "name": "Hugo Pinilla",
+     "firstName": "Hugo",
+     "lastName": "Pinilla",
+     "slug": "hugo-pinilla",
+     "shortName": "H. Pinilla",
+     "position": "M",
+     "jerseyNumber": "10",
+     "userCount": 55,
+     "gender": "M",
+     "sofascoreId": "kvz-ybw",
+     "id": 2165565
+    },
+    "id": 127600149,
+    "time": 60,
+    "injury": false,
+    "isHome": true,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 31
+   },
+   {
+    "playerIn": {
+     "name": "Rubén Díez",
+     "firstName": "Ruben",
+     "lastName": "Diez",
+     "slug": "ruben-diez",
+     "shortName": "R. Díez",
+     "position": "M",
+     "jerseyNumber": "19",
+     "userCount": 59,
+     "gender": "M",
+     "sofascoreId": "66v-4fh",
+     "id": 904135
+    },
+    "playerOut": {
+     "name": "Jaime Tobajas",
+     "firstName": "Jaime Tobajas",
+     "slug": "jaime-tobajas",
+     "shortName": "J. Tobajas",
+     "position": "M",
+     "jerseyNumber": "31",
+     "userCount": 22,
+     "gender": "M",
+     "sofascoreId": "c89-yqk",
+     "id": 2588597
+    },
+    "id": 127600150,
+    "time": 60,
+    "injury": false,
+    "isHome": true,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 31
+   },
+   {
+    "playerIn": {
+     "name": "Gerard Martín",
+     "firstName": "Gerard",
+     "slug": "gerard-martin",
+     "shortName": "G. Martín",
+     "position": "D",
+     "jerseyNumber": "18",
+     "userCount": 62619,
+     "gender": "M",
+     "sofascoreId": "vu5-ef3",
+     "id": 1094827
+    },
+    "playerOut": {
+     "name": "Gavi",
+     "slug": "gavi",
+     "shortName": "Gavi",
+     "position": "M",
+     "jerseyNumber": "6",
+     "userCount": 218558,
+     "gender": "M",
+     "sofascoreId": "wru-rqj",
+     "id": 1103693
+    },
+    "id": 127600220,
+    "time": 74,
+    "injury": false,
+    "isHome": false,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 17
+   },
+   {
+    "playerIn": {
+     "name": "Jaume Jardí",
+     "firstName": "",
+     "lastName": "",
+     "slug": "jaume-jardi",
+     "shortName": "J. Jardí",
+     "position": "M",
+     "jerseyNumber": "11",
+     "userCount": 139,
+     "gender": "M",
+     "sofascoreId": "p99-k5i",
+     "id": 966558
+    },
+    "playerOut": {
+     "name": "Marcos Cuenca",
+     "firstName": "Marcos Cuenca",
+     "slug": "marcos-cuenca",
+     "shortName": "M. Cuenca",
+     "position": "F",
+     "jerseyNumber": "7",
+     "userCount": 51,
+     "gender": "M",
+     "sofascoreId": "q4c-9b6",
+     "id": 1164676
+    },
+    "id": 127600253,
+    "time": 76,
+    "injury": false,
+    "isHome": true,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 15
+   },
+   {
+    "playerIn": {
+     "name": "Àlex Campos",
+     "firstName": "Alex Campos",
+     "slug": "alex-campos",
+     "shortName": "A. Campos",
+     "position": "D",
+     "jerseyNumber": "41",
+     "userCount": 9350,
+     "gender": "M",
+     "sofascoreId": "zqq-r2u",
+     "id": 1926117
+    },
+    "playerOut": {
+     "name": "Brian Fariñas",
+     "firstName": "Brian Fariñas",
+     "slug": "brian-farinas",
+     "shortName": "B. Fariñas",
+     "position": "M",
+     "jerseyNumber": "4",
+     "userCount": 32259,
+     "gender": "M",
+     "sofascoreId": "zbr-nya",
+     "id": 1544613
+    },
+    "id": 127600267,
+    "time": 82,
+    "injury": false,
+    "isHome": false,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 9
+   },
+   {
+    "playerIn": {
+     "name": "Fermín López",
+     "firstName": "Fermín López",
+     "slug": "fermin-lopez",
+     "shortName": "F. López",
+     "position": "M",
+     "jerseyNumber": "7",
+     "userCount": 203635,
+     "gender": "M",
+     "sofascoreId": "dq2-spy",
+     "id": 1153270
+    },
+    "playerOut": {
+     "name": "Alejandro Balde",
+     "slug": "alejandro-balde",
+     "shortName": "A. Balde",
+     "position": "D",
+     "jerseyNumber": "3",
+     "userCount": 117693,
+     "gender": "M",
+     "sofascoreId": "vun-9a4",
+     "id": 997035
+    },
+    "id": 127600274,
+    "time": 83,
+    "injury": false,
+    "isHome": false,
+    "incidentClass": "regular",
+    "incidentType": "substitution",
+    "reversedPeriodTime": 8
+   }
+  ]
+ }
+}

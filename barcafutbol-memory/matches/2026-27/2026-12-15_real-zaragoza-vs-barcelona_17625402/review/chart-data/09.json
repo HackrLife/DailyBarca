@@ -1,0 +1,96 @@
+{
+  "actions": [
+    [
+      "pass",
+      60.7,
+      28.599999999999994,
+      69.1,
+      9.299999999999997,
+      "Brian Fariñas",
+      false
+    ],
+    [
+      "pass",
+      68.6,
+      12,
+      63.5,
+      35.8,
+      "Karim Adeyemi",
+      false
+    ],
+    [
+      "pass",
+      63.8,
+      37.2,
+      63.9,
+      66.4,
+      "Gavi",
+      false
+    ],
+    [
+      "pass",
+      63.9,
+      66.4,
+      75.5,
+      94.2,
+      "Marc Bernal",
+      false
+    ],
+    [
+      "pass",
+      93,
+      83.8,
+      98.3,
+      43.1,
+      "João Cancelo",
+      true
+    ]
+  ],
+  "shot": [
+    98.3,
+    43.1
+  ],
+  "gk": [
+    99.7,
+    45.8
+  ],
+  "shot_m": 5.020068625028945,
+  "carry_m": 0,
+  "xg": null,
+  "xgot": null,
+  "goal_mouth": [
+    5.973011152416355,
+    0.732
+  ],
+  "body": "head",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 46.6,
+    "z": 12
+  },
+  "goal_mouth_location": "low-right",
+  "n_actions": 7,
+  "timeSeconds": 382,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "ball-movement",
+    "cross",
+    "goal"
+  ],
+  "cross_from_m_to_byline": 7.4,
+  "cross_from_y": 83.8,
+  "rail_text": "No xG is published for this match",
+  "minute_label": "7'",
+  "scorer": "Gabriel Jesus",
+  "score": "0-1",
+  "how": "Header · assisted by João Cancelo",
+  "fact": "Fariñas found Adeyemi on the right, Adeyemi and Gavi moved it inside, Bernal swept it out to Cancelo on the left, and Cancelo crossed from close to the byline for Jesus to head in from about two metres.",
+  "edit": "The first of Barça's three big chances. All three came from Cancelo's crosses.",
+  "gk_label": "Peña",
+  "source": "raw/review/incidents.json:incidents[incidentType=goal,time=7].footballPassingNetworkAction[]; goalMouthCoordinates/goalMouthLocation/situation from raw/review/shotmap.json:shotmap[player=Gabriel Jesus,shotType=goal]",
+  "note": "coordinates flipped (100-x, 100-y) because Barcelona were the away side; metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the header to the centre of the goal; 'ball-movement' events are not drawn; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

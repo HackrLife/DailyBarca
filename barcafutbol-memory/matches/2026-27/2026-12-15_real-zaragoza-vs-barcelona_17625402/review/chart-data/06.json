@@ -1,0 +1,46 @@
+{
+  "chart": "Team radar",
+  "axes": [
+    {
+      "label": "Possession %",
+      "barcelona": 66,
+      "zaragoza": 34
+    },
+    {
+      "label": "Big Chances",
+      "barcelona": 3,
+      "zaragoza": 1
+    },
+    {
+      "label": "Shots on Target",
+      "barcelona": 6,
+      "zaragoza": 3
+    },
+    {
+      "label": "Final Third Entries",
+      "barcelona": 87,
+      "zaragoza": 44
+    },
+    {
+      "label": "Tackles",
+      "barcelona": 10,
+      "zaragoza": 8
+    },
+    {
+      "label": "Interceptions",
+      "barcelona": 3,
+      "zaragoza": 10
+    },
+    {
+      "label": "Pass Accuracy %",
+      "barcelona": 93.3,
+      "zaragoza": 81.7
+    },
+    {
+      "label": "Total Shots",
+      "barcelona": 9,
+      "zaragoza": 14
+    }
+  ],
+  "source": "raw/review/statistics.json statistics ALL: ballPossession, bigChanceCreated, shotsOnGoal, finalThirdEntries, totalTackle, interceptionWon, totalShotsOnGoal; pass accuracy = accuratePasses/passes*100 (Barcelona = awayValue)"
+}

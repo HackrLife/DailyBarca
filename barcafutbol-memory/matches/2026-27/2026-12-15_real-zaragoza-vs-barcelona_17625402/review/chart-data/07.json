@@ -1,0 +1,71 @@
+{
+  "chart": "Match statistics",
+  "rows": [
+    {
+      "label": "Possession %",
+      "barcelona": 66,
+      "zaragoza": 34,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=ballPossession].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Big chances",
+      "barcelona": 3,
+      "zaragoza": 1,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=bigChanceCreated].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Total shots",
+      "barcelona": 9,
+      "zaragoza": 14,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=totalShotsOnGoal].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Shots on target",
+      "barcelona": 6,
+      "zaragoza": 3,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=shotsOnGoal].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Shots outside box",
+      "barcelona": 2,
+      "zaragoza": 8,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=totalShotsOutsideBox].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Passes",
+      "barcelona": 667,
+      "zaragoza": 333,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=passes].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Final-third entries",
+      "barcelona": 87,
+      "zaragoza": 44,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=finalThirdEntries].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Corners",
+      "barcelona": 5,
+      "zaragoza": 7,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=cornerKicks].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Offsides",
+      "barcelona": 8,
+      "zaragoza": 1,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=offsides].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Interceptions",
+      "barcelona": 3,
+      "zaragoza": 10,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=interceptionWon].awayValue(Barcelona)/homeValue(Zaragoza)"
+    },
+    {
+      "label": "Clearances",
+      "barcelona": 27,
+      "zaragoza": 21,
+      "src": "raw/review/statistics.json:statistics[period=ALL].statisticsItems[key=totalClearance].awayValue(Barcelona)/homeValue(Zaragoza)"
+    }
+  ]
+}

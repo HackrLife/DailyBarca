@@ -1,0 +1,63 @@
+{
+  "chart": "Midfield matrix",
+  "source": "raw/review/lineups.json:lineups.away.players[].statistics.{minutesPlayed,accuratePass,totalPass,accurateOppositionHalfPasses,keyPass,duelWon,duelLost,totalTackle,possessionLostCtrl,rating}",
+  "formula": "pass acc. % = accuratePass/totalPass*100; all other columns raw match totals (not per 90: Olmo and Goren played 45 minutes each)",
+  "players": {
+    "Marc Bernal": {
+      "Minutes": 90,
+      "Passes completed": 58,
+      "Pass acc. %": 90.625,
+      "Opp-half passes": 36,
+      "Key passes": 1,
+      "Duels won-lost": {
+        "won": 1,
+        "lost": 4
+      },
+      "Tackles": 0,
+      "Poss. lost": 12,
+      "Rating": 6.7
+    },
+    "Gavi": {
+      "Minutes": 74,
+      "Passes completed": 59,
+      "Pass acc. %": 96.72131147540983,
+      "Opp-half passes": 44,
+      "Key passes": 1,
+      "Duels won-lost": {
+        "won": 2,
+        "lost": 3
+      },
+      "Tackles": 2,
+      "Poss. lost": 9,
+      "Rating": 6.7
+    },
+    "Dani Olmo": {
+      "Minutes": 45,
+      "Passes completed": 27,
+      "Pass acc. %": 96.42857142857143,
+      "Opp-half passes": 23,
+      "Key passes": 0,
+      "Duels won-lost": {
+        "won": 5,
+        "lost": 0
+      },
+      "Tackles": 1,
+      "Poss. lost": 5,
+      "Rating": 7.4
+    },
+    "Orian Goren": {
+      "Minutes": 45,
+      "Passes completed": 20,
+      "Pass acc. %": 95.23809523809524,
+      "Opp-half passes": 12,
+      "Key passes": 0,
+      "Duels won-lost": {
+        "won": 0,
+        "lost": 1
+      },
+      "Tackles": 0,
+      "Poss. lost": 2,
+      "Rating": 6.7
+    }
+  }
+}

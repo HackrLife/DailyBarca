@@ -1,0 +1,189 @@
+{
+  "chart": "Cancelo pizza",
+  "set": "Barcelona outfield players with a match rating (n=14; Fermín López, 7 minutes, has no rating), raw match totals, not per 90",
+  "percentile_formula": "(players below + 0.5*players equal, including Cancelo) / n * 100",
+  "source": "raw/review/lineups.json:lineups.away.players[].statistics.{goalAssist,bigChanceCreated,keyPass,accurateCross,totalCross,accurateOppositionHalfPasses,touches,ballRecovery,rating}",
+  "metrics": {
+    "Assists": {
+      "cancelo": 3,
+      "percentile": 96,
+      "squad_values": {
+        "Brian Fariñas": 0,
+        "Jules Koundé": 0,
+        "Eric García": 0,
+        "Alejandro Balde": 0,
+        "Dani Olmo": 0,
+        "Marc Bernal": 0,
+        "Gavi": 0,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "João Cancelo": 3,
+        "Orian Goren": 0,
+        "Anthony Gordon": 0,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Big chances created": {
+      "cancelo": 3,
+      "percentile": 96,
+      "squad_values": {
+        "Brian Fariñas": 0,
+        "Jules Koundé": 0,
+        "Eric García": 0,
+        "Alejandro Balde": 0,
+        "Dani Olmo": 0,
+        "Marc Bernal": 0,
+        "Gavi": 0,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "João Cancelo": 3,
+        "Orian Goren": 0,
+        "Anthony Gordon": 0,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Key passes": {
+      "cancelo": 4,
+      "percentile": 96,
+      "squad_values": {
+        "Brian Fariñas": 0,
+        "Jules Koundé": 0,
+        "Eric García": 0,
+        "Alejandro Balde": 0,
+        "Dani Olmo": 0,
+        "Marc Bernal": 1,
+        "Gavi": 1,
+        "Karim Adeyemi": 1,
+        "Gabriel Jesus": 1,
+        "João Cancelo": 4,
+        "Orian Goren": 0,
+        "Anthony Gordon": 0,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Accurate crosses": {
+      "cancelo": 5,
+      "percentile": 96,
+      "squad_values": {
+        "Brian Fariñas": 0,
+        "Jules Koundé": 0,
+        "Eric García": 0,
+        "Alejandro Balde": 0,
+        "Dani Olmo": 0,
+        "Marc Bernal": 0,
+        "Gavi": 0,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 0,
+        "João Cancelo": 5,
+        "Orian Goren": 0,
+        "Anthony Gordon": 0,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Crosses attempted": {
+      "cancelo": 10,
+      "percentile": 96,
+      "squad_values": {
+        "Brian Fariñas": 4,
+        "Jules Koundé": 0,
+        "Eric García": 0,
+        "Alejandro Balde": 2,
+        "Dani Olmo": 0,
+        "Marc Bernal": 1,
+        "Gavi": 0,
+        "Karim Adeyemi": 1,
+        "Gabriel Jesus": 0,
+        "João Cancelo": 10,
+        "Orian Goren": 0,
+        "Anthony Gordon": 0,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Opp-half passes": {
+      "cancelo": 38,
+      "percentile": 61,
+      "squad_values": {
+        "Brian Fariñas": 70,
+        "Jules Koundé": 46,
+        "Eric García": 56,
+        "Alejandro Balde": 43,
+        "Dani Olmo": 23,
+        "Marc Bernal": 36,
+        "Gavi": 44,
+        "Karim Adeyemi": 25,
+        "Gabriel Jesus": 14,
+        "João Cancelo": 38,
+        "Orian Goren": 12,
+        "Anthony Gordon": 19,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Touches": {
+      "cancelo": 65,
+      "percentile": 54,
+      "squad_values": {
+        "Brian Fariñas": 113,
+        "Jules Koundé": 85,
+        "Eric García": 99,
+        "Alejandro Balde": 85,
+        "Dani Olmo": 42,
+        "Marc Bernal": 76,
+        "Gavi": 79,
+        "Karim Adeyemi": 39,
+        "Gabriel Jesus": 39,
+        "João Cancelo": 65,
+        "Orian Goren": 22,
+        "Anthony Gordon": 31,
+        "Gerard Martín": 11,
+        "Àlex Campos": 7
+      }
+    },
+    "Ball recoveries": {
+      "cancelo": 4,
+      "percentile": 86,
+      "squad_values": {
+        "Brian Fariñas": 5,
+        "Jules Koundé": 4,
+        "Eric García": 2,
+        "Alejandro Balde": 2,
+        "Dani Olmo": 2,
+        "Marc Bernal": 1,
+        "Gavi": 2,
+        "Karim Adeyemi": 0,
+        "Gabriel Jesus": 3,
+        "João Cancelo": 4,
+        "Orian Goren": 2,
+        "Anthony Gordon": 2,
+        "Gerard Martín": 0,
+        "Àlex Campos": 0
+      }
+    },
+    "Match rating": {
+      "cancelo": 8.5,
+      "percentile": 89,
+      "squad_values": {
+        "Brian Fariñas": 7.9,
+        "Jules Koundé": 8,
+        "Eric García": 8.2,
+        "Alejandro Balde": 7.1,
+        "Dani Olmo": 7.4,
+        "Marc Bernal": 6.7,
+        "Gavi": 6.7,
+        "Karim Adeyemi": 7.4,
+        "Gabriel Jesus": 8.8,
+        "João Cancelo": 8.5,
+        "Orian Goren": 6.7,
+        "Anthony Gordon": 6.5,
+        "Gerard Martín": 6.6,
+        "Àlex Campos": 6.6
+      }
+    }
+  },
+  "cancelo_minutes": 66
+}

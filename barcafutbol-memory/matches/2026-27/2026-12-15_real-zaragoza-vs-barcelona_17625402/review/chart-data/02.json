@@ -1,0 +1,52 @@
+{
+  "chart": "Creators",
+  "source": "raw/review/lineups.json:lineups.away.players[].statistics.{bigChanceCreated,keyPass,accurateCross,totalCross}",
+  "rule": "Barcelona outfield players with a key pass, a big chance created or a cross attempted",
+  "bigChancesCreated": {
+    "Cancelo": 3,
+    "Bernal": 0,
+    "Adeyemi": 0,
+    "Gavi": 0,
+    "Jesus": 0,
+    "Fermín": 0,
+    "Fariñas": 0,
+    "Balde": 0
+  },
+  "keyPasses": {
+    "Cancelo": 4,
+    "Bernal": 1,
+    "Adeyemi": 1,
+    "Gavi": 1,
+    "Jesus": 1,
+    "Fermín": 1,
+    "Fariñas": 0,
+    "Balde": 0
+  },
+  "accurateCrosses": {
+    "Cancelo": 5,
+    "Bernal": 0,
+    "Adeyemi": 0,
+    "Gavi": 0,
+    "Jesus": 0,
+    "Fermín": 0,
+    "Fariñas": 0,
+    "Balde": 0
+  },
+  "crossesAttempted": {
+    "Cancelo": 10,
+    "Bernal": 1,
+    "Adeyemi": 1,
+    "Gavi": 0,
+    "Jesus": 0,
+    "Fermín": 0,
+    "Fariñas": 4,
+    "Balde": 2
+  },
+  "team_keyPass_sum": 9,
+  "team_bigChanceCreated_sum": 3,
+  "team_accurateCross_sum": 5,
+  "team_totalCross_sum": 18,
+  "team_stat_crosses": 5,
+  "team_stat_crosses_total": 18,
+  "team_stat_big_chances": 3
+}

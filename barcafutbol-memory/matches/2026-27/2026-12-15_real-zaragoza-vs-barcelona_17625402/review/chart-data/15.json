@@ -1,0 +1,58 @@
+{
+  "chart": "Barcelona ratings",
+  "source": "raw/review/lineups.json:lineups.away.players[].statistics.{rating,goals,goalAssist,touches,minutesPlayed}",
+  "ratings": {
+    "Jesus (90')": 8.8,
+    "Cancelo (66')": 8.5,
+    "Eric García (90')": 8.2,
+    "Koundé (90')": 8,
+    "Fariñas (82')": 7.9,
+    "Joan García (90')": 7.7,
+    "Olmo (45')": 7.4,
+    "Adeyemi (45')": 7.4,
+    "Balde (83')": 7.1,
+    "Bernal (90')": 6.7,
+    "Gavi (74')": 6.7,
+    "Goren (45')": 6.7,
+    "G. Martín (16')": 6.6,
+    "Campos (8')": 6.6,
+    "Gordon (45')": 6.5
+  },
+  "goals_plus_assists": {
+    "Jesus (90')": 2,
+    "Cancelo (66')": 3,
+    "Eric García (90')": 0,
+    "Koundé (90')": 0,
+    "Fariñas (82')": 0,
+    "Joan García (90')": 0,
+    "Olmo (45')": 0,
+    "Adeyemi (45')": 1,
+    "Balde (83')": 0,
+    "Bernal (90')": 0,
+    "Gavi (74')": 0,
+    "Goren (45')": 0,
+    "G. Martín (16')": 0,
+    "Campos (8')": 0,
+    "Gordon (45')": 0
+  },
+  "touches": {
+    "Jesus (90')": 39,
+    "Cancelo (66')": 65,
+    "Eric García (90')": 99,
+    "Koundé (90')": 85,
+    "Fariñas (82')": 113,
+    "Joan García (90')": 36,
+    "Olmo (45')": 42,
+    "Adeyemi (45')": 39,
+    "Balde (83')": 85,
+    "Bernal (90')": 76,
+    "Gavi (74')": 79,
+    "Goren (45')": 22,
+    "G. Martín (16')": 11,
+    "Campos (8')": 7,
+    "Gordon (45')": 31
+  },
+  "unrated": [
+    "Fermín López"
+  ]
+}
