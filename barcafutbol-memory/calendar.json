@@ -310,5 +310,18 @@
     "score": null,
     "status": "notstarted",
     "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
+  },
+  {
+    "eventId": 17625402,
+    "url": "https://www.sofascore.com/football/match/fc-barcelona-real-zaragoza/pgbsrgb#id:17625402",
+    "date_utc": "2026-12-15T20:00:00Z",
+    "comp": "Copa del Rey",
+    "season": 104108,
+    "round": "Round of 32",
+    "home": "Real Zaragoza",
+    "away": "FC Barcelona",
+    "score": "0-3",
+    "status": "finished",
+    "source": "Apify zen-studio/sofascore-scraper run rFCgUMlsKZ2i0mNHA, dataset FKh7kUWvrZUKQdGXC, 2026-12-15T23:35Z"
   }
 ]

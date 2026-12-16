@@ -1,0 +1,1 @@
+Gemini rewrite NOT run: Ghost gemini_rewrite returned 402 (prepayment credits depleted). final.md = verified copy (draft.md after check rounds A3 0 open, B3 fixes) with one wording-only hedge added (Málaga role 'by those reports'). No numbers changed.

@@ -25,7 +25,7 @@ tags:
 
 ---
 
-Watch João Cancelo at the Estadio Ibercaja and you would not guess he is a full-back. He plays high on the left, in Zaragoza's half, with Alejandro Balde behind him. The ball goes the long way round: Brian Fariñas to Karim Adeyemi on the right, inside to Gavi, across to Marc Bernal, and Bernal sweeps it out to Cancelo on the left. Cancelo takes it on towards the byline and crosses into the six-yard box. Gabriel Jesus heads it in from about five metres, inside the six-yard box. <!-- src: incidents.json goal time=7 footballPassingNetworkAction; chart-data/09.json shot_m -->
+Watch João Cancelo at the Estadio Ibercaja and you would not guess he is a full-back. He plays high on the left, in Zaragoza's half, with Alejandro Balde behind him. The ball goes the long way round: Brian Fariñas to Karim Adeyemi on the right, inside to Gavi, across to Marc Bernal, and Bernal sweeps it out to Cancelo on the left. Cancelo takes it on towards the byline and crosses into the six-yard box. Gabriel Jesus heads it in from about five metres. <!-- src: incidents.json goal time=7 footballPassingNetworkAction; chart-data/09.json shot_m -->
 
 Five minutes later he does it again. Thirty minutes after that he does it from a set piece. By the 42nd minute Cancelo has three assists, Barça lead 3-0 and the Copa del Rey tie is over. <!-- src: incidents.json goals 7,12,42 assist1 João Cancelo -->
 
@@ -69,7 +69,7 @@ Flick's team sheet read 4-3-3, but the shape on the pitch tilted. Cancelo's aver
 ![Average positions of both teams on two vertical pitches: Barcelona's Cancelo high on the left beside Balde and Gavi, Adeyemi high on the right with Fariñas inside and behind him, Bernal central, Koundé and Eric García the two deepest outfield starters; Zaragoza's back four, Ademo and Tobajas in their own half, Pinilla, Cuenca and Saidu just past halfway, Sans and the substitutes higher](charts/04-average-positions.png)
 *Average positions from each player's touches. Real Zaragoza 0-3 Barcelona, Copa del Rey 26/27, round of 32, 15 Dec 2026.*
 
-The consequence was a back two of Koundé and Eric García with a midfield three in front of them and both full-backs pushing on, one of them, Fariñas, really a midfielder by trade. That is a lot of bodies forward against a side set up in a 4-4-2, and the first two goals followed the same route: the ball started on the right, crossed the pitch in three passes and reached Cancelo on the left. <!-- src: details.json homeFormation 4-4-2, awayFormation 4-3-3; incidents.json goals 7 and 12 sequences -->
+The consequence was a back two of Koundé and Eric García with a midfield three in front of them and both full-backs pushing on. That is a lot of bodies forward against a side set up in a 4-4-2, and the first two goals followed the same route: the ball started on the right, crossed the pitch in three passes and reached Cancelo on the left. <!-- src: details.json homeFormation 4-4-2, awayFormation 4-3-3; incidents.json goals 7 and 12 sequences -->
 
 Where did each side actually have the ball?
 
@@ -111,7 +111,7 @@ Five minutes later Barça did almost exactly the same thing.
 ![Goal card for Karim Adeyemi's header in the 12th minute: Olmo plays it inside from the right touchline, Adeyemi, Bernal and Gavi move it across, Cancelo crosses from the left and Adeyemi heads in from about seven metres](charts/10-goal-adeyemi-12.png)
 *Goal 2, Karim Adeyemi 12'. Real Zaragoza 0-3 Barcelona, Copa del Rey 26/27, round of 32, 15 Dec 2026.*
 
-This time Olmo started it on the right touchline. Adeyemi, Bernal and Gavi carried the ball across, Cancelo crossed from the left, and the man who finished it was Adeyemi, the right winger, arriving in the middle to head in from about seven metres. A right winger scoring with his head from a left-wing cross is what this shape is for: when the ball goes to Cancelo, the far-side winger becomes a second striker. <!-- src: incidents.json goal time=12 footballPassingNetworkAction; chart-data/10.json shot_m; averagePositions Adeyemi right side -->
+This time Olmo started it on the right touchline. Adeyemi, Bernal and Gavi moved the ball across, Cancelo crossed from the left, and the man who finished it was Adeyemi, the right winger, arriving in the middle to head in from about seven metres. A right winger scoring with his head from a left-wing cross is what this shape is for: when the ball goes to Cancelo, the far-side winger becomes a second striker. <!-- src: incidents.json goal time=12 footballPassingNetworkAction; chart-data/10.json shot_m; averagePositions Adeyemi right side -->
 
 The third was different in method and identical in outcome.
 
@@ -135,7 +135,7 @@ What the red card did to the match is clearer from the flow of the game than fro
 
 Barça had the better of 37 of the 46 first-half readings. From the 63rd minute to the 87th, Zaragoza had all 25 of them. The detail that matters is when that spell began. It started three minutes before the red card, not after it, and Zaragoza's strongest reading of the night came in the 65th minute, one minute before Cancelo went. The red did not start Zaragoza's best spell, and Barça did not have the better of a minute again until the 88th. <!-- src: chart-data/12.json derived first_half_points 46, first_half_positive_barca 37, m63_87_points 25, m63_87_positive_zaragoza 25, peak_zaragoza minute 65 -->
 
-Ibai Gómez, Zaragoza's coach, was right to be pleased with the second half. "Estoy muy orgulloso de los chicos," he said afterwards, according to EFE: I'm very proud of the lads. <!-- src: sweep.md item 11, Infobae/EFE (SNIPPET) -->
+Ibai Gómez, Zaragoza's coach, had reason to be pleased with the second half. "Estoy muy orgulloso de los chicos," he said afterwards, according to EFE: I'm very proud of the lads. <!-- src: sweep.md item 11, Infobae/EFE (SNIPPET) -->
 
 How different were the two halves?
 
@@ -169,7 +169,7 @@ Jesus's 8.8 was the best on the pitch: three shots, three on target and two head
 
 Eric García made eight clearances, the most of any Barça player, and completed 85 of 86 passes. Koundé completed 72 of 73. Eric García lost possession twice all night and Koundé once. The second half stayed at 0-3 with those two in front of Joan García, who made three saves. <!-- src: lineups.json away Eric García totalClearance 8, accuratePass 85, totalPass 86, possessionLostCtrl 2; Koundé accuratePass 72 totalPass 73 possessionLostCtrl 1 -->
 
-Fariñas is the player nobody will write about. A midfielder by trade, at right-back, he completed 92 of 94 passes, had 113 touches, the most of anyone on the pitch, won all four of his duels and made five recoveries in 82 minutes. His average position was almost in midfield. He was the man who let Barça overload the right and then switch to Cancelo. On a night when the left winger got the assists, the right-back built the platform. <!-- src: lineups.json away Fariñas accuratePass 92 totalPass 94 touches 113 duelWon 4 duelLost 0 ballRecovery 5 minutesPlayed 82; averagePositions Fariñas x53 -->
+Fariñas is the player nobody will write about. Listed at right-back, he completed 92 of 94 passes, had 113 touches, the most of anyone on the pitch, won all four of his duels and made five recoveries in 82 minutes. His average position was almost in midfield. He was the man who let Barça overload the right and then switch to Cancelo. On a night when the left winger got the assists, the right-back built the platform. <!-- src: lineups.json away Fariñas accuratePass 92 totalPass 94 touches 113 duelWon 4 duelLost 0 ballRecovery 5 minutesPlayed 82; averagePositions Fariñas x53 -->
 
 The midfield had a quieter night.
 
@@ -184,7 +184,7 @@ Generosity to the other side is due too. Zaragoza's Rubén Iranzo made ten clear
 
 So back to the left touchline, and to the man standing on it.
 
-Cancelo's evening produced the cleanest piece of evidence yet for a role Flick only found at Málaga. A full-back with a winger's delivery, on the left, with Balde running behind him, gave Barça three big chances and three goals in 42 minutes against a third-tier side. With Lamine Yamal and Bardghji out, that is not a curiosity. It is an option. <!-- src: lineups.json away missingPlayers -->
+Cancelo's evening produced the cleanest piece of evidence yet for a role that, by those reports, Flick only found at Málaga. A full-back with a winger's delivery, on the left, with Balde running behind him, gave Barça three big chances and three goals in 42 minutes against a third-tier side. With Lamine Yamal and Bardghji out, that is not a curiosity. It is an option. <!-- src: lineups.json away missingPlayers -->
 
 It also produced a warning. Every big chance and every completed cross came from one player. All three big chances came before half-time, and after it Barça attempted two crosses in 45 minutes. A team that relies on one supplier is a team that can be stopped by marking him, or by losing him.
 
