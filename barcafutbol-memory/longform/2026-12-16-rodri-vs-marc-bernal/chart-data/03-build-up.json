@@ -1,0 +1,41 @@
+{
+  "chart": "paired bars",
+  "source": "data.json:players.*.seasons['LaLiga 26/27'] per90 / sofascore_rates / derived",
+  "rows": [
+    {
+      "metric": "Accurate passes",
+      "Rodri": 106.89,
+      "Marc Bernal": 62.53
+    },
+    {
+      "metric": "Pass accuracy %",
+      "Rodri": 95.0,
+      "Marc Bernal": 90
+    },
+    {
+      "metric": "Own-half pass accuracy %",
+      "Rodri": 95.9,
+      "Marc Bernal": 94.6
+    },
+    {
+      "metric": "Touches",
+      "Rodri": 124.47,
+      "Marc Bernal": 83.53
+    },
+    {
+      "metric": "Long balls completed",
+      "Rodri": 6.99,
+      "Marc Bernal": 1.26
+    },
+    {
+      "metric": "Long-ball accuracy %",
+      "Rodri": 85.71,
+      "Marc Bernal": 61.54
+    },
+    {
+      "metric": "Chipped passes completed",
+      "Rodri": 6.31,
+      "Marc Bernal": 1.58
+    }
+  ]
+}

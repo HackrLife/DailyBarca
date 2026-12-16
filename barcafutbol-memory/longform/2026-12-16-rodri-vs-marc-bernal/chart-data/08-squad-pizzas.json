@@ -1,0 +1,128 @@
+{
+  "chart": "pizza pair",
+  "source": "data.json:barca_midfield_context_laliga_2627",
+  "set": [
+    "Pedri",
+    "Rodri",
+    "Dani Olmo",
+    "Eric García",
+    "Marc Bernal",
+    "Fermín López"
+  ],
+  "n": 6,
+  "threshold_min": 450,
+  "rows": [
+    {
+      "metric": "Accurate passes",
+      "key": "accuratePasses_p90",
+      "Rodri": 106.89,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 62.53,
+      "Marc Bernal_pct": 20.0
+    },
+    {
+      "metric": "Pass accuracy",
+      "key": "passAcc_pct",
+      "Rodri": 95.0,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 90,
+      "Marc Bernal_pct": 20.0
+    },
+    {
+      "metric": "Opp-half passes",
+      "key": "accurateOppositionHalfPasses_p90",
+      "Rodri": 64.08,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 32.37,
+      "Marc Bernal_pct": 20.0
+    },
+    {
+      "metric": "Final-third passes",
+      "key": "accurateFinalThirdPasses_p90",
+      "Rodri": 25.34,
+      "Rodri_pct": 80.0,
+      "Marc Bernal": 13.58,
+      "Marc Bernal_pct": 0.0
+    },
+    {
+      "metric": "Long balls completed",
+      "key": "accurateLongBalls_p90",
+      "Rodri": 6.99,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 1.26,
+      "Marc Bernal_pct": 0.0
+    },
+    {
+      "metric": "Key passes",
+      "key": "keyPasses_p90",
+      "Rodri": 1.36,
+      "Rodri_pct": 20.0,
+      "Marc Bernal": 1.42,
+      "Marc Bernal_pct": 40.0
+    },
+    {
+      "metric": "xA",
+      "key": "expectedAssists_p90",
+      "Rodri": 0.15,
+      "Rodri_pct": 40.0,
+      "Marc Bernal": 0.07,
+      "Marc Bernal_pct": 20.0
+    },
+    {
+      "metric": "Tackles",
+      "key": "tackles_p90",
+      "Rodri": 2.72,
+      "Rodri_pct": 80.0,
+      "Marc Bernal": 3.32,
+      "Marc Bernal_pct": 100.0
+    },
+    {
+      "metric": "Intercep- tions",
+      "key": "interceptions_p90",
+      "Rodri": 1.26,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 0.79,
+      "Marc Bernal_pct": 60.0
+    },
+    {
+      "metric": "Recoveries",
+      "key": "ballRecovery_p90",
+      "Rodri": 6.5,
+      "Rodri_pct": 80.0,
+      "Marc Bernal": 4.89,
+      "Marc Bernal_pct": 60.0
+    },
+    {
+      "metric": "Defensive contribs",
+      "key": "defensiveContributions_p90",
+      "Rodri": 5.83,
+      "Rodri_pct": 80.0,
+      "Marc Bernal": 5.68,
+      "Marc Bernal_pct": 60.0
+    },
+    {
+      "metric": "Duels won",
+      "key": "totalDuelsWon_p90",
+      "Rodri": 4.95,
+      "Rodri_pct": 60.0,
+      "Marc Bernal": 6.95,
+      "Marc Bernal_pct": 100.0
+    },
+    {
+      "metric": "Possession lost (inv.)",
+      "key": "possessionLost_p90",
+      "Rodri": 7.09,
+      "Rodri_pct": 100.0,
+      "Marc Bernal": 8.84,
+      "Marc Bernal_pct": 80.0
+    },
+    {
+      "metric": "Dribbled past (inv.)",
+      "key": "dribbledPast_p90",
+      "Rodri": 0.49,
+      "Rodri_pct": 80.0,
+      "Marc Bernal": 1.42,
+      "Marc Bernal_pct": 20.0
+    }
+  ]
+}

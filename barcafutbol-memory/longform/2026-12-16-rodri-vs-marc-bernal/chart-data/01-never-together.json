@@ -1,0 +1,387 @@
+{
+  "chart": "lineup strip",
+  "source": "data.json:lineups_2627_LaLiga_UCL.matches",
+  "matches": [
+    {
+      "label": "Elche (a) 23 Aug",
+      "date": "2026-08-23",
+      "eventId": 16416311,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "0-5",
+      "R": {
+        "status": "not in matchday squad",
+        "min": null
+      },
+      "B": {
+        "status": "started",
+        "min": 80
+      }
+    },
+    {
+      "label": "Athletic (h) 27 Aug",
+      "date": "2026-08-27",
+      "eventId": 16421059,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "2-0",
+      "R": {
+        "status": "sub on",
+        "min": 27
+      },
+      "B": {
+        "status": "started",
+        "min": 63
+      }
+    },
+    {
+      "label": "Rayo (h) 31 Aug",
+      "date": "2026-08-31",
+      "eventId": 16416295,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "5-2",
+      "R": {
+        "status": "sub on",
+        "min": 26
+      },
+      "B": {
+        "status": "started",
+        "min": 64
+      }
+    },
+    {
+      "label": "Valencia (a) 6 Sep",
+      "date": "2026-09-06",
+      "eventId": 16416325,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "0-5",
+      "R": {
+        "status": "started",
+        "min": 62
+      },
+      "B": {
+        "status": "sub on",
+        "min": 28
+      }
+    },
+    {
+      "label": "Feyenoord (h) 9 Sep",
+      "date": "2026-09-09",
+      "eventId": 16938784,
+      "comp": "UCL",
+      "result": "W",
+      "score": "5-1",
+      "R": {
+        "status": "started",
+        "min": 83
+      },
+      "B": {
+        "status": "sub on",
+        "min": 27
+      }
+    },
+    {
+      "label": "Levante (a) 13 Sep",
+      "date": "2026-09-13",
+      "eventId": 16416329,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "2-4",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "sub on",
+        "min": 24
+      }
+    },
+    {
+      "label": "Racing (h) 16 Sep",
+      "date": "2026-09-16",
+      "eventId": 16416346,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "7-2",
+      "R": {
+        "status": "started",
+        "min": 61
+      },
+      "B": {
+        "status": "sub on",
+        "min": 29
+      }
+    },
+    {
+      "label": "Sevilla (a) 19 Sep",
+      "date": "2026-09-19",
+      "eventId": 16416349,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "1-3",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "sub on",
+        "min": 10
+      }
+    },
+    {
+      "label": "Getafe (h) 10 Oct",
+      "date": "2026-10-10",
+      "eventId": 16421060,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "3-0",
+      "R": {
+        "status": "started",
+        "min": 71
+      },
+      "B": {
+        "status": "sub on",
+        "min": 19
+      }
+    },
+    {
+      "label": "Galatasaray (a) 13 Oct",
+      "date": "2026-10-13",
+      "eventId": 16938979,
+      "comp": "UCL",
+      "result": "W",
+      "score": "1-4",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "sub on",
+        "min": 17
+      }
+    },
+    {
+      "label": "Betis (a) 17 Oct",
+      "date": "2026-10-17",
+      "eventId": 16421068,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "2-5",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "unused substitute",
+        "min": null
+      }
+    },
+    {
+      "label": "PSG (a) 20 Oct",
+      "date": "2026-10-20",
+      "eventId": 16938793,
+      "comp": "UCL",
+      "result": "L",
+      "score": "4-2",
+      "R": {
+        "status": "sub on",
+        "min": 30
+      },
+      "B": {
+        "status": "started",
+        "min": 60
+      }
+    },
+    {
+      "label": "Real Madrid (h) 25 Oct",
+      "date": "2026-10-25",
+      "eventId": 16421080,
+      "comp": "LaLiga",
+      "result": "L",
+      "score": "1-2",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "unused substitute",
+        "min": null
+      }
+    },
+    {
+      "label": "Alavés (h) 31 Oct",
+      "date": "2026-10-31",
+      "eventId": 16421091,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "6-1",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "sub on",
+        "min": 45
+      }
+    },
+    {
+      "label": "Aston Villa (h) 3 Nov",
+      "date": "2026-11-03",
+      "eventId": 16938783,
+      "comp": "UCL",
+      "result": "W",
+      "score": "3-0",
+      "R": {
+        "status": "started",
+        "min": 45
+      },
+      "B": {
+        "status": "sub on",
+        "min": 45
+      }
+    },
+    {
+      "label": "Atlético (a) 8 Nov",
+      "date": "2026-11-08",
+      "eventId": 16421101,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "1-2",
+      "R": {
+        "status": "not in matchday squad",
+        "min": null
+      },
+      "B": {
+        "status": "started",
+        "min": 74
+      }
+    },
+    {
+      "label": "Villarreal (h) 22 Nov",
+      "date": "2026-11-22",
+      "eventId": 16421113,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "3-2",
+      "R": {
+        "status": "not in matchday squad",
+        "min": null
+      },
+      "B": {
+        "status": "started",
+        "min": 89
+      }
+    },
+    {
+      "label": "Sabah (a) 25 Nov",
+      "date": "2026-11-25",
+      "eventId": 16939014,
+      "comp": "UCL",
+      "result": "W",
+      "score": "1-4",
+      "R": {
+        "status": "not in matchday squad",
+        "min": null
+      },
+      "B": {
+        "status": "unused substitute",
+        "min": null
+      }
+    },
+    {
+      "label": "Deportivo (a) 29 Nov",
+      "date": "2026-11-29",
+      "eventId": 16421123,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "1-5",
+      "R": {
+        "status": "sub on",
+        "min": 33
+      },
+      "B": {
+        "status": "not in matchday squad",
+        "min": null
+      }
+    },
+    {
+      "label": "Atlético (h) 2 Dec",
+      "date": "2026-12-02",
+      "eventId": 16462558,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "2-1",
+      "R": {
+        "status": "started",
+        "min": 80
+      },
+      "B": {
+        "status": "not in matchday squad",
+        "min": null
+      }
+    },
+    {
+      "label": "Celta (h) 5 Dec",
+      "date": "2026-12-05",
+      "eventId": 16462494,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "4-1",
+      "R": {
+        "status": "started",
+        "min": 72
+      },
+      "B": {
+        "status": "not in matchday squad",
+        "min": null
+      }
+    },
+    {
+      "label": "Man City (h) 8 Dec",
+      "date": "2026-12-08",
+      "eventId": 16938782,
+      "comp": "UCL",
+      "result": "W",
+      "score": "2-1",
+      "R": {
+        "status": "started",
+        "min": 90
+      },
+      "B": {
+        "status": "sub on",
+        "min": 20
+      }
+    },
+    {
+      "label": "Málaga (a) 12 Dec",
+      "date": "2026-12-12",
+      "eventId": 16462535,
+      "comp": "LaLiga",
+      "result": "W",
+      "score": "0-6",
+      "R": {
+        "status": "started",
+        "min": 45
+      },
+      "B": {
+        "status": "sub on",
+        "min": 45
+      }
+    }
+  ],
+  "status_counts": {
+    "Rodri": {
+      "not in matchday squad": 4,
+      "sub on": 4,
+      "started": 15
+    },
+    "Marc Bernal": {
+      "started": 6,
+      "sub on": 11,
+      "unused substitute": 3,
+      "not in matchday squad": 3
+    }
+  }
+}

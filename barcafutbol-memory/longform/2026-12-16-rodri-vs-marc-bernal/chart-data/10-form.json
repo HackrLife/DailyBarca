@@ -1,0 +1,258 @@
+{
+  "chart": "form line",
+  "source": "data.json:lineups_2627_LaLiga_UCL.matches[*].{Rodri,Marc Bernal}.rating; season averages data.json sofascore_rates.rating",
+  "series": {
+    "Rodri": [
+      {
+        "match": "Athletic (h) 27 Aug",
+        "rating": 6.8,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Rayo (h) 31 Aug",
+        "rating": 6.9,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Valencia (a) 6 Sep",
+        "rating": 7.3,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Feyenoord (h) 9 Sep",
+        "rating": 7.1,
+        "started": true,
+        "comp": "UCL"
+      },
+      {
+        "match": "Levante (a) 13 Sep",
+        "rating": 7.9,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Racing (h) 16 Sep",
+        "rating": 8.3,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Sevilla (a) 19 Sep",
+        "rating": 8.2,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Getafe (h) 10 Oct",
+        "rating": 9,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Galatasaray (a) 13 Oct",
+        "rating": 7.3,
+        "started": true,
+        "comp": "UCL"
+      },
+      {
+        "match": "Betis (a) 17 Oct",
+        "rating": 8.5,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "PSG (a) 20 Oct",
+        "rating": 6.7,
+        "started": false,
+        "comp": "UCL"
+      },
+      {
+        "match": "Real Madrid (h) 25 Oct",
+        "rating": 6.7,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Alavés (h) 31 Oct",
+        "rating": 7.5,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Aston Villa (h) 3 Nov",
+        "rating": 7.2,
+        "started": true,
+        "comp": "UCL"
+      },
+      {
+        "match": "Deportivo (a) 29 Nov",
+        "rating": 7.6,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Atlético (h) 2 Dec",
+        "rating": 7.5,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Celta (h) 5 Dec",
+        "rating": 7.6,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Man City (h) 8 Dec",
+        "rating": 7.1,
+        "started": true,
+        "comp": "UCL"
+      },
+      {
+        "match": "Málaga (a) 12 Dec",
+        "rating": 7.4,
+        "started": true,
+        "comp": "LaLiga"
+      }
+    ],
+    "Marc Bernal": [
+      {
+        "match": "Elche (a) 23 Aug",
+        "rating": 7.1,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Athletic (h) 27 Aug",
+        "rating": 6.8,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Rayo (h) 31 Aug",
+        "rating": 7.6,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Valencia (a) 6 Sep",
+        "rating": 6.8,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Feyenoord (h) 9 Sep",
+        "rating": 6.3,
+        "started": false,
+        "comp": "UCL"
+      },
+      {
+        "match": "Levante (a) 13 Sep",
+        "rating": 6.7,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Racing (h) 16 Sep",
+        "rating": 6.5,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Sevilla (a) 19 Sep",
+        "rating": 6.6,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Getafe (h) 10 Oct",
+        "rating": 6.6,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Galatasaray (a) 13 Oct",
+        "rating": 6.8,
+        "started": false,
+        "comp": "UCL"
+      },
+      {
+        "match": "PSG (a) 20 Oct",
+        "rating": 6.7,
+        "started": true,
+        "comp": "UCL"
+      },
+      {
+        "match": "Alavés (h) 31 Oct",
+        "rating": 6.8,
+        "started": false,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Aston Villa (h) 3 Nov",
+        "rating": 6.5,
+        "started": false,
+        "comp": "UCL"
+      },
+      {
+        "match": "Atlético (a) 8 Nov",
+        "rating": 7.1,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Villarreal (h) 22 Nov",
+        "rating": 6.7,
+        "started": true,
+        "comp": "LaLiga"
+      },
+      {
+        "match": "Man City (h) 8 Dec",
+        "rating": 6.3,
+        "started": false,
+        "comp": "UCL"
+      },
+      {
+        "match": "Málaga (a) 12 Dec",
+        "rating": 6.9,
+        "started": false,
+        "comp": "LaLiga"
+      }
+    ]
+  },
+  "laliga_average": {
+    "Rodri": 7.66,
+    "Marc Bernal": 6.85
+  },
+  "summary": {
+    "Rodri": {
+      "laliga_mean": 7.66,
+      "laliga_min": 6.7,
+      "laliga_max": 9,
+      "laliga_n": 14,
+      "laliga_ge_7_5": 9,
+      "all_mean": 7.51,
+      "mean_when_started": 7.64,
+      "n_started": 15,
+      "mean_off_bench": 7.0,
+      "n_off_bench": 4
+    },
+    "Marc Bernal": {
+      "laliga_mean": 6.85,
+      "laliga_min": 6.5,
+      "laliga_max": 7.6,
+      "laliga_n": 12,
+      "laliga_ge_7_5": 1,
+      "all_mean": 6.75,
+      "mean_when_started": 7.0,
+      "n_started": 6,
+      "mean_off_bench": 6.62,
+      "n_off_bench": 11,
+      "laliga_mean_when_started": 7.06,
+      "laliga_n_started": 5
+    }
+  }
+}

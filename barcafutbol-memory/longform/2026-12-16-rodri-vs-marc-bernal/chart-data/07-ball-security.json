@@ -1,0 +1,40 @@
+{
+  "chart": "paired bars",
+  "formulas": {
+    "lost_per100_touches": "possessionLost / touches * 100",
+    "misplaced_opp_half_p90": "totalOppositionHalfPasses_p90 - accurateOppositionHalfPasses_p90"
+  },
+  "source": "data.json:players.*.seasons['LaLiga 26/27']; derived.json:derived_laliga_2627",
+  "rows": [
+    {
+      "metric": "Possession lost per 90",
+      "Rodri": 7.09,
+      "Marc Bernal": 8.84
+    },
+    {
+      "metric": "Possession lost per 100 touches",
+      "Rodri": 5.69,
+      "Marc Bernal": 10.59
+    },
+    {
+      "metric": "Dispossessed per 90",
+      "Rodri": 0.19,
+      "Marc Bernal": 0.16
+    },
+    {
+      "metric": "Opp-half passes misplaced per 90",
+      "Rodri": 3.78,
+      "Marc Bernal": 5.21
+    },
+    {
+      "metric": "Errors leading to a shot (total)",
+      "Rodri": 2,
+      "Marc Bernal": 0
+    },
+    {
+      "metric": "Errors leading to a goal (total)",
+      "Rodri": 1,
+      "Marc Bernal": 0
+    }
+  ]
+}

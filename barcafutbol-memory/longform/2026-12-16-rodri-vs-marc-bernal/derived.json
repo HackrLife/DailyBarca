@@ -1,0 +1,624 @@
+{
+  "formulas": {
+    "per90": "total * 90 / minutes",
+    "lost_per100_touches": "possessionLost / touches * 100",
+    "touches_per_loss": "touches / possessionLost",
+    "percentile_in_set": "(others below + 0.5 * others tied) / (n - 1) * 100 within the six Barça players with 450+ LaLiga 26/27 minutes (Pedri, Rodri, Olmo, Eric García, Bernal, Fermín); lower-is-better metrics inverted",
+    "overlap_est": "max(0, rodri_min + bernal_min - 90); ignores stoppage time; replaced by event times where incidents exist",
+    "heatmap_share": "sum(count in zone) / sum(count) * 100",
+    "mean_rating": "arithmetic mean of per-match ratings",
+    "share_of_minutes": "bernal_min / rodri_min * 100"
+  },
+  "derived_laliga_2627": {
+    "Rodri": {
+      "minutes": 927,
+      "lost_per100_touches": 5.69,
+      "touches_per_loss": 17.56,
+      "passes_per_touch_pct": 90.4,
+      "final_third_share_of_accurate_pct": 23.7
+    },
+    "Marc Bernal": {
+      "minutes": 570,
+      "lost_per100_touches": 10.59,
+      "touches_per_loss": 9.45,
+      "passes_per_touch_pct": 83.2,
+      "final_third_share_of_accurate_pct": 21.7
+    }
+  },
+  "derived_prev": {
+    "Rodri PL 25/26": {
+      "minutes": 1513,
+      "lost_per100_touches": 10.86,
+      "touches_per_loss": 9.21,
+      "passes_per_touch_pct": 86.6,
+      "final_third_share_of_accurate_pct": 23.3
+    },
+    "Marc Bernal LaLiga 25/26": {
+      "minutes": 795,
+      "lost_per100_touches": 9.55,
+      "touches_per_loss": 10.47,
+      "passes_per_touch_pct": 80.5,
+      "final_third_share_of_accurate_pct": 19.9
+    }
+  },
+  "share_of_minutes_laliga_pct": 61.5,
+  "minutes_per_app_laliga": {
+    "Rodri": 66.2,
+    "Marc Bernal": 47.5
+  },
+  "percentiles_barca_set": {
+    "set": [
+      "Pedri",
+      "Rodri",
+      "Dani Olmo",
+      "Eric García",
+      "Marc Bernal",
+      "Fermín López"
+    ],
+    "n": 6,
+    "threshold_min": 450,
+    "rows": [
+      {
+        "metric": "Accurate passes",
+        "key": "accuratePasses_p90",
+        "Rodri": 106.89,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 62.53,
+        "Marc Bernal_pct": 20.0
+      },
+      {
+        "metric": "Pass accuracy",
+        "key": "passAcc_pct",
+        "Rodri": 95.0,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 90,
+        "Marc Bernal_pct": 20.0
+      },
+      {
+        "metric": "Opp-half passes",
+        "key": "accurateOppositionHalfPasses_p90",
+        "Rodri": 64.08,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 32.37,
+        "Marc Bernal_pct": 20.0
+      },
+      {
+        "metric": "Final-third passes",
+        "key": "accurateFinalThirdPasses_p90",
+        "Rodri": 25.34,
+        "Rodri_pct": 80.0,
+        "Marc Bernal": 13.58,
+        "Marc Bernal_pct": 0.0
+      },
+      {
+        "metric": "Long balls completed",
+        "key": "accurateLongBalls_p90",
+        "Rodri": 6.99,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 1.26,
+        "Marc Bernal_pct": 0.0
+      },
+      {
+        "metric": "Key passes",
+        "key": "keyPasses_p90",
+        "Rodri": 1.36,
+        "Rodri_pct": 20.0,
+        "Marc Bernal": 1.42,
+        "Marc Bernal_pct": 40.0
+      },
+      {
+        "metric": "xA",
+        "key": "expectedAssists_p90",
+        "Rodri": 0.15,
+        "Rodri_pct": 40.0,
+        "Marc Bernal": 0.07,
+        "Marc Bernal_pct": 20.0
+      },
+      {
+        "metric": "Tackles",
+        "key": "tackles_p90",
+        "Rodri": 2.72,
+        "Rodri_pct": 80.0,
+        "Marc Bernal": 3.32,
+        "Marc Bernal_pct": 100.0
+      },
+      {
+        "metric": "Intercep- tions",
+        "key": "interceptions_p90",
+        "Rodri": 1.26,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 0.79,
+        "Marc Bernal_pct": 60.0
+      },
+      {
+        "metric": "Recoveries",
+        "key": "ballRecovery_p90",
+        "Rodri": 6.5,
+        "Rodri_pct": 80.0,
+        "Marc Bernal": 4.89,
+        "Marc Bernal_pct": 60.0
+      },
+      {
+        "metric": "Defensive contribs",
+        "key": "defensiveContributions_p90",
+        "Rodri": 5.83,
+        "Rodri_pct": 80.0,
+        "Marc Bernal": 5.68,
+        "Marc Bernal_pct": 60.0
+      },
+      {
+        "metric": "Duels won",
+        "key": "totalDuelsWon_p90",
+        "Rodri": 4.95,
+        "Rodri_pct": 60.0,
+        "Marc Bernal": 6.95,
+        "Marc Bernal_pct": 100.0
+      },
+      {
+        "metric": "Possession lost (inv.)",
+        "key": "possessionLost_p90",
+        "Rodri": 7.09,
+        "Rodri_pct": 100.0,
+        "Marc Bernal": 8.84,
+        "Marc Bernal_pct": 80.0
+      },
+      {
+        "metric": "Dribbled past (inv.)",
+        "key": "dribbledPast_p90",
+        "Rodri": 0.49,
+        "Rodri_pct": 80.0,
+        "Marc Bernal": 1.42,
+        "Marc Bernal_pct": 20.0
+      }
+    ]
+  },
+  "lineups": {
+    "status_counts": {
+      "Rodri": {
+        "not in matchday squad": 4,
+        "sub on": 4,
+        "started": 15
+      },
+      "Marc Bernal": {
+        "started": 6,
+        "sub on": 11,
+        "unused substitute": 3,
+        "not in matchday squad": 3
+      }
+    },
+    "minutes_as_starter": {
+      "Rodri": 1149,
+      "Marc Bernal": 430
+    },
+    "minutes_off_bench": {
+      "Rodri": 116,
+      "Marc Bernal": 309
+    },
+    "bench_share_of_minutes_pct": {
+      "Rodri": 9.2,
+      "Marc Bernal": 41.8
+    },
+    "matches_both_started": [],
+    "team_results_in_starts": {
+      "Rodri": {
+        "W": 14,
+        "D": 0,
+        "L": 1,
+        "n": 15
+      },
+      "Marc Bernal": {
+        "W": 5,
+        "D": 0,
+        "L": 1,
+        "n": 6
+      }
+    },
+    "note_results": "team results in matches the player started; not an individual measure"
+  },
+  "incident_confirmations": {
+    "16421091": {
+      "file": "../2026-12-09-fermin-lopez-profile/raw/match-16421091-incidents.json",
+      "subs": [
+        [
+          46,
+          "Marc Bernal",
+          "Pedri"
+        ]
+      ]
+    },
+    "16938782": {
+      "file": "../../matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json",
+      "subs": [
+        [
+          70,
+          "Marc Bernal",
+          "Anthony Gordon"
+        ]
+      ]
+    },
+    "16462535": {
+      "file": "../../matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json",
+      "subs": [
+        [
+          46,
+          "Marc Bernal",
+          "Rodri"
+        ]
+      ]
+    }
+  },
+  "shared_matches": [
+    {
+      "label": "Athletic (h) 27 Aug",
+      "eventId": 16421059,
+      "rodri_min": 27,
+      "bernal_min": 63,
+      "together_est": 0,
+      "rodri_alone": 27,
+      "bernal_alone": 63,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Rayo (h) 31 Aug",
+      "eventId": 16416295,
+      "rodri_min": 26,
+      "bernal_min": 64,
+      "together_est": 0,
+      "rodri_alone": 26,
+      "bernal_alone": 64,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Valencia (a) 6 Sep",
+      "eventId": 16416325,
+      "rodri_min": 62,
+      "bernal_min": 28,
+      "together_est": 0,
+      "rodri_alone": 62,
+      "bernal_alone": 28,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Feyenoord (h) 9 Sep",
+      "eventId": 16938784,
+      "rodri_min": 83,
+      "bernal_min": 27,
+      "together_est": 20,
+      "rodri_alone": 63,
+      "bernal_alone": 7,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Levante (a) 13 Sep",
+      "eventId": 16416329,
+      "rodri_min": 90,
+      "bernal_min": 24,
+      "together_est": 24,
+      "rodri_alone": 66,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Racing (h) 16 Sep",
+      "eventId": 16416346,
+      "rodri_min": 61,
+      "bernal_min": 29,
+      "together_est": 0,
+      "rodri_alone": 61,
+      "bernal_alone": 29,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Sevilla (a) 19 Sep",
+      "eventId": 16416349,
+      "rodri_min": 90,
+      "bernal_min": 10,
+      "together_est": 10,
+      "rodri_alone": 80,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Getafe (h) 10 Oct",
+      "eventId": 16421060,
+      "rodri_min": 71,
+      "bernal_min": 19,
+      "together_est": 0,
+      "rodri_alone": 71,
+      "bernal_alone": 19,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Galatasaray (a) 13 Oct",
+      "eventId": 16938979,
+      "rodri_min": 90,
+      "bernal_min": 17,
+      "together_est": 17,
+      "rodri_alone": 73,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "PSG (a) 20 Oct",
+      "eventId": 16938793,
+      "rodri_min": 30,
+      "bernal_min": 60,
+      "together_est": 0,
+      "rodri_alone": 30,
+      "bernal_alone": 60,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Alavés (h) 31 Oct",
+      "eventId": 16421091,
+      "rodri_min": 90,
+      "bernal_min": 45,
+      "together_est": 45,
+      "rodri_alone": 45,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": true
+    },
+    {
+      "label": "Aston Villa (h) 3 Nov",
+      "eventId": 16938783,
+      "rodri_min": 45,
+      "bernal_min": 45,
+      "together_est": 0,
+      "rodri_alone": 45,
+      "bernal_alone": 45,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Man City (h) 8 Dec",
+      "eventId": 16938782,
+      "rodri_min": 90,
+      "bernal_min": 20,
+      "together_est": 20,
+      "rodri_alone": 70,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": true
+    },
+    {
+      "label": "Málaga (a) 12 Dec",
+      "eventId": 16462535,
+      "rodri_min": 45,
+      "bernal_min": 45,
+      "together_est": 0,
+      "rodri_alone": 45,
+      "bernal_alone": 45,
+      "kind": "swap",
+      "confirmed_by_incidents": true
+    }
+  ],
+  "shared_summary": {
+    "n": 14,
+    "swaps": 8,
+    "overlaps": 6,
+    "together_minutes_est_total": 136
+  },
+  "ratings": {
+    "Rodri": {
+      "laliga_mean": 7.66,
+      "laliga_min": 6.7,
+      "laliga_max": 9,
+      "laliga_n": 14,
+      "laliga_ge_7_5": 9,
+      "all_mean": 7.51,
+      "mean_when_started": 7.64,
+      "n_started": 15,
+      "mean_off_bench": 7.0,
+      "n_off_bench": 4
+    },
+    "Marc Bernal": {
+      "laliga_mean": 6.85,
+      "laliga_min": 6.5,
+      "laliga_max": 7.6,
+      "laliga_n": 12,
+      "laliga_ge_7_5": 1,
+      "all_mean": 6.75,
+      "mean_when_started": 7.0,
+      "n_started": 6,
+      "mean_off_bench": 6.62,
+      "n_off_bench": 11,
+      "laliga_mean_when_started": 7.06,
+      "laliga_n_started": 5
+    }
+  },
+  "heatmap": {
+    "Rodri": {
+      "matches": 14,
+      "points": 1144,
+      "weight": 1392,
+      "own_third": 19.3,
+      "middle_third": 65.3,
+      "final_third": 15.4,
+      "own_half": 43.1,
+      "right_lane": 28.2,
+      "central_lane": 50.4,
+      "left_lane": 21.5,
+      "centre_circle_box": 29.9,
+      "convention": "x 0 own goal to 100 opponent goal; y < 33.3 = Barcelona's right (Fermín profile check)"
+    },
+    "Marc Bernal": {
+      "matches": 12,
+      "points": 565,
+      "weight": 623,
+      "own_third": 21.2,
+      "middle_third": 61.2,
+      "final_third": 17.7,
+      "own_half": 48.2,
+      "right_lane": 34.2,
+      "central_lane": 42.9,
+      "left_lane": 23.0,
+      "centre_circle_box": 23.9,
+      "convention": "x 0 own goal to 100 opponent goal; y < 33.3 = Barcelona's right (Fermín profile check)"
+    }
+  },
+  "yoy": {
+    "Marc Bernal": [
+      {
+        "metric": "Accurate passes",
+        "old": 61.47,
+        "new": 62.53,
+        "delta": 1.06
+      },
+      {
+        "metric": "Pass accuracy %",
+        "old": 92.03,
+        "new": 90,
+        "delta": -2.03
+      },
+      {
+        "metric": "Final-third passes",
+        "old": 12.23,
+        "new": 13.58,
+        "delta": 1.35
+      },
+      {
+        "metric": "Ball recoveries",
+        "old": 3.28,
+        "new": 4.89,
+        "delta": 1.61
+      },
+      {
+        "metric": "Tackles",
+        "old": 2.94,
+        "new": 3.32,
+        "delta": 0.38
+      },
+      {
+        "metric": "Interceptions",
+        "old": 1.36,
+        "new": 0.79,
+        "delta": -0.57
+      },
+      {
+        "metric": "Duels won %",
+        "old": 55.26,
+        "new": 58.67,
+        "delta": 3.41
+      },
+      {
+        "metric": "Aerial duels won %",
+        "old": 48.39,
+        "new": 60,
+        "delta": 11.61
+      },
+      {
+        "metric": "Possession lost",
+        "old": 7.92,
+        "new": 8.84,
+        "delta": 0.92
+      }
+    ],
+    "Rodri": [
+      {
+        "metric": "Accurate passes",
+        "old": 86.73,
+        "new": 106.89,
+        "delta": 20.16
+      },
+      {
+        "metric": "Pass accuracy %",
+        "old": 90.11,
+        "new": 95.0,
+        "delta": 4.89
+      },
+      {
+        "metric": "Final-third passes",
+        "old": 20.22,
+        "new": 25.34,
+        "delta": 5.12
+      },
+      {
+        "metric": "Ball recoveries",
+        "old": 6.36,
+        "new": 6.5,
+        "delta": 0.14
+      },
+      {
+        "metric": "Tackles",
+        "old": 2.44,
+        "new": 2.72,
+        "delta": 0.28
+      },
+      {
+        "metric": "Interceptions",
+        "old": 0.83,
+        "new": 1.26,
+        "delta": 0.43
+      },
+      {
+        "metric": "Duels won %",
+        "old": 66.67,
+        "new": 69.86,
+        "delta": 3.19
+      },
+      {
+        "metric": "Aerial duels won %",
+        "old": 78,
+        "new": 78.57,
+        "delta": 0.57
+      },
+      {
+        "metric": "Possession lost",
+        "old": 12.08,
+        "new": 7.09,
+        "delta": -4.99
+      }
+    ],
+    "minutes": {
+      "Marc Bernal LaLiga 25/26": 795,
+      "Marc Bernal LaLiga 26/27": 570,
+      "Rodri PL 25/26": 1513,
+      "Rodri LaLiga 26/27": 927
+    }
+  },
+  "copa_zaragoza_17625402": {
+    "source": "matches/2026-27/2026-12-15_real-zaragoza-vs-barcelona_17625402/raw/review/lineups.json",
+    "Marc Bernal": {
+      "substitute": false,
+      "minutes": 90,
+      "rating": 6.7
+    },
+    "Rodri": {
+      "substitute": true,
+      "minutes": null,
+      "rating": null
+    }
+  },
+  "gaps_laliga_2627": {
+    "formulas": {
+      "diff": "rodri_per90 - bernal_per90",
+      "ratio": "rodri_per90 / bernal_per90"
+    },
+    "accuratePasses_diff": 44.36,
+    "touches_diff": 40.94,
+    "oppHalfPasses_ratio": 1.98,
+    "finalThirdPasses_ratio": 1.87,
+    "longBalls_ratio": 5.55,
+    "xA_ratio": 2.09,
+    "recoveries_diff": 1.61,
+    "duelsWon_diff_bernal_minus_rodri": 2.0,
+    "duelLost_p90": {
+      "Rodri": 2.14,
+      "Marc Bernal": 4.89
+    },
+    "rating_diff": 0.81,
+    "bernal_assists_minus_xA": 1.56,
+    "bernal_oppHalf_misplaced_share_pct": 13.9
+  }
+}

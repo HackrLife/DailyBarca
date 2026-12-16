@@ -1,0 +1,41 @@
+{
+  "chart": "paired bars",
+  "source": "data.json:players.*.seasons['LaLiga 26/27']",
+  "rows": [
+    {
+      "metric": "Accurate opp-half passes",
+      "Rodri": 64.08,
+      "Marc Bernal": 32.37
+    },
+    {
+      "metric": "Opp-half pass accuracy %",
+      "Rodri": 94.4,
+      "Marc Bernal": 86.1
+    },
+    {
+      "metric": "Accurate final-third passes",
+      "Rodri": 25.34,
+      "Marc Bernal": 13.58
+    },
+    {
+      "metric": "Key passes",
+      "Rodri": 1.36,
+      "Marc Bernal": 1.42
+    },
+    {
+      "metric": "Expected assists (xA)",
+      "Rodri": 0.15,
+      "Marc Bernal": 0.07
+    },
+    {
+      "metric": "Big chances created",
+      "Rodri": 0.29,
+      "Marc Bernal": 0.16
+    },
+    {
+      "metric": "Successful dribbles",
+      "Rodri": 0.29,
+      "Marc Bernal": 1.11
+    }
+  ]
+}

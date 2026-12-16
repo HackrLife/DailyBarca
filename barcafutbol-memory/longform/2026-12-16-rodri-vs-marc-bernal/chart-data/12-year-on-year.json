@@ -1,0 +1,124 @@
+{
+  "chart": "year on year",
+  "source": "data.json:players.*.seasons (LaLiga 25/26, Premier League 25/26 (Man City), LaLiga 26/27)",
+  "yoy": {
+    "Marc Bernal": [
+      {
+        "metric": "Accurate passes",
+        "old": 61.47,
+        "new": 62.53,
+        "delta": 1.06
+      },
+      {
+        "metric": "Pass accuracy %",
+        "old": 92.03,
+        "new": 90,
+        "delta": -2.03
+      },
+      {
+        "metric": "Final-third passes",
+        "old": 12.23,
+        "new": 13.58,
+        "delta": 1.35
+      },
+      {
+        "metric": "Ball recoveries",
+        "old": 3.28,
+        "new": 4.89,
+        "delta": 1.61
+      },
+      {
+        "metric": "Tackles",
+        "old": 2.94,
+        "new": 3.32,
+        "delta": 0.38
+      },
+      {
+        "metric": "Interceptions",
+        "old": 1.36,
+        "new": 0.79,
+        "delta": -0.57
+      },
+      {
+        "metric": "Duels won %",
+        "old": 55.26,
+        "new": 58.67,
+        "delta": 3.41
+      },
+      {
+        "metric": "Aerial duels won %",
+        "old": 48.39,
+        "new": 60,
+        "delta": 11.61
+      },
+      {
+        "metric": "Possession lost",
+        "old": 7.92,
+        "new": 8.84,
+        "delta": 0.92
+      }
+    ],
+    "Rodri": [
+      {
+        "metric": "Accurate passes",
+        "old": 86.73,
+        "new": 106.89,
+        "delta": 20.16
+      },
+      {
+        "metric": "Pass accuracy %",
+        "old": 90.11,
+        "new": 95.0,
+        "delta": 4.89
+      },
+      {
+        "metric": "Final-third passes",
+        "old": 20.22,
+        "new": 25.34,
+        "delta": 5.12
+      },
+      {
+        "metric": "Ball recoveries",
+        "old": 6.36,
+        "new": 6.5,
+        "delta": 0.14
+      },
+      {
+        "metric": "Tackles",
+        "old": 2.44,
+        "new": 2.72,
+        "delta": 0.28
+      },
+      {
+        "metric": "Interceptions",
+        "old": 0.83,
+        "new": 1.26,
+        "delta": 0.43
+      },
+      {
+        "metric": "Duels won %",
+        "old": 66.67,
+        "new": 69.86,
+        "delta": 3.19
+      },
+      {
+        "metric": "Aerial duels won %",
+        "old": 78,
+        "new": 78.57,
+        "delta": 0.57
+      },
+      {
+        "metric": "Possession lost",
+        "old": 12.08,
+        "new": 7.09,
+        "delta": -4.99
+      }
+    ],
+    "minutes": {
+      "Marc Bernal LaLiga 25/26": 795,
+      "Marc Bernal LaLiga 26/27": 570,
+      "Rodri PL 25/26": 1513,
+      "Rodri LaLiga 26/27": 927
+    }
+  }
+}

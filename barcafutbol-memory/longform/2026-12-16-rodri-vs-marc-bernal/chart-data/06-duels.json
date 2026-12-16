@@ -1,0 +1,41 @@
+{
+  "chart": "paired bars",
+  "source": "data.json:players.*.seasons['LaLiga 26/27']",
+  "rows": [
+    {
+      "metric": "Duels won",
+      "Rodri": 4.95,
+      "Marc Bernal": 6.95
+    },
+    {
+      "metric": "Duels won %",
+      "Rodri": 69.86,
+      "Marc Bernal": 58.67
+    },
+    {
+      "metric": "Ground duels won %",
+      "Rodri": 67.8,
+      "Marc Bernal": 58.33
+    },
+    {
+      "metric": "Aerial duels won",
+      "Rodri": 1.07,
+      "Marc Bernal": 1.42
+    },
+    {
+      "metric": "Aerial duels won %",
+      "Rodri": 78.57,
+      "Marc Bernal": 60
+    },
+    {
+      "metric": "Dribbled past",
+      "Rodri": 0.49,
+      "Marc Bernal": 1.42
+    },
+    {
+      "metric": "Fouls committed",
+      "Rodri": 0.87,
+      "Marc Bernal": 2.05
+    }
+  ]
+}

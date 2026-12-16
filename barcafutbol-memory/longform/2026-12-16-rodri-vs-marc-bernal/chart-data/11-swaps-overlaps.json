@@ -1,0 +1,192 @@
+{
+  "chart": "stacked bars",
+  "formula": "max(0, rodri_min + bernal_min - 90); ignores stoppage time; replaced by event times where incidents exist",
+  "rows": [
+    {
+      "label": "Athletic (h) 27 Aug",
+      "eventId": 16421059,
+      "rodri_min": 27,
+      "bernal_min": 63,
+      "together_est": 0,
+      "rodri_alone": 27,
+      "bernal_alone": 63,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Rayo (h) 31 Aug",
+      "eventId": 16416295,
+      "rodri_min": 26,
+      "bernal_min": 64,
+      "together_est": 0,
+      "rodri_alone": 26,
+      "bernal_alone": 64,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Valencia (a) 6 Sep",
+      "eventId": 16416325,
+      "rodri_min": 62,
+      "bernal_min": 28,
+      "together_est": 0,
+      "rodri_alone": 62,
+      "bernal_alone": 28,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Feyenoord (h) 9 Sep",
+      "eventId": 16938784,
+      "rodri_min": 83,
+      "bernal_min": 27,
+      "together_est": 20,
+      "rodri_alone": 63,
+      "bernal_alone": 7,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Levante (a) 13 Sep",
+      "eventId": 16416329,
+      "rodri_min": 90,
+      "bernal_min": 24,
+      "together_est": 24,
+      "rodri_alone": 66,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Racing (h) 16 Sep",
+      "eventId": 16416346,
+      "rodri_min": 61,
+      "bernal_min": 29,
+      "together_est": 0,
+      "rodri_alone": 61,
+      "bernal_alone": 29,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Sevilla (a) 19 Sep",
+      "eventId": 16416349,
+      "rodri_min": 90,
+      "bernal_min": 10,
+      "together_est": 10,
+      "rodri_alone": 80,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Getafe (h) 10 Oct",
+      "eventId": 16421060,
+      "rodri_min": 71,
+      "bernal_min": 19,
+      "together_est": 0,
+      "rodri_alone": 71,
+      "bernal_alone": 19,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Galatasaray (a) 13 Oct",
+      "eventId": 16938979,
+      "rodri_min": 90,
+      "bernal_min": 17,
+      "together_est": 17,
+      "rodri_alone": 73,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "PSG (a) 20 Oct",
+      "eventId": 16938793,
+      "rodri_min": 30,
+      "bernal_min": 60,
+      "together_est": 0,
+      "rodri_alone": 30,
+      "bernal_alone": 60,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Alavés (h) 31 Oct",
+      "eventId": 16421091,
+      "rodri_min": 90,
+      "bernal_min": 45,
+      "together_est": 45,
+      "rodri_alone": 45,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": true
+    },
+    {
+      "label": "Aston Villa (h) 3 Nov",
+      "eventId": 16938783,
+      "rodri_min": 45,
+      "bernal_min": 45,
+      "together_est": 0,
+      "rodri_alone": 45,
+      "bernal_alone": 45,
+      "kind": "swap",
+      "confirmed_by_incidents": false
+    },
+    {
+      "label": "Man City (h) 8 Dec",
+      "eventId": 16938782,
+      "rodri_min": 90,
+      "bernal_min": 20,
+      "together_est": 20,
+      "rodri_alone": 70,
+      "bernal_alone": 0,
+      "kind": "overlap",
+      "confirmed_by_incidents": true
+    },
+    {
+      "label": "Málaga (a) 12 Dec",
+      "eventId": 16462535,
+      "rodri_min": 45,
+      "bernal_min": 45,
+      "together_est": 0,
+      "rodri_alone": 45,
+      "bernal_alone": 45,
+      "kind": "swap",
+      "confirmed_by_incidents": true
+    }
+  ],
+  "incident_confirmations": {
+    "16421091": {
+      "file": "../2026-12-09-fermin-lopez-profile/raw/match-16421091-incidents.json",
+      "subs": [
+        [
+          46,
+          "Marc Bernal",
+          "Pedri"
+        ]
+      ]
+    },
+    "16938782": {
+      "file": "../../matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/incidents.json",
+      "subs": [
+        [
+          70,
+          "Marc Bernal",
+          "Anthony Gordon"
+        ]
+      ]
+    },
+    "16462535": {
+      "file": "../../matches/2026-27/2026-12-12_malaga-vs-barcelona_16462535/raw/review/statistics-incidents-lineups.json",
+      "subs": [
+        [
+          46,
+          "Marc Bernal",
+          "Rodri"
+        ]
+      ]
+    }
+  }
+}
