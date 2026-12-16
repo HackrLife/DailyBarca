@@ -1,0 +1,2236 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:27:07.650962+00:00",
+  "source_pool": 50,
+  "articles_kept": 251,
+  "clusters": 198,
+  "failed_sources": [
+    "UEFA – Barcelona",
+    "LaLiga – Barcelona",
+    "Reuters",
+    "Associated Press",
+    "BBC Sport",
+    "ESPN",
+    "Sky Sports",
+    "CBS Sports",
+    "FOX Sports",
+    "The Independent",
+    "Goal",
+    "Football España",
+    "Get Spanish Football News",
+    "Barça News Network",
+    "SPORT",
+    "Esport3",
+    "RAC1",
+    "Cadena SER",
+    "AS",
+    "Relevo",
+    "El Periódico",
+    "El Nacional",
+    "Món Esport",
+    "Onda Cero",
+    "COPE",
+    "FotMob",
+    "Sofascore",
+    "FBref",
+    "WhoScored",
+    "Transfermarkt",
+    "OneFootball",
+    "LiveScore",
+    "Opta Analyst"
+  ],
+  "stories": [
+    {
+      "headline": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey matchBarcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+      "summary": "Fans throw stones and break windows as bus travels to stadium Spanish champions shrug off trouble to win 3-0 and advance Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottles at the bus as it made its way to the stadium. Video footage showed Barcelona’s bus being given a police escort to Zarago",
+      "source_count": 5,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-matchhttps://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/real-zaragoza-vs-barcelona-predictions-copa-del-rey-12-15-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Bleacher Report",
+          "url": "https://getfootballnewsspain.com/barcelonas-team-bus-attacked-in-zaragoza/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140906/real-zaragoza-barcelona-copa-del-rey-team-news-match-preview-lineups-prediction",
+          "tier": "specialist"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/real-zaragoza-vs-barcelona-copa-del-rey-preview-predictions-team-news-and-tv-info",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona bus attacked by Real Zaragoza fans on way to Copa del Rey matchBarcelona bus attacked by Real Zaragoza fans on way to Copa del Rey match",
+          "url": "https://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-matchhttps://www.theguardian.com/football/2026/dec/15/barcelona-bus-attacked-by-real-zaragoza-fans-on-way-to-copa-del-rey-match",
+          "summary": "Fans throw stones and break windows as bus travels to stadium Spanish champions shrug off trouble to win 3-0 and advance Barcelona’s team bus was attacked before their Copa del Rey last 32 game away to Real Zaragoza on Tuesday, with rival fans smashing windows by pelting bottles at the bus as it made its way to the stadium. Video footage showed Barcelona’s bus being given a police escort to Zarago",
+          "published": "Tue, 15 Dec 2026 23:32:39 GMTTue, 15 Dec 2026 23:32:39 GMT"
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Zaragoza vs. Barcelona Predictions: David and Goliath Battle in Copa del Rey",
+          "url": "https://www.si.com/soccer/real-zaragoza-vs-barcelona-predictions-copa-del-rey-12-15-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "getfootballnewsspain.com • 2h Team Bus Attacked 🚌 Fans in Zaragoza targeted Barcelona's bus before Copa match",
+          "url": "https://getfootballnewsspain.com/barcelonas-team-bus-attacked-in-zaragoza/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Zaragoza vs Barcelona, Copa del Rey: Team News, Match PreviewReal Zaragoza vs Barcelona, Copa del Rey: Team News, Match Preview",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140906/real-zaragoza-barcelona-copa-del-rey-team-news-match-preview-lineups-prediction",
+          "summary": "Real Zaragoza (Primera RFEF) vs FC Barcelona (La Liga) Competition/Round: 2026-27 Copa del Rey, Round of 32 Barcelona Outs & Doubts: Pedri, Lamine Yamal, Xavi Espart, Andreas Christensen, Roony Bardghji, Frenkie de Jong (out) Zaragoza Outs & Doubts: Ander Herrera (doubt) Date/Time: Tuesday, December 15, 2026, 9pm CET/WAT (Barcelona & Nigeria), 8pm GMT (UK), 3pm ET, […]Real Zaragoza (Primera RFEF) ",
+          "published": "2026-12-14T23:00:00-05:002026-12-14T23:00:00-05:00"
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Zaragoza vs Barcelona: Copa del Rey preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/real-zaragoza-vs-barcelona-copa-del-rey-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona Player Ratings vs. Zaragoza: Rotated Catalans Cruise in Copa del Rey Debut",
+      "summary": "Barcelona Player Ratings vs. Zaragoza: Rotated Catalans Cruise in Copa del Rey Debut",
+      "source_count": 4,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-zaragoza-catalans-cruise-copa-del-rey-12-15-26",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-zaragoza-catalans-cruise-copa-del-rey-12-15-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/cancelo-9-jesus-9-real-zaragoza-0-3-barcelona-player-ratings/",
+          "tier": "specialist"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140962/real-zaragoza-barcelona-copa-del-rey-final-score-match-report-recap-reactions",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Player Ratings vs. Zaragoza: Rotated Catalans Cruise in Copa del Rey Debut",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-zaragoza-catalans-cruise-copa-del-rey-12-15-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Player Ratings vs. Zaragoza: Rotated Catalans Cruise in Copa del Rey Debut",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-zaragoza-catalans-cruise-copa-del-rey-12-15-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Cancelo 9, Jesus 9 | Real Zaragoza 0-3 Barcelona: Player Ratings",
+          "url": "https://barcauniversal.com/cancelo-9-jesus-9-real-zaragoza-0-3-barcelona-player-ratings/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Zaragoza 0-3 Barcelona: Gabriel Jesus, João Cancelo lead Barça to Copa del Rey Round of 16Real Zaragoza 0-3 Barcelona: Gabriel Jesus, João Cancelo lead Barça to Copa del Rey Round of 16",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140962/real-zaragoza-barcelona-copa-del-rey-final-score-match-report-recap-reactions",
+          "summary": "Barcelona have made a successful start to their new Spanish Cup journey and are through to the Last 16 of this season’s Copa del Rey thanks to a 3-0 win away to third tier Real Zaragoza at the Ibercaja Stadium on a cold Tuesday night. The Catalans did their homework in the first half with […]Barcelona have made a successful start to their new Spanish Cup journey and are through to the Last 16 of t",
+          "published": "2026-12-15T16:53:56-05:002026-12-15T16:53:56-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Transfer Rumors: Yamal Threatens Barcelona Exit; Real Madrid’s Haaland Agreement",
+      "summary": "Transfer Rumors: Yamal Threatens Barcelona Exit; Real Madrid’s Haaland Agreement",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/transfer-rumors-yamal-threatens-barcelona-exit-real-madrid-haaland-agreement",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/transfer-rumors-yamal-threatens-barcelona-exit-real-madrid-haaland-agreement",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Yamal Threatens Barcelona Exit; Real Madrid’s Haaland Agreement",
+          "url": "https://www.si.com/soccer/transfer-rumors-yamal-threatens-barcelona-exit-real-madrid-haaland-agreement",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Van Dijk Offered Barcelona Switch; Real Madrid’s Drastic Haaland Plan",
+          "url": "https://www.si.com/soccer/transfer-rumors-van-dijk-offered-barcelona-switch-real-madrid-drastic-haaland-plan",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Yamal Threatens Barcelona Exit; Real Madrid’s Haaland Agreement",
+          "url": "https://www.si.com/soccer/transfer-rumors-yamal-threatens-barcelona-exit-real-madrid-haaland-agreement",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Van Dijk Offered Barcelona Switch; Real Madrid’s Drastic Haaland Plan",
+          "url": "https://www.si.com/soccer/transfer-rumors-van-dijk-offered-barcelona-switch-real-madrid-drastic-haaland-plan",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Three talking points from Real Zaragoza 0-3 Barcelona as Joao Cancelo inspires big win www.barcablaugranes.com 4m",
+      "summary": "Bleacher Report Three talking points from Real Zaragoza 0-3 Barcelona as Joao Cancelo inspires big win www.barcablaugranes.com 4m",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140987/three-talking-points-real-zaragoza-joao-cancelo?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141036/hansi-flick-joao-cancelo-red-card-starting-joan-garcia",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Three talking points from Real Zaragoza 0-3 Barcelona as Joao Cancelo inspires big win www.barcablaugranes.com 4m",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/140987/three-talking-points-real-zaragoza-joao-cancelo?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Alejandro Balde speaks out on his Barcelona future after Real Zaragoza win www.barcablaugranes.com 5m",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141047/alejandro-balde-speaks-out-future-after-real-zaragoza-win?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report ‘He’s apologized’ - Hansi Flick talks Joao Cancelo’s red card and starting Joan Garcia for Barcelona vs Real Zaragoza www.barcablaugranes.com 5m",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141036/hansi-flick-joao-cancelo-red-card-starting-joan-garcia?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "‘He’s apologized’ – Hansi Flick talks Joao Cancelo’s red card and starting Joan Garcia for Barcelona vs Real Zaragoza‘He’s apologized’ – Hansi Flick talks Joao Cancelo’s red card and starting Joan Garcia for Barcelona vs Real Zaragoza",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141036/hansi-flick-joao-cancelo-red-card-starting-joan-garcia",
+          "summary": "Hansi Flick revealed that Joao Cancelo apologized for his red card during Tuesday’s Copa del Rey win over Real Zaragoza. The Portugal international had set up all three of Barcelona’s goals in the victory but was sent off in the second half for a gesture aimed at the referee. Flick was quizzed on the situation […]Hansi Flick revealed that Joao Cancelo apologized for his red card during Tuesday’s C",
+          "published": "2026-12-15T17:45:00-05:002026-12-15T17:45:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Why Erling Haaland’s Barcelona Transfer Is Almost ‘Impossible’",
+      "summary": "Why Erling Haaland’s Barcelona Transfer Is Almost ‘Impossible’",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/why-erling-haaland-barcelona-transfer-almost-impossible",
+          "tier": "volume"
+        },
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/erling-haaland-transfer-guardiola-barcelona-accepts-man-city-relegation",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Why Erling Haaland’s Barcelona Transfer Is Almost ‘Impossible’",
+          "url": "https://www.si.com/soccer/why-erling-haaland-barcelona-transfer-almost-impossible",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Erling Haaland transfer: Guardiola ensures Barcelona move after he ‘accepts Man City relegation’",
+          "url": "https://www.football365.com/news/erling-haaland-transfer-guardiola-barcelona-accepts-man-city-relegation",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Erling Haaland agrees Barcelona transfer as Man City exodus begins – report",
+          "url": "https://www.football365.com/news/erling-haaland-agrees-barcelona-transfer-man-city-exodus-begins",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 6h Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live Updates Join us for Barcelona’s first Copa del Rey adventure of the season!",
+      "summary": "www.barcablaugranes.com • 6h Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live Updates Join us for Barcelona’s first Copa del Rey adventure of the season!",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140887/real-zaragoza-barcelona-live-stream-lineups-kickoff-time-tv-channel-how-to-watch-copa-del-rey-online?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140887/real-zaragoza-barcelona-live-stream-lineups-kickoff-time-tv-channel-how-to-watch-copa-del-rey-online",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 6h Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live Updates Join us for Barcelona’s first Copa del Rey adventure of the season!",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140887/real-zaragoza-barcelona-live-stream-lineups-kickoff-time-tv-channel-how-to-watch-copa-del-rey-online?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 20h Real Zaragoza vs Barcelona, Copa del Rey: Preview A new Cup journey begins",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140906/real-zaragoza-barcelona-copa-del-rey-team-news-match-preview-lineups-prediction?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live UpdatesReal Zaragoza vs Barcelona, Copa del Rey: Match Thread, Live Updates",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140887/real-zaragoza-barcelona-live-stream-lineups-kickoff-time-tv-channel-how-to-watch-copa-del-rey-online",
+          "summary": "WELCOME TO THE IBERCAJA STADIUM!!! The cozy home of Real Zaragoza is the site of a Copa del Rey Round of 32 clash between the hosts from the third tier and La Liga leaders Barcelona, who look for a winning start to their new Spanish Cup journey. This should be fun, and you’re welcome to […]WELCOME TO THE IBERCAJA STADIUM!!! The cozy home of Real Zaragoza is the site of a Copa del Rey Round of 32 c",
+          "published": "2026-12-15T14:01:54-05:002026-12-15T14:01:54-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Three talking points ahead of Real Zaragoza vs Barcelona | Copa del Rey Round of 32",
+      "summary": "Three talking points ahead of Real Zaragoza vs Barcelona | Copa del Rey Round of 32",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-real-zaragoza-vs-barcelona-copa-del-rey-round-of-32/",
+          "tier": "specialist"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140936/real-zaragoza-barcelona-copa-del-rey-team-news-squad-list",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Three talking points ahead of Real Zaragoza vs Barcelona | Copa del Rey Round of 32",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-real-zaragoza-vs-barcelona-copa-del-rey-round-of-32/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "FC Barcelona announce squad for Copa del Rey Round of 32 match against Real ZaragozaFC Barcelona announce squad for Copa del Rey Round of 32 match against Real Zaragoza",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140936/real-zaragoza-barcelona-copa-del-rey-team-news-squad-list",
+          "summary": "The next Barcelona match is upon us! The Blaugrana begin their Copa del Rey journey with a Round of 32 clash away to Real Zaragoza, and Hansi Flick has called up the following 22 players for Tuesday’s clash: Goalkeepers: Joan Garcia, Wojciech Szczesny, Dominik Livakovic Defenders: João Cancelo, Alejandro Balde, Pau Cubarsí, Gerard Martín, Jules […]The next Barcelona match is upon us! The Blaugrana",
+          "published": "2026-12-15T06:24:37-05:002026-12-15T06:24:37-05:00"
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "FC Barcelona News: 15 December 2026; All set for Copa del Rey debut against Real ZaragozaFC Barcelona News: 15 December 2026; All set for Copa del Rey debut against Real Zaragoza",
+          "url": "https://www.barcablaugranes.com/barcelona-news/140923/fc-barcelona-news-15-december-2026-all-set-for-copa-del-rey-debut-against-real-zaragoza",
+          "summary": "Xavi Espart returns to training – FC BarcelonaIn Monday’s session ahead of Barça’s Copa del Rey debut against Zaragoza, the La Masia product joins his teammates. Hansi Flick: ‘Zaragoza are full of confidence and it’s going to be a tough game’ – FC BarcelonaCoach warns of the difficulty of the Cup tie and stresses the […]Xavi Espart returns to training – FC BarcelonaIn Monday’s session ahead of Bar",
+          "published": "2026-12-15T05:00:00-05:002026-12-15T05:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona President Makes Bold Pau Cubarsi Declaration After 2026 Golden Boy Win",
+      "summary": "Barcelona President Makes Bold Pau Cubarsi Declaration After 2026 Golden Boy Win",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/barcelona-president-bold-pau-cubarsi-declaration-2026-golden-boy-win",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-president-bold-pau-cubarsi-declaration-2026-golden-boy-win",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona President Makes Bold Pau Cubarsi Declaration After 2026 Golden Boy Win",
+          "url": "https://www.si.com/soccer/barcelona-president-bold-pau-cubarsi-declaration-2026-golden-boy-win",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona President Makes Bold Pau Cubarsi Declaration After 2026 Golden Boy Win",
+          "url": "https://www.si.com/soccer/barcelona-president-bold-pau-cubarsi-declaration-2026-golden-boy-win",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Lamine Yamal Backed to Become Next Cristiano Ronaldo",
+      "summary": "Lamine Yamal Backed to Become Next Cristiano Ronaldo",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/lamine-yamal-backed-next-cristiano-ronaldo",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/lamine-yamal-backed-next-cristiano-ronaldo",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Lamine Yamal Backed to Become Next Cristiano Ronaldo",
+          "url": "https://www.si.com/soccer/lamine-yamal-backed-next-cristiano-ronaldo",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Lamine Yamal Backed to Become Next Cristiano Ronaldo",
+          "url": "https://www.si.com/soccer/lamine-yamal-backed-next-cristiano-ronaldo",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "‘Some Clubs’—Alejandro Balde’s Agent Offers Clarity on Uncertain Barcelona Situation",
+      "summary": "‘Some Clubs’—Alejandro Balde’s Agent Offers Clarity on Uncertain Barcelona Situation",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/alejandro-balde-agent-offers-clarity-uncertain-barcelona-situation",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/alejandro-balde-agent-offers-clarity-uncertain-barcelona-situation",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Some Clubs’—Alejandro Balde’s Agent Offers Clarity on Uncertain Barcelona Situation",
+          "url": "https://www.si.com/soccer/alejandro-balde-agent-offers-clarity-uncertain-barcelona-situation",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Some Clubs’—Alejandro Balde’s Agent Offers Clarity on Uncertain Barcelona Situation",
+          "url": "https://www.si.com/soccer/alejandro-balde-agent-offers-clarity-uncertain-barcelona-situation",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona Predicted Lineup vs. Real Zaragoza: Debuts on the Cards in Cup Clash",
+      "summary": "Barcelona Predicted Lineup vs. Real Zaragoza: Debuts on the Cards in Cup Clash",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-predicted-lineup-vs-real-zaragoza-12-15-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/confirmed-barcelona-starting-lineup-against-real-zaragoza-copa-del-rey/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Predicted Lineup vs. Real Zaragoza: Debuts on the Cards in Cup Clash",
+          "url": "https://www.si.com/soccer/barcelona-predicted-lineup-vs-real-zaragoza-12-15-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Confirmed: Barcelona starting lineup against Real Zaragoza | Copa del Rey",
+          "url": "https://barcauniversal.com/confirmed-barcelona-starting-lineup-against-real-zaragoza-copa-del-rey/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona Player Ratings vs. Malaga: Catalans Send Emphatic Message to Real Madrid",
+      "summary": "Barcelona Player Ratings vs. Malaga: Catalans Send Emphatic Message to Real Madrid",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-malaga-12-12-26",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/fermin-9-5-rodri-9-malaga-0-6-barcelona-player-ratings/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Player Ratings vs. Malaga: Catalans Send Emphatic Message to Real Madrid",
+          "url": "https://www.si.com/soccer/barcelona-player-ratings-vs-malaga-12-12-26",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Fermin 9.5, Rodri 9 | Malaga 0-6 Barcelona: Player Ratings",
+          "url": "https://barcauniversal.com/fermin-9-5-rodri-9-malaga-0-6-barcelona-player-ratings/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 1h Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza A curious decision.",
+      "summary": "www.barcablaugranes.com • 1h Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza A curious decision.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141002/why-joao-cancelo-was-sent-off-for-barcelona-vs-real-zaragoza?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141002/why-joao-cancelo-was-sent-off-for-barcelona-vs-real-zaragoza",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 1h Why Joao Cancelo was sent off for Barcelona vs Real Zaragoza A curious decision.",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141002/why-joao-cancelo-was-sent-off-for-barcelona-vs-real-zaragoza?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Why Joao Cancelo was sent off for Barcelona vs Real ZaragozaWhy Joao Cancelo was sent off for Barcelona vs Real Zaragoza",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/141002/why-joao-cancelo-was-sent-off-for-barcelona-vs-real-zaragoza",
+          "summary": "Joao Cancelo had an eventful night for Barcelona during Tuesday’s Copa del Rey win over Real Zaragoza. The Portugal international played as a left winger and bagged three assists for Hansi Flick’s side. However, Cancelo didn’t finish the match as he was shown a straight red card on 66 minutes for a gesture aimed at […]Joao Cancelo had an eventful night for Barcelona during Tuesday’s Copa del Rey w",
+          "published": "2026-12-15T17:20:06-05:002026-12-15T17:20:06-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 7h Gossip: Barcelona meet with Erling Haaland’s agent as Man City star ponders future Could he really be set to leave?",
+      "summary": "www.barcablaugranes.com • 7h Gossip: Barcelona meet with Erling Haaland’s agent as Man City star ponders future Could he really be set to leave?",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/140966/erling-haalands-agent-as-man-city-star-ponders-future?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/140966/erling-haalands-agent-as-man-city-star-ponders-future",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 7h Gossip: Barcelona meet with Erling Haaland’s agent as Man City star ponders future Could he really be set to leave?",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/140966/erling-haalands-agent-as-man-city-star-ponders-future?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Gossip: Barcelona meet with Erling Haaland’s agent as Man City star ponders futureGossip: Barcelona meet with Erling Haaland’s agent as Man City star ponders future",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/140966/erling-haalands-agent-as-man-city-star-ponders-future",
+          "summary": "Erling Haaland’s future remains the subject of speculation with new updates claiming his camp have been in contact with Barcelona about a future transfer. The Manchester City striker is being tipped to leave the Etihad in the summer if the Cityzens are hit with a hefty sanction for breaking over 100 financial fair play rules. […]Erling Haaland’s future remains the subject of speculation with new u",
+          "published": "2026-12-15T11:00:00-05:002026-12-15T11:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 16h ‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie Tuesday’s opponents are in good form.",
+      "summary": "www.barcablaugranes.com • 16h ‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie Tuesday’s opponents are in good form.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 16h ‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie Tuesday’s opponents are in good form.",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "‘We can give them a scare’ – Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie‘We can give them a scare’ – Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie",
+          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie",
+          "summary": "Real Zaragoza defender Diego González says his team can give Barcelona a “scare” in Tuesday’s Copa del Rey clash with Hansi Flick’s side. Barcelona start their campaign again the third tier side who are in great form and currently top of the standings after 16 games of the season played. González says he’s expecting a […]Real Zaragoza defender Diego González says his team can give Barcelona a “sca",
+          "published": "2026-12-15T02:00:00-05:002026-12-15T02:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos",
+      "summary": "Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004261660/real-zaragoza-barcelona-directo-copa-rey-futbol.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004261660/real-zaragoza-barcelona-directo-copa-rey-futbol.html",
+          "tier": "local"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261215/11709314/zaragoza-barcelona-copa-del-rey-partido-futbol-hoy-en-directo.htmlhttps://www.lavanguardia.com/deportes/futbol/20261215/11709314/zaragoza-barcelona-copa-del-rey-partido-futbol-hoy-en-directo.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos Real Zaragoza - Barcelona: resultado, resumen y marcador | Copa del Rey de fútbol: dieciseisavos",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004261660/real-zaragoza-barcelona-directo-copa-rey-futbol.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004261660/real-zaragoza-barcelona-directo-copa-rey-futbol.html",
+          "summary": "",
+          "published": "15 Dec 2026 22:54:14 +010015 Dec 2026 22:54:14 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Zaragoza 0-3 Barcelona, en directo | Resultado, goles, declaraciones y la última hora del partido de la Copa del Rey Zaragoza 0-3 Barcelona, en directo | Resultado, goles, declaraciones y la última hora del partido de la Copa del Rey",
+          "url": "https://www.lavanguardia.com/deportes/futbol/20261215/11709314/zaragoza-barcelona-copa-del-rey-partido-futbol-hoy-en-directo.htmlhttps://www.lavanguardia.com/deportes/futbol/20261215/11709314/zaragoza-barcelona-copa-del-rey-partido-futbol-hoy-en-directo.html",
+          "summary": "Revive el directo del Zaragoza 0-3 Barcelona, correspondiente a los 1/16 de final de la Copa del Rey Revive el directo del Zaragoza 0-3 Barcelona, correspondiente a los 1/16 de final de la Copa del Rey",
+          "published": "15 Dec 2026 19:31:34 +010015 Dec 2026 19:31:34 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "BARÇABARÇA",
+      "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+          "published": "Tue, 06 Oct 2026 11:11:22 +0200Tue, 06 Oct 2026 11:11:22 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.html",
+          "summary": "Ha jugado los cuatro partidos y ha marcado dos golazosHa jugado los cuatro partidos y ha marcado dos golazos",
+          "published": "Mon, 05 Oct 2026 19:42:58 +0200Mon, 05 Oct 2026 19:42:58 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.html",
+          "summary": "El artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp NouEl artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp Nou",
+          "published": "Mon, 05 Oct 2026 17:43:42 +0200Mon, 05 Oct 2026 17:43:42 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.html",
+          "summary": "Tiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecuciónTiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecución",
+          "published": "Mon, 05 Oct 2026 16:00:31 +0200Mon, 05 Oct 2026 16:00:31 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.html",
+          "summary": "El menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoríaEl menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoría",
+          "published": "Mon, 05 Oct 2026 14:22:20 +0200Mon, 05 Oct 2026 14:22:20 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.html",
+          "summary": "Los no internacionales han tenido nueve días de descansoLos no internacionales han tenido nueve días de descanso",
+          "published": "Mon, 05 Oct 2026 11:48:13 +0200Mon, 05 Oct 2026 11:48:13 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.html",
+          "summary": "Los jugadores no internacionales disfrutaron de nueve días de descansoLos jugadores no internacionales disfrutaron de nueve días de descanso",
+          "published": "Sun, 04 Oct 2026 17:46:34 +0200Sun, 04 Oct 2026 17:46:34 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.html",
+          "summary": "Los culés, el equipo con mejor porcentaje realizador de las grandes ligasLos culés, el equipo con mejor porcentaje realizador de las grandes ligas",
+          "published": "Sun, 04 Oct 2026 16:48:34 +0200Sun, 04 Oct 2026 16:48:34 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "El 1x1 del Zaragoza ante el Barça El 1x1 del Zaragoza ante el Barça",
+      "summary": "Anartz Peña Invisible Anartz Peña Invisible",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263595/1x1-zaragoza-barca.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263595/1x1-zaragoza-barca.html",
+          "tier": "local"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "El 1x1 del Zaragoza ante el Barça El 1x1 del Zaragoza ante el Barça",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263595/1x1-zaragoza-barca.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263595/1x1-zaragoza-barca.html",
+          "summary": "Anartz Peña Invisible Anartz Peña Invisible",
+          "published": "15 Dec 2026 23:24:53 +010015 Dec 2026 23:24:53 +0100"
+        },
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "El 1x1 del Barça ante el Zaragoza El 1x1 del Barça ante el Zaragoza",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263543/1x1-barca-zaragoza.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263543/1x1-barca-zaragoza.html",
+          "summary": "",
+          "published": "15 Dec 2026 23:12:35 +010015 Dec 2026 23:12:35 +0100"
+        },
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "El Barça noquea a cabezazos a un orgulloso Zaragoza El Barça noquea a cabezazos a un orgulloso Zaragoza",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263541/zaragoza-barca.html",
+          "summary": "Tres goles de cabeza de Gabriel Jesus (2) y Karim Adeyemi después de tres asistencias maravillosas de Joao Cancelo le bastaron al Barça en Zaragoza (0-3) para clasificarse para los octavos de final de la Copa del Rey. Pese al entusiasmo de un equipo aragonés renacido e ilusionado con volver al fútbol profesional, la diferencia de categoría entre el líder de Primera División y el líder del Grupo 2 ",
+          "published": "15 Dec 2026 22:55:16 +010015 Dec 2026 22:55:16 +0100"
+        },
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "El 1x1 del Barça en Zaragoza al descanso El 1x1 del Barça en Zaragoza al descanso",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263550/1x1-barca-zaragoza-descanso.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263550/1x1-barca-zaragoza-descanso.html",
+          "summary": "Joan Garcia Inamovible Joan Garcia Inamovible",
+          "published": "15 Dec 2026 21:53:55 +010015 Dec 2026 21:53:55 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "FC BARCELONAFC BARCELONA",
+      "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+          "published": "Mon, 09 Jun 2025 20:07:06 +0200Mon, 09 Jun 2025 20:07:06 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.html",
+          "summary": "El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"",
+          "published": "Mon, 09 Jun 2025 18:51:43 +0200Mon, 09 Jun 2025 18:51:43 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.html",
+          "summary": "Se reunió con Ceferin para intentar mitigar el castigo por irregularidades financierasSe reunió con Ceferin para intentar mitigar el castigo por irregularidades financieras",
+          "published": "Mon, 09 Jun 2025 12:34:03 +0200Mon, 09 Jun 2025 12:34:03 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.html",
+          "summary": "Principio de acuerdo para la rescisión del contrato del futbolistaPrincipio de acuerdo para la rescisión del contrato del futbolista",
+          "published": "Mon, 09 Jun 2025 13:47:01 +0200Mon, 09 Jun 2025 13:47:01 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "Málaga vs Barcelona: La Liga preview, predictions, team news and TV info",
+      "summary": "Málaga vs Barcelona: La Liga preview, predictions, team news and TV info",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/malaga-vs-barcelona-la-liga-preview-predictions-team-news-and-tv-info",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Málaga vs Barcelona: La Liga preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/malaga-vs-barcelona-la-liga-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Man City: Champions League preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-man-city-champions-league-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Celta Vigo: La Liga preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-celta-vigo-la-liga-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Man Utd: Alejandro Balde to leave Barcelona in January on one condition as priority transfer chosen",
+      "summary": "Man Utd: Alejandro Balde to leave Barcelona in January on one condition as priority transfer chosen",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/man-utd-alejandro-balde-leave-barcelona-january-one-condition-priority-transfer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd: Alejandro Balde to leave Barcelona in January on one condition as priority transfer chosen",
+          "url": "https://www.football365.com/news/man-utd-alejandro-balde-leave-barcelona-january-one-condition-priority-transfer",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed",
+          "url": "https://www.football365.com/news/man-utd-barcelona-in-talks-alejandro-balde-transfer-fee-revealed",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Erling Haaland: Barcelona react to cost of signing Man City star as Spanish giants ‘crystal clear’ on transfer",
+      "summary": "Erling Haaland: Barcelona react to cost of signing Man City star as Spanish giants ‘crystal clear’ on transfer",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/erling-haaland-barcelona-react-cost-signing-man-city-star-crystal-clear-transfer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Erling Haaland: Barcelona react to cost of signing Man City star as Spanish giants ‘crystal clear’ on transfer",
+          "url": "https://www.football365.com/news/erling-haaland-barcelona-react-cost-signing-man-city-star-crystal-clear-transfer",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man City: Truths behind Haaland to Barcelona now ‘crystal clear’ after contact made",
+          "url": "https://www.football365.com/news/truths-behind-haaland-barcelona-move-now-crystal-clear-after-contact-made",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bernal, Farinas start in a 4-2-3-1: How Barcelona can line up against Real Zaragoza",
+      "summary": "Bernal, Farinas start in a 4-2-3-1: How Barcelona can line up against Real Zaragoza",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/bernal-farinas-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-real-zaragoza/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Bernal, Farinas start in a 4-2-3-1: How Barcelona can line up against Real Zaragoza",
+          "url": "https://barcauniversal.com/bernal-farinas-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-real-zaragoza/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Balde, Bernal start in a 4-3-3: How Barcelona can line up against Malaga",
+          "url": "https://barcauniversal.com/balde-bernal-start-in-a-4-3-3-how-barcelona-can-line-up-against-malaga/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Man City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & PredictionsMan City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & Predictions",
+      "summary": "On episode 882, Dan is joined by Crunk from Shades of Blue ahead of Tuesday’s Champions League match-up with Manchester City. They talk about the threat of Erling Haaland, the highs and lows of the post-Guardiola era, and line-up predictions based on all the Barcelona absences. Check out the Euskobarça feature on Patreon! New Store! […] The post Man City Cometh | Barcelona vs. City Preview | Tacti",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BarçaBlog",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Man City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & PredictionsMan City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "summary": "On episode 882, Dan is joined by Crunk from Shades of Blue ahead of Tuesday’s Champions League match-up with Manchester City. They talk about the threat of Erling Haaland, the highs and lows of the post-Guardiola era, and line-up predictions based on all the Barcelona absences. Check out the Euskobarça feature on Patreon! New Store! […] The post Man City Cometh | Barcelona vs. City Preview | Tacti",
+          "published": "Mon, 07 Dec 2026 21:20:08 +0000Mon, 07 Dec 2026 21:20:08 +0000"
+        },
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & PredictionsRound Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions",
+          "summary": "On episode 878, Dan is joined again by Jeremy Beren ahead of Wednesday’s match-up with Atlético Madrid. They talk about the return of Cuti Romero, the handling of Pablo Barrios, and some thoughts about the U-17 World Cup. New Store! – HERE Join the Discord server! The post Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions appeared first on BarcaBlog . On",
+          "published": "Tue, 01 Dec 2026 05:04:03 +0000Tue, 01 Dec 2026 05:04:03 +0000"
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "summary": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona Noticias",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "FC Barcelona – Athletic Club: Todo listo en el Camp Nou para un choque de altura",
+          "url": "https://www.fcbarcelonanoticias.com/fc-barcelona-athletic-club-todo-listo-en-el-camp-nou-para-un-choque-de-altura/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "ticket-vip BARÇA BUSINESS External link",
+      "summary": "ticket-vip BARÇA BUSINESS External link",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "ticket-vip BARÇA BUSINESS External link",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "summary": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Foundation The Official site of the Barça Foundation.",
+      "summary": "Barça Foundation The Official site of the Barça Foundation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Foundation The Official site of the Barça Foundation.",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "summary": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Innovation Hub The center for sports knowledge and innovation.",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "summary": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcamobile.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+          "url": "https://barcamobile.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Espai Barça The largest and most innovative sports and entertainment space",
+      "summary": "Espai Barça The largest and most innovative sports and entertainment space",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Espai Barça The largest and most innovative sports and entertainment space",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "summary": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://memorialfcbarcelona.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+          "url": "https://memorialfcbarcelona.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "summary": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "summary": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "summary": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "summary": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Players Find all the players that have played for Barça!",
+      "summary": "Barça Players Find all the players that have played for Barça!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Players Find all the players that have played for Barça!",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Rookies Barça's most special fans!",
+      "summary": "Barça Rookies Barça's most special fans!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Rookies Barça's most special fans!",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "FC Barcelona club badge HIGHLIGHTS | Málaga 0-6 FC Barcelona All the action from the La Liga clash at La Rosaleda First Team Published date 12 Dec 26",
+      "summary": "FC Barcelona club badge HIGHLIGHTS | Málaga 0-6 FC Barcelona All the action from the La Liga clash at La Rosaleda First Team Published date 12 Dec 26",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.youtube.com/watch?v=77pPhBety3o",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "FC Barcelona club badge HIGHLIGHTS | Málaga 0-6 FC Barcelona All the action from the La Liga clash at La Rosaleda First Team Published date 12 Dec 26",
+          "url": "https://www.youtube.com/watch?v=77pPhBety3o",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "How the Guardian ranked the 100 best female footballers in the world 2026How the Guardian ranked the 100 best female footballers in the world 2026",
+      "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremac",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "How the Guardian ranked the 100 best female footballers in the world 2026How the Guardian ranked the 100 best female footballers in the world 2026",
+          "url": "https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026https://www.theguardian.com/football/2026/dec/07/how-the-guardian-ranked-the-100-best-female-footballers-in-the-world-2026",
+          "summary": "This year’s voting panel includes the Chelsea head coach, Sonia Bompastor, as well as former players such as Ellen White and Aïssatou Tounkara among many others It is time for our ninth edition of the best female footballers in the world and our biggest ever panel of judges have been tasked with deciding this year’s top 100. After 12 months of unrelenting action which saw Barcelona regain supremac",
+          "published": "Mon, 07 Dec 2026 13:00:24 GMTMon, 07 Dec 2026 13:00:24 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "PSG ease to victory against Paris FC in a derby that does not yet really matterPSG ease to victory against Paris FC in a derby that does not yet really matter",
+      "summary": "Ligue 1 needs this rivalry to blossom but, as things stand, Luis Enrique can win it without picking his star players By Get French Football News Paris Saint-Germain were outplayed by Aston Villa in the Champions League last week but Luis Enrique did not seem troubled. They were also held by Roma, scored four goals against Barcelona and Manchester City, and hit Villarreal and Slovan Bratislava for ",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enriquehttps://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "PSG ease to victory against Paris FC in a derby that does not yet really matterPSG ease to victory against Paris FC in a derby that does not yet really matter",
+          "url": "https://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enriquehttps://www.theguardian.com/football/2026/dec/14/psg-paris-fc-derby-matter-ligue-1-luis-enrique",
+          "summary": "Ligue 1 needs this rivalry to blossom but, as things stand, Luis Enrique can win it without picking his star players By Get French Football News Paris Saint-Germain were outplayed by Aston Villa in the Champions League last week but Luis Enrique did not seem troubled. They were also held by Roma, scored four goals against Barcelona and Manchester City, and hit Villarreal and Slovan Bratislava for ",
+          "published": "Mon, 14 Dec 2026 13:39:50 GMTMon, 14 Dec 2026 13:39:50 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+      "summary": "Former Bosnia and Herzegovina international on how he led Hull’s remarkable revival from Championship strugglers to Premier League success story Nestled among the baubles, lights and typical Christmas decorations, a familiar face has been planted halfway up the tree in the reception at Hull City’s no-frills training ground. The paper cutout of Sergej Jakirovic is the handiwork of Alan, a genial se",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-cityhttps://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise‘I used to see these managers on TV. Now I’m having beers with Lampard’: Sergej Jakirovic on his unlikely rise",
+          "url": "https://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-cityhttps://www.theguardian.com/football/2026/dec/13/sergej-jakirovic-rise-hull-city",
+          "summary": "Former Bosnia and Herzegovina international on how he led Hull’s remarkable revival from Championship strugglers to Premier League success story Nestled among the baubles, lights and typical Christmas decorations, a familiar face has been planted halfway up the tree in the reception at Hull City’s no-frills training ground. The paper cutout of Sergej Jakirovic is the handiwork of Alan, a genial se",
+          "published": "Sun, 13 Dec 2026 08:00:03 GMTSun, 13 Dec 2026 08:00:03 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastropheChampions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+      "summary": "Raphinha was the difference for a shorthanded Barcelona against Manchester City, while Porto ended a 57-year wait with their win at Anfield A chastening week for the Premier League with no victories and three defeats. Reminders aplenty that La Liga’s giants are where Europe’s wizards and true stars remain. Continue reading... Raphinha was the difference for a shorthanded Barcelona against Manchest",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpoolhttps://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Champions League review: Mbappé magic, Turkish theatrics and Bayern’s catastropheChampions League review: Mbappé magic, Turkish theatrics and Bayern’s catastrophe",
+          "url": "https://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpoolhttps://www.theguardian.com/football/2026/dec/10/champions-league-review-kylian-mbappe-real-madrid-bayern-munich-porto-liverpool",
+          "summary": "Raphinha was the difference for a shorthanded Barcelona against Manchester City, while Porto ended a 57-year wait with their win at Anfield A chastening week for the Premier League with no victories and three defeats. Reminders aplenty that La Liga’s giants are where Europe’s wizards and true stars remain. Continue reading... Raphinha was the difference for a shorthanded Barcelona against Manchest",
+          "published": "Thu, 10 Dec 2026 14:30:29 GMTThu, 10 Dec 2026 14:30:29 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Seven Astonishing La Liga Records Barcelona Could Break This Season",
+      "summary": "Seven Astonishing La Liga Records Barcelona Could Break This Season",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/astonishing-la-liga-records-barcelona-break-season",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Seven Astonishing La Liga Records Barcelona Could Break This Season",
+          "url": "https://www.si.com/soccer/astonishing-la-liga-records-barcelona-break-season",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Real Madrid, Barcelona ‘Hear Starting Whistle’ to Begin Transfer Race for Spain World Cup Star",
+      "summary": "Real Madrid, Barcelona ‘Hear Starting Whistle’ to Begin Transfer Race for Spain World Cup Star",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/real-madrid-barcelona-starting-whistle-begin-transfer-race-spain-world-cup-star",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Real Madrid, Barcelona ‘Hear Starting Whistle’ to Begin Transfer Race for Spain World Cup Star",
+          "url": "https://www.si.com/soccer/real-madrid-barcelona-starting-whistle-begin-transfer-race-spain-world-cup-star",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "‘A Shame’—Barcelona President Makes Telling Revelation on Failed Lautaro Martinez Move",
+      "summary": "‘A Shame’—Barcelona President Makes Telling Revelation on Failed Lautaro Martinez Move",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-president-revelation-failed-lautaro-martinez-move",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘A Shame’—Barcelona President Makes Telling Revelation on Failed Lautaro Martinez Move",
+          "url": "https://www.si.com/soccer/barcelona-president-revelation-failed-lautaro-martinez-move",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "‘If We Sell’—Barcelona President Reveals Stance on Future Lamine Yamal Transfer After Record-Breaking Offer",
+      "summary": "‘If We Sell’—Barcelona President Reveals Stance on Future Lamine Yamal Transfer After Record-Breaking Offer",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-president-stance-future-lamine-yamal-transfer-record-breaking-offer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘If We Sell’—Barcelona President Reveals Stance on Future Lamine Yamal Transfer After Record-Breaking Offer",
+          "url": "https://www.si.com/soccer/barcelona-president-stance-future-lamine-yamal-transfer-record-breaking-offer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "‘We Were Talking’—Barcelona President Reveals How Close Club Came to Erling Haaland Transfer",
+      "summary": "‘We Were Talking’—Barcelona President Reveals How Close Club Came to Erling Haaland Transfer",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-president-how-close-erling-haaland-transfer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘We Were Talking’—Barcelona President Reveals How Close Club Came to Erling Haaland Transfer",
+          "url": "https://www.si.com/soccer/barcelona-president-how-close-erling-haaland-transfer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Lamine Yamal Reflects on Personal Struggles That Could Spell Future MLS Transfer",
+      "summary": "Lamine Yamal Reflects on Personal Struggles That Could Spell Future MLS Transfer",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/lamine-yamal-personal-struggles-future-mls-transfer",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Lamine Yamal Reflects on Personal Struggles That Could Spell Future MLS Transfer",
+          "url": "https://www.si.com/soccer/lamine-yamal-personal-struggles-future-mls-transfer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Malaga vs. Barcelona Predictions: Dominant Champions Target 10th Win in a Row",
+      "summary": "Malaga vs. Barcelona Predictions: Dominant Champions Target 10th Win in a Row",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/malaga-vs-barcelona-predictions-la-liga-12-12-26",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Malaga vs. Barcelona Predictions: Dominant Champions Target 10th Win in a Row",
+          "url": "https://www.si.com/soccer/malaga-vs-barcelona-predictions-la-liga-12-12-26",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    }
+  ]
+}
