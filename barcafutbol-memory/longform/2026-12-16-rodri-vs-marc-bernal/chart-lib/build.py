@@ -182,7 +182,8 @@ def _agg(rows):
     mins = sum(x["minutes"] for x in rows); t = sum(x["totalTackle"] for x in rows)
     dw = sum(x["duelWon"] for x in rows); aw = sum(x["aerialWon"] for x in rows)
     return {"matches": len(rows), "minutes": mins, "tackles": t, "won": sum(x["wonTackle"] for x in rows), "per90": r2(t * 90 / mins),
-            "duelsWon": dw, "duelsWon_per90": r2(dw * 90 / mins), "aerialsWon": aw}
+            "duelsWon": dw, "duelsWon_per90": r2(dw * 90 / mins), "aerialsWon": aw,
+            "won_pct": r2(sum(x["wonTackle"] for x in rows) / t * 100, 1) if t else None}
 OUT["bernal_tackle_splits_laliga"] = {
     "by_match": _tk,
     "all": _agg(_tk),
@@ -546,8 +547,9 @@ def c12():
                   "Per 90 unless a percentage · 2025/26 full season v LaLiga 2026/27 to 12 Dec · different leagues for Rodri",
                   data={"chart": "year on year", "source": "data.json:players.*.seasons (LaLiga 25/26, Premier League 25/26 (Man City), LaLiga 26/27)",
                         "yoy": OUT["yoy"]}, data_path=dp,
-                  note=("Each row scaled to the higher of its two values. Aerial duels contested: Bernal 31 then 15; Rodri 50 then 14. "
-                        "Rodri's comparison crosses leagues and teams: context, not like for like."))
+                  note=("Each row scaled to the higher of its two values. Aerials contested: Bernal 31 then 15; Rodri 50 then 14. "
+                        "Bernal's 26/27 tackles without Elche: 2.39 per 90. "
+                        "Rodri's row crosses leagues: context only."))
 
 
 if __name__ == "__main__":

@@ -1,6 +1,6 @@
 ---
 title: "Rodri and Marc Bernal Have Never Started Together. Do Barça Have Two No. 6s, or One and an Understudy?"
-subtitle: "Twenty-three LaLiga and Champions League matches, not one shared start. Rodri moves the ball far more often and, per touch, loses it about half as often; Bernal wins more duels and more headers. What each does better, and what it means for Flick's team sheet."
+subtitle: "Twenty-three LaLiga and Champions League matches, not one shared start. Rodri moves the ball far more often and, per touch, loses it about half as often; Bernal wins more duels per 90. What each does better, and what it means for Flick's team sheet."
 meta_title: "Rodri vs Marc Bernal: Barça's two No. 6s compared"
 meta_description: "Rodri and Marc Bernal have never started together. Per 90 in LaLiga, who builds, defends and duels better, and what it means for Barça's No. 6 role."
 slug: rodri-vs-marc-bernal-comparison
@@ -9,7 +9,7 @@ author: Dev Das
 tags: ["Profile", "LaLiga", "Rodri", "Marc Bernal", "Hansi Flick"]
 ---
 
-Half-time in Málaga, 3-0 up, and Hansi Flick did what he has done several times this season with his two defensive midfielders. Rodri came off. Marc Bernal went on. Barça won 6-0, and the change barely registered. It should have, because it was a familiar move.
+Half-time in Málaga, 3-0 up, and Hansi Flick did what he has done several times this season with his two defensive midfielders. Rodri came off. Marc Bernal went on. Barça won 6-0.
 
 Three days later in Zaragoza the roles flipped: Bernal started the Copa del Rey tie and played all 90 minutes of the 3-0 win, while Rodri sat on the bench and never came on. Across 23 LaLiga and Champions League matches, the two No. 6s in this squad have never started a game together.
 
@@ -32,7 +32,7 @@ Bernal was the stand-in. "Bernal has played very well whenever he's been on the 
 
 Like for like means LaLiga only. Rodri has 927 league minutes from 14 appearances and 11 starts; Bernal has 570 from 12 appearances and 5 starts. Bernal's sample is 61.5% the size of Rodri's, and his average league appearance lasts 47.5 minutes against Rodri's 66.2. Every rate below is per 90, meaning a total divided by minutes and multiplied by 90, which levels the playing time but cannot level the context: a substitute often enters a game that is already won.
 
-Before the detail, the outline, and it is lopsided. Rodri leads on more measures than not, and on both sides of the ball: every measure of passing volume, the ratio of touches to lost balls, and interceptions and recoveries too. Bernal leads on tackles, a lead built mostly in one match, duels won and aerials won, and on key passes.
+Before the detail, the outline, and it is lopsided. Rodri leads on more measures than not, and on both sides of the ball: every measure of passing volume, the ratio of touches to lost balls, and interceptions and recoveries too. Bernal leads on duels won, aerials won and key passes, and on tackles only because of a single match at Elche; without it he trails Rodri there too.
 
 ![Two radar charts side by side comparing Rodri and Marc Bernal on eleven per-90 measures in LaLiga 2026/27, each axis scaled to the higher of the two](charts/02-phase-polars.png)
 *Rodri leads on seven of eleven measures; Bernal on tackles, duels, aerials and key passes. LaLiga 2026/27 to 12 Dec, per 90.*
@@ -57,14 +57,14 @@ How does the ball get into the opposition half? Mostly through Rodri. He complet
 
 Accuracy drops for both once the pass crosses halfway, but not equally: Rodri is at 94.4%, Bernal at 86.1%, so roughly one in seven of Bernal's passes in that half goes astray. Key passes, the final pass before a shot, are level: 1.42 per 90 for Bernal, 1.36 for Rodri, though Bernal's rate rests on nine key passes all season. He also carries the ball past a man more often, 1.11 successful dribbles per 90 to Rodri's 0.29, on seven dribbles to three. Expected assists, or xA, the estimated chance that a pass becomes an assist, separate them again: 0.15 per 90 for Rodri, 0.07 for Bernal. Bernal's two league assists have come from 0.44 xA. That owes more to team-mates' finishing than to the passes, and it rarely lasts.
 
-## One Afternoon at Elche, and Rodri Reads the Pass First
+## Eight Tackles at Elche, and Rodri Reads the Pass First
 
-Start with one afternoon. At Elche on 23 August, Barça's first league match of the season, Bernal made eight tackles in 80 minutes and won one of them. That one afternoon carries his season tackling figure.
+Start at Elche on 23 August, Barça's first league match of the season, Bernal made eight tackles in 80 minutes and won one of them. That match carries his season tackling figure.
 
 ![Paired bars comparing Rodri and Marc Bernal on tackles, tackle success, interceptions, tackles plus interceptions, ball recoveries, defensive contributions, clearances and possession won in the attacking third](charts/05-defending.png)
 *Bernal's season tackle rate is higher, but eight of his 21 tackles came at Elche; Rodri intercepts more and recovers more loose balls. LaLiga 2026/27 to 12 Dec.*
 
-On the season numbers Bernal makes 3.32 tackles per 90 to Rodri's 2.72. Take Elche out and he makes 2.39, fewer than Rodri. Twenty of his 21 came in his five starts; off the bench he has made one in 200 minutes. Interceptions, passes cut out before they reach their target, go the other way: 1.26 for Rodri to Bernal's 0.79. Add tackles and interceptions together and they are almost level, 4.11 for Bernal and 3.98 for Rodri. Rodri reads the pass first. He also wins 64.3% of his tackles to Bernal's 52.4%, but that gap is Elche too: Bernal won 10 of his other 13.
+On the season numbers Bernal makes 3.32 tackles per 90 to Rodri's 2.72. Take Elche out and he makes 2.39, fewer than Rodri. Twenty of his 21 came in his five starts; off the bench he has made one in 200 minutes. Interceptions, passes cut out before they reach their target, go the other way: 1.26 for Rodri to Bernal's 0.79. Add tackles and interceptions together and they are almost level, 4.11 for Bernal and 3.98 for Rodri. Rodri reads the pass first. He wins 64.3% of his tackles to Bernal's 52.4%, but outside Elche Bernal won 10 of 13, 77%, so the gap reverses.
 
 Ball recoveries, picking up a loose ball, favour Rodri by 1.61 per 90, 6.50 to 4.89. Pedri leads the midfield on 7.83. Defensive contributions, a combined count of defensive actions such as tackles, interceptions, clearances and blocks, are near identical: 5.83 for Rodri, 5.68 for Bernal.
 
@@ -92,14 +92,14 @@ The audit cuts the other way here too. Errors leading to a shot or a goal are mi
 
 ## First and Sixth of Six on Rating
 
-Rank them against the rest of the midfield and Rodri comes out best on six of fourteen measures, Bernal on two.
+Against the other regular midfielders, Rodri is the safest and most prolific passer in the squad, and Bernal the most frequent duel winner.
 
 ![Two pizza charts showing Rodri's and Marc Bernal's percentile rank on fourteen per-90 measures within Barça's six midfield-capable players with at least 450 LaLiga minutes](charts/08-squad-pizzas.png)
 *Rodri tops the squad on six of fourteen measures; Bernal tops it on two. Percentiles within a six-player Barça set, LaLiga 2026/27 to 12 Dec.*
 
 No full LaLiga table is available for these metrics, so the benchmark is internal. The set is the six Barça midfield-capable players with at least 450 LaLiga minutes: Pedri, Rodri, Dani Olmo, Eric García, Bernal and Fermín López. It is a Barça squad set, not a league percentile, and with six players each step is 20 points.
 
-Rodri ranks first of six for accurate passes, pass accuracy, opposition-half passes, long balls, interceptions and fewest possessions lost. Bernal ranks first for duels won and, thanks to Elche, tackles, second for fewest possessions lost per 90, and last for final-third passes and long balls. Their average match ratings, a 0-to-10 score built from on-ball actions, are 7.66 and 6.85: first and last of the six. The rating model's passing component is 0.34 for Rodri and 0.11 for Bernal; its shooting component is -0.03 and -0.34. The shooting gap is the bigger one, so the rating says as much about Bernal's finishing as his passing.
+Rodri ranks first of six for accurate passes, pass accuracy, opposition-half passes, long balls, interceptions and fewest possessions lost. Bernal ranks first for duels won and, thanks to Elche, tackles, second for fewest possessions lost per 90, and last for final-third passes and long balls. Their average match ratings, a 0-to-10 score built from on-ball actions, are 7.66 and 6.85: first and last of the six. In the rating model, Rodri's passing component is 0.34 and Bernal's 0.11; their shooting components are -0.03 and -0.34; the shooting gap is the bigger one, so the rating says more about Bernal's finishing than his passing.
 
 ## Rodri Holds the Central Lane
 
@@ -132,20 +132,20 @@ Of Bernal's 739 LaLiga and Champions League minutes, 41.8% came off the bench; f
 
 ## Bernal's Year On, and Rodri's Change of League
 
-Bernal's change since last season is the like-for-like one, and it is mostly defensive: LaLiga 25/26, 795 minutes, against LaLiga 26/27, 570. Rodri's crosses leagues and teams: Manchester City's Premier League season, 1,513 minutes, against Barça's.
+Bernal's change since last season is the like-for-like one, and it shows mainly in recoveries: LaLiga 25/26, 795 minutes, against LaLiga 26/27, 570. Rodri's crosses leagues and teams: Manchester City's Premier League season, 1,513 minutes, against Barça's.
 
 ![Two dumbbell panels comparing per-90 measures last season and this season, Marc Bernal in LaLiga and Rodri from the Premier League with Manchester City to LaLiga with Barça](charts/12-year-on-year.png)
 *Bernal's recoveries and aerial success are up; Rodri's passing jumped after the move. Per 90 unless a percentage; 2025/26 full seasons against LaLiga 2026/27 to 12 Dec, Rodri's 2025/26 in the Premier League.*
 
-Bernal's recoveries rose from 3.28 to 4.89 per 90, his aerial success from 48.4% to 60.0% on 15 aerial duels this season and his tackles from 2.94 to 3.32. His interceptions fell from 1.36 to 0.79 and his pass accuracy from 92.0% to 90.0%; his accurate passes per 90 barely moved, 61.5 to 62.5. He has become more aggressive without yet becoming more influential on the ball.
+Bernal's recoveries rose from 3.28 to 4.89 per 90, his aerial success from 48.4% to 60.0% on 15 aerial duels this season and his tackles from 2.94 to 3.32, though without Elche this season's figure is 2.39, below last season's. His interceptions fell from 1.36 to 0.79 and his pass accuracy from 92.0% to 90.0%; his accurate passes per 90 barely moved, 61.5 to 62.5. He wins the ball back more often without yet becoming more influential on it.
 
 Rodri's accurate passes per 90 jumped from 86.7 to 106.9 and his possession lost fell from 12.08 to 7.09. That is the Barça system as much as the player: Flick's side keeps the ball longer and asks the No. 6 to recycle it. His recoveries hardly changed, 6.36 to 6.50. Treat his panel as context, not proof of improvement.
 
 ## Small Samples, Easy Games and Safe Passes
 
-The first is sample size. Bernal's 570 league minutes clear the 450-minute bar, but five starts means a single bad afternoon moves his averages. His 13 long balls, nine key passes and 15 aerial duels are too few to be called a style. The Champions League adds little: 338 minutes for Rodri and 169 for Bernal, with average ratings of 7.08 and 6.52 and pass accuracy of 94.2% and 93.5%. The European gap in accuracy is smaller than the league one, on a thinner sample still.
+Three warnings before the verdict. The first is sample size. Bernal's 570 league minutes clear the 450-minute bar, but five starts means a single bad afternoon moves his averages. His 13 long balls, nine key passes and 15 aerial duels are too few to be called a style. The Champions League adds little: 338 minutes for Rodri and 169 for Bernal, with average ratings of 7.08 and 6.52 and pass accuracy of 94.2% and 93.5%.
 
-The second is game state. Eleven of Bernal's 17 appearances in the two competitions came off the bench, and Barça won all 11 of those matches. The score at the moment he came on is not in our data, so this is a likely skew rather than a measured one: a substitute in a match being won tends to be asked to keep it simple, which would depress his passing volume and his rating.
+The second is game state. Eleven of Bernal's 17 appearances in the two competitions came off the bench, and Barça won all 11 of those matches. The score at the moment he came on is in our data only for his three half-time entries, so this is a likely skew rather than a measured one: a substitute in a match being won tends to be asked to keep it simple, which would depress his passing volume and his rating.
 
 The third is what the metrics count. Pass accuracy rewards safe passes as much as brave ones. Possession lost includes failed attempts to create, which is why Fermín López, an attacking midfielder who tries the difficult pass, loses the ball more often than anyone in the set, 13.88 times per 90. Team results are not individual measures either: Barça won 14 of the 15 games Rodri started and 5 of the 6 Bernal started, and the defeats, Real Madrid at home and PSG away, say more about the opposition than the pivot.
 
