@@ -59,7 +59,7 @@ Accuracy drops for both once the pass crosses halfway, but not equally: Rodri is
 
 ## Eight Tackles at Elche, and Rodri Reads the Pass First
 
-Start at Elche on 23 August, Barça's first league match of the season, Bernal made eight tackles in 80 minutes and won one of them. That match carries his season tackling figure.
+Start at Elche on 23 August, Barça's first league match of the season, where Bernal made eight tackles in 80 minutes and won one of them. That match carries his season tackling figure.
 
 ![Paired bars comparing Rodri and Marc Bernal on tackles, tackle success, interceptions, tackles plus interceptions, ball recoveries, defensive contributions, clearances and possession won in the attacking third](charts/05-defending.png)
 *Bernal's season tackle rate is higher, but eight of his 21 tackles came at Elche; Rodri intercepts more and recovers more loose balls. LaLiga 2026/27 to 12 Dec.*
@@ -92,14 +92,14 @@ The audit cuts the other way here too. Errors leading to a shot or a goal are mi
 
 ## First and Sixth of Six on Rating
 
-Against the other regular midfielders, Rodri is the safest and most prolific passer in the squad, and Bernal the most frequent duel winner.
+Against the other regular midfielders, Rodri is the safest and most prolific passer among them, and Bernal the most frequent duel winner.
 
 ![Two pizza charts showing Rodri's and Marc Bernal's percentile rank on fourteen per-90 measures within Barça's six midfield-capable players with at least 450 LaLiga minutes](charts/08-squad-pizzas.png)
 *Rodri tops the squad on six of fourteen measures; Bernal tops it on two. Percentiles within a six-player Barça set, LaLiga 2026/27 to 12 Dec.*
 
 No full LaLiga table is available for these metrics, so the benchmark is internal. The set is the six Barça midfield-capable players with at least 450 LaLiga minutes: Pedri, Rodri, Dani Olmo, Eric García, Bernal and Fermín López. It is a Barça squad set, not a league percentile, and with six players each step is 20 points.
 
-Rodri ranks first of six for accurate passes, pass accuracy, opposition-half passes, long balls, interceptions and fewest possessions lost. Bernal ranks first for duels won and, thanks to Elche, tackles, second for fewest possessions lost per 90, and last for final-third passes and long balls. Their average match ratings, a 0-to-10 score built from on-ball actions, are 7.66 and 6.85: first and last of the six. In the rating model, Rodri's passing component is 0.34 and Bernal's 0.11; their shooting components are -0.03 and -0.34; the shooting gap is the bigger one, so the rating says more about Bernal's finishing than his passing.
+Rodri ranks first of six for accurate passes, pass accuracy, opposition-half passes, long balls, interceptions and fewest possessions lost. Bernal ranks first for duels won and, thanks to Elche, tackles; second for fewest possessions lost per 90; and last for final-third passes and long balls. Their average match ratings, a 0-to-10 score built from on-ball actions, are 7.66 and 6.85: first and last of the six. In the rating model, Rodri's passing component is 0.34 and Bernal's 0.11; their shooting components are -0.03 and -0.34; the shooting gap is the bigger one, so the rating says more about Bernal's finishing than his passing.
 
 ## Rodri Holds the Central Lane
 

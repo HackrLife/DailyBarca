@@ -549,7 +549,7 @@ def c12():
                         "yoy": OUT["yoy"]}, data_path=dp,
                   note=("Each row scaled to the higher of its two values. Aerials contested: Bernal 31 then 15; Rodri 50 then 14. "
                         "Bernal's 26/27 tackles without Elche: 2.39 per 90. "
-                        "Rodri's row crosses leagues: context only."))
+                        "Rodri's panel crosses leagues: context only."))
 
 
 if __name__ == "__main__":
