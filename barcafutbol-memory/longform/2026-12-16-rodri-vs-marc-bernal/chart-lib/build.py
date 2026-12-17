@@ -165,6 +165,33 @@ OUT["bernal_off_bench"] = {"n": len(bern_sub), "minutes": sum(x["B"]["min"] for 
                            "avg_minutes": r2(sum(x["B"]["min"] for x in bern_sub) / len(bern_sub), 1),
                            "team_results": {r: sum(1 for x in bern_sub if x["result"] == r) for r in "WDL"},
                            "formula": "avg_minutes = sum(minutes as substitute) / number of substitute appearances"}
+# Bernal LaLiga tackles by match (raw lineups: statistics.totalTackle / wonTackle)
+import glob as _g
+_tk = []
+for m in matches:
+    if m["competition"] != "LaLiga" or not m["Marc Bernal"].get("minutes"):
+        continue
+    _f = _g.glob(os.path.join(ROOT, "raw", "lineups", f"*-match-{m['eventId']}.json"))[0]
+    _o = json.load(open(_f, encoding="utf-8"))
+    _it = _o["items"][0] if "items" in _o else _o
+    _st = next(pp["statistics"] for sd in ("home", "away") for pp in _it["lineups"][sd]["players"] if pp["player"]["name"] == "Marc Bernal")
+    _tk.append({"date": m["date"], "eventId": m["eventId"], "status": m["Marc Bernal"]["status"], "minutes": _st["minutesPlayed"],
+                "totalTackle": _st.get("totalTackle", 0), "wonTackle": _st.get("wonTackle", 0),
+                "duelWon": _st.get("duelWon", 0), "aerialWon": _st.get("aerialWon", 0), "file": os.path.relpath(_f, ROOT)})
+def _agg(rows):
+    mins = sum(x["minutes"] for x in rows); t = sum(x["totalTackle"] for x in rows)
+    dw = sum(x["duelWon"] for x in rows); aw = sum(x["aerialWon"] for x in rows)
+    return {"matches": len(rows), "minutes": mins, "tackles": t, "won": sum(x["wonTackle"] for x in rows), "per90": r2(t * 90 / mins),
+            "duelsWon": dw, "duelsWon_per90": r2(dw * 90 / mins), "aerialsWon": aw}
+OUT["bernal_tackle_splits_laliga"] = {
+    "by_match": _tk,
+    "all": _agg(_tk),
+    "elche": _agg([x for x in _tk if x["eventId"] == 16416311]),
+    "without_elche": _agg([x for x in _tk if x["eventId"] != 16416311]),
+    "as_starter": _agg([x for x in _tk if x["status"] == "started"]),
+    "off_bench": _agg([x for x in _tk if x["status"] == "sub on"]),
+    "formula": "per90 = sum(totalTackle) * 90 / sum(minutesPlayed) over the listed LaLiga matches",
+}
 OUT["formations"] = {f: sum(1 for m in matches if m["barca_formation"] == f) for f in sorted({m["barca_formation"] for m in matches})}
 OUT["lineups"] = {"status_counts": {"Rodri": tally("R"), "Marc Bernal": tally("B")},
                   "minutes_as_starter": starter_min, "minutes_off_bench": bench_min,
@@ -422,7 +449,7 @@ def c05():
     rc.paired_bars(rows, p, "DEFENDING AND RECOVERIES", "Winning the ball back", SUB_LL,
                    data={"chart": "paired bars", "source": "data.json:players.*.seasons['LaLiga 26/27']",
                          "rows": rows_dump(rows)}, data_path=dp,
-                   note="Per 90 except tackles won %. Season totals: tackles 28 v 21, recoveries 67 v 31.")
+                   note="Per 90 except tackles won %. Season totals: tackles 28 v 21, recoveries 67 v 31. 8 of Bernal's 21 tackles came v Elche.")
 
 
 def c06():

@@ -6,14 +6,14 @@ Nothing published. Ghost, Typefully and git were not touched.
 Rodri and Marc Bernal Have Never Started Together. Do Barça Have Two No. 6s, or One and an Understudy?
 
 ## Standfirst
-Twenty-three LaLiga and Champions League matches, not one shared start. Rodri moves the ball far more often and, per touch, loses it about half as often; Bernal tackles more and wins more duels. What each does better, and what it means for Flick's team sheet.
+Twenty-three LaLiga and Champions League matches, not one shared start. Rodri moves the ball far more often and, per touch, loses it about half as often; Bernal wins more duels and more headers. What each does better, and what it means for Flick's team sheet.
 
 - meta_title (49 chars): Rodri vs Marc Bernal: Barça's two No. 6s compared
 - meta_description (148 chars): Rodri and Marc Bernal have never started together. Per 90 in LaLiga, who builds, defends and duels better, and what it means for Barça's No. 6 role.
 - slug: rodri-vs-marc-bernal-comparison
 
 ## Word count
-Body 2,993 words after round 1 (paragraphs only; excludes headline, standfirst, headings, alt text and captions). 14 h2 sections.
+Body 2,989 words after round 2 (paragraphs only; excludes headline, standfirst, headings, alt text and captions). 14 h2 sections.
 
 ## Files
 - draft.md: source, with a src trace comment on every number and a link comment on every quote.
@@ -64,3 +64,6 @@ Body 2,993 words after round 1 (paragraphs only; excludes headline, standfirst, 
 
 ## Round 1
 All checker A and B items applied; see fixes-round1.md. Gaps and deltas now computed from unrounded totals. Swaps described as "minutes that add up to 90"; only Málaga confirmed as a direct swap.
+
+## Round 2
+See fixes-round2.md. Tackling claim reworked around the Elche split (derived.json:bernal_tackle_splits_laliga, from raw/lineups); verdict reworked; rating breakdown described as model components with the larger shooting gap stated.

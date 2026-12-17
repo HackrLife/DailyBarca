@@ -184,6 +184,193 @@
     },
     "formula": "avg_minutes = sum(minutes as substitute) / number of substitute appearances"
   },
+  "bernal_tackle_splits_laliga": {
+    "by_match": [
+      {
+        "date": "2026-08-23",
+        "eventId": 16416311,
+        "status": "started",
+        "minutes": 80,
+        "totalTackle": 8,
+        "wonTackle": 1,
+        "duelWon": 8,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset09-match-16416311.json"
+      },
+      {
+        "date": "2026-08-27",
+        "eventId": 16421059,
+        "status": "started",
+        "minutes": 63,
+        "totalTackle": 1,
+        "wonTackle": 1,
+        "duelWon": 4,
+        "aerialWon": 2,
+        "file": "raw/lineups/offset07-match-16421059.json"
+      },
+      {
+        "date": "2026-08-31",
+        "eventId": 16416295,
+        "status": "started",
+        "minutes": 64,
+        "totalTackle": 4,
+        "wonTackle": 2,
+        "duelWon": 10,
+        "aerialWon": 2,
+        "file": "raw/lineups/offset11-match-16416295.json"
+      },
+      {
+        "date": "2026-09-06",
+        "eventId": 16416325,
+        "status": "sub on",
+        "minutes": 28,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 0,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset04-match-16416325.json"
+      },
+      {
+        "date": "2026-09-13",
+        "eventId": 16416329,
+        "status": "sub on",
+        "minutes": 24,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 1,
+        "aerialWon": 1,
+        "file": "raw/lineups/offset03-match-16416329.json"
+      },
+      {
+        "date": "2026-09-16",
+        "eventId": 16416346,
+        "status": "sub on",
+        "minutes": 29,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 1,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset06-match-16416346.json"
+      },
+      {
+        "date": "2026-09-19",
+        "eventId": 16416349,
+        "status": "sub on",
+        "minutes": 10,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 1,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset17-match-16416349.json"
+      },
+      {
+        "date": "2026-10-10",
+        "eventId": 16421060,
+        "status": "sub on",
+        "minutes": 19,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 0,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset02-match-16421060.json"
+      },
+      {
+        "date": "2026-10-31",
+        "eventId": 16421091,
+        "status": "sub on",
+        "minutes": 45,
+        "totalTackle": 1,
+        "wonTackle": 1,
+        "duelWon": 4,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset20-match-16421091.json"
+      },
+      {
+        "date": "2026-11-08",
+        "eventId": 16421101,
+        "status": "started",
+        "minutes": 74,
+        "totalTackle": 4,
+        "wonTackle": 3,
+        "duelWon": 9,
+        "aerialWon": 2,
+        "file": "raw/lineups/offset18-match-16421101.json"
+      },
+      {
+        "date": "2026-11-22",
+        "eventId": 16421113,
+        "status": "started",
+        "minutes": 89,
+        "totalTackle": 3,
+        "wonTackle": 3,
+        "duelWon": 5,
+        "aerialWon": 2,
+        "file": "raw/lineups/offset14-match-16421113.json"
+      },
+      {
+        "date": "2026-12-12",
+        "eventId": 16462535,
+        "status": "sub on",
+        "minutes": 45,
+        "totalTackle": 0,
+        "wonTackle": 0,
+        "duelWon": 1,
+        "aerialWon": 0,
+        "file": "raw/lineups/offset16-match-16462535.json"
+      }
+    ],
+    "all": {
+      "matches": 12,
+      "minutes": 570,
+      "tackles": 21,
+      "won": 11,
+      "per90": 3.32,
+      "duelsWon": 44,
+      "duelsWon_per90": 6.95,
+      "aerialsWon": 9
+    },
+    "elche": {
+      "matches": 1,
+      "minutes": 80,
+      "tackles": 8,
+      "won": 1,
+      "per90": 9.0,
+      "duelsWon": 8,
+      "duelsWon_per90": 9.0,
+      "aerialsWon": 0
+    },
+    "without_elche": {
+      "matches": 11,
+      "minutes": 490,
+      "tackles": 13,
+      "won": 10,
+      "per90": 2.39,
+      "duelsWon": 36,
+      "duelsWon_per90": 6.61,
+      "aerialsWon": 9
+    },
+    "as_starter": {
+      "matches": 5,
+      "minutes": 370,
+      "tackles": 20,
+      "won": 10,
+      "per90": 4.86,
+      "duelsWon": 36,
+      "duelsWon_per90": 8.76,
+      "aerialsWon": 8
+    },
+    "off_bench": {
+      "matches": 7,
+      "minutes": 200,
+      "tackles": 1,
+      "won": 1,
+      "per90": 0.45,
+      "duelsWon": 8,
+      "duelsWon_per90": 3.6,
+      "aerialsWon": 1
+    },
+    "formula": "per90 = sum(totalTackle) * 90 / sum(minutesPlayed) over the listed LaLiga matches"
+  },
   "formations": {
     "4-1-4-1": 1,
     "4-2-3-1": 6,

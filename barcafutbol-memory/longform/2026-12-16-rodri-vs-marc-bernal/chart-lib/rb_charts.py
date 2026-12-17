@@ -292,7 +292,7 @@ def overlap_bars(rows, path, line1, line2, sub, data=None, data_path=None, note=
     ax.set_ylim(0.4, n + 0.6)
     ax.set_yticks([])
     ax.set_xticks([0, 15, 30, 45, 60, 75, 90])
-    ax.set_xlabel("Minutes, in match order: the starter's minutes first", fontsize=9.5, color=DIM)
+    ax.set_xlabel("Minutes (starter's share first; order approximate)", fontsize=9.5, color=DIM)
     lg = fig.add_axes([0.05, 0.085, 0.9, 0.04]); lg.axis("off")
     legend(lg, [("Rodri without Bernal", RODRI), ("Both on the pitch (estimate)", "#f2f2f2"),
                 ("Bernal without Rodri", BERNAL)], loc="center", fontsize=9, ncol=3)
@@ -316,14 +316,13 @@ def yoy_panels(panels, path, line1, line2, sub, data=None, data_path=None, note=
             y = n - i
             mx = max(o, nw) or 1
             xo, xn = o / mx * 100, nw / mx * 100
-            yo = y + (0.2 if abs(xo - xn) < 5 else 0)
-            ax.plot([xo, xn], [yo, y], color="#4a5870", lw=2.2, zorder=2)
-            ax.scatter([xo], [yo], s=60, color=GREY, zorder=3)
-            ax.scatter([xn], [y], s=85, color=COL[name], zorder=4, edgecolor="white", lw=.8)
+            ax.plot([xo, xn], [y, y], color="#4a5870", lw=2.2, zorder=2)
+            ax.scatter([xo], [y], s=190, facecolor="none", edgecolor="#9aa5b1", lw=1.8, zorder=3)
+            ax.scatter([xn], [y], s=70, color=COL[name], zorder=4, edgecolor="none")
             lo_is_old = xo <= xn
-            ax.text((xo if lo_is_old else xn) - 4, y, hu(fmt, o if lo_is_old else nw), ha="right", va="center",
+            ax.text((xo if lo_is_old else xn) - 6.5, y, hu(fmt, o if lo_is_old else nw), ha="right", va="center",
                     fontsize=9.5, color=DIM if lo_is_old else TXT[name], fontweight="bold")
-            ax.text((xn if lo_is_old else xo) + 4, y, hu(fmt, nw if lo_is_old else o), ha="left", va="center",
+            ax.text((xn if lo_is_old else xo) + 6.5, y, hu(fmt, nw if lo_is_old else o), ha="left", va="center",
                     fontsize=9.5, color=TXT[name] if lo_is_old else DIM, fontweight="bold")
             ax.text(-0.02, y, m, transform=ax.get_yaxis_transform(), ha="right", va="center", fontsize=9.5, color=TEXT)
         ax.set_xlim(-5, 125)
@@ -331,7 +330,7 @@ def yoy_panels(panels, path, line1, line2, sub, data=None, data_path=None, note=
         ax.set_yticks([]); ax.set_xticks([])
         fig.text(0.19 + pi * 0.5 + 0.05, top - 0.012, title, ha="center", va="top", fontsize=12.5, fontweight="bold",
                  color=TXT[name])
-        fig.text(0.19 + pi * 0.5 + 0.05, top - 0.045, f"grey: {ol}   ·   colour: {nl}", ha="center", va="top",
+        fig.text(0.19 + pi * 0.5 + 0.05, top - 0.045, f"grey ring: {ol}   ·   colour: {nl}", ha="center", va="top",
                  fontsize=9, color=DIM)
     if note:
         fig.text(0.5, 0.05, note, ha="center", fontsize=8.8, color=DIM)
