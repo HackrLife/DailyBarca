@@ -7,7 +7,8 @@
     "overlap_est": "max(0, rodri_min + bernal_min - 90); ignores stoppage time; replaced by event times where incidents exist",
     "heatmap_share": "sum(count in zone) / sum(count) * 100",
     "mean_rating": "arithmetic mean of per-match ratings",
-    "share_of_minutes": "bernal_min / rodri_min * 100"
+    "share_of_minutes": "bernal_min / rodri_min * 100",
+    "yoy_delta": "computed from unrounded values (season totals), then rounded to 2 dp"
   },
   "derived_laliga_2627": {
     "Rodri": {
@@ -123,7 +124,7 @@
         "Marc Bernal_pct": 100.0
       },
       {
-        "metric": "Intercep- tions",
+        "metric": "Interceptions",
         "key": "interceptions_p90",
         "Rodri": 1.26,
         "Rodri_pct": 100.0,
@@ -171,6 +172,22 @@
         "Marc Bernal_pct": 20.0
       }
     ]
+  },
+  "bernal_off_bench": {
+    "n": 11,
+    "minutes": 309,
+    "avg_minutes": 28.1,
+    "team_results": {
+      "W": 11,
+      "D": 0,
+      "L": 0
+    },
+    "formula": "avg_minutes = sum(minutes as substitute) / number of substitute appearances"
+  },
+  "formations": {
+    "4-1-4-1": 1,
+    "4-2-3-1": 6,
+    "4-3-3": 16
   },
   "lineups": {
     "status_counts": {
@@ -256,8 +273,9 @@
       "together_est": 0,
       "rodri_alone": 27,
       "bernal_alone": 63,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Rayo (h) 31 Aug",
@@ -267,8 +285,9 @@
       "together_est": 0,
       "rodri_alone": 26,
       "bernal_alone": 64,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Valencia (a) 6 Sep",
@@ -278,8 +297,9 @@
       "together_est": 0,
       "rodri_alone": 62,
       "bernal_alone": 28,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Feyenoord (h) 9 Sep",
@@ -290,7 +310,8 @@
       "rodri_alone": 63,
       "bernal_alone": 7,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Levante (a) 13 Sep",
@@ -301,7 +322,8 @@
       "rodri_alone": 66,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Racing (h) 16 Sep",
@@ -311,8 +333,9 @@
       "together_est": 0,
       "rodri_alone": 61,
       "bernal_alone": 29,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Sevilla (a) 19 Sep",
@@ -323,7 +346,8 @@
       "rodri_alone": 80,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Getafe (h) 10 Oct",
@@ -333,8 +357,9 @@
       "together_est": 0,
       "rodri_alone": 71,
       "bernal_alone": 19,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Galatasaray (a) 13 Oct",
@@ -345,7 +370,8 @@
       "rodri_alone": 73,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "PSG (a) 20 Oct",
@@ -355,8 +381,9 @@
       "together_est": 0,
       "rodri_alone": 30,
       "bernal_alone": 60,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Alavés (h) 31 Oct",
@@ -367,7 +394,8 @@
       "rodri_alone": 45,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": true
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     },
     {
       "label": "Aston Villa (h) 3 Nov",
@@ -377,8 +405,9 @@
       "together_est": 0,
       "rodri_alone": 45,
       "bernal_alone": 45,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Man City (h) 8 Dec",
@@ -389,7 +418,8 @@
       "rodri_alone": 70,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": true
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     },
     {
       "label": "Málaga (a) 12 Dec",
@@ -399,13 +429,15 @@
       "together_est": 0,
       "rodri_alone": 45,
       "bernal_alone": 45,
-      "kind": "swap",
-      "confirmed_by_incidents": true
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     }
   ],
   "shared_summary": {
     "n": 14,
-    "swaps": 8,
+    "minutes_add_to_90": 8,
+    "of_which_bernal_started": 3,
     "overlaps": 6,
     "together_minutes_est_total": 136
   },
@@ -473,12 +505,12 @@
         "metric": "Accurate passes",
         "old": 61.47,
         "new": 62.53,
-        "delta": 1.06
+        "delta": 1.05
       },
       {
         "metric": "Pass accuracy %",
         "old": 92.03,
-        "new": 90,
+        "new": 90.0,
         "delta": -2.03
       },
       {
@@ -497,7 +529,7 @@
         "metric": "Tackles",
         "old": 2.94,
         "new": 3.32,
-        "delta": 0.38
+        "delta": 0.37
       },
       {
         "metric": "Interceptions",
@@ -509,12 +541,12 @@
         "metric": "Duels won %",
         "old": 55.26,
         "new": 58.67,
-        "delta": 3.41
+        "delta": 3.4
       },
       {
         "metric": "Aerial duels won %",
         "old": 48.39,
-        "new": 60,
+        "new": 60.0,
         "delta": 11.61
       },
       {
@@ -535,7 +567,7 @@
         "metric": "Pass accuracy %",
         "old": 90.11,
         "new": 95.0,
-        "delta": 4.89
+        "delta": 4.88
       },
       {
         "metric": "Final-third passes",
@@ -565,11 +597,11 @@
         "metric": "Duels won %",
         "old": 66.67,
         "new": 69.86,
-        "delta": 3.19
+        "delta": 3.2
       },
       {
         "metric": "Aerial duels won %",
-        "old": 78,
+        "old": 78.0,
         "new": 78.57,
         "delta": 0.57
       },
@@ -580,6 +612,12 @@
         "delta": -4.99
       }
     ],
+    "aerial_duels_contested": {
+      "Marc Bernal LaLiga 25/26": 31,
+      "Marc Bernal LaLiga 26/27": 15,
+      "Rodri PL 25/26": 50,
+      "Rodri LaLiga 26/27": 14
+    },
     "minutes": {
       "Marc Bernal LaLiga 25/26": 795,
       "Marc Bernal LaLiga 26/27": 570,
@@ -602,14 +640,14 @@
   },
   "gaps_laliga_2627": {
     "formulas": {
-      "diff": "rodri_per90 - bernal_per90",
-      "ratio": "rodri_per90 / bernal_per90"
+      "diff": "rodri_per90 - bernal_per90, both unrounded (total*90/min), then rounded",
+      "ratio": "rodri_per90 / bernal_per90, unrounded"
     },
-    "accuratePasses_diff": 44.36,
+    "accuratePasses_diff": 44.37,
     "touches_diff": 40.94,
     "oppHalfPasses_ratio": 1.98,
     "finalThirdPasses_ratio": 1.87,
-    "longBalls_ratio": 5.55,
+    "longBalls_ratio": 5.53,
     "xA_ratio": 2.09,
     "recoveries_diff": 1.61,
     "duelsWon_diff_bernal_minus_rodri": 2.0,
@@ -617,6 +655,20 @@
       "Rodri": 2.14,
       "Marc Bernal": 4.89
     },
+    "tackles_total": {
+      "Rodri": 28,
+      "Marc Bernal": 21
+    },
+    "keyPasses_total": {
+      "Rodri": 14,
+      "Marc Bernal": 9
+    },
+    "successfulDribbles_total": {
+      "Rodri": 3,
+      "Marc Bernal": 7
+    },
+    "losses_per100_ratio_bernal_over_rodri": 1.86,
+    "possessionLost_p90_ratio_bernal_over_rodri": 1.25,
     "rating_diff": 0.81,
     "bernal_assists_minus_xA": 1.56,
     "bernal_oppHalf_misplaced_share_pct": 13.9

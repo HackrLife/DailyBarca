@@ -6,14 +6,14 @@ Nothing published. Ghost, Typefully and git were not touched.
 Rodri and Marc Bernal Have Never Started Together. Do Barça Have Two No. 6s, or One and an Understudy?
 
 ## Standfirst
-Twenty-three LaLiga and Champions League matches, not one shared start. Per 90 minutes, Rodri moves the ball far more often and loses it far less; Bernal tackles more and wins more duels. What each does better, and what it means for Flick's team sheet.
+Twenty-three LaLiga and Champions League matches, not one shared start. Rodri moves the ball far more often and, per touch, loses it about half as often; Bernal tackles more and wins more duels. What each does better, and what it means for Flick's team sheet.
 
 - meta_title (49 chars): Rodri vs Marc Bernal: Barça's two No. 6s compared
 - meta_description (148 chars): Rodri and Marc Bernal have never started together. Per 90 in LaLiga, who builds, defends and duels better, and what it means for Barça's No. 6 role.
 - slug: rodri-vs-marc-bernal-comparison
 
 ## Word count
-Body 2,680 words (paragraphs only; excludes headline, standfirst, headings, alt text and captions). 13 h2 sections.
+Body 2,993 words after round 1 (paragraphs only; excludes headline, standfirst, headings, alt text and captions). 14 h2 sections.
 
 ## Files
 - draft.md: source, with a src trace comment on every number and a link comment on every quote.
@@ -33,9 +33,9 @@ Body 2,680 words (paragraphs only; excludes headline, standfirst, headings, alt 
 6. 06-duels: duels won and %, ground %, aerials won and %, dribbled past, fouls.
 7. 07-ball-security: possession lost per 90 and per 100 touches (derived), dispossessed, misplaced opp-half passes (derived), errors (season totals).
 8. 08-squad-pizzas: pizza pair, percentile within the six-player Barça set (450+ LaLiga min). Labelled as a squad set, never a league percentile.
-9. 09-touch-maps: twin smoothed heatmaps from seasonHeatmap points with zone shares; labelled as touch locations.
+9. 09-touch-maps: twin smoothed heatmaps from seasonHeatmap points (where on-ball actions were recorded), third shares and central-lane share only; left/right lanes removed (orientation unverified).
 10. 10-form: per-match ratings, LaLiga and UCL, starts filled, bench hollow, UCL diamonds, LaLiga averages.
-11. 11-swaps-overlaps: the 14 shared matches split into Rodri alone / together (estimate) / Bernal alone; * = confirmed by match events.
+11. 11-swaps-overlaps: the 14 shared matches split into Rodri alone / together (estimate) / Bernal alone, starter's minutes first, x-axis 0-90; * = substitution time confirmed by match events.
 12. 12-year-on-year: Bernal LaLiga 25/26 to 26/27; Rodri PL 25/26 (City) to LaLiga 26/27, flagged as cross-league context.
 
 ## Gaps and judgment calls
@@ -43,17 +43,17 @@ Body 2,680 words (paragraphs only; excludes headline, standfirst, headings, alt 
 - Percentiles: no LaLiga table readable; used data.json Barça midfield context set (Pedri, Rodri, Olmo, Eric García, Bernal, Fermín; threshold 450 min). Formula (below + 0.5 ties)/(n-1); with n=6 the steps are 20 points. Lower-is-better inverted for possession lost and dribbled past. Eric García is in the set because data.json includes him as midfield-capable.
 - Overlap minutes are estimates (sum of minutes minus 90, stoppage time ignored). Three matches confirmed with incidents from other folders: Alavés (Bernal for Pedri, 46'), City (Bernal for Gordon, 70'), Málaga (Bernal for Rodri, 46'). The other 11 remain estimates and are described as such.
 - Málaga half-time score 3-0 taken from raw/rodri-lastmatches-heatmap.json events (period1). Zaragoza 0-3 from the Copa details.json.
-- Heatmap lane convention (low y = Barça's right) inherited from the Fermín profile check; Bernal's right-lane skew is interpreted cautiously in the text.
+- Heatmap: lane orientation unverified, so all left/right claims removed; third shares and central-lane share kept. Heatmap weights exceed touch counts (1,392 v 1,282; 623 v 529), so the piece calls them heatmap points, not touches.
 - Ratings: the season average equals the mean of match ratings (checked: 7.66, 6.85). "Average rating" written without naming the provider. "Defensive contributions" defined generically ("a combined count of defensive actions such as..."); exact provider definition not verified.
 - Rodri's year-on-year uses PL 25/26 only (careerStatistics unreadable; UCL 25/26 not used). Cross-league caveat stated in text and chart.
 - Team results in starts (14W 1L Rodri, 5W 1L Bernal) used only inside the audit section with an explicit caveat.
 - Domènech quote is a pundit on El Chiringuito, relayed by El Gol Digital (FETCHED); credited "as reported by".
-- Sweep cautions on Q2 and Q3 (secondary relay / English translation; originals not found) are handled by "as reported by"; Dev may prefer to re-find the club-media originals before publishing.
+- Q2 (Flick via Emisoras Unidas) cut in round 1: its club-media original was not found. Q3, Q4 and Q5 are English translations, credited "as reported in English by".
 - MD lists Sabah among Bernal's absences; the lineup has him as an unused sub. The piece quotes only MD's "hip overload" fragment and uses the lineup for statuses.
 - Market value and transfer fee deliberately left out. No press figures used. Olmo-beside-Rodri angle avoided (Olmo appears only as a set member).
 - Not used: SNIPPET items (Q9, SI, Flashscore, Fichajes, ESPN), XCatalunya "48 minuts" figure, Q6/Q7 (Bernal biography kept light; Bernal profile due 3 Feb).
 
-## Quotes used (all FETCHED in sweep.md)
+## Quotes used (all FETCHED in sweep.md; 7 after round 1)
 1. Quim Domènech (El Chiringuito), via El Gol Digital, 3 Sep 2026: "acabará jugando 50-50 con Marc Bernal" (our translation). https://www.elgoldigital.com/futbol/fc-barcelona/rodri-hernandez-rotacion-marc-bernal-barcelona/
 2. Hansi Flick, as reported in English by Sports Mole, 5 Sep 2026: "We also have Marc Bernal in that position. Rodri has more experience, he's a clear leader. He's one of the best." https://www.sportsmole.co.uk/football/barcelona/news/rodri-reshapes-barcelona-midfield-hierarchy_604534.html
 3. FC Barcelona medical statement, embedded by Barça Universal, 4 Nov 2026: "una pequeña lesión en el bíceps femoral de la pierna derecha" (our translation). https://barcauniversal.com/confirmed-barcelona-superstar-rodri-out-with-thigh-injury-could-be-sidelined-for-one-month/
@@ -61,4 +61,6 @@ Body 2,680 words (paragraphs only; excludes headline, standfirst, headings, alt 
 5. Mundo Deportivo, 6 Dec 2026: "sobrecarga en la zona de la cadera" (our translation). https://www.mundodeportivo.com/futbol/fc-barcelona/20261206/1004259858/marc-bernal-novedad-entrenamiento-barca-cancelo-lesion.html
 6. Hansi Flick, as reported by Barca Blaugranes, 4 Dec 2026: "Bernal has a problem with a muscle near his hip, but we might have him available for the next game against City." https://www.barcablaugranes.com/barcelona-la-liga/139904/bandreas-christensen-marc-bernal-out-of-celta-clash
 7. Pranav Kannan, Barça Universal, 13 Dec 2026: "Barcelona have always understood the importance of controlling football matches with the ball. Through Rodri, they are understanding how to control them without it." https://barcauniversal.com/the-rodri-effect-restoring-barcelonas-missing-midfield-dimension-in-the-post-busquets-era/
-8. Hansi Flick (club Spanish version), as reported by Emisoras Unidas, 19 Aug 2026: "Es un jugador que destaca por ganar duelos aéreos" (our translation). https://emisorasunidas.com/deportes/2026/08/19/flick-asegura-que-rodri-elevara-el-nivel-del-barcelona/
+
+## Round 1
+All checker A and B items applied; see fixes-round1.md. Gaps and deltas now computed from unrounded totals. Swaps described as "minutes that add up to 90"; only Málaga confirmed as a direct swap.

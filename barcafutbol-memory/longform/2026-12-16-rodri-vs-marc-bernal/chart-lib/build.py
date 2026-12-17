@@ -98,7 +98,7 @@ PZ = [("Accurate\npasses", "accuratePasses_p90", "{:.1f}"), ("Pass\naccuracy", "
       ("Final-third\npasses", "accurateFinalThirdPasses_p90", "{:.1f}"),
       ("Long balls\ncompleted", "accurateLongBalls_p90", "{:.2f}"), ("Key\npasses", "keyPasses_p90", "{:.2f}"),
       ("xA", "expectedAssists_p90", "{:.2f}"), ("Tackles", "tackles_p90", "{:.2f}"),
-      ("Intercep-\ntions", "interceptions_p90", "{:.2f}"), ("Recoveries", "ballRecovery_p90", "{:.2f}"),
+      ("Interceptions", "interceptions_p90", "{:.2f}"), ("Recoveries", "ballRecovery_p90", "{:.2f}"),
       ("Defensive\ncontribs", "defensiveContributions_p90", "{:.2f}"), ("Duels\nwon", "totalDuelsWon_p90", "{:.2f}"),
       ("Possession\nlost (inv.)", "possessionLost_p90", "{:.2f}"), ("Dribbled\npast (inv.)", "dribbledPast_p90", "{:.2f}")]
 
@@ -160,6 +160,12 @@ res_in_starts = {}
 for nm, k in (("Rodri", "R"), ("Marc Bernal", "B")):
     rs = [s["result"] for s in strip if s[k]["status"] == "started"]
     res_in_starts[nm] = {"W": rs.count("W"), "D": rs.count("D"), "L": rs.count("L"), "n": len(rs)}
+bern_sub = [x for x in strip if x["B"]["status"] == "sub on"]
+OUT["bernal_off_bench"] = {"n": len(bern_sub), "minutes": sum(x["B"]["min"] for x in bern_sub),
+                           "avg_minutes": r2(sum(x["B"]["min"] for x in bern_sub) / len(bern_sub), 1),
+                           "team_results": {r: sum(1 for x in bern_sub if x["result"] == r) for r in "WDL"},
+                           "formula": "avg_minutes = sum(minutes as substitute) / number of substitute appearances"}
+OUT["formations"] = {f: sum(1 for m in matches if m["barca_formation"] == f) for f in sorted({m["barca_formation"] for m in matches})}
 OUT["lineups"] = {"status_counts": {"Rodri": tally("R"), "Marc Bernal": tally("B")},
                   "minutes_as_starter": starter_min, "minutes_off_bench": bench_min,
                   "bench_share_of_minutes_pct": {k: r2(bench_min[k] / (bench_min[k] + starter_min[k]) * 100, 1) for k in bench_min},
@@ -201,9 +207,11 @@ for s in strip:
         tog = max(0, rm + bm - 90)
         shared.append({"label": s["label"], "eventId": s["eventId"], "rodri_min": rm, "bernal_min": bm,
                        "together_est": tog, "rodri_alone": rm - tog, "bernal_alone": bm - tog,
-                       "kind": "swap" if tog == 0 else "overlap", "confirmed_by_incidents": s["eventId"] in INC})
+                       "kind": "minutes add to 90" if tog == 0 else "overlap", "confirmed_by_incidents": s["eventId"] in INC,
+                       "starter": "Rodri" if s["R"]["status"] == "started" else "Marc Bernal"})
 OUT["shared_matches"] = shared
-OUT["shared_summary"] = {"n": len(shared), "swaps": sum(1 for x in shared if x["kind"] == "swap"),
+OUT["shared_summary"] = {"n": len(shared), "minutes_add_to_90": sum(1 for x in shared if x["kind"] == "minutes add to 90"),
+                         "of_which_bernal_started": sum(1 for x in shared if x["kind"] == "minutes add to 90" and x["starter"] == "Marc Bernal"),
                          "overlaps": sum(1 for x in shared if x["kind"] == "overlap"),
                          "together_minutes_est_total": sum(x["together_est"] for x in shared)}
 
@@ -264,13 +272,32 @@ YOY_KEYS = [("Accurate passes", "per90", "accuratePasses", "{:.1f}"),
             ("Possession lost", "per90", "possessionLost", "{:.2f}")]
 
 
-def gv(s, kind, k):
-    return s["per90"][k] if kind == "per90" else s["sofascore_rates"][k]
+def raw(s, kind, k):
+    """Unrounded value from season totals: per90 = total*90/min; rates = successes/attempts*100."""
+    t = s["totals"]
+    if kind == "per90":
+        return t[k] * 90 / s["minutes"]
+    if k == "accuratePassesPercentage":
+        return t["accuratePasses"] / t["totalPasses"] * 100
+    if k == "totalDuelsWonPercentage":
+        return t["totalDuelsWon"] / (t["totalDuelsWon"] + t["duelLost"]) * 100
+    if k == "aerialDuelsWonPercentage":
+        return t["aerialDuelsWon"] / (t["aerialDuelsWon"] + t["aerialLost"]) * 100
+    raise KeyError(k)
 
+
+def gv(s, kind, k):
+    return r2(raw(s, kind, k))
+
+OUT["formulas"]["yoy_delta"] = "computed from unrounded values (season totals), then rounded to 2 dp"
 OUT["yoy"] = {}
 for nm, old, new in (("Marc Bernal", B_25, B_LL), ("Rodri", R_PL, R_LL)):
     OUT["yoy"][nm] = [{"metric": m, "old": gv(old, kind, k), "new": gv(new, kind, k),
-                       "delta": r2(gv(new, kind, k) - gv(old, kind, k))} for m, kind, k, f in YOY_KEYS]
+                       "delta": r2(raw(new, kind, k) - raw(old, kind, k))} for m, kind, k, f in YOY_KEYS]
+OUT["yoy"]["aerial_duels_contested"] = {"Marc Bernal LaLiga 25/26": B_25["totals"]["aerialDuelsWon"] + B_25["totals"]["aerialLost"],
+                                        "Marc Bernal LaLiga 26/27": B_LL["totals"]["aerialDuelsWon"] + B_LL["totals"]["aerialLost"],
+                                        "Rodri PL 25/26": R_PL["totals"]["aerialDuelsWon"] + R_PL["totals"]["aerialLost"],
+                                        "Rodri LaLiga 26/27": R_LL["totals"]["aerialDuelsWon"] + R_LL["totals"]["aerialLost"]}
 OUT["yoy"]["minutes"] = {"Marc Bernal LaLiga 25/26": B_25["minutes"], "Marc Bernal LaLiga 26/27": B_LL["minutes"],
                          "Rodri PL 25/26": R_PL["minutes"], "Rodri LaLiga 26/27": R_LL["minutes"]}
 
@@ -285,9 +312,11 @@ for side in ("home", "away"):
 OUT["copa_zaragoza_17625402"] = {"source": "matches/2026-27/2026-12-15_real-zaragoza-vs-barcelona_17625402/raw/review/lineups.json", **copa}
 
 # gaps quoted in the text (Rodri minus Bernal, or Rodri / Bernal), LaLiga 26/27 per 90
-_r, _b = R_LL["per90"], B_LL["per90"]
+_rt, _bt = R_LL["totals"], B_LL["totals"]
+_r = {k: v * 90 / R_LL["minutes"] for k, v in _rt.items()}
+_b = {k: v * 90 / B_LL["minutes"] for k, v in _bt.items()}
 OUT["gaps_laliga_2627"] = {
-    "formulas": {"diff": "rodri_per90 - bernal_per90", "ratio": "rodri_per90 / bernal_per90"},
+    "formulas": {"diff": "rodri_per90 - bernal_per90, both unrounded (total*90/min), then rounded", "ratio": "rodri_per90 / bernal_per90, unrounded"},
     "accuratePasses_diff": r2(_r["accuratePasses"] - _b["accuratePasses"]),
     "touches_diff": r2(_r["touches"] - _b["touches"]),
     "oppHalfPasses_ratio": r2(_r["accurateOppositionHalfPasses"] / _b["accurateOppositionHalfPasses"]),
@@ -296,7 +325,12 @@ OUT["gaps_laliga_2627"] = {
     "xA_ratio": r2(R_LL["totals"]["expectedAssists"] / R_LL["minutes"] / (B_LL["totals"]["expectedAssists"] / B_LL["minutes"])),
     "recoveries_diff": r2(_r["ballRecovery"] - _b["ballRecovery"]),
     "duelsWon_diff_bernal_minus_rodri": r2(_b["totalDuelsWon"] - _r["totalDuelsWon"]),
-    "duelLost_p90": {"Rodri": _r["duelLost"], "Marc Bernal": _b["duelLost"]},
+    "duelLost_p90": {"Rodri": r2(_r["duelLost"]), "Marc Bernal": r2(_b["duelLost"])},
+    "tackles_total": {"Rodri": _rt["tackles"], "Marc Bernal": _bt["tackles"]},
+    "keyPasses_total": {"Rodri": _rt["keyPasses"], "Marc Bernal": _bt["keyPasses"]},
+    "successfulDribbles_total": {"Rodri": _rt["successfulDribbles"], "Marc Bernal": _bt["successfulDribbles"]},
+    "losses_per100_ratio_bernal_over_rodri": r2((_bt["possessionLost"] / _bt["touches"]) / (_rt["possessionLost"] / _rt["touches"])),
+    "possessionLost_p90_ratio_bernal_over_rodri": r2(_b["possessionLost"] / _r["possessionLost"]),
     "rating_diff": r2(R_LL["sofascore_rates"]["rating"] - B_LL["sofascore_rates"]["rating"]),
     "bernal_assists_minus_xA": r2(B_LL["totals"]["assists"] - B_LL["totals"]["expectedAssists"]),
     "bernal_oppHalf_misplaced_share_pct": r2((B_LL["totals"]["totalOppositionHalfPasses"] - B_LL["totals"]["accurateOppositionHalfPasses"]) / B_LL["totals"]["totalOppositionHalfPasses"] * 100, 1),
@@ -411,16 +445,17 @@ def c07():
     rows = [("Possession lost per 90", RP["possessionLost"], BP["possessionLost"], "{:.2f}"),
             ("Possession lost per 100 touches", RD["lost_per100_touches"], BD["lost_per100_touches"], "{:.2f}"),
             ("Dispossessed per 90", RP["dispossessed"], BP["dispossessed"], "{:.2f}"),
-            ("Opp-half passes misplaced per 90", r2(RP["totalOppositionHalfPasses"] - RP["accurateOppositionHalfPasses"]),
-             r2(BP["totalOppositionHalfPasses"] - BP["accurateOppositionHalfPasses"]), "{:.2f}"),
+            ("Opp-half passes misplaced per 90", r2((R_LL["totals"]["totalOppositionHalfPasses"] - R_LL["totals"]["accurateOppositionHalfPasses"]) * 90 / R_LL["minutes"]),
+             r2((B_LL["totals"]["totalOppositionHalfPasses"] - B_LL["totals"]["accurateOppositionHalfPasses"]) * 90 / B_LL["minutes"]), "{:.2f}"),
             ("Errors leading to a shot (total)", R_LL["totals"]["errorLeadToShot"], B_LL["totals"]["errorLeadToShot"], "{:.0f}"),
             ("Errors leading to a goal (total)", R_LL["totals"]["errorLeadToGoal"], B_LL["totals"]["errorLeadToGoal"], "{:.0f}")]
-    rc.paired_bars(rows, p, "BALL SECURITY", "How often the ball goes the wrong way (lower is better on every row)", SUB_LL,
+    rc.paired_bars(rows, p, "BALL SECURITY", "How often the ball goes the wrong way · lower is better on every row",
+                   "LaLiga 2026/27 to 12 Dec · Rodri 927 min, Bernal 570 min · unit in each row label",
                    data={"chart": "paired bars", "formulas": {"lost_per100_touches": "possessionLost / touches * 100",
-                                                              "misplaced_opp_half_p90": "totalOppositionHalfPasses_p90 - accurateOppositionHalfPasses_p90"},
+                                                              "misplaced_opp_half_p90": "(totalOppositionHalfPasses - accurateOppositionHalfPasses) * 90 / minutes, from unrounded totals"},
                          "source": "data.json:players.*.seasons['LaLiga 26/27']; derived.json:derived_laliga_2627",
                          "rows": rows_dump(rows)}, data_path=dp,
-                   note="Error rows are season totals, not per 90.")
+                   note="Rows are per 90, per 100 touches or season totals, as labelled.")
 
 
 def c08():
@@ -441,15 +476,15 @@ def c09():
     p, dp = chart_paths(9, "touch-maps")
     def zr(h):
         return [("By depth", None), ("Final third", h["final_third"]), ("Middle third", h["middle_third"]),
-                ("Own third", h["own_third"]), ("", None), ("By lane", None), ("Barça's left", h["left_lane"]),
-                ("Central lane", h["central_lane"]), ("Barça's right", h["right_lane"])]
+                ("Own third", h["own_third"]), ("", None), ("Width", None), ("Central lane", h["central_lane"])]
     rc.twin_heatmaps([("Rodri", R_PTS, zr(R_HM)), ("Marc Bernal", B_PTS, zr(B_HM))], p,
-                     "WHERE THE BALL FINDS THEM", "Season touch locations, every LaLiga minute · Barcelona attack upward",
+                     "WHERE THE BALL FINDS THEM", "Season heatmap points: where their on-ball actions were recorded",
                      f"LaLiga 2026/27 to 12 Dec · Rodri {R_HM['matches']} matches, 927 min · Bernal {B_HM['matches']} matches, 570 min",
                      data={"chart": "twin heatmaps", "source": "raw/rodri-lastmatches-heatmap.json, raw/bernal-lastmatches-heatmap.json (seasonHeatmap.points)",
-                           "summary": OUT["heatmap"], "transform": "X=(100-y)*68/100, Y=x*105/100; gaussian smoothing bw 5 m; each map scaled to its own peak"},
+                           "summary": {k: {kk: vv for kk, vv in v.items() if kk not in ("left_lane", "right_lane", "convention")} for k, v in OUT["heatmap"].items()},
+                           "note": "left/right lane shares dropped: lane orientation not verified", "transform": "X=(100-y)*68/100, Y=x*105/100; gaussian smoothing bw 5 m; each map scaled to its own peak"},
                      data_path=dp,
-                     note=f"Touch locations, weighted by count (Rodri {R_HM['weight']}, Bernal {B_HM['weight']}); shares by weight; each map scaled to its own peak.")
+                     note=f"Heatmap points weighted by count (Rodri {R_HM['weight']}, Bernal {B_HM['weight']}); shares by weight; central lane = middle third of the width; each map scaled to its own peak.")
 
 
 def c10():
@@ -466,12 +501,12 @@ def c10():
 
 def c11():
     p, dp = chart_paths(11, "swaps-overlaps")
-    rows = [(x["label"], x["rodri_alone"], x["together_est"], x["bernal_alone"], x["confirmed_by_incidents"]) for x in shared]
+    rows = [(x["label"], x["rodri_alone"], x["together_est"], x["bernal_alone"], x["confirmed_by_incidents"], x["starter"]) for x in shared]
     rc.overlap_bars(rows, p, "SWAPPED MORE THAN PAIRED", "The 14 matches both played: minutes apart and minutes together",
-                    "LaLiga and Champions League 2026/27 to 12 Dec · minutes from match lineups",
+                    "LaLiga and Champions League 2026/27 to 12 Dec · minutes from match lineups · not a timeline of exact substitutions",
                     data={"chart": "stacked bars", "formula": OUT["formulas"]["overlap_est"], "rows": shared,
                           "incident_confirmations": {str(k): v for k, v in confirmed.items()}}, data_path=dp,
-                    note="Together = Rodri's minutes + Bernal's minutes - 90 (an estimate; stoppage time ignored). * confirmed by match events.")
+                    note="Together = Rodri's minutes + Bernal's minutes - 90 (an estimate; stoppage time ignored). * substitution time confirmed by match events.")
 
 
 def c12():
@@ -481,10 +516,11 @@ def c12():
     rc.yoy_panels([("Marc Bernal", "Marc Bernal", "LaLiga 25/26, 795 min", "LaLiga 26/27, 570 min", rows("Marc Bernal")),
                    ("Rodri", "Rodri", "Premier League 25/26, 1,513 min", "LaLiga 26/27, 927 min", rows("Rodri"))],
                   p, "LAST SEASON TO THIS ONE", "Bernal's year in LaLiga; Rodri from Manchester City to Barcelona",
-                  "Per 90 unless a percentage · LaLiga 2026/27 to 12 Dec · different leagues for Rodri",
+                  "Per 90 unless a percentage · 2025/26 full season v LaLiga 2026/27 to 12 Dec · different leagues for Rodri",
                   data={"chart": "year on year", "source": "data.json:players.*.seasons (LaLiga 25/26, Premier League 25/26 (Man City), LaLiga 26/27)",
                         "yoy": OUT["yoy"]}, data_path=dp,
-                  note="Each row scaled to the higher of its two values. Rodri's comparison crosses leagues and teams: treat it as context, not like for like.")
+                  note=("Each row scaled to the higher of its two values. Aerial duels contested: Bernal 31 then 15; Rodri 50 then 14. "
+                        "Rodri's comparison crosses leagues and teams: context, not like for like."))
 
 
 if __name__ == "__main__":

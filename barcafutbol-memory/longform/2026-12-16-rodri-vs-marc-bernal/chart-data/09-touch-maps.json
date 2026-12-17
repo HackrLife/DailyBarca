@@ -10,11 +10,8 @@
       "middle_third": 65.3,
       "final_third": 15.4,
       "own_half": 43.1,
-      "right_lane": 28.2,
       "central_lane": 50.4,
-      "left_lane": 21.5,
-      "centre_circle_box": 29.9,
-      "convention": "x 0 own goal to 100 opponent goal; y < 33.3 = Barcelona's right (Fermín profile check)"
+      "centre_circle_box": 29.9
     },
     "Marc Bernal": {
       "matches": 12,
@@ -24,12 +21,10 @@
       "middle_third": 61.2,
       "final_third": 17.7,
       "own_half": 48.2,
-      "right_lane": 34.2,
       "central_lane": 42.9,
-      "left_lane": 23.0,
-      "centre_circle_box": 23.9,
-      "convention": "x 0 own goal to 100 opponent goal; y < 33.3 = Barcelona's right (Fermín profile check)"
+      "centre_circle_box": 23.9
     }
   },
+  "note": "left/right lane shares dropped: lane orientation not verified",
   "transform": "X=(100-y)*68/100, Y=x*105/100; gaussian smoothing bw 5 m; each map scaled to its own peak"
 }

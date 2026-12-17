@@ -2,7 +2,7 @@
   "chart": "paired bars",
   "formulas": {
     "lost_per100_touches": "possessionLost / touches * 100",
-    "misplaced_opp_half_p90": "totalOppositionHalfPasses_p90 - accurateOppositionHalfPasses_p90"
+    "misplaced_opp_half_p90": "(totalOppositionHalfPasses - accurateOppositionHalfPasses) * 90 / minutes, from unrounded totals"
   },
   "source": "data.json:players.*.seasons['LaLiga 26/27']; derived.json:derived_laliga_2627",
   "rows": [
@@ -23,7 +23,7 @@
     },
     {
       "metric": "Opp-half passes misplaced per 90",
-      "Rodri": 3.78,
+      "Rodri": 3.79,
       "Marc Bernal": 5.21
     },
     {

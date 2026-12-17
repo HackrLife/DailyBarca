@@ -53,7 +53,7 @@ def lineup_strip(matches, path, line1, line2, sub, data=None, data_path=None, no
                         fontweight="bold", color=TXT[name])
             elif st == "unused substitute":
                 ax.add_patch(Rectangle((i + .05, y + .06), .9, .88, fc=CARD_BG, ec=GREY, lw=1, ls=(0, (2, 2))))
-                ax.text(i + .5, y + .5, "0", ha="center", va="center", fontsize=9.5, color=DIM)
+                ax.text(i + .5, y + .5, "unused", ha="center", va="center", fontsize=7.5, color=DIM)
             else:
                 ax.add_patch(Rectangle((i + .05, y + .06), .9, .88, fc="#0a0d12", ec="#1f2733", lw=.8))
                 ax.text(i + .5, y + .5, "out", ha="center", va="center", fontsize=8, color=FAINT)
@@ -161,8 +161,9 @@ def pizza_pair(metrics, path, line1, line2, sub, data=None, data_path=None, note
         for a, met in zip(ang, metrics):
             disp, pct = (met[1], met[2]) if pi == 0 else (met[3], met[4])
             ax.bar(a, 100, width=width, bottom=18, color="#1a2434", edgecolor=BG_A, lw=2)
-            ax.bar(a, max(pct, 3), width=width, bottom=18, color=COL[name], alpha=.92, edgecolor=BG_A, lw=2)
-            ax.text(a, (18 + max(pct, 3) / 2) if pct >= 50 else 64, disp, ha="center", va="center", fontsize=9,
+            ax.bar(a, 100, width=width, bottom=18, color="none", edgecolor=COL[name], lw=.6, alpha=.35)
+            ax.bar(a, max(pct, 7), width=width, bottom=18, color=COL[name], alpha=.92, edgecolor=BG_A, lw=2)
+            ax.text(a, (18 + max(pct, 7) / 2) if pct >= 50 else 66, f"{disp}\n{pct:.0f} pct", ha="center", va="center", fontsize=8.4,
                     fontweight="bold", color=TEXT, bbox=dict(boxstyle="round,pad=0.18", fc=BG_A, ec="none", alpha=.78))
         ax.set_ylim(0, 124)
         ax.set_xticks(ang)
@@ -227,17 +228,26 @@ def form_line(matches, series, avgs, path, line1, line2, sub, data=None, data_pa
     ax = fig.add_axes([0.06, 0.25, 0.92, top - 0.30])
     style_ax(ax, grid_axis="y")
     ax.spines["left"].set_visible(True); ax.spines["left"].set_color(BORDER)
+    OFF = {"Rodri": -0.17, "Marc Bernal": 0.17}
     for name, pts in series.items():
         c = COL[name]
-        xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
-        ax.plot(xs, ys, color=c, lw=1.6, alpha=.75, zorder=3)
+        # break the line wherever the player did not play in the intervening match
+        seg_x, seg_y = [], []
+        prev = None
+        for i, r, started, comp in pts:
+            if prev is not None and i != prev + 1:
+                ax.plot(seg_x, seg_y, color=c, lw=1.6, alpha=.75, zorder=3)
+                seg_x, seg_y = [], []
+            seg_x.append(i + OFF[name]); seg_y.append(r); prev = i
+        ax.plot(seg_x, seg_y, color=c, lw=1.6, alpha=.75, zorder=3)
         for i, r, started, comp in pts:
             mk = "o" if comp == "LaLiga" else "D"
-            ax.scatter([i], [r], s=70 if mk == "o" else 55, marker=mk, color=c if started else BG_A,
-                       edgecolor=c, lw=2, zorder=5)
+            ax.scatter([i + OFF[name]], [r], s=70 if mk == "o" else 55, marker=mk, color=c if started else BG_A,
+                       edgecolor=c, lw=2, zorder=6 if name == "Rodri" else 5)
         ax.axhline(avgs[name], color=c, lw=1, ls=(0, (4, 4)), alpha=.8, zorder=2)
-        ax.text(len(matches) - 0.35, avgs[name], f"LaLiga avg {hu('{:.2f}', avgs[name])}", ha="left", va="center",
-                fontsize=9, color=TXT[name], fontweight="bold")
+        ax.text(len(matches) - 0.3, avgs[name] + 0.06, f"LaLiga avg {hu('{:.2f}', avgs[name])}", ha="left", va="bottom",
+                fontsize=9, color=TXT[name], fontweight="bold", zorder=7,
+                bbox=dict(boxstyle="round,pad=0.2", fc=BG_A, ec="none"))
     ax.set_xticks(range(len(matches)))
     ax.set_xticklabels(matches, rotation=90, ha="center", fontsize=8.4, color=DIM)
     ax.set_xlim(-0.6, len(matches) + 1.9)
@@ -258,30 +268,36 @@ def form_line(matches, series, avgs, path, line1, line2, sub, data=None, data_pa
 
 # ── 11 swaps vs overlaps ─────────────────────────────────────────────────────
 def overlap_bars(rows, path, line1, line2, sub, data=None, data_path=None, note=""):
-    """rows: [(label, rodri_alone, together, bernal_alone, confirmed_bool)]"""
-    fig = new_fig(12.5, 9.2)
+    """rows: [(label, rodri_alone, together, bernal_alone, confirmed_bool, starter)] ; starter's minutes drawn first"""
+    fig = new_fig(12.5, 9.6)
     top = header(fig, line1, line2, sub=sub)
-    ax = fig.add_axes([0.25, 0.15, 0.68, top - 0.21])
+    ax = fig.add_axes([0.25, 0.2, 0.70, top - 0.26])
     style_ax(ax, grid_axis="x")
     n = len(rows)
-    for i, (lbl, ra, tg, ba, conf) in enumerate(rows):
+    for i, (lbl, ra, tg, ba, conf, starter) in enumerate(rows):
         y = n - i
-        ax.barh(y, ra, height=.62, color=RODRI)
-        ax.barh(y, tg, left=ra, height=.62, color="#f2f2f2", hatch=None)
-        ax.barh(y, ba, left=ra + tg, height=.62, color=BERNAL)
-        if tg:
-            ax.text(ra + tg / 2, y, str(tg), ha="center", va="center", fontsize=9.5, fontweight="bold", color="#111111")
+        if starter == "Rodri":
+            segs = [(ra, RODRI), (tg, "#f2f2f2"), (ba, BERNAL)]
+        else:
+            segs = [(ba, BERNAL), (tg, "#f2f2f2"), (ra, RODRI)]
+        left = 0
+        for w, c in segs:
+            if w:
+                ax.barh(y, w, left=left, height=.62, color=c)
+                if c == "#f2f2f2":
+                    ax.text(left + w / 2, y, str(w), ha="center", va="center", fontsize=9.5, fontweight="bold", color="#111111")
+            left += w
         ax.text(-2, y, lbl + (" *" if conf else ""), ha="right", va="center", fontsize=10, color=TEXT)
-    ax.set_xlim(0, 140)
-    ax.set_ylim(0.4, n + 0.9)
+    ax.set_xlim(0, 95)
+    ax.set_ylim(0.4, n + 0.6)
     ax.set_yticks([])
-    ax.set_xticks([0, 30, 60, 90, 120])
-    ax.set_xlabel("Minutes (Rodri's minutes + Bernal's minutes)", fontsize=9.5, color=DIM)
-    ax.axvline(90, color="#ffffff", alpha=.25, lw=1, ls=(0, (3, 3)))
-    legend(ax, [("Rodri without Bernal", RODRI), ("Both on the pitch (estimate)", "#f2f2f2"),
-                ("Bernal without Rodri", BERNAL)], loc="lower right", fontsize=9)
+    ax.set_xticks([0, 15, 30, 45, 60, 75, 90])
+    ax.set_xlabel("Minutes, in match order: the starter's minutes first", fontsize=9.5, color=DIM)
+    lg = fig.add_axes([0.05, 0.085, 0.9, 0.04]); lg.axis("off")
+    legend(lg, [("Rodri without Bernal", RODRI), ("Both on the pitch (estimate)", "#f2f2f2"),
+                ("Bernal without Rodri", BERNAL)], loc="center", fontsize=9, ncol=3)
     if note:
-        fig.text(0.5, 0.05, note, ha="center", fontsize=8.8, color=DIM)
+        fig.text(0.5, 0.045, note, ha="center", fontsize=8.8, color=DIM)
     footer(fig)
     return save(fig, path, data, data_path)
 
@@ -300,8 +316,9 @@ def yoy_panels(panels, path, line1, line2, sub, data=None, data_path=None, note=
             y = n - i
             mx = max(o, nw) or 1
             xo, xn = o / mx * 100, nw / mx * 100
-            ax.plot([xo, xn], [y, y], color="#4a5870", lw=2.2, zorder=2)
-            ax.scatter([xo], [y], s=60, color=GREY, zorder=3)
+            yo = y + (0.2 if abs(xo - xn) < 5 else 0)
+            ax.plot([xo, xn], [yo, y], color="#4a5870", lw=2.2, zorder=2)
+            ax.scatter([xo], [yo], s=60, color=GREY, zorder=3)
             ax.scatter([xn], [y], s=85, color=COL[name], zorder=4, edgecolor="white", lw=.8)
             lo_is_old = xo <= xn
             ax.text((xo if lo_is_old else xn) - 4, y, hu(fmt, o if lo_is_old else nw), ha="right", va="center",

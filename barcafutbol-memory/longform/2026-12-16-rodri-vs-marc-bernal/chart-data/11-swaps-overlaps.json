@@ -10,8 +10,9 @@
       "together_est": 0,
       "rodri_alone": 27,
       "bernal_alone": 63,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Rayo (h) 31 Aug",
@@ -21,8 +22,9 @@
       "together_est": 0,
       "rodri_alone": 26,
       "bernal_alone": 64,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Valencia (a) 6 Sep",
@@ -32,8 +34,9 @@
       "together_est": 0,
       "rodri_alone": 62,
       "bernal_alone": 28,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Feyenoord (h) 9 Sep",
@@ -44,7 +47,8 @@
       "rodri_alone": 63,
       "bernal_alone": 7,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Levante (a) 13 Sep",
@@ -55,7 +59,8 @@
       "rodri_alone": 66,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Racing (h) 16 Sep",
@@ -65,8 +70,9 @@
       "together_est": 0,
       "rodri_alone": 61,
       "bernal_alone": 29,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Sevilla (a) 19 Sep",
@@ -77,7 +83,8 @@
       "rodri_alone": 80,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Getafe (h) 10 Oct",
@@ -87,8 +94,9 @@
       "together_est": 0,
       "rodri_alone": 71,
       "bernal_alone": 19,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Galatasaray (a) 13 Oct",
@@ -99,7 +107,8 @@
       "rodri_alone": 73,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": false
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "PSG (a) 20 Oct",
@@ -109,8 +118,9 @@
       "together_est": 0,
       "rodri_alone": 30,
       "bernal_alone": 60,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Marc Bernal"
     },
     {
       "label": "Alavés (h) 31 Oct",
@@ -121,7 +131,8 @@
       "rodri_alone": 45,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": true
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     },
     {
       "label": "Aston Villa (h) 3 Nov",
@@ -131,8 +142,9 @@
       "together_est": 0,
       "rodri_alone": 45,
       "bernal_alone": 45,
-      "kind": "swap",
-      "confirmed_by_incidents": false
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": false,
+      "starter": "Rodri"
     },
     {
       "label": "Man City (h) 8 Dec",
@@ -143,7 +155,8 @@
       "rodri_alone": 70,
       "bernal_alone": 0,
       "kind": "overlap",
-      "confirmed_by_incidents": true
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     },
     {
       "label": "Málaga (a) 12 Dec",
@@ -153,8 +166,9 @@
       "together_est": 0,
       "rodri_alone": 45,
       "bernal_alone": 45,
-      "kind": "swap",
-      "confirmed_by_incidents": true
+      "kind": "minutes add to 90",
+      "confirmed_by_incidents": true,
+      "starter": "Rodri"
     }
   ],
   "incident_confirmations": {

@@ -7,12 +7,12 @@
         "metric": "Accurate passes",
         "old": 61.47,
         "new": 62.53,
-        "delta": 1.06
+        "delta": 1.05
       },
       {
         "metric": "Pass accuracy %",
         "old": 92.03,
-        "new": 90,
+        "new": 90.0,
         "delta": -2.03
       },
       {
@@ -31,7 +31,7 @@
         "metric": "Tackles",
         "old": 2.94,
         "new": 3.32,
-        "delta": 0.38
+        "delta": 0.37
       },
       {
         "metric": "Interceptions",
@@ -43,12 +43,12 @@
         "metric": "Duels won %",
         "old": 55.26,
         "new": 58.67,
-        "delta": 3.41
+        "delta": 3.4
       },
       {
         "metric": "Aerial duels won %",
         "old": 48.39,
-        "new": 60,
+        "new": 60.0,
         "delta": 11.61
       },
       {
@@ -69,7 +69,7 @@
         "metric": "Pass accuracy %",
         "old": 90.11,
         "new": 95.0,
-        "delta": 4.89
+        "delta": 4.88
       },
       {
         "metric": "Final-third passes",
@@ -99,11 +99,11 @@
         "metric": "Duels won %",
         "old": 66.67,
         "new": 69.86,
-        "delta": 3.19
+        "delta": 3.2
       },
       {
         "metric": "Aerial duels won %",
-        "old": 78,
+        "old": 78.0,
         "new": 78.57,
         "delta": 0.57
       },
@@ -114,6 +114,12 @@
         "delta": -4.99
       }
     ],
+    "aerial_duels_contested": {
+      "Marc Bernal LaLiga 25/26": 31,
+      "Marc Bernal LaLiga 26/27": 15,
+      "Rodri PL 25/26": 50,
+      "Rodri LaLiga 26/27": 14
+    },
     "minutes": {
       "Marc Bernal LaLiga 25/26": 795,
       "Marc Bernal LaLiga 26/27": 570,
