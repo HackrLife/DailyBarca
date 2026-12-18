@@ -1,1 +1,105 @@
-PLACEHOLDER
+{
+  "date": "2026-12-19",
+  "number": 341,
+  "label": "19 December 2026",
+  "title": "Flick confirms Pedri and Espart available as Bar\u00e7a host Real Sociedad",
+  "deck": "Both can take minutes at 21:00 at Spotify Camp Nou. Yamal targets the Espanyol derby on 2 January. Sporting de Gij\u00f3n await in the Copa last 16.",
+  "stories": [
+    {
+      "kicker": "Squad",
+      "headline": "Flick confirms Pedri and Xavi Espart available for Real Sociedad",
+      "summary": "Hansi Flick told Friday\u2019s press conference that Pedri and Xavi Espart are available and can have some minutes against Real Sociedad. Pedri has missed the last three matches with a mild right adductor injury. Espart has been out since the syndesmosis injury in the October Cl\u00e1sico. Kick-off is 21:00 at Spotify Camp Nou.",
+      "body": "Mundo Deportivo and SPORT reported the medical staff cleared both after their latest sessions at the Ciutat Esportiva. Pedri completed part of Thursday\u2019s work after a clean control MRI. He has not played since coming on against Celta on 5 December. Espart trained with the group for a third consecutive day after returning on Monday.\n\nFlick said he had seen them well in training and that it was a good moment to bring them back. Neither is expected to start. The side still miss Lamine Yamal, Frenkie de Jong, Andreas Christensen and Roony Bardghji. Official club channels posted Flick\u2019s confirmation that both could get minutes. The match closes La Liga\u2019s Matchday 17 and is the final fixture of 2026.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264610/flick-avanza-alta-pedri-espart-no-vio-justa-roja-cancelo-espera-lamine-derbi.html"},
+        {"label": "Flashscore", "url": "https://www.flashscore.com/news/barcelona-duo-pedri-and-xavi-espart-to-return-for-real-sociedad-clash/ppEI4FNF/"},
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news"}
+      ],
+      "tweets": [
+        {"id": "2133898295949049927", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "\u275dPedri and Xavi Espart are available. They could get some minutes against Real Sociedad.\u275e \u2014 Hansi Flick"},
+        {"id": "2133935429359665282", "handle": "sport", "name": "Diario SPORT", "text": "\ud83d\udd35\ud83d\udd34Flick confirma que Pedri y Xavi Espart estar\u00e1n ante la Real Sociedad: \u2705\"Creo que es un buen momento para recuperarlos\""}
+      ]
+    },
+    {
+      "kicker": "Injury",
+      "headline": "Flick expects Yamal for the Espanyol derby on 2 January",
+      "summary": "Lamine Yamal remains out of Saturday\u2019s match with the mild right hamstring injury picked up in early December. Hansi Flick said the teenager will work hard during the break and is expected for the Catalan derby against Espanyol at Cornell\u00e0-El Prat on 2 January.",
+      "body": "Flick told reporters that Yamal has a plan and will train on the free days. The club has not ruled him out of the first match of 2027. He has already missed the games against City, M\u00e1laga and Zaragoza. De Jong\u2019s left soleus strain keeps him out until the new year, as does Christensen\u2019s hamstring issue.\n\nThe German coach said he is 100 per cent convinced the squad will follow the winter programme. Training resumes on the afternoon of 1 January before the derby. Official channels noted that only four senior absences remain long-term. Adeyemi and Gordon continue to cover the wide roles while Yamal is absent.",
+      "sources": [
+        {"label": "La Vanguardia", "url": "https://www.lavanguardia.com/deportes/futbol/20261218/11712015/flick-le-pone-nota-2026-pide-deseo-2027-posible-temporada.html"},
+        {"label": "Cadena SER", "url": "https://cadenaser.com/nacional/2026/12/18/flick-anuncia-el-regreso-de-pedri-y-xavi-espart-estan-de-vuelta-cadena-ser/"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Copa",
+      "headline": "Bar\u00e7a drawn against Sporting de Gij\u00f3n in Copa last 16",
+      "summary": "The draw in Las Rozas paired Barcelona with Sporting de Gij\u00f3n in the round of 16. The single-legged tie is at El Molin\u00f3n between 5 and 7 January. Sporting, 12th in Segunda, reached this stage after beating C\u00e1diz in extra time.",
+      "body": "Official club media confirmed the opponents after the RFEF draw on Friday. Barcelona have won all nine previous Copa meetings with Sporting, including the 1981 final. The last league meeting was in 2017. Sporting president Jos\u00e9 Riestra told Radio MARCA Asturias that the links include Quini, Luis Enrique and Abelardo.\n\nThe side begin 2027 with three away games: Espanyol on 2 January, Sporting in the Copa, and Osasuna on 10 January. VAR will be used from the last 16 onwards. Extra time and penalties decide a level match. The quarter-finals are scheduled for 12-14 January. Barcelona reached this round with a 0-3 win at Zaragoza on Tuesday.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264635/barca-siempre-eliminado-sporting-nueve-precedentes-coperos.html"},
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/rival-barcelona-octavos-final-copa-rey-137629096"},
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news"}
+      ],
+      "tweets": [
+        {"id": "2133903621162987836", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "We will face Real Sporting de Gij\u00f3n in the Round of 16 of the Copa \ud83c\udfc6"}
+      ]
+    },
+    {
+      "kicker": "Press",
+      "headline": "Flick rates 2026 an 8.5 or 9 and wants every title in 2027",
+      "summary": "Hansi Flick gave the side 8.5 or 9 out of 10 for the calendar year. He said the objective for 2027 remains the same: win every title available, including a sixth Champions League. He praised the players\u2019 mentality despite the injury list.",
+      "body": "In the pre-match press conference at the Ciutat Esportiva, Flick said the year had been fantastic but not perfect. He pointed to the attitude and atmosphere as the strongest points. The side have won 11 matches in a row across competitions, equalling the longest run of his tenure.\n\nHe told reporters that nothing changes for next year and that the group has the quality and spirit to compete for everything. Training on 1 January is already scheduled. Laporta addressed the Christmas dinner at the Palau Blaugrana earlier in the week and asked for continued ambition. The side sit top of La Liga on 48 points, eight clear of Real Madrid.",
+      "sources": [
+        {"label": "La Vanguardia", "url": "https://www.lavanguardia.com/deportes/futbol/20261218/11712015/flick-le-pone-nota-2026-pide-deseo-2027-posible-temporada.html"},
+        {"label": "Flashscore", "url": "https://www.flashscore.es/noticias/futbol-laliga-ea-sports-flick-no-ha-cambiado-nada-el-objetivo-es-ganar-todos-los-titulos/E9JYfY2B/"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Discipline",
+      "headline": "Flick says Cancelo\u2019s red card at Zaragoza was not fair",
+      "summary": "Hansi Flick said Jo\u00e3o Cancelo\u2019s red card in the Copa win at Zaragoza was not fair. He described it as a gesture with the arms and nothing more. The Portuguese still provided three assists in the 0-3 win before being sent off.",
+      "body": "SPORT and Mundo Deportivo carried the comments from Friday\u2019s press conference. Flick said it was not good for the side to defend with one fewer player. The club is awaiting confirmation on whether the red card carries a league suspension. Cancelo started the cup tie and crossed for all three goals.\n\nHe remains available for selection on Saturday unless the disciplinary body rules otherwise. The side made six changes at the Ibercaja and still controlled the match. Flick has used Cancelo at right-back and in midfield this season. The referee for Real Sociedad is Francisco Jos\u00e9 Hern\u00e1ndez Maeso.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/flick-muerde-lengua-polemica-roja-137639577"},
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264610/flick-avanza-alta-pedri-espart-no-vio-justa-roja-cancelo-espera-lamine-derbi.html"}
+      ],
+      "tweets": [
+        {"id": "2133966771673530750", "handle": "sport", "name": "Diario SPORT", "text": "\ud83d\udd34Flick no se muerde la lengua sobre la pol\u00e9mica roja a Cancelo: \ud83d\udcac\"No me pareci\u00f3 justa. Hizo un gesto con los brazos, pero nada m\u00e1s\""}
+      ]
+    },
+    {
+      "kicker": "Match",
+      "headline": "Bar\u00e7a host Real Sociedad at 21:00 aiming to end 2026 with a 12th straight win",
+      "summary": "The final league match of the year is at Spotify Camp Nou against Real Sociedad. Kick-off is 21:00. A win would extend the current run to 12 matches and open a wider gap on Real Madrid before the winter break. The side lead by eight points on 48.",
+      "body": "Official club media published the viewing guide for Movistar LaLiga. Real Sociedad sit sixth with 25 points. Barcelona have not drawn in 51 league games under Flick. The sequence includes the 2-1 home win over Manchester City and the 0-6 at M\u00e1laga.\n\nFlick rested several regulars against Zaragoza, including Raphinha, Ferm\u00edn, Rodri and Cubars\u00ed. Joan Garc\u00eda started in goal. Hern\u00e1ndez Maeso is the referee, with L\u00f3pez Toca on VAR. Madrid play Deportivo on Sunday. A victory would leave the side 11 points clear if Madrid drop points, or maintain the eight-point lead if they win.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/horarios/futbol/20261218/1004264704/horario-ver-tv-barcelona-real-sociedad-laliga-ea-sports.html"},
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/placida-designacion-arbitral-barca-ultima-137645367"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Form",
+      "headline": "Eleven consecutive wins leave the door open for a new Flick record",
+      "summary": "The 0-3 at Zaragoza equalled the longest winning run of Hansi Flick\u2019s time in charge for the third time. Official channels noted the sequence stands at 11. A win against Real Sociedad would set a new personal mark at the club.",
+      "body": "The run covers league, Champions League and Copa matches. It includes the recovery from 2-0 down at Villarreal and the controlled wins over City and M\u00e1laga. The side have scored 91 goals in 25 matches across all competitions this season.\n\nMadrid are eight points behind after 16 league games. Atl\u00e9tico sit third. The next league fixture after Sociedad is the derby on 2 January. Flick has said the group is in a good moment but that things can change quickly. The medical list is shorter than it was before the international break.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4623603/barca-equal-longest-winning-streak-under-flick"},
+        {"label": "Bolavip", "url": "https://bolavip.com/laliga/noticias-de-fc-barcelona-hoy-la-racha-de-flick-la-cena-de-navidad-y-el-duelo-ante-la-real-sociedad"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Club",
+      "headline": "Board confirms Puigdemont in the box and minute of silence for Maragall",
+      "summary": "The last board meeting of 2026 confirmed that Carles Puigdemont will watch from the presidential box. A minute of silence will be held for Pasqual Maragall. Marc M\u00e1rquez takes the ceremonial kick-off and Pau Cubars\u00ed presents his Golden Boy trophy.",
+      "body": "The official statement was issued on Thursday. Maragall, the 127th president of the Generalitat and a former mayor of Barcelona, died on 13 December. M\u00e1rquez is a ten-time MotoGP champion and a known supporter. Cubars\u00ed won the Golden Boy award earlier this season, the fifth Bar\u00e7a player to do so.\n\nThe board also sent Christmas greetings. No sporting decisions were announced. The match is the final home game of the calendar year. Training continues on Friday morning before the press conference at 13:00. The side remain top of the Champions League league phase.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/club/news"}
+      ],
+      "tweets": []
+    }
+  ]
+}
