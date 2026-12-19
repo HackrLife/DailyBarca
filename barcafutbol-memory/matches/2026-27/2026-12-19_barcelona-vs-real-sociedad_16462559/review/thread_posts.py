@@ -21,7 +21,7 @@ Second half, ten v eleven:
 → shots 5 v 5
 → xG 0.32 v 0.38
 
-Flick's side kept the ball rather than retreating, though La Real got into the final third more often: 29 entries to 18.""",
+Flick's side kept the ball even while defending deeper: La Real got into the final third more often, 29 entries to 18.""",
 """51': João Cancelo, on at half-time for Adeyemi, made it 3-0 from Raphinha's pass.
 
 The shot was worth 0.02 xG. Of Barça's three goals, two came from chances worth 0.04 xG or less.

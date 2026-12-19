@@ -98,6 +98,9 @@ def short(n):
     return SHORT.get(n, n)
 
 
+OFF8 = {"Anthony Gordon": (4.0, 0), "Jon Gorrotxategi": (5.5, 0), "Raphinha": (0, 3.6)}
+
+
 def run(nn):
     return not ONLY or nn in ONLY
 
@@ -333,14 +336,14 @@ if run("08"):
             n = p["player"]["name"]
             if PL[n]["sub"]:
                 continue
-            res.append(dict(name=n, label=short(n), x=p["averageX"], y=p["averageY"], starter=True,
+            res.append(dict(name=n, label=short(n), x=p["averageX"], y=p["averageY"], starter=True, **({"off": OFF8[n]} if n in OFF8 else {}),
                             shirt=PL[n]["shirt"], points=p.get("pointsCount"), minutes=PL[n]["mins"]))
         return res
     h, a = norm("home"), norm("away")
     png, dj = P("08", "average-positions")
     cap = ("Starters only, average position of each player's touches across the whole match, including the 52 minutes Barça played with ten men.\n"
            "Gerard Martín's dot covers only his 38 minutes. Overlapping markers nudged apart · both teams attack upward.")
-    cc.avg_positions(h, a, png, "AVERAGE POSITIONS · STARTERS", "Rodri level with his centre-backs, Adeyemi the furthest forward",
+    cc.avg_positions(h, a, png, "AVERAGE POSITIONS · STARTERS", "Rodri level with Eric García, Adeyemi the furthest forward",
                      data={"chart": "Average positions", "source": f"{F1}:averagePositions.{{home=Barcelona,away=Real Sociedad}}[].averageX/averageY/pointsCount; starter flag, shirt and minutes from {F2}:lineups",
                            "barcelona": h, "real_sociedad": a, "note": "substitutes excluded; minutes with ten men = 90 - 38 = 52 (regulation time, stoppage time not counted)"},
                      data_path=dj, caption=cap)
@@ -353,7 +356,7 @@ if run("09"):
             ("Final-third entries", "finalThirdEntries", "{:g}"), ("Tackles", "totalTackle", "{:g}"), ("Recoveries", "ballRecovery", "{:g}")]
     rows = [(l, *SV(k), f) for l, k, f in keys]
     png, dj = P("09", "match-statistics")
-    cc.paired_bars(rows, png, "MATCH STATISTICS COMPARISON", "Ten men for 52 minutes, still 61% of the ball and 683 accurate passes",
+    cc.paired_bars(rows, png, "MATCH STATISTICS COMPARISON", "61% of the ball over 90 minutes, 59% of it after the break with ten men",
                    labels=("Barcelona", OPPN),
                    data={"chart": "Match statistics", "rows": [dict(label=l, barcelona=a, real_sociedad=b, source=src_stat(k)) for (l, k, f), (_, a, b, _) in zip(keys, rows)]},
                    data_path=dj, size=(11, 10.8))
