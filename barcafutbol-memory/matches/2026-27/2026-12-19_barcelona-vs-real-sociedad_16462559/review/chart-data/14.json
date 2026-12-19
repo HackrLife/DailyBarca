@@ -1,0 +1,56 @@
+{
+  "chart": "Creators",
+  "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.{expectedAssists,keyPass,bigChanceCreated}",
+  "rule": "Barça players with a key pass, a big chance created, or xA >= 0.05",
+  "xA": {
+    "Rodri": 0.78734,
+    "G. Martín": 0.237361,
+    "Fermín": 0.115922,
+    "Gordon": 0.105724,
+    "Olmo": 0.0693388,
+    "Adeyemi": 0.065296,
+    "Raphinha": 0.0499207,
+    "Cubarsí": 0.0478216,
+    "Eric García": 0.0262502,
+    "Pedri": 0.0131794
+  },
+  "keyPasses": {
+    "Rodri": 3,
+    "G. Martín": 2,
+    "Fermín": 1,
+    "Gordon": 0,
+    "Olmo": 1,
+    "Adeyemi": 2,
+    "Raphinha": 4,
+    "Cubarsí": 1,
+    "Eric García": 2,
+    "Pedri": 1
+  },
+  "bigChancesCreated": {
+    "Rodri": 1,
+    "G. Martín": 0,
+    "Fermín": 0,
+    "Gordon": 0,
+    "Olmo": 0,
+    "Adeyemi": 0,
+    "Raphinha": 1,
+    "Cubarsí": 0,
+    "Eric García": 1,
+    "Pedri": 0
+  },
+  "minutes": {
+    "Rodri": 90,
+    "G. Martín": 38,
+    "Fermín": 82,
+    "Gordon": 89,
+    "Olmo": 72,
+    "Adeyemi": 45,
+    "Raphinha": 72,
+    "Cubarsí": 90,
+    "Eric García": 90,
+    "Pedri": 18
+  },
+  "team_xA_sum": 1.604,
+  "team_keyPass_sum": 17,
+  "rodri_share_of_team_xA": 0.4909
+}

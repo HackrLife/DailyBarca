@@ -1,0 +1,61 @@
+{
+  "chart": "Halves",
+  "rows": [
+    {
+      "label": "Possession %",
+      "barcelona_1st": 65,
+      "real_sociedad_1st": 35,
+      "barcelona_2nd": 59,
+      "real_sociedad_2nd": 41,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=ballPossession].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=ballPossession].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "xG",
+      "barcelona_1st": 2.53,
+      "real_sociedad_1st": 0.53,
+      "barcelona_2nd": 0.32,
+      "real_sociedad_2nd": 0.38,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=expectedGoals].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=expectedGoals].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "Shots",
+      "barcelona_1st": 15,
+      "real_sociedad_1st": 6,
+      "barcelona_2nd": 5,
+      "real_sociedad_2nd": 5,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=totalShotsOnGoal].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=totalShotsOnGoal].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "Shots on target",
+      "barcelona_1st": 6,
+      "real_sociedad_1st": 1,
+      "barcelona_2nd": 1,
+      "real_sociedad_2nd": 3,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=shotsOnGoal].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=shotsOnGoal].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "Final-third entries",
+      "barcelona_1st": 46,
+      "real_sociedad_1st": 12,
+      "barcelona_2nd": 18,
+      "real_sociedad_2nd": 29,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=finalThirdEntries].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=finalThirdEntries].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "Passes",
+      "barcelona_1st": 364,
+      "real_sociedad_1st": 196,
+      "barcelona_2nd": 372,
+      "real_sociedad_2nd": 256,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=passes].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=passes].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    },
+    {
+      "label": "Tackles",
+      "barcelona_1st": 3,
+      "real_sociedad_1st": 7,
+      "barcelona_2nd": 3,
+      "real_sociedad_2nd": 11,
+      "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=1ST].groups[].statisticsItems[key=totalTackle].homeValue(Barcelona)/awayValue(Real Sociedad) ; raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=2ND].groups[].statisticsItems[key=totalTackle].homeValue(Barcelona)/awayValue(Real Sociedad)"
+    }
+  ]
+}

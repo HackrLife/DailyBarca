@@ -1,0 +1,9 @@
+{"_note":"[T] hand transcription of selected rows from get-dataset-items datasetId BncxO1yRjZP9xGjLh (run ee0uCGQCkNekgZxkD, tournamentIds [8], tournamentSections [standings]) fields seasonYear,seasonId,standings; total table type, updatedAtTimestamp 1797717753. Response came back inline (not persisted), so only these rows were copied.",
+"seasonYear":"26/27","seasonId":97268,
+"total":[
+{"position":1,"team":"FC Barcelona","id":2817,"matches":18,"wins":17,"draws":0,"losses":1,"scoresFor":71,"scoresAgainst":18,"points":51,"expectedGoals":59.12,"expectedGoalsAgainst":18.67},
+{"position":2,"team":"Real Madrid","id":2829,"matches":17,"wins":13,"draws":1,"losses":3,"scoresFor":44,"scoresAgainst":14,"points":40,"expectedGoals":41.88,"expectedGoalsAgainst":16.34},
+{"position":3,"team":"Atlético Madrid","id":2836,"matches":17,"wins":11,"draws":2,"losses":4,"scoresFor":37,"scoresAgainst":22,"points":35},
+{"position":7,"team":"Real Sociedad","id":2824,"matches":18,"wins":8,"draws":1,"losses":9,"scoresFor":28,"scoresAgainst":37,"points":25,"expectedGoals":26.3,"expectedGoalsAgainst":32.1}],
+"home":[{"position":1,"team":"FC Barcelona","matches":10,"wins":9,"draws":0,"losses":1,"scoresFor":36,"scoresAgainst":11,"points":27}],
+"away":[{"position":12,"team":"Real Sociedad","matches":9,"wins":3,"draws":0,"losses":6,"scoresFor":16,"scoresAgainst":22,"points":9}]}

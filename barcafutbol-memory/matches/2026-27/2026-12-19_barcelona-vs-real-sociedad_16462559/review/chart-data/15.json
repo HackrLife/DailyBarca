@@ -1,0 +1,127 @@
+{
+  "chart": "Creator vs finisher",
+  "set": "Barcelona outfield players who played (goalkeepers excluded)",
+  "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.{expectedAssists,expectedGoals} (missing expectedGoals = 0)",
+  "players": [
+    {
+      "name": "Jules Koundé",
+      "team": "home",
+      "xa": 0.0333366,
+      "xg": 0,
+      "mins": 90,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Jules Koundé].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Jules Koundé].statistics.expectedGoals"
+    },
+    {
+      "name": "Pau Cubarsí",
+      "team": "home",
+      "xa": 0.0478216,
+      "xg": 0,
+      "mins": 90,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Pau Cubarsí].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Pau Cubarsí].statistics.expectedGoals"
+    },
+    {
+      "name": "Eric García",
+      "team": "home",
+      "xa": 0.0262502,
+      "xg": 0,
+      "mins": 90,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Eric García].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Eric García].statistics.expectedGoals"
+    },
+    {
+      "name": "Gerard Martín",
+      "team": "home",
+      "xa": 0.237361,
+      "xg": 0.0307,
+      "mins": 38,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Gerard Martín].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Gerard Martín].statistics.expectedGoals"
+    },
+    {
+      "name": "Fermín López",
+      "team": "home",
+      "xa": 0.115922,
+      "xg": 0.1932,
+      "mins": 82,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Fermín López].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Fermín López].statistics.expectedGoals"
+    },
+    {
+      "name": "Rodri",
+      "team": "home",
+      "xa": 0.78734,
+      "xg": 0,
+      "mins": 90,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Rodri].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Rodri].statistics.expectedGoals"
+    },
+    {
+      "name": "Dani Olmo",
+      "team": "home",
+      "xa": 0.0693388,
+      "xg": 0.0905,
+      "mins": 72,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Dani Olmo].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Dani Olmo].statistics.expectedGoals"
+    },
+    {
+      "name": "Karim Adeyemi",
+      "team": "home",
+      "xa": 0.065296,
+      "xg": 1.1211,
+      "mins": 45,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Karim Adeyemi].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Karim Adeyemi].statistics.expectedGoals"
+    },
+    {
+      "name": "Raphinha",
+      "team": "home",
+      "xa": 0.0499207,
+      "xg": 1.1955,
+      "mins": 72,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Raphinha].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Raphinha].statistics.expectedGoals"
+    },
+    {
+      "name": "Anthony Gordon",
+      "team": "home",
+      "xa": 0.105724,
+      "xg": 0.1444,
+      "mins": 89,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Anthony Gordon].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Anthony Gordon].statistics.expectedGoals"
+    },
+    {
+      "name": "João Cancelo",
+      "team": "home",
+      "xa": 0.0281272,
+      "xg": 0.0766,
+      "mins": 45,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=João Cancelo].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=João Cancelo].statistics.expectedGoals"
+    },
+    {
+      "name": "Xavi Espart",
+      "team": "home",
+      "xa": 0.0052905,
+      "xg": 0.0029,
+      "mins": 18,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Xavi Espart].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Xavi Espart].statistics.expectedGoals"
+    },
+    {
+      "name": "Pedri",
+      "team": "home",
+      "xa": 0.0131794,
+      "xg": 0,
+      "mins": 18,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Pedri].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Pedri].statistics.expectedGoals"
+    },
+    {
+      "name": "Gabriel Jesus",
+      "team": "home",
+      "xa": 0.0179214,
+      "xg": 0,
+      "mins": 8,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Gabriel Jesus].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Gabriel Jesus].statistics.expectedGoals"
+    },
+    {
+      "name": "Gavi",
+      "team": "home",
+      "xa": 6.06e-06,
+      "xg": 0,
+      "mins": 1,
+      "src": "raw/lineups.json:items[0].lineups.home.players[name=Gavi].statistics.expectedAssists ; raw/lineups.json:items[0].lineups.home.players[name=Gavi].statistics.expectedGoals"
+    }
+  ]
+}

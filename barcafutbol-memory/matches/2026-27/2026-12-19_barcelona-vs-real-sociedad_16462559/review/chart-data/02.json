@@ -1,0 +1,116 @@
+{
+  "chart": "Goal timeline",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:incidents[incidentType=goal|substitution|card].time,addedTime,isHome,player/playerIn/playerOut",
+  "goals": [
+    {
+      "minute": 1,
+      "mlabel": "1",
+      "team": "home",
+      "scorer": "Raphinha"
+    },
+    {
+      "minute": 5,
+      "mlabel": "5",
+      "team": "home",
+      "scorer": "Raphinha"
+    },
+    {
+      "minute": 51,
+      "mlabel": "51",
+      "team": "home",
+      "scorer": "Cancelo"
+    }
+  ],
+  "red_card": {
+    "minute": 38,
+    "player": "Gerard Martín",
+    "team": "Barcelona",
+    "var": "incidents[incidentType=varDecision,incidentClass=cardUpgrade] at minute 37"
+  },
+  "subs": [
+    {
+      "minute": 46,
+      "team": "Barcelona",
+      "on": "João Cancelo",
+      "off": "Karim Adeyemi",
+      "injury": false
+    },
+    {
+      "minute": 46,
+      "team": "Real Sociedad",
+      "on": "Yangel Herrera",
+      "off": "Jon Gorrotxategi",
+      "injury": true
+    },
+    {
+      "minute": 56,
+      "team": "Real Sociedad",
+      "on": "Orri Óskarsson",
+      "off": "Takefusa Kubo",
+      "injury": false
+    },
+    {
+      "minute": 63,
+      "team": "Barcelona",
+      "on": "Dominik Livaković",
+      "off": "Joan García",
+      "injury": true
+    },
+    {
+      "minute": 72,
+      "team": "Barcelona",
+      "on": "Pedri",
+      "off": "Dani Olmo",
+      "injury": false
+    },
+    {
+      "minute": 72,
+      "team": "Barcelona",
+      "on": "Xavi Espart",
+      "off": "Raphinha",
+      "injury": false
+    },
+    {
+      "minute": 72,
+      "team": "Real Sociedad",
+      "on": "Arsen Zakharyan",
+      "off": "Beñat Turrientes",
+      "injury": false
+    },
+    {
+      "minute": 79,
+      "team": "Real Sociedad",
+      "on": "Dani Díaz",
+      "off": "Gonçalo Guedes",
+      "injury": false
+    },
+    {
+      "minute": 82,
+      "team": "Barcelona",
+      "on": "Gabriel Jesus",
+      "off": "Fermín López",
+      "injury": false
+    },
+    {
+      "minute": 90,
+      "team": "Barcelona",
+      "on": "Gavi",
+      "off": "Anthony Gordon",
+      "injury": false
+    },
+    {
+      "minute": 90,
+      "team": "Real Sociedad",
+      "on": "Jon Aramburu",
+      "off": "Héctor Fort",
+      "injury": false
+    },
+    {
+      "minute": 90,
+      "team": "Real Sociedad",
+      "on": "Ibai Aguirre",
+      "off": "Mikel Oyarzabal",
+      "injury": false
+    }
+  ]
+}

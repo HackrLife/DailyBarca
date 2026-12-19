@@ -1,0 +1,41 @@
+{
+  "chart": "Team radar",
+  "axes": [
+    {
+      "label": "Possession %",
+      "barcelona": 61,
+      "real_sociedad": 39
+    },
+    {
+      "label": "Shots on Target",
+      "barcelona": 7,
+      "real_sociedad": 4
+    },
+    {
+      "label": "xG",
+      "barcelona": 2.85,
+      "real_sociedad": 0.9
+    },
+    {
+      "label": "Final Third Entries",
+      "barcelona": 64,
+      "real_sociedad": 41
+    },
+    {
+      "label": "Tackles",
+      "barcelona": 6,
+      "real_sociedad": 18
+    },
+    {
+      "label": "Duel Win %",
+      "barcelona": 49,
+      "real_sociedad": 51
+    },
+    {
+      "label": "Pass Accuracy %",
+      "barcelona": 92.8,
+      "real_sociedad": 89.2
+    }
+  ],
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json statistics ALL: ballPossession, shotsOnGoal, expectedGoals, finalThirdEntries, totalTackle, duelWonPercent; pass accuracy = accuratePasses/passes*100 (Barcelona = homeValue)"
+}

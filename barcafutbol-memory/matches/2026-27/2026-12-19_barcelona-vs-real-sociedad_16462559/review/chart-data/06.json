@@ -1,0 +1,46 @@
+{
+  "actions": [],
+  "shot": [
+    75.3,
+    80.8
+  ],
+  "gk": [
+    98.9,
+    50.9
+  ],
+  "shot_m": 33.33579699062256,
+  "carry_m": 0,
+  "xg": 0.035221491008997,
+  "xgot": 0.02370185777545,
+  "incident_xg": 0.035221491008997,
+  "incident_xgot": 0.02370185777545,
+  "goal_mouth": [
+    1.5510780669144983,
+    0.9638
+  ],
+  "body": "left-foot",
+  "situation": "free-kick",
+  "gm_raw": {
+    "x": 0,
+    "y": 53.1,
+    "z": 15.8
+  },
+  "goal_mouth_location": "low-left",
+  "n_actions": 1,
+  "timeSeconds": 286,
+  "event_types": [
+    "goal"
+  ],
+  "players": [
+    "Raphinha"
+  ],
+  "minute_label": "5'",
+  "scorer": "Raphinha",
+  "score": "2-0",
+  "how": "Direct free kick · left foot",
+  "fact": "Raphinha struck the free kick from about 33 metres, left of centre, and it went in low to the left of the goal past Remiro. A single action: no pass before it.",
+  "edit": "0.04 xG, 0.02 xGOT. Barça were 2-0 up after 4 minutes 46 seconds.",
+  "gk_label": "Remiro",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:incidents[incidentType=goal,time=5].footballPassingNetworkAction[] (pass sequence, shot and gk coordinates); xG/xGOT/goalMouthCoordinates/goalMouthLocation/timeSeconds from raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:shotmap[player=Raphinha,time=5]",
+  "note": "Barcelona were the home side: coordinates used as given (attacking towards x=100); metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

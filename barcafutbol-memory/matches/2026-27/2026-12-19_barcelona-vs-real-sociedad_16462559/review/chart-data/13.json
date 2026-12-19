@@ -1,0 +1,197 @@
+{
+  "chart": "Rodri pizza",
+  "set": "Barcelona outfield players with 45+ minutes in this match (n=10, Rodri included): Jules Koundé, Pau Cubarsí, Eric García, Fermín López, Rodri, Dani Olmo, Karim Adeyemi, Raphinha, Anthony Gordon, João Cancelo",
+  "excluded": {
+    "Gerard Martín": 38,
+    "Xavi Espart": 18,
+    "Pedri": 18,
+    "Gabriel Jesus": 8,
+    "Gavi": 1
+  },
+  "basis": "raw match totals, not per 90",
+  "percentile_formula": "(players below + 0.5*players equal, including Rodri) / n * 100",
+  "rating": 10,
+  "rating_src": "raw/lineups.json:items[0].lineups.home.players[name=Rodri].statistics.rating",
+  "metrics": {
+    "Accurate passes": {
+      "rodri": 104,
+      "percentile": 95,
+      "stat": "accuratePass",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.accuratePass",
+      "set_values": {
+        "Jules Koundé": 65,
+        "Pau Cubarsí": 74,
+        "Eric García": 80,
+        "Fermín López": 63,
+        "Rodri": 104,
+        "Dani Olmo": 68,
+        "Karim Adeyemi": 21,
+        "Raphinha": 30,
+        "Anthony Gordon": 35,
+        "João Cancelo": 27
+      }
+    },
+    "Pass accuracy %": {
+      "rodri": 96.29629629629629,
+      "percentile": 75,
+      "stat": "accuratePass/totalPass*100",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.accuratePass/totalPass*100",
+      "set_values": {
+        "Jules Koundé": 94.20289855072464,
+        "Pau Cubarsí": 98.66666666666667,
+        "Eric García": 88.88888888888889,
+        "Fermín López": 95.45454545454545,
+        "Rodri": 96.29629629629629,
+        "Dani Olmo": 94.44444444444444,
+        "Karim Adeyemi": 91.30434782608695,
+        "Raphinha": 96.7741935483871,
+        "Anthony Gordon": 87.5,
+        "João Cancelo": 90.0
+      }
+    },
+    "Touches": {
+      "rodri": 120,
+      "percentile": 95,
+      "stat": "touches",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.touches",
+      "set_values": {
+        "Jules Koundé": 86,
+        "Pau Cubarsí": 86,
+        "Eric García": 101,
+        "Fermín López": 82,
+        "Rodri": 120,
+        "Dani Olmo": 88,
+        "Karim Adeyemi": 33,
+        "Raphinha": 47,
+        "Anthony Gordon": 58,
+        "João Cancelo": 43
+      }
+    },
+    "Key passes": {
+      "rodri": 3,
+      "percentile": 85,
+      "stat": "keyPass",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.keyPass",
+      "set_values": {
+        "Jules Koundé": 0,
+        "Pau Cubarsí": 1,
+        "Eric García": 2,
+        "Fermín López": 1,
+        "Rodri": 3,
+        "Dani Olmo": 1,
+        "Karim Adeyemi": 2,
+        "Raphinha": 4,
+        "Anthony Gordon": 0,
+        "João Cancelo": 0
+      }
+    },
+    "xA": {
+      "rodri": 0.78734,
+      "percentile": 95,
+      "stat": "expectedAssists",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.expectedAssists",
+      "set_values": {
+        "Jules Koundé": 0.0333366,
+        "Pau Cubarsí": 0.0478216,
+        "Eric García": 0.0262502,
+        "Fermín López": 0.115922,
+        "Rodri": 0.78734,
+        "Dani Olmo": 0.0693388,
+        "Karim Adeyemi": 0.065296,
+        "Raphinha": 0.0499207,
+        "Anthony Gordon": 0.105724,
+        "João Cancelo": 0.0281272
+      }
+    },
+    "Long balls completed": {
+      "rodri": 10,
+      "percentile": 95,
+      "stat": "accurateLongBalls",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.accurateLongBalls",
+      "set_values": {
+        "Jules Koundé": 1,
+        "Pau Cubarsí": 2,
+        "Eric García": 5,
+        "Fermín López": 2,
+        "Rodri": 10,
+        "Dani Olmo": 2,
+        "Karim Adeyemi": 1,
+        "Raphinha": 1,
+        "Anthony Gordon": 0,
+        "João Cancelo": 2
+      }
+    },
+    "Opp-half passes completed": {
+      "rodri": 57,
+      "percentile": 95,
+      "stat": "accurateOppositionHalfPasses",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.accurateOppositionHalfPasses",
+      "set_values": {
+        "Jules Koundé": 26,
+        "Pau Cubarsí": 30,
+        "Eric García": 41,
+        "Fermín López": 44,
+        "Rodri": 57,
+        "Dani Olmo": 47,
+        "Karim Adeyemi": 16,
+        "Raphinha": 24,
+        "Anthony Gordon": 23,
+        "João Cancelo": 14
+      }
+    },
+    "Recoveries": {
+      "rodri": 4,
+      "percentile": 75,
+      "stat": "ballRecovery",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.ballRecovery",
+      "set_values": {
+        "Jules Koundé": 4,
+        "Pau Cubarsí": 1,
+        "Eric García": 4,
+        "Fermín López": 3,
+        "Rodri": 4,
+        "Dani Olmo": 3,
+        "Karim Adeyemi": 2,
+        "Raphinha": 2,
+        "Anthony Gordon": 6,
+        "João Cancelo": 3
+      }
+    },
+    "Duels won": {
+      "rodri": 3,
+      "percentile": 45,
+      "stat": "duelWon",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.duelWon",
+      "set_values": {
+        "Jules Koundé": 1,
+        "Pau Cubarsí": 4,
+        "Eric García": 3,
+        "Fermín López": 3,
+        "Rodri": 3,
+        "Dani Olmo": 5,
+        "Karim Adeyemi": 4,
+        "Raphinha": 6,
+        "Anthony Gordon": 2,
+        "João Cancelo": 1
+      }
+    },
+    "Tackles + interceptions": {
+      "rodri": 0,
+      "percentile": 25,
+      "stat": "totalTackle+interceptionWon",
+      "source": "raw/lineups.json:items[0].lineups.home.players[].statistics.totalTackle+interceptionWon",
+      "set_values": {
+        "Jules Koundé": 5,
+        "Pau Cubarsí": 1,
+        "Eric García": 1,
+        "Fermín López": 1,
+        "Rodri": 0,
+        "Dani Olmo": 1,
+        "Karim Adeyemi": 0,
+        "Raphinha": 0,
+        "Anthony Gordon": 0,
+        "João Cancelo": 0
+      }
+    }
+  }
+}

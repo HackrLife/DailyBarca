@@ -1,0 +1,63 @@
+{
+  "chart": "xG card",
+  "rows": [
+    {
+      "label": "xG",
+      "barcelona": 2.85,
+      "real_sociedad": 0.9
+    },
+    {
+      "label": "xG on target (xGOT)",
+      "barcelona": 1.92,
+      "real_sociedad": 0.47
+    },
+    {
+      "label": "Big chances",
+      "barcelona": 3,
+      "real_sociedad": 1
+    },
+    {
+      "label": "Shots",
+      "barcelona": 20,
+      "real_sociedad": 11
+    },
+    {
+      "label": "Shots on target",
+      "barcelona": 7,
+      "real_sociedad": 4
+    },
+    {
+      "label": "Goals",
+      "barcelona": 3,
+      "real_sociedad": 0
+    }
+  ],
+  "halves": [
+    [
+      "xG first half",
+      "2.53",
+      "0.53"
+    ],
+    [
+      "xG second half",
+      "0.32",
+      "0.38"
+    ],
+    [
+      "Goals minus xG",
+      "+0.15",
+      "-0.90"
+    ],
+    [
+      "Goals prevented (keepers)",
+      "+0.47",
+      "-1.08"
+    ]
+  ],
+  "goals_prevented_raw": [
+    0.4663,
+    -1.084
+  ],
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json statistics periods ALL/1ST/2ND keys expectedGoals, expectedGoalsOnTarget, bigChanceCreated, totalShotsOnGoal, shotsOnGoal, goalsPrevented (Barcelona = homeValue); goals from raw/details.json homeScore/awayScore",
+  "formula": "goals minus xG = score - expectedGoals (ALL); goals prevented is the raw statistic (xGOT faced minus goals conceded)"
+}

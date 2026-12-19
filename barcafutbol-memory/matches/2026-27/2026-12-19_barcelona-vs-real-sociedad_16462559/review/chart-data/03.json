@@ -1,0 +1,345 @@
+{
+  "chart": "Cumulative xG race",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:shotmap[].timeSeconds, .xg, .shotType, .isHome (Barcelona = isHome true)",
+  "barcelona": [
+    {
+      "t": 0.57,
+      "xg": 0.86129868030548,
+      "goal": true,
+      "player": "Raphinha",
+      "minute": 1,
+      "addedTime": null,
+      "timeSeconds": 34
+    },
+    {
+      "t": 3.43,
+      "xg": 0.052580922842026,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 4,
+      "addedTime": null,
+      "timeSeconds": 206
+    },
+    {
+      "t": 4.77,
+      "xg": 0.035221491008997,
+      "goal": true,
+      "player": "Raphinha",
+      "minute": 5,
+      "addedTime": null,
+      "timeSeconds": 286
+    },
+    {
+      "t": 8.1,
+      "xg": 0.077644668519497,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 9,
+      "addedTime": null,
+      "timeSeconds": 486
+    },
+    {
+      "t": 25.22,
+      "xg": 0.61864840984344,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 26,
+      "addedTime": null,
+      "timeSeconds": 1513
+    },
+    {
+      "t": 25.3,
+      "xg": 0.036224167793989,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 26,
+      "addedTime": null,
+      "timeSeconds": 1518
+    },
+    {
+      "t": 30.35,
+      "xg": 0.1977312117815,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 31,
+      "addedTime": null,
+      "timeSeconds": 1821
+    },
+    {
+      "t": 32.42,
+      "xg": 0.056482460349798,
+      "goal": false,
+      "player": "Raphinha",
+      "minute": 33,
+      "addedTime": null,
+      "timeSeconds": 1945
+    },
+    {
+      "t": 33.85,
+      "xg": 0.25210145115852,
+      "goal": false,
+      "player": "Karim Adeyemi",
+      "minute": 34,
+      "addedTime": null,
+      "timeSeconds": 2031
+    },
+    {
+      "t": 35.77,
+      "xg": 0.038786191493273,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 36,
+      "addedTime": null,
+      "timeSeconds": 2146
+    },
+    {
+      "t": 35.87,
+      "xg": 0.03070081397891,
+      "goal": false,
+      "player": "Gerard Martín",
+      "minute": 36,
+      "addedTime": null,
+      "timeSeconds": 2152
+    },
+    {
+      "t": 42.92,
+      "xg": 0.090534403920174,
+      "goal": false,
+      "player": "Dani Olmo",
+      "minute": 43,
+      "addedTime": null,
+      "timeSeconds": 2575
+    },
+    {
+      "t": 43.62,
+      "xg": 0.030505366623402,
+      "goal": false,
+      "player": "Anthony Gordon",
+      "minute": 44,
+      "addedTime": null,
+      "timeSeconds": 2617
+    },
+    {
+      "t": 44.2,
+      "xg": 0.031569454818964,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 45,
+      "addedTime": null,
+      "timeSeconds": 2652
+    },
+    {
+      "t": 44.9,
+      "xg": 0.12281099706888,
+      "goal": false,
+      "player": "Fermín López",
+      "minute": 45,
+      "addedTime": 4,
+      "timeSeconds": 2939
+    },
+    {
+      "t": 50.42,
+      "xg": 0.021133366972208,
+      "goal": true,
+      "player": "João Cancelo",
+      "minute": 51,
+      "addedTime": null,
+      "timeSeconds": 3025
+    },
+    {
+      "t": 68.25,
+      "xg": 0.24247251451015,
+      "goal": false,
+      "player": "Raphinha",
+      "minute": 69,
+      "addedTime": null,
+      "timeSeconds": 4095
+    },
+    {
+      "t": 73.43,
+      "xg": 0.033431779593229,
+      "goal": false,
+      "player": "João Cancelo",
+      "minute": 74,
+      "addedTime": null,
+      "timeSeconds": 4406
+    },
+    {
+      "t": 73.97,
+      "xg": 0.0029349559918046,
+      "goal": false,
+      "player": "Xavi Espart",
+      "minute": 74,
+      "addedTime": null,
+      "timeSeconds": 4438
+    },
+    {
+      "t": 88.72,
+      "xg": 0.022018525749445,
+      "goal": false,
+      "player": "João Cancelo",
+      "minute": 89,
+      "addedTime": null,
+      "timeSeconds": 5323
+    }
+  ],
+  "real_sociedad": [
+    {
+      "t": 6.03,
+      "xg": 0.019576696678996,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 7,
+      "addedTime": null,
+      "timeSeconds": 362
+    },
+    {
+      "t": 8.7,
+      "xg": 0.10330358147621,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 9,
+      "addedTime": null,
+      "timeSeconds": 522
+    },
+    {
+      "t": 16.43,
+      "xg": 0.10791643708944,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 17,
+      "addedTime": null,
+      "timeSeconds": 986
+    },
+    {
+      "t": 24.07,
+      "xg": 0.184356123209,
+      "goal": false,
+      "player": "Gonçalo Guedes",
+      "minute": 25,
+      "addedTime": null,
+      "timeSeconds": 1444
+    },
+    {
+      "t": 41.32,
+      "xg": 0.037398859858513,
+      "goal": false,
+      "player": "Jon Martin",
+      "minute": 42,
+      "addedTime": null,
+      "timeSeconds": 2479
+    },
+    {
+      "t": 44.9,
+      "xg": 0.074757769703865,
+      "goal": false,
+      "player": "Beñat Turrientes",
+      "minute": 45,
+      "addedTime": 5,
+      "timeSeconds": 2992
+    },
+    {
+      "t": 64.37,
+      "xg": 0.014035318046808,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 65,
+      "addedTime": null,
+      "timeSeconds": 3862
+    },
+    {
+      "t": 75.8,
+      "xg": 0.018749022856355,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 76,
+      "addedTime": null,
+      "timeSeconds": 4548
+    },
+    {
+      "t": 77.15,
+      "xg": 0.2131804972887,
+      "goal": false,
+      "player": "Luka Sučić",
+      "minute": 78,
+      "addedTime": null,
+      "timeSeconds": 4629
+    },
+    {
+      "t": 80.72,
+      "xg": 0.01258958876133,
+      "goal": false,
+      "player": "Héctor Fort",
+      "minute": 81,
+      "addedTime": null,
+      "timeSeconds": 4843
+    },
+    {
+      "t": 90.3,
+      "xg": 0.11710343509912,
+      "goal": false,
+      "player": "Yangel Herrera",
+      "minute": 90,
+      "addedTime": 5,
+      "timeSeconds": 5683
+    }
+  ],
+  "check_vs_statistics": {
+    "barcelona_ALL": {
+      "shotmap_sum": 2.8548,
+      "statistics": 2.85,
+      "diff": 0.0048
+    },
+    "barcelona_1ST": {
+      "shotmap_sum": 2.5328,
+      "statistics": 2.53,
+      "diff": 0.0028
+    },
+    "barcelona_2ND": {
+      "shotmap_sum": 0.322,
+      "statistics": 0.32,
+      "diff": 0.002
+    },
+    "barcelona_xgot": {
+      "shotmap_sum": 1.916,
+      "statistics": 1.92
+    },
+    "barcelona_shots": {
+      "shotmap": 20,
+      "statistics": 20
+    },
+    "real_sociedad_ALL": {
+      "shotmap_sum": 0.903,
+      "statistics": 0.9,
+      "diff": 0.003
+    },
+    "real_sociedad_1ST": {
+      "shotmap_sum": 0.5273,
+      "statistics": 0.53,
+      "diff": -0.0027
+    },
+    "real_sociedad_2ND": {
+      "shotmap_sum": 0.3757,
+      "statistics": 0.38,
+      "diff": -0.0043
+    },
+    "real_sociedad_xgot": {
+      "shotmap_sum": 0.4663,
+      "statistics": 0.47
+    },
+    "real_sociedad_shots": {
+      "shotmap": 11,
+      "statistics": 11
+    }
+  },
+  "end_labels_official": [
+    2.85,
+    0.9
+  ],
+  "end_labels_src": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:statistics[period=ALL].groups[].statisticsItems[key=expectedGoals].homeValue(Barcelona)/awayValue(Real Sociedad)",
+  "barcelona_before_red": 2.2574,
+  "barcelona_38_to_ht": 0.2754,
+  "barcelona_second_half": 0.322,
+  "real_sociedad_before_red": 0.4152,
+  "real_sociedad_after_red": 0.4878
+}

@@ -1,0 +1,26 @@
+{
+  "title": "BARCELONA 3-0 REAL SOCIEDAD",
+  "line2": "Raphinha twice in five minutes, Cancelo after the break, ten men from 38'",
+  "venue_line": "Spotify Camp Nou  |  Half-time 2-0  |  Raphinha 1', 5' (free kick) · Cancelo 51'",
+  "red_line": "Red card: Gerard Martín 38' (VAR upgrade)",
+  "score": "3-0",
+  "stats": [
+    [
+      "2.85",
+      "Barcelona xG"
+    ],
+    [
+      "0.90",
+      "Real Sociedad xG"
+    ],
+    [
+      "20",
+      "Barcelona shots"
+    ],
+    [
+      "61%",
+      "Barcelona possession"
+    ]
+  ],
+  "source": "raw/details.json (score, half-time, venue); goals and red card from raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json incidents (VAR cardUpgrade at 37', red card 38'); raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json statistics ALL expectedGoals, totalShotsOnGoal, ballPossession (homeValue = Barcelona)"
+}

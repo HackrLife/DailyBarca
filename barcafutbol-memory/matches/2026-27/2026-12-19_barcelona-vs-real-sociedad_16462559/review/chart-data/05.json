@@ -1,0 +1,102 @@
+{
+  "actions": [
+    [
+      "pass",
+      60.8,
+      75.6,
+      46.3,
+      67.4,
+      "Olmo",
+      false
+    ],
+    [
+      "pass",
+      46.3,
+      67.3,
+      47.9,
+      41.1,
+      "Cubarsí",
+      false
+    ],
+    [
+      "pass",
+      52.6,
+      32.1,
+      66.6,
+      2.9,
+      "Koundé",
+      false
+    ],
+    [
+      "pass",
+      67.2,
+      6.5,
+      92.3,
+      26,
+      "Adeyemi",
+      false
+    ],
+    [
+      "pass",
+      92.4,
+      27.3,
+      97,
+      51,
+      "Rodri",
+      true
+    ]
+  ],
+  "shot": [
+    97,
+    51
+  ],
+  "gk": [
+    97.8,
+    53.4
+  ],
+  "shot_m": 3.222561093292104,
+  "carry_m": 0,
+  "xg": 0.86129868030548,
+  "xgot": 0.98946315050125,
+  "incident_xg": 0.86129868030548,
+  "incident_xgot": 0.98946315050125,
+  "goal_mouth": [
+    3.4559107806691474,
+    0.1952
+  ],
+  "body": "left-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 50.3,
+    "z": 3.2
+  },
+  "goal_mouth_location": "low-centre",
+  "n_actions": 6,
+  "timeSeconds": 34,
+  "event_types": [
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "pass",
+    "goal"
+  ],
+  "players": [
+    "Dani Olmo",
+    "Pau Cubarsí",
+    "Jules Koundé",
+    "Karim Adeyemi",
+    "Rodri",
+    "Raphinha"
+  ],
+  "minute_label": "1'",
+  "scorer": "Raphinha",
+  "score": "1-0",
+  "how": "Left foot · assisted by Rodri",
+  "fact": "Olmo, Cubarsí and Koundé moved it from the left across to the right, Koundé found Adeyemi on the touchline, Adeyemi's pass found Rodri inside the box and Rodri squared it for Raphinha about three metres out.",
+  "edit": "Scored 34 seconds in. Raphinha's finish carried 0.86 xG, the biggest chance of the match.",
+  "gk_label": "Remiro",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:incidents[incidentType=goal,time=1].footballPassingNetworkAction[] (pass sequence, shot and gk coordinates); xG/xGOT/goalMouthCoordinates/goalMouthLocation/timeSeconds from raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:shotmap[player=Raphinha,time=1]",
+  "note": "Barcelona were the home side: coordinates used as given (attacking towards x=100); metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

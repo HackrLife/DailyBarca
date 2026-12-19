@@ -1,0 +1,229 @@
+{
+  "chart": "Average positions",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:averagePositions.{home=Barcelona,away=Real Sociedad}[].averageX/averageY/pointsCount; starter flag, shirt and minutes from raw/lineups.json:lineups",
+  "barcelona": [
+    {
+      "name": "Joan García",
+      "label": "Joan García",
+      "x": 13.842857142857,
+      "y": 45.662857142857,
+      "starter": true,
+      "shirt": 1,
+      "points": 35,
+      "minutes": 63
+    },
+    {
+      "name": "Karim Adeyemi",
+      "label": "Adeyemi",
+      "x": 68.611111111111,
+      "y": 32.702777777778,
+      "starter": true,
+      "shirt": 14,
+      "points": 36,
+      "minutes": 45
+    },
+    {
+      "name": "Gerard Martín",
+      "label": "G. Martín",
+      "x": 61.008333333333,
+      "y": 85.733333333333,
+      "starter": true,
+      "shirt": 18,
+      "points": 24,
+      "minutes": 38
+    },
+    {
+      "name": "Fermín López",
+      "label": "Fermín",
+      "x": 54.918181818182,
+      "y": 45.519318181818,
+      "starter": true,
+      "shirt": 7,
+      "points": 88,
+      "minutes": 82
+    },
+    {
+      "name": "Eric García",
+      "label": "Eric García",
+      "x": 42.08785046729,
+      "y": 74.228037383178,
+      "starter": true,
+      "shirt": 24,
+      "points": 107,
+      "minutes": 90
+    },
+    {
+      "name": "Jules Koundé",
+      "label": "Koundé",
+      "x": 43.317204301075,
+      "y": 18.316129032258,
+      "starter": true,
+      "shirt": 23,
+      "points": 93,
+      "minutes": 90
+    },
+    {
+      "name": "Dani Olmo",
+      "label": "Olmo",
+      "x": 59.20752688172,
+      "y": 63.115053763441,
+      "starter": true,
+      "shirt": 20,
+      "points": 93,
+      "minutes": 72
+    },
+    {
+      "name": "Rodri",
+      "label": "Rodri",
+      "x": 43.794488188976,
+      "y": 48.844094488189,
+      "starter": true,
+      "shirt": 16,
+      "points": 127,
+      "minutes": 90
+    },
+    {
+      "name": "Raphinha",
+      "label": "Raphinha",
+      "x": 63.074,
+      "y": 50.224,
+      "starter": true,
+      "shirt": 11,
+      "points": 50,
+      "minutes": 72
+    },
+    {
+      "name": "Pau Cubarsí",
+      "label": "Cubarsí",
+      "x": 34.614432989691,
+      "y": 44.978350515464,
+      "starter": true,
+      "shirt": 5,
+      "points": 97,
+      "minutes": 90
+    },
+    {
+      "name": "Anthony Gordon",
+      "label": "Gordon",
+      "x": 58.454285714286,
+      "y": 57.207142857143,
+      "starter": true,
+      "shirt": 17,
+      "points": 70,
+      "minutes": 89
+    }
+  ],
+  "real_sociedad": [
+    {
+      "name": "Gonçalo Guedes",
+      "label": "Guedes",
+      "x": 60.813953488372,
+      "y": 56.944186046512,
+      "starter": true,
+      "shirt": 11,
+      "points": 43,
+      "minutes": 79
+    },
+    {
+      "name": "Jon Gorrotxategi",
+      "label": "Gorrotxategi",
+      "x": 38.966666666667,
+      "y": 44.811111111111,
+      "starter": true,
+      "shirt": 4,
+      "points": 36,
+      "minutes": 45
+    },
+    {
+      "name": "Mikel Oyarzabal",
+      "label": "Oyarzabal",
+      "x": 53.309677419355,
+      "y": 55.677419354839,
+      "starter": true,
+      "shirt": 10,
+      "points": 31,
+      "minutes": 89
+    },
+    {
+      "name": "Takefusa Kubo",
+      "label": "Kubo",
+      "x": 49.931428571429,
+      "y": 23.265714285714,
+      "starter": true,
+      "shirt": 14,
+      "points": 35,
+      "minutes": 56
+    },
+    {
+      "name": "Héctor Fort",
+      "label": "Fort",
+      "x": 50.935483870968,
+      "y": 15.075806451613,
+      "starter": true,
+      "shirt": 22,
+      "points": 62,
+      "minutes": 89
+    },
+    {
+      "name": "Mamadou Sarr",
+      "label": "Sarr",
+      "x": 43.363855421687,
+      "y": 68.395180722892,
+      "starter": true,
+      "shirt": 19,
+      "points": 83,
+      "minutes": 90
+    },
+    {
+      "name": "Sergio Gómez",
+      "label": "S. Gómez",
+      "x": 49.785714285714,
+      "y": 86.862337662338,
+      "starter": true,
+      "shirt": 17,
+      "points": 77,
+      "minutes": 90
+    },
+    {
+      "name": "Luka Sučić",
+      "label": "Sučić",
+      "x": 58.344578313253,
+      "y": 37.963855421687,
+      "starter": true,
+      "shirt": 24,
+      "points": 83,
+      "minutes": 90
+    },
+    {
+      "name": "Álex Remiro",
+      "label": "Remiro",
+      "x": 12.052830188679,
+      "y": 46.164150943396,
+      "starter": true,
+      "shirt": 1,
+      "points": 53,
+      "minutes": 90
+    },
+    {
+      "name": "Jon Martin",
+      "label": "Jon Martin",
+      "x": 35.598484848485,
+      "y": 36.309090909091,
+      "starter": true,
+      "shirt": 6,
+      "points": 66,
+      "minutes": 90
+    },
+    {
+      "name": "Beñat Turrientes",
+      "label": "Turrientes",
+      "x": 54.480769230769,
+      "y": 55.923076923077,
+      "starter": true,
+      "shirt": 8,
+      "points": 52,
+      "minutes": 72
+    }
+  ],
+  "note": "substitutes excluded; minutes with ten men = 90 - 38 = 52 (regulation time, stoppage time not counted)"
+}

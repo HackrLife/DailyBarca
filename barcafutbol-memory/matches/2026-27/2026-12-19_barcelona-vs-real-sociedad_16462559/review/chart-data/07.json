@@ -1,0 +1,46 @@
+{
+  "actions": [],
+  "shot": [
+    76.1,
+    63
+  ],
+  "gk": [
+    98.1,
+    51.6
+  ],
+  "shot_m": 26.60647712494084,
+  "carry_m": 0,
+  "xg": 0.021133366972208,
+  "xgot": 0.066122494637966,
+  "incident_xg": 0.021133366972208,
+  "incident_xgot": 0.066122494637966,
+  "goal_mouth": [
+    6.245130111524161,
+    1.5433000000000001
+  ],
+  "body": "right-foot",
+  "situation": "assisted",
+  "gm_raw": {
+    "x": 0,
+    "y": 46.2,
+    "z": 25.3
+  },
+  "goal_mouth_location": "high-right",
+  "n_actions": 1,
+  "timeSeconds": 3025,
+  "event_types": [
+    "goal"
+  ],
+  "players": [
+    "João Cancelo"
+  ],
+  "minute_label": "51'",
+  "scorer": "João Cancelo",
+  "score": "3-0",
+  "how": "Right foot · assist: Raphinha",
+  "fact": "Cancelo, on at half-time for Adeyemi, shot from about 27 metres, left of centre and outside the box, and put it high into the right of the goal. Assist: Raphinha. The data hold only the shot for this goal, not the pass.",
+  "edit": "0.02 xG, 0.07 xGOT, scored with ten men.",
+  "gk_label": "Remiro",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:incidents[incidentType=goal,time=51].footballPassingNetworkAction[] (pass sequence, shot and gk coordinates); xG/xGOT/goalMouthCoordinates/goalMouthLocation/timeSeconds from raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:shotmap[player=João Cancelo,time=51]",
+  "note": "Barcelona were the home side: coordinates used as given (attacking towards x=100); metres: x*1.05, y*0.68 on a 105x68 pitch; shot distance = straight line from the shot point to the centre of the goal; goal-mouth height assumes the bar at z=40 units (approximate; the location label is authoritative)"
+}

@@ -1,0 +1,67 @@
+{
+  "chart": "Midfield matrix",
+  "basis": "raw match totals (not per 90)",
+  "formula": "pass accuracy = accuratePass/totalPass*100",
+  "players": {
+    "Rodri": {
+      "minutes": 90,
+      "position": "M",
+      "Minutes": 90,
+      "Passes (acc./total)": 104,
+      "Pass acc. %": 96.296,
+      "Key passes": 3,
+      "Recoveries": 4,
+      "Duels won": 3,
+      "Touches": 120,
+      "source": "raw/lineups.json:items[0].lineups.home.players[name=Rodri].statistics.{minutesPlayed,accuratePass,totalPass,keyPass,ballRecovery,duelWon,touches}"
+    },
+    "Fermín López": {
+      "minutes": 82,
+      "position": "M",
+      "Minutes": 82,
+      "Passes (acc./total)": 63,
+      "Pass acc. %": 95.455,
+      "Key passes": 1,
+      "Recoveries": 3,
+      "Duels won": 3,
+      "Touches": 82,
+      "source": "raw/lineups.json:items[0].lineups.home.players[name=Fermín López].statistics.{minutesPlayed,accuratePass,totalPass,keyPass,ballRecovery,duelWon,touches}"
+    },
+    "Dani Olmo": {
+      "minutes": 72,
+      "position": "M",
+      "Minutes": 72,
+      "Passes (acc./total)": 68,
+      "Pass acc. %": 94.444,
+      "Key passes": 1,
+      "Recoveries": 3,
+      "Duels won": 5,
+      "Touches": 88,
+      "source": "raw/lineups.json:items[0].lineups.home.players[name=Dani Olmo].statistics.{minutesPlayed,accuratePass,totalPass,keyPass,ballRecovery,duelWon,touches}"
+    },
+    "Pedri": {
+      "minutes": 18,
+      "position": "M",
+      "Minutes": 18,
+      "Passes (acc./total)": 37,
+      "Pass acc. %": 94.872,
+      "Key passes": 1,
+      "Recoveries": 3,
+      "Duels won": 2,
+      "Touches": 42,
+      "source": "raw/lineups.json:items[0].lineups.home.players[name=Pedri].statistics.{minutesPlayed,accuratePass,totalPass,keyPass,ballRecovery,duelWon,touches}"
+    },
+    "Eric García": {
+      "minutes": 90,
+      "position": "D",
+      "Minutes": 90,
+      "Passes (acc./total)": 80,
+      "Pass acc. %": 88.889,
+      "Key passes": 2,
+      "Recoveries": 4,
+      "Duels won": 3,
+      "Touches": 101,
+      "source": "raw/lineups.json:items[0].lineups.home.players[name=Eric García].statistics.{minutesPlayed,accuratePass,totalPass,keyPass,ballRecovery,duelWon,touches}"
+    }
+  }
+}

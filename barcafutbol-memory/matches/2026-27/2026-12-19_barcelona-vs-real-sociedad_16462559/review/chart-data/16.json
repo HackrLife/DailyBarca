@@ -1,0 +1,98 @@
+{
+  "chart": "Finishing strip",
+  "source": "raw/statistics-incidents-momentum-shotmap-averagePositions-bestPlayers.json:shotmap[player=Karim Adeyemi|Raphinha].xg, xgot, shotType, time, situation",
+  "players": {
+    "Karim Adeyemi": {
+      "shots": [
+        {
+          "xg": 0.052580922842026,
+          "xgot": 0,
+          "outcome": "miss",
+          "minute": 4,
+          "situation": "assisted",
+          "minute_label": "4'",
+          "up": false
+        },
+        {
+          "xg": 0.61864840984344,
+          "xgot": 0.31995728611946,
+          "outcome": "save",
+          "minute": 26,
+          "situation": "assisted",
+          "minute_label": "26'",
+          "up": true
+        },
+        {
+          "xg": 0.1977312117815,
+          "xgot": 0,
+          "outcome": "miss",
+          "minute": 31,
+          "situation": "assisted",
+          "minute_label": "31'",
+          "up": true
+        },
+        {
+          "xg": 0.25210145115852,
+          "xgot": 0,
+          "outcome": "miss",
+          "minute": 34,
+          "situation": "assisted",
+          "minute_label": "34'",
+          "up": false
+        }
+      ],
+      "n": 4,
+      "xg_sum": 1.1211,
+      "goals": 0,
+      "minutes": 45,
+      "lineups_expectedGoals": 1.1211,
+      "lineups_totalShots": 4
+    },
+    "Raphinha": {
+      "shots": [
+        {
+          "xg": 0.86129868030548,
+          "xgot": 0.98946315050125,
+          "outcome": "goal",
+          "minute": 1,
+          "situation": "assisted",
+          "minute_label": "1'",
+          "up": true
+        },
+        {
+          "xg": 0.035221491008997,
+          "xgot": 0.02370185777545,
+          "outcome": "goal",
+          "minute": 5,
+          "situation": "free-kick",
+          "minute_label": "5' FK",
+          "up": false
+        },
+        {
+          "xg": 0.056482460349798,
+          "xgot": 0,
+          "outcome": "block",
+          "minute": 33,
+          "situation": "assisted",
+          "minute_label": "33'",
+          "up": true
+        },
+        {
+          "xg": 0.24247251451015,
+          "xgot": 0,
+          "outcome": "miss",
+          "minute": 69,
+          "situation": "fast-break",
+          "minute_label": "69'",
+          "up": false
+        }
+      ],
+      "n": 4,
+      "xg_sum": 1.1955,
+      "goals": 2,
+      "minutes": 72,
+      "lineups_expectedGoals": 1.1955,
+      "lineups_totalShots": 4
+    }
+  }
+}
