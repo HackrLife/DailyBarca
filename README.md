@@ -58,7 +58,7 @@ If fifteen accounts repeat Fernando Polo, that is one source. Trace every cluste
 1. Pull the 50 sites (`scripts/source_engine.py`, RSS, free).
 2. Search the 101 handles with Grok X search. Keep post IDs when you have them. Do not scrape X HTML. Do not buy the X API for this product.
 3. Rank and cluster. One origin per story.
-4. Write cards against `docs/writing.md`. Grok can attach posts and the fact sheet. A second pass (Claude or a human) can extend the open note and check the URLs. Neither agent invents sources the other did not attach.
+4. Write cards against `docs/writing.md`. Grok can attach posts and the fact sheet. A second pass (another model or a human) can extend the open note and check the URLs. Neither agent invents sources the other did not attach.
 5. Write `data/YYYY-MM-DD.json` plus part files if the edition is large (`YYYY-MM-DD-a2.json`, `-b.json`, …).
 6. Add the date to `data/editions.json`.
 7. Push to `main`. Vercel publishes.
@@ -153,6 +153,12 @@ Free subscribe on the site. Mailercloud sends a short digest (about 15 stories).
 Two jobs, one handoff.
 
 1. **Collect (Grok)** — sites, handles, origin, three posts, fact sheet. No polished copy.
-2. **Write (Claude or Grok against `docs/writing.md`)** — blurb + open note. Check every claim against the attached URLs. Do not add tweets or sources that were not in the pack.
+2. **Write (Grok or a second model against `docs/writing.md`)** — blurb + open note. Check every claim against the attached URLs. Do not add tweets or sources that were not in the pack.
 
 Do not publish a card that fails the pass test in `docs/writing.md`.
+
+---
+
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public match statistics (Sofascore, FotMob, Understat) and public news reporting, credited and linked on every card.

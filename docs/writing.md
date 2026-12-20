@@ -1,6 +1,6 @@
 # dailybarca house style
 
-Mandatory for Grok, Claude, and any other agent that writes cards.
+Mandatory for Grok and any other agent that writes cards.
 If a draft fails this file, do not publish it.
 
 ## Voice
