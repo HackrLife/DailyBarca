@@ -1,6 +1,14 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "number": 343,
+      "label": "21 December 2026",
+      "file": "2026-12-21.json",
+      "lead": "Barça beat Real Sociedad 3-0 with ten men to go 11 points clear",
+      "tweets": 10
+    },
+    {
       "date": "2026-12-20",
       "number": 342,
       "label": "20 December 2026",
