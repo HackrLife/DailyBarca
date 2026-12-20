@@ -336,13 +336,16 @@ if run("08"):
             n = p["player"]["name"]
             if PL[n]["sub"]:
                 continue
-            res.append(dict(name=n, label=short(n), x=p["averageX"], y=p["averageY"], starter=True, **({"off": OFF8[n]} if n in OFF8 else {}),
+            res.append(dict(name=n, label="", off=(0, 0), x=p["averageX"], y=p["averageY"], starter=True,
                             shirt=PL[n]["shirt"], points=p.get("pointsCount"), minutes=PL[n]["mins"]))
         return res
     h, a = norm("home"), norm("away")
     png, dj = P("08", "average-positions")
-    cap = ("Starters only, average position of each player's touches across the whole match, including the 52 minutes Barça played with ten men.\n"
-           "Gerard Martín's dot covers only his 38 minutes. Overlapping markers nudged apart · both teams attack upward.")
+    def roster(lst):
+        return " · ".join(f"{p['shirt']} {short(p['name'])}" for p in sorted(lst, key=lambda p: int(p['shirt'])))
+    cap = ("Barcelona: " + roster(h) + "\nReal Sociedad: " + roster(a) + "\n"
+           "Starters only, average position of each player's touches over the whole match, including the 52 minutes with ten men. "
+           "Gerard Martín's dot covers only his 38 minutes. Both teams attack upward.")
     cc.avg_positions(h, a, png, "AVERAGE POSITIONS · STARTERS", "Rodri level with Eric García, Adeyemi the furthest forward",
                      data={"chart": "Average positions", "source": f"{F1}:averagePositions.{{home=Barcelona,away=Real Sociedad}}[].averageX/averageY/pointsCount; starter flag, shirt and minutes from {F2}:lineups",
                            "barcelona": h, "real_sociedad": a, "note": "substitutes excluded; minutes with ten men = 90 - 38 = 52 (regulation time, stoppage time not counted)"},

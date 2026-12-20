@@ -324,7 +324,7 @@ def avg_positions(home, away, path, line1, line2, data=None, data_path=None,
     name, x (0-100 along own attack), y (0-100, high = left), starter(bool), shirt."""
     fig = new_fig(12, 10.4)
     top = header(fig, line1, line2)
-    axes = [fig.add_axes([0.03, 0.075, 0.46, top - 0.13]), fig.add_axes([0.51, 0.075, 0.46, top - 0.13])]
+    axes = [fig.add_axes([0.03, 0.105, 0.46, top - 0.16]), fig.add_axes([0.51, 0.105, 0.46, top - 0.16])]
     for ax, pts, col, ttl in ((axes[0], home, BARCA, "Barcelona · 4-3-3 listed"), (axes[1], away, OPP, OPP_NAME + " · 4-4-2 listed")):
         ax.set_facecolor(BG_A)
         pitch_v(ax, pad=4)
@@ -353,7 +353,7 @@ def avg_positions(home, away, path, line1, line2, data=None, data_path=None,
                               (5, -3.5), (-5, -3.5), (5, 3.5), (-5, 3.5), (0, -8.5), (0, 8.5)])
         ax.text(W / 2, L + 5.2, ttl, ha="center", va="bottom", fontsize=11.5, fontweight="bold", color=col if col != BARCA else BARCA_TXT)
         ax.set_ylim(-4, L + 11)
-    fig.text(0.5, 0.045, caption, ha="center", fontsize=9, color=DIM, linespacing=1.4)
+    fig.text(0.5, 0.03, caption, ha="center", va="bottom", fontsize=8.6, color=DIM, linespacing=1.45)
     footer(fig)
     return save(fig, path, data, data_path)
 
@@ -615,6 +615,10 @@ def xg_card(d, path, line1, line2, data=None, data_path=None):
     return save(fig, path, data, data_path)
 
 
+def _rf(v):
+    return f"{v:.2f}" if isinstance(v, float) and v < 10 and v != int(v) else f"{v:g}"
+
+
 def team_radar(axes_vals, path, line1, line2, data=None, data_path=None):
     """Spec 4.6. axes_vals: [(label, home, away)] raw; normalised to the higher."""
     fig = new_fig(10.5, 10.8)
@@ -633,7 +637,7 @@ def team_radar(axes_vals, path, line1, line2, data=None, data_path=None):
         ax.plot(ang, vals, "o--", color=col, lw=2.5, markersize=6)
         ax.fill(ang, vals, color=col, alpha=a)
     ax.set_xticks(ang[:-1])
-    ax.set_xticklabels([f"{l}\n{h:g} v {aw:g}" for l, h, aw in axes_vals], fontsize=10, fontweight="bold", color=TEXT)
+    ax.set_xticklabels([f"{l}\n{_rf(h)} v {_rf(aw)}" for l, h, aw in axes_vals], fontsize=10, fontweight="bold", color=TEXT)
     ax.set_ylim(0, 100)
     ax.set_yticks([20, 40, 60, 80, 100])
     ax.set_yticklabels(["20", "40", "60", "80", "100"], fontsize=7.5, color=FAINT)
@@ -1026,9 +1030,15 @@ def finishing_strip(players, path, line1, line2, size=(12, 6.8), data=None, data
         ax.text(-0.03, y + 0.06, p["name"], ha="right", va="bottom", fontsize=12.5, fontweight="bold", color=TEXT)
         ax.text(-0.03, y - 0.02, p["summary"], ha="right", va="top", fontsize=9, color=DIM, linespacing=1.35)
         sh = sorted(p["shots"], key=lambda s: s["xg"])
+        prev_x, bump = None, 0.0
         for k, s in enumerate(sh):
             st = OUTCOME_STYLE[s["outcome"]]
             used.add(s["outcome"])
+            # markers closer than 0.03 xG would touch: lift the second one off the line (x stays exact)
+            bump = (0.22 if bump == 0 else 0.0) if (prev_x is not None and abs(s["xg"] - prev_x) < 0.03) else 0.0
+            prev_x = s["xg"]
+            y0 = y
+            y = y0 + bump
             if s["outcome"] == "goal":
                 ax.scatter([s["xg"]], [y], s=260, marker="o", color=GOLD, edgecolor="white", lw=1.4, zorder=5)
             elif s["outcome"] == "save":
@@ -1038,6 +1048,7 @@ def finishing_strip(players, path, line1, line2, size=(12, 6.8), data=None, data
             up = s.get("up", k % 2 == 0)
             ax.text(s["xg"], y + (0.12 if up else -0.12), s["minute_label"], ha="center", va="bottom" if up else "top",
                     fontsize=9, fontweight="bold", color=GOLD if s["outcome"] == "goal" else DIM)
+            y = y0
     ax.set_xlim(0, 1)
     ax.set_ylim(0.4, n + 0.6)
     ax.set_yticks([])

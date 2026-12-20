@@ -4,7 +4,11 @@
   "barcelona": [
     {
       "name": "Joan García",
-      "label": "Joan García",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 13.842857142857,
       "y": 45.662857142857,
       "starter": true,
@@ -14,7 +18,11 @@
     },
     {
       "name": "Karim Adeyemi",
-      "label": "Adeyemi",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 68.611111111111,
       "y": 32.702777777778,
       "starter": true,
@@ -24,7 +32,11 @@
     },
     {
       "name": "Gerard Martín",
-      "label": "G. Martín",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 61.008333333333,
       "y": 85.733333333333,
       "starter": true,
@@ -34,7 +46,11 @@
     },
     {
       "name": "Fermín López",
-      "label": "Fermín",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 54.918181818182,
       "y": 45.519318181818,
       "starter": true,
@@ -44,7 +60,11 @@
     },
     {
       "name": "Eric García",
-      "label": "Eric García",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 42.08785046729,
       "y": 74.228037383178,
       "starter": true,
@@ -54,7 +74,11 @@
     },
     {
       "name": "Jules Koundé",
-      "label": "Koundé",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 43.317204301075,
       "y": 18.316129032258,
       "starter": true,
@@ -64,7 +88,11 @@
     },
     {
       "name": "Dani Olmo",
-      "label": "Olmo",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 59.20752688172,
       "y": 63.115053763441,
       "starter": true,
@@ -74,7 +102,11 @@
     },
     {
       "name": "Rodri",
-      "label": "Rodri",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 43.794488188976,
       "y": 48.844094488189,
       "starter": true,
@@ -84,21 +116,25 @@
     },
     {
       "name": "Raphinha",
-      "label": "Raphinha",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 63.074,
       "y": 50.224,
       "starter": true,
-      "off": [
-        0,
-        3.6
-      ],
       "shirt": 11,
       "points": 50,
       "minutes": 72
     },
     {
       "name": "Pau Cubarsí",
-      "label": "Cubarsí",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 34.614432989691,
       "y": 44.978350515464,
       "starter": true,
@@ -108,14 +144,14 @@
     },
     {
       "name": "Anthony Gordon",
-      "label": "Gordon",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 58.454285714286,
       "y": 57.207142857143,
       "starter": true,
-      "off": [
-        4.0,
-        0
-      ],
       "shirt": 17,
       "points": 70,
       "minutes": 89
@@ -124,7 +160,11 @@
   "real_sociedad": [
     {
       "name": "Gonçalo Guedes",
-      "label": "Guedes",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 60.813953488372,
       "y": 56.944186046512,
       "starter": true,
@@ -134,21 +174,25 @@
     },
     {
       "name": "Jon Gorrotxategi",
-      "label": "Gorrotxategi",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 38.966666666667,
       "y": 44.811111111111,
       "starter": true,
-      "off": [
-        5.5,
-        0
-      ],
       "shirt": 4,
       "points": 36,
       "minutes": 45
     },
     {
       "name": "Mikel Oyarzabal",
-      "label": "Oyarzabal",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 53.309677419355,
       "y": 55.677419354839,
       "starter": true,
@@ -158,7 +202,11 @@
     },
     {
       "name": "Takefusa Kubo",
-      "label": "Kubo",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 49.931428571429,
       "y": 23.265714285714,
       "starter": true,
@@ -168,7 +216,11 @@
     },
     {
       "name": "Héctor Fort",
-      "label": "Fort",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 50.935483870968,
       "y": 15.075806451613,
       "starter": true,
@@ -178,7 +230,11 @@
     },
     {
       "name": "Mamadou Sarr",
-      "label": "Sarr",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 43.363855421687,
       "y": 68.395180722892,
       "starter": true,
@@ -188,7 +244,11 @@
     },
     {
       "name": "Sergio Gómez",
-      "label": "S. Gómez",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 49.785714285714,
       "y": 86.862337662338,
       "starter": true,
@@ -198,7 +258,11 @@
     },
     {
       "name": "Luka Sučić",
-      "label": "Sučić",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 58.344578313253,
       "y": 37.963855421687,
       "starter": true,
@@ -208,7 +272,11 @@
     },
     {
       "name": "Álex Remiro",
-      "label": "Remiro",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 12.052830188679,
       "y": 46.164150943396,
       "starter": true,
@@ -218,7 +286,11 @@
     },
     {
       "name": "Jon Martin",
-      "label": "Jon Martin",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 35.598484848485,
       "y": 36.309090909091,
       "starter": true,
@@ -228,7 +300,11 @@
     },
     {
       "name": "Beñat Turrientes",
-      "label": "Turrientes",
+      "label": "",
+      "off": [
+        0,
+        0
+      ],
       "x": 54.480769230769,
       "y": 55.923076923077,
       "starter": true,

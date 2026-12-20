@@ -1,6 +1,6 @@
 ---
 title: "Barca beat Real Sociedad 3-0 with ten men. Two goals in five minutes, a red card, and Rodri's perfect night"
-standfirst: "Raphinha twice before the clock reached six, Gerard Martín sent off on 38 minutes, Cancelo off the bench to finish it. How a match played in three acts ended with Barça 11 points clear going into 2027"
+standfirst: "Raphinha twice before the clock reached six, Gerard Martín sent off on 38 minutes, Cancelo off the bench to finish it. How a match played in three acts left Barça 11 points clear, with Real Madrid still to play"
 meta_title: "Barça 3-0 Real Sociedad: ten men, three acts, Rodri's 10"
 meta_description: "Barcelona 3-0 Real Sociedad match review: Raphinha's early double, Gerard Martín's red card, 52 minutes with ten men and Rodri's 104 of 108 passes."
 slug: barcelona-3-0-real-sociedad-match-review
@@ -21,7 +21,7 @@ tags:
 
 # Barca beat Real Sociedad 3-0 with ten men. Two goals in five minutes, a red card, and Rodri's perfect night
 
-**Standfirst:** Raphinha twice before the clock reached six, Gerard Martín sent off on 38 minutes, Cancelo off the bench to finish it. How a match played in three acts ended with Barça 11 points clear going into 2027
+**Standfirst:** Raphinha twice before the clock reached six, Gerard Martín sent off on 38 minutes, Cancelo off the bench to finish it. How a match played in three acts left Barça 11 points clear, with Real Madrid still to play
 
 ---
 
@@ -55,9 +55,9 @@ So 2-0 in five minutes, and the remaining 32 minutes of the act were about wheth
 ![Cumulative expected goals for both teams: Barcelona's line climbs steeply through the first half to 2.53 by half-time against Real Sociedad's 0.53, with a red line at 38 minutes; after the break both lines rise slowly, finishing 2.85 to 0.90](charts/03-xg-race.png)
 *Cumulative expected goals, with the red card marked. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-Close to exactly. Before the 38th minute Barça had 11 shots worth 2.26 xG; La Real had four worth 0.42. Barça had 46 final-third entries in the first half to La Real's 12, and 12 of their 15 first-half shots came from inside the box. <!-- src: shotmap time<38 home 11 shots xg sum 2.258; away 4 shots 0.415 -->
+Almost exactly. Before the 38th minute Barça had 11 shots worth 2.26 xG; La Real had four worth 0.42. Barça had 46 final-third entries in the first half to La Real's 12, and 12 of their 15 first-half shots came from inside the box. <!-- src: shotmap time<38 home 11 shots xg sum 2.258; away 4 shots 0.415 -->
 
-Inside that total the finishing cancelled itself out. Adeyemi had four shots in his 45 minutes, worth 1.12 xG between them, including a chance worth 0.62 in the 26th minute that Remiro saved. He did not score. Raphinha, from four shots worth 1.20 xG, scored twice, and one of his goals came from the free kick the model barely rated, so between them the two finishers ended level with the model. <!-- src: lineups Adeyemi expectedGoals 1.12 totalShots 4 minutes 45; shotmap 26' xg 0.619 save; Raphinha xG 1.20 shots 4 goals 2 -->
+Inside that total the finishing cancelled itself out. Adeyemi had four shots in his 45 minutes, worth 1.12 xG between them, including a chance worth 0.62 in the 26th minute that Remiro saved. He did not score. Raphinha, from three shots worth 0.95 xG before the red card, scored twice, and one of his goals came from the free kick the model barely rated, so between them the two finishers scored two goals from 2.07 xG, close to what the model expected. <!-- src: lineups Adeyemi expectedGoals 1.12 totalShots 4 minutes 45; shotmap 26' xg 0.619 save; Raphinha xG 1.20 shots 4 goals 2 -->
 
 ![Every shot by Adeyemi and Raphinha placed by expected goals: Adeyemi's four shots worth 1.12 xG, including a 0.62 chance saved at 26 minutes, produced no goal; Raphinha's four worth 1.20 produced two goals, one of them a 0.04 free kick](charts/16-adeyemi-finishing.png)
 *Adeyemi and Raphinha: every shot, by expected goals. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
@@ -68,19 +68,19 @@ Finishing over a single half is the noisiest number in football, and it would be
 
 The 38th minute changed the match. Gerard Martín, at left-back, caught Jon Gorrotxategi in the face with his boot, in the club's own words "inadvertently". He was shown a yellow, the referee went to the screen, and it became a red. Barça had 52 minutes plus stoppage time to play with ten, and Gorrotxategi did not come out for the second half. Archivo VAR, quoted by Goal, called it "a clear, straight red card", and Pedro Martín put it in context on COPE's Tiempo de Juego: for the last 15 years or so contact like this has been treated as a sending-off, where referees once saw it as accidental. <!-- sweep: fcbarcelona.com match report 4626254; Goal blt296d9ae6f2c63810; COPE Pedro Martín audio; incidents 46 Gorrotxategi injury sub --> <!-- src: incidents varDecision cardUpgrade time 37 Gerard Martín; card red time 38 reason Foul -->
 
-Flick did not change anything until half-time, then took off Adeyemi and sent on João Cancelo, who went to the left side Gerard Martín had vacated. By the end both sides had used six substitutes, one of them forced on each side. <!-- src: incidents substitution 46 Cancelo in Adeyemi out; averagePositions Cancelo averageY 83.0 -->
+Flick made no substitution until half-time, then took off Adeyemi and sent on João Cancelo, who went to the left side Gerard Martín had vacated. By the end both sides had used six substitutes, one of them forced on each side. <!-- src: incidents substitution 46 Cancelo in Adeyemi out; averagePositions Cancelo averageY 83.0 -->
 
 ![Goal timeline: Barcelona's line steps up at 1, 5 and 51 minutes, a red marker at 38 minutes for Gerard Martín, and a substitution rail for both teams, with Livaković for Joan García at 63 minutes and Herrera for Gorrotxategi at 46 minutes both made after injuries](charts/02-goal-timeline.png)
 *Goals, the red card and every substitution. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-What happened in the eight minutes between the red card and half-time is the part most people will have forgotten. Barça did not sit back. From the 38th minute to the interval they took four more shots worth 0.28 xG, through Olmo, Gordon and Fermín twice, and La Real managed two worth 0.11. <!-- src: shotmap 38<=time<=45+ home 4 shots (43 Olmo 0.091, 44 Gordon 0.031, 45 Fermín 0.032, 45+4 Fermín 0.123) sum 0.277; away 2 (42 Jon Martin 0.037, 45+5 Turrientes 0.075) sum 0.112 -->
+What happened between the red card and half-time, eight minutes plus five of stoppage time, is the part most people will have forgotten. Barça did not stop attacking. From the 38th minute to the interval they took four more shots worth 0.28 xG, through Olmo, Gordon and Fermín twice, and La Real managed two worth 0.11. <!-- src: shotmap 38<=time<=45+ home 4 shots (43 Olmo 0.091, 44 Gordon 0.031, 45 Fermín 0.032, 45+4 Fermín 0.123) sum 0.277; away 2 (42 Jon Martin 0.037, 45+5 Turrientes 0.075) sum 0.112 -->
 
 Where were they all standing, across the night?
 
 ![Average positions of both teams' starters across the whole match: Adeyemi the furthest forward of Barcelona's players, Rodri level with Eric García and about ten metres ahead of Cubarsí, Eric García wide on the left of the back line, Gerard Martín's dot covering only his 38 minutes; Real Sociedad's 4-4-2 with Sučić and Oyarzabal around halfway](charts/08-average-positions.png)
 *Average positions of the starters across the 90 minutes, including the period with ten men. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-The answer is mostly where they started. Eric García played well to the left of Cubarsí and a few metres higher. Gerard Martín was beside him for 38 minutes and Cancelo held the touchline for the whole second half, so the likeliest reading is that he slid across to cover the gap in the eight minutes before the break. Rodri played central, level with Eric García and ahead of Cubarsí. Average positions blend 90 minutes into one dot and cannot show the moment the shape changed, so read them as a summary of the whole match, not of any one act. <!-- src: averagePositions Eric García 42.1/74.2, Cubarsí 34.6/45.0, Rodri 43.8/48.8, Sučić 58.3/38.0, Oyarzabal 53.3/55.7 -->
+The answer is mostly where they started. Eric García played well to the left of Cubarsí and about eight metres higher. Gerard Martín was beside him for 38 minutes and Cancelo held the touchline for the whole second half, so the likeliest reading is that he slid across to cover the gap for the rest of the first half. Rodri played central, level with Eric García and ahead of Cubarsí. Average positions blend 90 minutes into one dot and cannot show the moment the shape changed, so read them as a summary of the whole match, not of any one act. <!-- src: averagePositions Eric García 42.1/74.2, Cubarsí 34.6/45.0, Rodri 43.8/48.8, Sučić 58.3/38.0, Oyarzabal 53.3/55.7 -->
 
 ## Act Three: Ten Men With 59% of the Ball
 
@@ -117,7 +117,7 @@ The rest of the full-time count follows the same lines: more of the ball, more p
 ![Match statistics, Barcelona against Real Sociedad: possession 61 to 39, xG 2.85 to 0.90, shots 20 to 11, on target 7 to 4, big chances 3 to 1, touches in the box 42 to 19, accurate passes 683 to 403, final-third entries 64 to 41, tackles 6 to 18, recoveries 47 to 42](charts/09-match-statistics.png)
 *Match statistics, full time. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-A side with an extra man for more than half the match would usually lead almost everywhere once the numbers are scaled against each other. La Real led on only two counts, tackles and the share of duels won, the measures of a side without the ball.
+Real Sociedad had an extra man for more than half the match, and a side in that position would usually lead on most measures once the numbers are scaled against each other. La Real led on only two counts, tackles and the share of duels won, the measures of a side without the ball.
 
 ![Team radar, Barcelona against Real Sociedad: Barcelona ahead on possession, xG, shots on target, final-third entries and passing accuracy; Real Sociedad ahead on tackles, 18 to 6, and duels won, 51 to 49 percent](charts/12-team-radar.png)
 *The two teams side by side. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
@@ -136,9 +136,9 @@ What did the rest of the midfield do while Rodri was doing that?
 ![Midfield table: Rodri 90 minutes, 104 of 108 passes, 3 key passes, 120 touches; Fermín 82 minutes, 63 of 66; Olmo 72 minutes, 68 of 72, 5 duels won; Pedri 18 minutes, 37 of 39; Eric García 90 minutes, 80 of 90, 101 touches](charts/18-midfield-matrix.png)
 *The midfield, and the centre-back who joined it. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-Fermín completed 63 of 66 passes and won three duels from four; Olmo completed 68 of 72 and won five duels from eight before he came off for Pedri in the 72nd minute. Pedri, in 18 minutes, completed 37 of 39 passes, which is a reasonable summary of how Barça saw out the game. Eric García had the second-most touches in the team, 101, and made a big chance from centre-back. <!-- src: lineups Fermín 63/66 duelWon 3 duelLost 1; Olmo 68/72 duelWon 5 duelLost 3, sub 72; Pedri 37/39 minutes 18; Eric García touches 101 bigChanceCreated 1 -->
+Fermín completed 63 of 66 passes and won three duels from four; Olmo completed 68 of 72 and won five duels from eight before he came off for Pedri in the 72nd minute. Pedri, in 18 minutes, completed 37 of 39 passes, which is a reasonable summary of how Barça saw out the game. Eric García had the second-most touches in the team, 101, and created a big chance from centre-back. <!-- src: lineups Fermín 63/66 duelWon 3 duelLost 1; Olmo 68/72 duelWon 5 duelLost 3, sub 72; Pedri 37/39 minutes 18; Eric García touches 101 bigChanceCreated 1 -->
 
-Behind them, Cubarsí completed 74 of 75 passes and made six clearances, the most in the team. Koundé made four interceptions. Real Sociedad were caught offside five times, four of them in the second half, which says the back line was still stepping up with ten men. <!-- src: lineups Cubarsí 74/75 totalClearance 6; Koundé interceptionWon 4; statistics offsides away ALL 5 2ND 4 -->
+Behind them, Cubarsí completed 74 of 75 passes and made six clearances, the most in the team. Koundé made four interceptions. Real Sociedad were caught offside five times, four of them in the second half, which suggests the back line was still stepping up with ten men. <!-- src: lineups Cubarsí 74/75 totalClearance 6; Koundé interceptionWon 4; statistics offsides away ALL 5 2ND 4 -->
 
 Raphinha made four key passes, more than anyone else on the pitch, as well as scoring twice; Rodri made three.
 
@@ -152,9 +152,9 @@ Usually the creators and the finishers in a side are different people, and on ex
 ![Scatter of expected assists against expected goals for Barcelona's players: Raphinha high on xG at 1.20, Adeyemi close by at 1.12 with little creation, Rodri far to the right on 0.79 xA with no shots, Gerard Martín at 0.24 xA](charts/15-creator-finisher.png)
 *Creators against finishers. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
 
-Raphinha and Adeyemi sit together among the finishers, on 1.20 and 1.12 xG with almost no expected assists, 0.05 and 0.07; Rodri is the reverse, on 0.79 xA with no shots. The model undersells Raphinha's creative side, because his four key passes were low-value chances, and he still supplied the pass for Cancelo's goal. <!-- src: lineups Raphinha expectedGoals 1.20 goalAssist 1; Adeyemi xG 1.12 xA 0.07; Rodri xA 0.79 xG 0 -->
+Raphinha and Adeyemi were the finishers, 1.20 and 1.12 xG with almost no expected assists, 0.05 and 0.07; Rodri was the reverse, 0.79 xA from no shots. The model gives Raphinha's four key passes only 0.05 xA between them, although one of them made a big chance, and he also supplied the pass for Cancelo's goal. <!-- src: lineups Raphinha expectedGoals 1.20 goalAssist 1; Adeyemi xG 1.12 xA 0.07; Rodri xA 0.79 xG 0 -->
 
-The bench had to do more than usual, because of the red card and the goalkeeper's injury.
+The red card and the goalkeeper's injury put more of the night on the bench.
 
 ![Bench impact: each substitute against the player he replaced, Cancelo's goal in place of Adeyemi, Livaković's three saves in place of Joan García's one, Pedri for Olmo, Espart for Raphinha, Jesus for Fermín and Gavi for Gordon](charts/17-bench-impact.png)
 *What the substitutes added. Barcelona 3-0 Real Sociedad, LaLiga 26/27, round 17, 19 Dec 2026.*
@@ -165,8 +165,8 @@ On the other side, Sučić was La Real's most dangerous player: six shots, four 
 
 ## The Act That Decided It: The First 37 Minutes
 
-The first act decided the result. Two goals before the sixth minute, 2.26 xG to 0.42 before the red card, and a lead big enough to make the next 52 minutes about control rather than survival. The third act decided what kind of team this is: one that, a man down, kept 59% of the ball and still found a third goal. <!-- src: as above -->
+The first act decided the result. Two goals before the sixth minute, 2.26 xG to 0.42 before the red card, and a lead big enough to make the next 52 minutes about managing it rather than chasing the game. The third act decided what kind of team this is: one that, a man down, kept 59% of the ball and still found a third goal. <!-- src: as above -->
 
 It also left a bill. Gerard Martín is expected to miss the derby, with a minimum one-match ban still to be confirmed by the Competition Committee. Joan García has a broken nose; "I think Joan Garcia will need a mask", Flick said, and COPE reports he has not been ruled out of the derby. Lamine Yamal and Frenkie de Jong were already out, and Flick's hope before the game was that Lamine would be available against Espanyol. <!-- sweep: FútbolFantasy 158058; Infobae/EFE Flick nose quote; COPE 20261219_3497321; Jornada Perfecta pre-match Flick (all SNIPPET) --> Barça finish 2026 on 51 points from 18 league games, 17 of them wins, 11 clear of Real Madrid, who have a game in hand. They return at Espanyol on 2 January, then go to Sporting Gijón in the Copa del Rey round of 16 four days later. <!-- src: standings-TRANSCRIBED total Barça 18 17-0-1 51; RM 17 played 40; team-2817-nearEvents-nextMatches 16462582 2027-01-02, 17625377 2027-01-06 -->
 
-For the derby, the lesson from this match is in the second half. The answer to losing a player was not only a deeper block but the ball: Rodri in the middle, short passes, long balls when the press came, and patience. It is one half against one opponent, but against Espanyol away, with the left-back position to fill again, it is the version worth starting from.
+For the derby, the lesson from this match is in the second half. The answer to losing a player was not only a deeper block but the ball: Rodri in the middle, short passes, the long ball when the way through was shut, and patience. It is one half against one opponent, but against Espanyol away, with the left-back position to fill again, it is the version worth starting from.
