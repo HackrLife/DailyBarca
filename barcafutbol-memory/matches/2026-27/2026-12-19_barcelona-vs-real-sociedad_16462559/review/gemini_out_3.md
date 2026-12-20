@@ -26,7 +26,7 @@ Usually the creators and the finishers in a side are different players, and on e
 
 Raphinha and Adeyemi carried the finishing load, with 1.20 and 1.12 xG and almost no expected assists, 0.05 and 0.07; Rodri was the reverse, 0.79 xA from no shots. The model values Raphinha's four key passes at only 0.05 xA between them, even though one created a big chance and he also supplied the pass for Cancelo's goal.
 
-Between the red card and the goalkeeper's injury, more of the night fell on the bench.
+The red card and the goalkeeper's injury put more of the night on the bench.
 
 [[FIG 18]]
 
@@ -40,4 +40,4 @@ The first act settled the result. Two goals before the sixth minute, 2.26 xG to 
 
 The night also left a bill. Gerard Martín is expected to miss the derby, with a minimum one-match ban awaiting confirmation from the Competition Committee. Joan García has a broken nose; "I think Joan Garcia will need a mask", Flick said, though COPE reports he has not been ruled out of the derby. Lamine Yamal and Frenkie de Jong were already out, with Flick hoping before kick-off that Lamine would be available against Espanyol. Barça close 2026 on 51 points from 18 league games, 17 of them wins, 11 clear of Real Madrid, who have a game in hand. They return away to Espanyol on 2 January before travelling to Sporting Gijón in the Copa del Rey round of 16 four days later.
 
-For the derby, the lesson from this match sits in the second half. The answer to losing a player was not only a deeper block but the ball itself: Rodri in the middle, short passes, the long ball when the route through was shut, and patience. It is one half against one opponent, yet away at Espanyol, with the left-back position to fill again, it is the version worth starting from.
+For the derby, the lesson from this match sits in the second half. The answer to losing a player was not only a deeper block but the ball itself: Rodri in the middle, short passes, the long ball when the way through was shut, and patience. It is one half against one opponent, yet away at Espanyol, with the left-back position to fill again, it is the version worth starting from.

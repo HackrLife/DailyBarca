@@ -14,7 +14,7 @@ Expected goals, or xG, measures the probability that an average player converts 
 
 [[FIG 02]]
 
-Four minutes later Raphinha struck again, and this one had no business going in. A direct free kick, driven low with his left foot towards the bottom-left corner, from a spot the model rates a 0.04 chance. Even judged on where the shot ended up, its expected goals on target stood at 0.02, suggesting Álex Remiro should usually keep it out. He did not, logging the first entry in a ledger that ends badly for him.
+Four minutes later Raphinha struck again, and this one had no business going in. A direct free kick, driven low with his left foot towards the bottom-left corner, from a spot the model rates a 0.04 chance. Even judged on where the shot ended up, its expected goals on target stood at 0.02, suggesting Álex Remiro should usually keep it out. He did not, and that was the first entry in a ledger that ends badly for him.
 
 [[FIG 03]]
 
@@ -24,7 +24,7 @@ So 2-0 inside five minutes, leaving the remaining 32 minutes of the act to ask w
 
 [[FIG 04]]
 
-Almost exactly. Before the 38th minute, Barça produced 11 shots worth 2.26 xG; La Real managed four worth 0.42. Barça logged 46 final-third entries in the first half to La Real's 12, with 12 of their 15 first-half shots coming from inside the box.
+Almost exactly. Before the 38th minute, Barça produced 11 shots worth 2.26 xG; La Real managed four worth 0.42. Barça had 46 final-third entries in the first half to La Real's 12, with 12 of their 15 first-half shots coming from inside the box.
 
 Within that total, the finishing cancelled itself out. Adeyemi took four shots across his 45 minutes, worth 1.12 xG between them, including a chance worth 0.62 in the 26th minute that Remiro saved. He did not score. Raphinha, from three shots worth 0.95 xG before the red card, found the net twice, with one of his goals coming from the free kick the model barely rated. Between them, the two finishers produced two goals from 2.07 xG, close to what the model expected.
 

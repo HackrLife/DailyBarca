@@ -12,7 +12,7 @@ Where were they all standing, across the night?
 
 [[FIG 07]]
 
-Mostly where they started. Eric García played well to the left of Cubarsí and about eight metres higher. Gerard Martín was beside him for 38 minutes and Cancelo held the touchline for the whole second half, so the likeliest reading is that he slid across to cover the gap for the rest of the first half. Rodri held the centre, level with Eric García and ahead of Cubarsí. Average positions blend 90 minutes into one dot and cannot isolate the moment the shape changed, so read them as a summary of the whole match rather than of any one act.
+Mostly in the shape they started in. Eric García played well to the left of Cubarsí and about eight metres higher. Gerard Martín was beside him for 38 minutes and Cancelo held the touchline for the whole second half, so the likeliest reading is that he slid across to cover the gap for the rest of the first half. Rodri held the centre, level with Eric García and ahead of Cubarsí. Average positions blend 90 minutes into one dot and cannot isolate the moment the shape changed, so read them as a summary of the whole match rather than of any one act.
 
 ## Act Three: Ten Men With 59% of the Ball
 
@@ -20,7 +20,7 @@ Flick's verdict afterwards was that defending like that against 11 had been "inc
 
 [[FIG 08]]
 
-They kept the ball. Even with ten men, Barça held 59% of possession in the second half and completed 343 passes to La Real's 232. Shots finished level at five each, and xG barely separated them at 0.32 to 0.38. What shifted was where the game was played: Real Sociedad's final-third entries rose from 12 in the first half to 29 in the second, Barça's dropped from 46 to 18, and Barça hit 32 long balls after the break against 18 before it. La Real made 11 tackles in the second half to Barça's three, chasing a side that had stopped trying to play through them and went long whenever the way through was shut. Flick said afterwards that the team dropped deeper after the red card, at times with six players back, defending as a unit; keeping the ball was the other half of the answer.
+They kept the ball. Even with ten men, Barça held 59% of possession in the second half and completed 343 passes to La Real's 232. Shots finished level at five each, and xG barely separated them at 0.32 to 0.38. What shifted was where the game was played: Real Sociedad's final-third entries rose from 12 in the first half to 29 in the second, Barça's dropped from 46 to 18, and Barça hit 32 long balls after the break against 18 before it. La Real made 11 tackles in the second half to Barça's three, chasing a side that had stopped trying to play through them and went long when the way through was shut. Flick said afterwards that the team dropped deeper after the red card, at times with six players back, defending as a unit; keeping the ball was the other half of the answer.
 
 The third goal came from the other side of that pattern, on the break. In the 51st minute, Raphinha led a quick counter and picked out Cancelo, five minutes into his evening, and Cancelo struck it from outside the box with his right foot into the top-right corner. That chance was worth 0.02 xG. Two of Barça's three goals came from chances worth 0.04 or less.
 
@@ -44,6 +44,6 @@ The rest of the full-time count runs along the same lines: more of the ball, mor
 
 [[FIG 12]]
 
-Real Sociedad had an extra man for more than half the match, a position from which a side would usually lead on most measures once the numbers are scaled against each other. Instead, La Real led on only two counts, tackles and the share of duels won, the hallmarks of a side without the ball.
+Real Sociedad had an extra man for more than half the match, a position from which a side would usually lead on most measures once the numbers are scaled against each other. Instead, La Real led on only two counts, tackles and the share of duels won, the measures of a side without the ball.
 
 [[FIG 13]]

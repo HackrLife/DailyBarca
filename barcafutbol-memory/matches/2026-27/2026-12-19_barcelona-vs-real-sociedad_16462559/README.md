@@ -6,5 +6,5 @@
 - Sofascore: https://www.sofascore.com/football/match/real-sociedad-fc-barcelona/rgbszgb#id:16462559
 - Raw data: raw/ (zen-studio/sofascore-scraper; runs and datasets in raw/runs.md); gaps in scrape-log.md
 - Preview: built by another pipeline (Ghost draft 6b22b10520bdf20001eef120), not in this folder
-- Review (Ghost draft): pending
-- Match thread (Typefully): pending
+- Review (Ghost draft, dated 20 Dec 2026 20:00 UTC): https://www.barcafutbol.com/ghost/#/editor/post/6b271df5d47ef3000159b854
+- Match thread (Typefully, undated draft): https://typefully.com/?d=12817520&a=123445
