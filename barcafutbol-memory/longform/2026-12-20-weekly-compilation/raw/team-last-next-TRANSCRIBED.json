@@ -1,0 +1,62 @@
+{
+ "note": "TRANSCRIBED subset of get-dataset-items fields=manager,lastMatches,nextMatches (dataset zV317UXF9dmjoBbDi): manager, last 3 and next 3 entries",
+ "manager": "Hans-Dieter Flick",
+ "lastMatches_tail": [
+  {
+   "id": 16462535,
+   "startTime": "2026-12-12T17:30:00Z",
+   "tournament": "LaLiga",
+   "round": 16,
+   "home": "Málaga CF",
+   "away": "FC Barcelona",
+   "homeScore": 0,
+   "awayScore": 6
+  },
+  {
+   "id": 17625402,
+   "startTime": "2026-12-15T20:00:00Z",
+   "tournament": "Copa del Rey",
+   "round": "Round of 32",
+   "home": "Real Zaragoza",
+   "away": "FC Barcelona",
+   "homeScore": 0,
+   "awayScore": 3
+  },
+  {
+   "id": 16462559,
+   "startTime": "2026-12-19T20:00:00Z",
+   "tournament": "LaLiga",
+   "round": 17,
+   "home": "FC Barcelona",
+   "away": "Real Sociedad",
+   "homeScore": 3,
+   "awayScore": 0
+  }
+ ],
+ "nextMatches_head": [
+  {
+   "id": 16462582,
+   "startTime": "2027-01-02T20:00:00Z",
+   "tournament": "LaLiga",
+   "round": 18,
+   "home": "Espanyol",
+   "away": "FC Barcelona"
+  },
+  {
+   "id": 17625377,
+   "startTime": "2027-01-06T11:00:00Z",
+   "tournament": "Copa del Rey",
+   "round": "Round of 16",
+   "home": "Sporting Gijón",
+   "away": "FC Barcelona"
+  },
+  {
+   "id": 16462624,
+   "startTime": "2027-01-10T20:00:00Z",
+   "tournament": "LaLiga",
+   "round": 19,
+   "home": "Osasuna",
+   "away": "FC Barcelona"
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+  "identity": {
+    "id": 831005,
+    "name": "Raphinha",
+    "team": "FC Barcelona",
+    "teamId": 2817,
+    "position": "M",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "positionNames": [
+      "Left winger",
+      "Striker"
+    ],
+    "dateOfBirth": "1996-12-14",
+    "age": 30,
+    "height": 176,
+    "preferredFoot": "Left",
+    "nationality": "Brazil",
+    "shirtNumber": 11,
+    "contractUntil": "2030-06-30",
+    "marketValue": 63000000,
+    "marketValueCurrency": "EUR",
+    "strengths": [
+      "Playmaking",
+      "Penalty taking",
+      "High pressing"
+    ]
+  },
+  "source": {
+    "provider": "Sofascore via Apify zen-studio/sofascore-scraper",
+    "runId": "P4WFrhsPFgCfeWRs1",
+    "datasetId": "Of20BW63txhvdn86K",
+    "rawFiles": "raw/careerStatistics.json (per-competition 26/27), raw/seasonStatistics.json (LaLiga cross-check)"
+  },
+  "per90Formula": "per90 = stat / minutesPlayed * 90, rounded to 2 dp; null when minutes is 0/missing",
+  "season": "2026/27",
+  "competitions": {
+    "LaLiga": {
+      "seasonId": 97268,
+      "available": true,
+      "seasonName": "LaLiga 26/27",
+      "appearances": 17,
+      "starts": 15,
+      "minutes": 1263,
+      "goals": 24,
+      "assists": 5,
+      "xG": 17.8075,
+      "xA": 2.81910167,
+      "shots": 57,
+      "keyPasses": 33,
+      "bigChancesCreated": 11,
+      "rating": 8.16,
+      "per90": {
+        "goals": 1.71,
+        "assists": 0.36,
+        "xG": 1.27,
+        "xA": 0.2,
+        "shots": 4.06,
+        "keyPasses": 2.35,
+        "bigChancesCreated": 0.78
+      },
+      "over450min": true
+    },
+    "UEFA Champions League": {
+      "seasonId": 96518,
+      "available": true,
+      "seasonName": "UEFA Champions League 26/27",
+      "appearances": 5,
+      "starts": 4,
+      "minutes": 305,
+      "goals": 5,
+      "assists": 0,
+      "xG": 2.096,
+      "xA": 0.6332281,
+      "shots": 14,
+      "keyPasses": 10,
+      "bigChancesCreated": 1,
+      "rating": 7.98,
+      "per90": {
+        "goals": 1.48,
+        "assists": 0.0,
+        "xG": 0.62,
+        "xA": 0.19,
+        "shots": 4.13,
+        "keyPasses": 2.95,
+        "bigChancesCreated": 0.3
+      },
+      "over450min": false
+    },
+    "Copa del Rey": {
+      "seasonId": 104108,
+      "available": false,
+      "note": "No careerStatistics entry for this season id in the dataset"
+    }
+  },
+  "missingStatKeys": {},
+  "crossCheck_LaLiga_seasonStatistics": {
+    "appearances": {
+      "career": 17,
+      "seasonStatistics": 17,
+      "match": true
+    },
+    "starts": {
+      "career": 15,
+      "seasonStatistics": 15,
+      "match": true
+    },
+    "minutes": {
+      "career": 1263,
+      "seasonStatistics": 1263,
+      "match": true
+    },
+    "goals": {
+      "career": 24,
+      "seasonStatistics": 24,
+      "match": true
+    },
+    "assists": {
+      "career": 5,
+      "seasonStatistics": 5,
+      "match": true
+    },
+    "xG": {
+      "career": 17.8075,
+      "seasonStatistics": 17.8075,
+      "match": true
+    },
+    "xA": {
+      "career": 2.81910167,
+      "seasonStatistics": 2.81910167,
+      "match": true
+    },
+    "shots": {
+      "career": 57,
+      "seasonStatistics": 57,
+      "match": true
+    },
+    "keyPasses": {
+      "career": 33,
+      "seasonStatistics": 33,
+      "match": true
+    },
+    "bigChancesCreated": {
+      "career": 11,
+      "seasonStatistics": 11,
+      "match": true
+    },
+    "rating": {
+      "career": 8.16,
+      "seasonStatistics": 8.1647058823529,
+      "match": false
+    }
+  },
+  "clubTotals_available_comps": {
+    "appearances": 22,
+    "minutes": 1568,
+    "goals": 29,
+    "assists": 5
+  }
+}
