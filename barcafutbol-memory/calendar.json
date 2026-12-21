@@ -288,7 +288,7 @@
   {
     "eventId": 16462535,
     "url": "https://www.sofascore.com/football/match/malaga-cf-fc-barcelona/rgbsFgb#id:16462535",
-    "date_utc": "2026-12-13T19:00:00Z",
+    "date_utc": "2026-12-12T17:30:00Z",
     "comp": "LaLiga",
     "season": 97268,
     "round": 16,
@@ -296,20 +296,20 @@
     "away": "FC Barcelona",
     "score": "0-6",
     "status": "finished",
-    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
+    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming); date corrected from zen-studio/sofascore-scraper team run sBLubVE1cU0owrKzA, dataset n46wgkcP7b2D6gqK5, 2026-12-21T23:35Z"
   },
   {
     "eventId": 16462559,
     "url": "https://www.sofascore.com/football/match/real-sociedad-fc-barcelona/rgbszgb#id:16462559",
-    "date_utc": "2026-12-20T19:00:00Z",
+    "date_utc": "2026-12-19T20:00:00Z",
     "comp": "LaLiga",
     "season": 97268,
     "round": 17,
     "home": "FC Barcelona",
     "away": "Real Sociedad",
-    "score": null,
-    "status": "notstarted",
-    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming)"
+    "score": "3-0",
+    "status": "finished",
+    "source": "Apify crawlstone/sofascore-football-scraper teamDetails 2817, run q7khsY5HJt2IMbm4L, dataset chaI0iUY1nb3s8Ioq, 2026-11-16T23:36Z (page 1 historical + page 1 upcoming); date and score from zen-studio/sofascore-scraper team run sBLubVE1cU0owrKzA, dataset n46wgkcP7b2D6gqK5, 2026-12-21T23:35Z"
   },
   {
     "eventId": 17625402,
@@ -323,5 +323,44 @@
     "score": "0-3",
     "status": "finished",
     "source": "Apify zen-studio/sofascore-scraper run rFCgUMlsKZ2i0mNHA, dataset FKh7kUWvrZUKQdGXC, 2026-12-15T23:35Z"
+  },
+  {
+    "eventId": 16462582,
+    "date_utc": "2027-01-02T20:00:00Z",
+    "comp": "LaLiga",
+    "season": 97268,
+    "round": 18,
+    "home": "Espanyol",
+    "away": "FC Barcelona",
+    "score": null,
+    "status": "notstarted",
+    "url": "https://www.sofascore.com/football/match/fc-barcelona-espanyol/ogbsrgb#id:16462582",
+    "source": "Apify zen-studio/sofascore-scraper team run sBLubVE1cU0owrKzA, dataset n46wgkcP7b2D6gqK5, 2026-12-21T23:35Z"
+  },
+  {
+    "eventId": 17625377,
+    "date_utc": "2027-01-07T20:00:00Z",
+    "comp": "Copa del Rey",
+    "season": 104108,
+    "round": "Round of 16",
+    "home": "Sporting Gijón",
+    "away": "FC Barcelona",
+    "score": null,
+    "status": "notstarted",
+    "url": "https://www.sofascore.com/football/match/sporting-gijon-fc-barcelona/rgbschb#id:17625377",
+    "source": "Apify zen-studio/sofascore-scraper team run sBLubVE1cU0owrKzA, dataset n46wgkcP7b2D6gqK5, 2026-12-21T23:35Z"
+  },
+  {
+    "eventId": 16462624,
+    "date_utc": "2027-01-10T20:00:00Z",
+    "comp": "LaLiga",
+    "season": 97268,
+    "round": 19,
+    "home": "Osasuna",
+    "away": "FC Barcelona",
+    "score": null,
+    "status": "notstarted",
+    "url": "https://www.sofascore.com/football/match/osasuna-fc-barcelona/rgbsvgb#id:16462624",
+    "source": "Apify zen-studio/sofascore-scraper team run sBLubVE1cU0owrKzA, dataset n46wgkcP7b2D6gqK5, 2026-12-21T23:35Z"
   }
 ]

@@ -15,3 +15,9 @@
 | remaining-fields.json | omit= all of the above → type, shortName, sofascoreId, country, timestamps, team/tournament meta, photo, url, **seasonRatings** (17 LaLiga 26/27 match ratings), **lastMatches** (30 Barça/Brazil fixtures, team-level, no player minutes), source, raw | Items array sliced byte-for-byte from the tool's persisted output file |
 
 No file is transcribed; no numbers altered.
+
+## Second pull, 22 Dec 2026 (Sydney)
+- **Run ID:** RovazsPKOuFFa9fID, **Dataset ID:** 9po7vj5BGWjtsTNmo (1 item). Input: playerIds ["831005"], playerSections seasonHeatmap, seasonRatings, seasonStatistics.
+- **File:** heatmap-seasonStatistics-ratings.json, the whole tool response copied byte for byte (seasonHeatmap: LaLiga 26/27, 17 matches, 625 points).
+- Season statistics identical to the 21 Dec pull.
+- match-log.json is derived, not raw: it is built in code from the lineups in ../2026-12-16-rodri-vs-marc-bernal/raw/lineups/ (23 matches) and matches/2026-27/2026-12-19_barcelona-vs-real-sociedad_16462559/raw/lineups.json.
