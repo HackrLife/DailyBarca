@@ -84,3 +84,4 @@ Previous version saved as draft-r1.md.
 - Not applied: N12 (kept "García" with accent throughout, consistently), N13 (kept "Barça" in headline; editor's call). Cut "He even floats the Ballon d'Or" for length.
 - December-only goals/xGA split was not built (would need new data pulls from match folders).
 - Word count round 2: 2199 (excluding comments and frontmatter, including H1 and standfirst line).
+Gemini attempt 1 (full body, 21 Dec): timed out after 60s, no output.
