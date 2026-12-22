@@ -1,0 +1,1807 @@
+{
+ "year": {
+  "barca": {
+   "n": 57,
+   "apps": 41,
+   "starts": 35,
+   "minutes": 2873,
+   "goals": 43,
+   "assists": 9,
+   "avail_pct": 56.0,
+   "g90": 1.35,
+   "mins_per_goal": 66.8
+  },
+  "barca_jan_may": {
+   "n": 32,
+   "apps": 19,
+   "starts": 16,
+   "minutes": 1305,
+   "goals": 14,
+   "assists": 4,
+   "avail_pct": 45.3,
+   "g90": 0.97,
+   "mins_per_goal": 93.2
+  },
+  "barca_aug_dec": {
+   "n": 25,
+   "apps": 22,
+   "starts": 19,
+   "minutes": 1568,
+   "goals": 29,
+   "assists": 5,
+   "avail_pct": 69.7,
+   "g90": 1.66,
+   "mins_per_goal": 54.1
+  },
+  "brazil": {
+   "n": 9,
+   "apps": 8,
+   "starts": 8,
+   "minutes": 497,
+   "goals": 1,
+   "assists": 2,
+   "avail_pct": 61.4,
+   "g90": 0.18,
+   "mins_per_goal": 497.0
+  },
+  "all_minutes": 3370
+ },
+ "record": {
+  "played": {
+   "n": 41,
+   "w": 37,
+   "d": 1,
+   "l": 3,
+   "gf": 141,
+   "ga": 40,
+   "gf_pg": 3.44,
+   "ga_pg": 0.98,
+   "winpct": 90.2
+  },
+  "not_played": {
+   "n": 16,
+   "w": 11,
+   "d": 0,
+   "l": 5,
+   "gf": 30,
+   "ga": 18,
+   "gf_pg": 1.88,
+   "ga_pg": 1.12,
+   "winpct": 68.8
+  },
+  "jan_may_played": {
+   "n": 19,
+   "w": 17,
+   "d": 1,
+   "l": 1,
+   "gf": 57,
+   "ga": 15,
+   "gf_pg": 3.0,
+   "ga_pg": 0.79,
+   "winpct": 89.5
+  },
+  "jan_may_not": {
+   "n": 13,
+   "w": 8,
+   "d": 0,
+   "l": 5,
+   "gf": 20,
+   "ga": 17,
+   "gf_pg": 1.54,
+   "ga_pg": 1.31,
+   "winpct": 61.5
+  },
+  "aug_dec_played": {
+   "n": 22,
+   "w": 20,
+   "d": 0,
+   "l": 2,
+   "gf": 84,
+   "ga": 25,
+   "gf_pg": 3.82,
+   "ga_pg": 1.14,
+   "winpct": 90.9
+  },
+  "aug_dec_not": {
+   "n": 3,
+   "w": 3,
+   "d": 0,
+   "l": 0,
+   "gf": 10,
+   "ga": 1,
+   "gf_pg": 3.33,
+   "ga_pg": 0.33,
+   "winpct": 100.0
+  }
+ },
+ "absences": [
+  {
+   "date": "2026-01-18",
+   "opp": "Real Sociedad",
+   "comp": "LaLiga",
+   "score": "2-1",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Knock",
+     "missing"
+    ]
+   ]
+  },
+  {
+   "date": "2026-02-03",
+   "opp": "Albacete Balompié",
+   "comp": "Copa del Rey",
+   "score": "1-2",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     null,
+     "missing"
+    ]
+   ]
+  },
+  {
+   "date": "2026-02-07",
+   "opp": "Mallorca",
+   "comp": "LaLiga",
+   "score": "3-0",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Groin Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-02-12",
+   "opp": "Atlético Madrid",
+   "comp": "Copa del Rey",
+   "score": "4-0",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     null,
+     "missing"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-04",
+   "opp": "Atlético Madrid",
+   "comp": "LaLiga",
+   "score": "1-2",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-08",
+   "opp": "Atlético Madrid",
+   "comp": "UEFA Champions League",
+   "score": "0-2",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-11",
+   "opp": "Espanyol",
+   "comp": "LaLiga",
+   "score": "4-1",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-14",
+   "opp": "Atlético Madrid",
+   "comp": "UEFA Champions League",
+   "score": "1-2",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "opp": "Celta Vigo",
+   "comp": "LaLiga",
+   "score": "1-0",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "opp": "Getafe",
+   "comp": "LaLiga",
+   "score": "0-2",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Hamstring Injury",
+     "doubtful"
+    ]
+   ]
+  },
+  {
+   "date": "2026-05-02",
+   "opp": "Osasuna",
+   "comp": "LaLiga",
+   "score": "1-2",
+   "inSquad": true,
+   "reason": []
+  },
+  {
+   "date": "2026-05-13",
+   "opp": "Deportivo Alavés",
+   "comp": "LaLiga",
+   "score": "1-0",
+   "inSquad": false,
+   "reason": [
+    [
+     11,
+     "yellow_card_accumulation_suspension",
+     "missing"
+    ]
+   ]
+  },
+  {
+   "date": "2026-05-23",
+   "opp": "Valencia",
+   "comp": "LaLiga",
+   "score": "3-1",
+   "inSquad": false,
+   "reason": [
+    [
+     1,
+     "Physical Discomfort",
+     "missing"
+    ]
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "opp": "Getafe",
+   "comp": "LaLiga",
+   "score": "3-0",
+   "inSquad": false,
+   "reason": null
+  },
+  {
+   "date": "2026-10-13",
+   "opp": "Galatasaray",
+   "comp": "UEFA Champions League",
+   "score": "1-4",
+   "inSquad": false,
+   "reason": null
+  },
+  {
+   "date": "2026-12-15",
+   "opp": "Real Zaragoza",
+   "comp": "Copa del Rey",
+   "score": "0-3",
+   "inSquad": true,
+   "reason": null
+  }
+ ],
+ "on_off_2627": {
+  "on": {
+   "minutes": 1568,
+   "gf": 63,
+   "ga": 16,
+   "gf90": 3.62,
+   "ga90": 0.92
+  },
+  "off": {
+   "minutes": 592,
+   "gf": 28,
+   "ga": 10,
+   "gf90": 4.26,
+   "ga90": 1.52
+  }
+ },
+ "appearances_2627": [
+  {
+   "date": "2026-08-23",
+   "eventId": 16416311,
+   "opp": "Elche",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 80,
+   "minutes": 80,
+   "goals": 2,
+   "rating": 9.9,
+   "lead_at_off": 5,
+   "score_at_off": "5-0",
+   "final": "5-0"
+  },
+  {
+   "date": "2026-08-27",
+   "eventId": 16421059,
+   "opp": "Athletic Club",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 63,
+   "minutes": 63,
+   "goals": 1,
+   "rating": 7.9,
+   "lead_at_off": 1,
+   "score_at_off": "1-0",
+   "final": "2-0"
+  },
+  {
+   "date": "2026-08-31",
+   "eventId": 16416295,
+   "opp": "Rayo Vallecano",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 86,
+   "minutes": 86,
+   "goals": 2,
+   "rating": 9.5,
+   "lead_at_off": 2,
+   "score_at_off": "4-2",
+   "final": "5-2"
+  },
+  {
+   "date": "2026-09-06",
+   "eventId": 16416325,
+   "opp": "Valencia",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 1,
+   "rating": 7,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "5-0"
+  },
+  {
+   "date": "2026-09-09",
+   "eventId": 16938784,
+   "opp": "Feyenoord",
+   "comp": "UEFA Champions League",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 71,
+   "minutes": 71,
+   "goals": 2,
+   "rating": 9.8,
+   "lead_at_off": 3,
+   "score_at_off": "3-0",
+   "final": "5-1"
+  },
+  {
+   "date": "2026-09-13",
+   "eventId": 16416329,
+   "opp": "Levante UD",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 0,
+   "rating": 7.4,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "4-2"
+  },
+  {
+   "date": "2026-09-16",
+   "eventId": 16416346,
+   "opp": "Real Racing Club",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 69,
+   "minutes": 69,
+   "goals": 3,
+   "rating": 10,
+   "lead_at_off": 3,
+   "score_at_off": "5-2",
+   "final": "7-2"
+  },
+  {
+   "date": "2026-09-19",
+   "eventId": 16416349,
+   "opp": "Sevilla",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 77,
+   "minutes": 77,
+   "goals": 3,
+   "rating": 10,
+   "lead_at_off": 2,
+   "score_at_off": "3-1",
+   "final": "3-1"
+  },
+  {
+   "date": "2026-10-17",
+   "eventId": 16421068,
+   "opp": "Real Betis",
+   "comp": "LaLiga",
+   "home": false,
+   "started": false,
+   "on": 70,
+   "off": 90,
+   "minutes": 20,
+   "goals": 0,
+   "rating": 6.8,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "5-2"
+  },
+  {
+   "date": "2026-10-20",
+   "eventId": 16938793,
+   "opp": "Paris Saint-Germain",
+   "comp": "UEFA Champions League",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 60,
+   "minutes": 60,
+   "goals": 0,
+   "rating": 7.1,
+   "lead_at_off": 0,
+   "score_at_off": "1-1",
+   "final": "2-4"
+  },
+  {
+   "date": "2026-10-25",
+   "eventId": 16421080,
+   "opp": "Real Madrid",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 86,
+   "minutes": 86,
+   "goals": 1,
+   "rating": 7.6,
+   "lead_at_off": 0,
+   "score_at_off": "1-1",
+   "final": "1-2"
+  },
+  {
+   "date": "2026-10-31",
+   "eventId": 16421091,
+   "opp": "Deportivo Alavés",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 62,
+   "minutes": 62,
+   "goals": 2,
+   "rating": 7.8,
+   "lead_at_off": 4,
+   "score_at_off": "4-0",
+   "final": "6-1"
+  },
+  {
+   "date": "2026-11-03",
+   "eventId": 16938783,
+   "opp": "Aston Villa",
+   "comp": "UEFA Champions League",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 70,
+   "minutes": 70,
+   "goals": 2,
+   "rating": 8.3,
+   "lead_at_off": 3,
+   "score_at_off": "3-0",
+   "final": "3-0"
+  },
+  {
+   "date": "2026-11-08",
+   "eventId": 16421101,
+   "opp": "Atlético Madrid",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 0,
+   "rating": 6.1,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "2-1"
+  },
+  {
+   "date": "2026-11-22",
+   "eventId": 16421113,
+   "opp": "Villarreal",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 0,
+   "rating": 7,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "3-2"
+  },
+  {
+   "date": "2026-11-25",
+   "eventId": 16939014,
+   "opp": "Sabah FK",
+   "comp": "UEFA Champions League",
+   "home": false,
+   "started": false,
+   "on": 76,
+   "off": 90,
+   "minutes": 14,
+   "goals": 0,
+   "rating": 6.7,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "4-1"
+  },
+  {
+   "date": "2026-11-29",
+   "eventId": 16421123,
+   "opp": "Deportivo de A Coruña",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 3,
+   "rating": 10,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "5-1"
+  },
+  {
+   "date": "2026-12-02",
+   "eventId": 16462558,
+   "opp": "Atlético Madrid",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 1,
+   "rating": 7.2,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "2-1"
+  },
+  {
+   "date": "2026-12-05",
+   "eventId": 16462494,
+   "opp": "Celta Vigo",
+   "comp": "LaLiga",
+   "home": true,
+   "started": false,
+   "on": 56,
+   "off": 90,
+   "minutes": 34,
+   "goals": 2,
+   "rating": 8.4,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "4-1"
+  },
+  {
+   "date": "2026-12-08",
+   "eventId": 16938782,
+   "opp": "Manchester City",
+   "comp": "UEFA Champions League",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 90,
+   "minutes": 90,
+   "goals": 1,
+   "rating": 8,
+   "lead_at_off": null,
+   "score_at_off": null,
+   "final": "2-1"
+  },
+  {
+   "date": "2026-12-12",
+   "eventId": 16462535,
+   "opp": "Málaga CF",
+   "comp": "LaLiga",
+   "home": false,
+   "started": true,
+   "on": 0,
+   "off": 74,
+   "minutes": 74,
+   "goals": 1,
+   "rating": 7.5,
+   "lead_at_off": 3,
+   "score_at_off": "3-0",
+   "final": "6-0"
+  },
+  {
+   "date": "2026-12-19",
+   "eventId": 16462559,
+   "opp": "Real Sociedad",
+   "comp": "LaLiga",
+   "home": true,
+   "started": true,
+   "on": 0,
+   "off": 72,
+   "minutes": 72,
+   "goals": 2,
+   "rating": 8.7,
+   "lead_at_off": 3,
+   "score_at_off": "3-0",
+   "final": "3-0"
+  }
+ ],
+ "starts_2627": {
+  "starts": 19,
+  "full90": 7,
+  "withdrawn": 12,
+  "withdrawn_leading2": 9,
+  "withdrawn_leading1": 1,
+  "withdrawn_level": [
+   "Paris Saint-Germain",
+   "Real Madrid"
+  ],
+  "mean_off": 72.5,
+  "mean_minutes_start": 78.9
+ },
+ "goal_times": [
+  [
+   "2026-08-23",
+   14,
+   0,
+   "penalty"
+  ],
+  [
+   "2026-08-23",
+   67,
+   0,
+   "regular"
+  ],
+  [
+   "2026-08-27",
+   37,
+   0,
+   "regular"
+  ],
+  [
+   "2026-08-31",
+   19,
+   0,
+   "regular"
+  ],
+  [
+   "2026-08-31",
+   71,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-06",
+   50,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-09",
+   3,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-09",
+   57,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-16",
+   25,
+   0,
+   "penalty"
+  ],
+  [
+   "2026-09-16",
+   42,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-16",
+   67,
+   0,
+   "penalty"
+  ],
+  [
+   "2026-09-19",
+   22,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-19",
+   52,
+   0,
+   "regular"
+  ],
+  [
+   "2026-09-19",
+   69,
+   0,
+   "regular"
+  ],
+  [
+   "2026-10-25",
+   61,
+   0,
+   "regular"
+  ],
+  [
+   "2026-10-31",
+   8,
+   0,
+   "regular"
+  ],
+  [
+   "2026-10-31",
+   41,
+   0,
+   "regular"
+  ],
+  [
+   "2026-11-03",
+   52,
+   0,
+   "regular"
+  ],
+  [
+   "2026-11-03",
+   64,
+   0,
+   "regular"
+  ],
+  [
+   "2026-11-29",
+   50,
+   0,
+   "regular"
+  ],
+  [
+   "2026-11-29",
+   83,
+   0,
+   "regular"
+  ],
+  [
+   "2026-11-29",
+   90,
+   1,
+   "regular"
+  ],
+  [
+   "2026-12-02",
+   27,
+   0,
+   "penalty"
+  ],
+  [
+   "2026-12-05",
+   68,
+   0,
+   "regular"
+  ],
+  [
+   "2026-12-05",
+   81,
+   0,
+   "regular"
+  ],
+  [
+   "2026-12-08",
+   78,
+   0,
+   "regular"
+  ],
+  [
+   "2026-12-12",
+   45,
+   4,
+   "penalty"
+  ],
+  [
+   "2026-12-19",
+   1,
+   0,
+   "regular"
+  ],
+  [
+   "2026-12-19",
+   5,
+   0,
+   "regular"
+  ]
+ ],
+ "goal_bins": {
+  "1-15": 5,
+  "16-30": 4,
+  "31-45": 4,
+  "46-60": 5,
+  "61-75": 7,
+  "76-90": 4
+ },
+ "goals_first60": 18,
+ "seasons": {
+  "22/23": {
+   "apps": 50,
+   "minutes": 2923,
+   "goals": 10,
+   "assists": 12,
+   "ll_minutes": 2083,
+   "ll_goals": 7,
+   "comp": {
+    "LaLiga": 7,
+    "Copa del Rey": 2,
+    "UEFA Europa League": 1,
+    "Supercopa de España": 0,
+    "UEFA Champions League": 0
+   },
+   "ll_g90": 0.3,
+   "ll_avail_pct": 60.9,
+   "g90": 0.31
+  },
+  "23/24": {
+   "apps": 37,
+   "minutes": 1958,
+   "goals": 10,
+   "assists": 11,
+   "ll_minutes": 1379,
+   "ll_goals": 6,
+   "comp": {
+    "LaLiga": 6,
+    "UEFA Champions League": 3,
+    "Supercopa de España": 0,
+    "Copa del Rey": 1
+   },
+   "ll_g90": 0.39,
+   "ll_avail_pct": 40.3,
+   "g90": 0.46
+  },
+  "24/25": {
+   "apps": 57,
+   "minutes": 4661,
+   "goals": 34,
+   "assists": 22,
+   "ll_minutes": 2844,
+   "ll_goals": 18,
+   "comp": {
+    "LaLiga": 18,
+    "UEFA Champions League": 13,
+    "Copa del Rey": 1,
+    "Supercopa de España": 2
+   },
+   "ll_g90": 0.57,
+   "ll_avail_pct": 83.2,
+   "g90": 0.66
+  },
+  "25/26": {
+   "apps": 33,
+   "minutes": 2193,
+   "goals": 21,
+   "assists": 7,
+   "ll_minutes": 1388,
+   "ll_goals": 13,
+   "comp": {
+    "LaLiga": 13,
+    "UEFA Champions League": 3,
+    "Copa del Rey": 1,
+    "Supercopa de España": 4
+   },
+   "ll_g90": 0.84,
+   "ll_avail_pct": 40.6,
+   "g90": 0.86
+  },
+  "26/27": {
+   "apps": 22,
+   "minutes": 1568,
+   "goals": 29,
+   "assists": 5,
+   "ll_minutes": 1263,
+   "ll_goals": 24,
+   "comp": {
+    "LaLiga": 24,
+    "UEFA Champions League": 5
+   },
+   "ll_g90": 1.71,
+   "ll_avail_pct": 78.0,
+   "g90": 1.66
+  }
+ },
+ "barca_total": {
+  "goals": 104,
+  "assists": 57,
+  "apps": 199,
+  "flick_goals": 84
+ },
+ "shirts": {
+  "barca_2026": {
+   "minutesPlayed": 2873,
+   "goals": 43,
+   "goalAssist": 9,
+   "onTargetScoringAttempt": 65,
+   "totalShots": 125,
+   "keyPass": 84,
+   "touches": 1688,
+   "totalPass": 1075,
+   "accuratePass": 885,
+   "wonContest": 56,
+   "bigChanceCreated": 24,
+   "duelWon": 117,
+   "duelLost": 108,
+   "possessionLostCtrl": 415,
+   "ballRecovery": 76,
+   "per90": {
+    "goals": 1.35,
+    "goalAssist": 0.28,
+    "onTargetScoringAttempt": 2.04,
+    "totalShots": 3.92,
+    "keyPass": 2.63,
+    "touches": 52.88,
+    "totalPass": 33.68,
+    "accuratePass": 27.72,
+    "wonContest": 1.75,
+    "bigChanceCreated": 0.75,
+    "duelWon": 3.67,
+    "duelLost": 3.38,
+    "possessionLostCtrl": 13.0,
+    "ballRecovery": 2.38
+   },
+   "mean_rating": 7.94,
+   "n": 41
+  },
+  "brazil_2026": {
+   "minutesPlayed": 497,
+   "goals": 1,
+   "goalAssist": 2,
+   "onTargetScoringAttempt": 11,
+   "totalShots": 18,
+   "keyPass": 14,
+   "touches": 260,
+   "totalPass": 137,
+   "accuratePass": 105,
+   "wonContest": 4,
+   "bigChanceCreated": 5,
+   "duelWon": 19,
+   "duelLost": 38,
+   "possessionLostCtrl": 92,
+   "ballRecovery": 14,
+   "per90": {
+    "goals": 0.18,
+    "goalAssist": 0.36,
+    "onTargetScoringAttempt": 1.99,
+    "totalShots": 3.26,
+    "keyPass": 2.54,
+    "touches": 47.08,
+    "totalPass": 24.81,
+    "accuratePass": 19.01,
+    "wonContest": 0.72,
+    "bigChanceCreated": 0.91,
+    "duelWon": 3.44,
+    "duelLost": 6.88,
+    "possessionLostCtrl": 16.66,
+    "ballRecovery": 2.54
+   },
+   "mean_rating": 6.69,
+   "n": 8
+  }
+ },
+ "squad": [
+  {
+   "name": "Joan García",
+   "pos": "G",
+   "min": 1458,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": null,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 1,
+   "xA": 0.04456551,
+   "bcc": 1,
+   "sot": 0,
+   "assists": 0
+  },
+  {
+   "name": "Raphinha",
+   "pos": "M",
+   "min": 1263,
+   "km90": 10.127353177796,
+   "spr90": 24.835076427997,
+   "sprintm90": 377.36717618665,
+   "top": 35.57,
+   "goals": 24,
+   "xG": 17.8075,
+   "shots": 57,
+   "kp": 33,
+   "xA": 2.81910167,
+   "bcc": 11,
+   "sot": 30,
+   "assists": 5
+  },
+  {
+   "name": "Lamine Yamal",
+   "pos": "M",
+   "min": 1237,
+   "km90": 9.3703314470493,
+   "spr90": 13.023443815683,
+   "sprintm90": 194.16499595796,
+   "top": 36.18,
+   "goals": 12,
+   "xG": 9.8484,
+   "shots": 81,
+   "kp": 47,
+   "xA": 6.0223849,
+   "bcc": 18,
+   "sot": 26,
+   "assists": 11
+  },
+  {
+   "name": "Pau Cubarsí",
+   "pos": "D",
+   "min": 1232,
+   "km90": 9.9474837662338,
+   "spr90": 12.126623376623,
+   "sprintm90": 181.20243506494,
+   "top": 32.86,
+   "goals": 0,
+   "xG": 0.6448,
+   "shots": 5,
+   "kp": 4,
+   "xA": 0.88759138,
+   "bcc": 1,
+   "sot": 1,
+   "assists": 2
+  },
+  {
+   "name": "Gerard Martín",
+   "pos": "D",
+   "min": 1175,
+   "km90": 9.7127937336815,
+   "spr90": 9.7911227154047,
+   "sprintm90": 130.5,
+   "top": 33.5,
+   "goals": 1,
+   "xG": 0.4104,
+   "shots": 5,
+   "kp": 13,
+   "xA": 1.25856029,
+   "bcc": 4,
+   "sot": 2,
+   "assists": 1
+  },
+  {
+   "name": "Pedri",
+   "pos": "M",
+   "min": 1168,
+   "km90": 11.689562890277,
+   "spr90": 7.7876895628903,
+   "sprintm90": 111.88902765388,
+   "top": 34.7,
+   "goals": 1,
+   "xG": 0.7357,
+   "shots": 12,
+   "kp": 35,
+   "xA": 3.11049122,
+   "bcc": 2,
+   "sot": 1,
+   "assists": 4
+  },
+  {
+   "name": "Anthony Gordon",
+   "pos": "F",
+   "min": 1094,
+   "km90": 9.7519441674975,
+   "spr90": 20.997008973081,
+   "sprintm90": 307.31994017946,
+   "top": 36.17,
+   "goals": 3,
+   "xG": 4.4412,
+   "shots": 39,
+   "kp": 23,
+   "xA": 2.2087617,
+   "bcc": 4,
+   "sot": 20,
+   "assists": 5
+  },
+  {
+   "name": "Eric García",
+   "pos": "D",
+   "min": 1087,
+   "km90": 10.106429942418,
+   "spr90": 12.178502879079,
+   "sprintm90": 206.99654510557,
+   "top": 35.65,
+   "goals": 1,
+   "xG": 1.9515,
+   "shots": 11,
+   "kp": 9,
+   "xA": 0.68573969,
+   "bcc": 2,
+   "sot": 3,
+   "assists": 0
+  },
+  {
+   "name": "Fermín López",
+   "pos": "M",
+   "min": 1074,
+   "km90": 10.91481844946,
+   "spr90": 13.68989205103,
+   "sprintm90": 203.25250245339,
+   "top": 34.67,
+   "goals": 10,
+   "xG": 5.9005,
+   "shots": 38,
+   "kp": 27,
+   "xA": 2.7027165,
+   "bcc": 10,
+   "sot": 20,
+   "assists": 6
+  },
+  {
+   "name": "Rodri",
+   "pos": "M",
+   "min": 1017,
+   "km90": 11.50020746888,
+   "spr90": 9.0560165975104,
+   "sprintm90": 130.99481327801,
+   "top": 32.02,
+   "goals": 1,
+   "xG": 1.0808,
+   "shots": 8,
+   "kp": 17,
+   "xA": 2.26380071,
+   "bcc": 4,
+   "sot": 2,
+   "assists": 2
+  },
+  {
+   "name": "Karim Adeyemi",
+   "pos": "F",
+   "min": 765,
+   "km90": 10.149,
+   "spr90": 27.15,
+   "sprintm90": 463.2885,
+   "top": 35.54,
+   "goals": 3,
+   "xG": 8.2102,
+   "shots": 32,
+   "kp": 25,
+   "xA": 2.45534001,
+   "bcc": 8,
+   "sot": 12,
+   "assists": 4
+  },
+  {
+   "name": "João Cancelo",
+   "pos": "D",
+   "min": 747,
+   "km90": 10.190489913545,
+   "spr90": 15.432276657061,
+   "sprintm90": 240.18587896254,
+   "top": 33.96,
+   "goals": 2,
+   "xG": 0.3422,
+   "shots": 13,
+   "kp": 16,
+   "xA": 1.10599334,
+   "bcc": 4,
+   "sot": 4,
+   "assists": 3
+  },
+  {
+   "name": "Jules Koundé",
+   "pos": "D",
+   "min": 744,
+   "km90": 10.406986899563,
+   "spr90": 18.078602620087,
+   "sprintm90": 285.0903930131,
+   "top": 34.74,
+   "goals": 1,
+   "xG": 0.8332,
+   "shots": 3,
+   "kp": 8,
+   "xA": 0.49066498,
+   "bcc": 1,
+   "sot": 3,
+   "assists": 1
+  },
+  {
+   "name": "Dani Olmo",
+   "pos": "M",
+   "min": 687,
+   "km90": 10.689688715953,
+   "spr90": 11.381322957198,
+   "sprintm90": 172.31848249027,
+   "top": 32.99,
+   "goals": 2,
+   "xG": 2.3042,
+   "shots": 27,
+   "kp": 24,
+   "xA": 2.67788246,
+   "bcc": 10,
+   "sot": 11,
+   "assists": 4
+  },
+  {
+   "name": "Xavi Espart",
+   "pos": "D",
+   "min": 668,
+   "km90": 10.589538461538,
+   "spr90": 14.123076923077,
+   "sprintm90": 176.94969230769,
+   "top": 33.61,
+   "goals": 1,
+   "xG": 0.3083,
+   "shots": 9,
+   "kp": 6,
+   "xA": 0.65783149,
+   "bcc": 3,
+   "sot": 2,
+   "assists": 2
+  },
+  {
+   "name": "Marc Bernal",
+   "pos": "M",
+   "min": 570,
+   "km90": 10.807826086957,
+   "spr90": 7.0434782608696,
+   "sprintm90": 94.676086956522,
+   "top": 35.11,
+   "goals": 0,
+   "xG": 0.8957,
+   "shots": 7,
+   "kp": 9,
+   "xA": 0.4447573,
+   "bcc": 1,
+   "sot": 1,
+   "assists": 2
+  },
+  {
+   "name": "Andreas Christensen",
+   "pos": "D",
+   "min": 467,
+   "km90": 9.5235148514851,
+   "spr90": 9.8019801980198,
+   "sprintm90": 119.62425742574,
+   "top": 36,
+   "goals": 0,
+   "xG": 0.5449,
+   "shots": 4,
+   "kp": 1,
+   "xA": 0.24053682,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 1
+  },
+  {
+   "name": "Gabriel Jesus",
+   "pos": "F",
+   "min": 348,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": 32.18,
+   "goals": 5,
+   "xG": 2.7525,
+   "shots": 13,
+   "kp": 5,
+   "xA": 0.4785517,
+   "bcc": 1,
+   "sot": 5,
+   "assists": 1
+  },
+  {
+   "name": "Frenkie de Jong",
+   "pos": "M",
+   "min": 298,
+   "km90": 10.08829787234,
+   "spr90": 8.2978723404255,
+   "sprintm90": 137.59787234043,
+   "top": 33.37,
+   "goals": 0,
+   "xG": 0.0684,
+   "shots": 1,
+   "kp": 1,
+   "xA": 0.1390674,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 0
+  },
+  {
+   "name": "Gavi",
+   "pos": "M",
+   "min": 278,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": 28.31,
+   "goals": 1,
+   "xG": 0.262,
+   "shots": 4,
+   "kp": 3,
+   "xA": 0.18216522,
+   "bcc": 0,
+   "sot": 3,
+   "assists": 0
+  },
+  {
+   "name": "Brian Fariñas",
+   "pos": "M",
+   "min": 145,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": 30.18,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 0,
+   "xA": 0.04375768,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 0
+  },
+  {
+   "name": "Alejandro Balde",
+   "pos": "D",
+   "min": 132,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": null,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 3,
+   "xA": 0.3922343,
+   "bcc": 2,
+   "sot": 0,
+   "assists": 1
+  },
+  {
+   "name": "Dominik Livaković",
+   "pos": "G",
+   "min": 117,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": null,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 0,
+   "xA": 0.00027221,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 0
+  },
+  {
+   "name": "Wojciech Szczęsny",
+   "pos": "G",
+   "min": 45,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": null,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 0,
+   "xA": 1.706e-05,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 0
+  },
+  {
+   "name": "Hamza Abdelkarim",
+   "pos": "F",
+   "min": 17,
+   "km90": null,
+   "spr90": null,
+   "sprintm90": null,
+   "top": 29.32,
+   "goals": 0,
+   "xG": null,
+   "shots": 0,
+   "kp": 0,
+   "xA": 0.00523018,
+   "bcc": 0,
+   "sot": 0,
+   "assists": 0
+  }
+ ],
+ "shares": {
+  "goals": {
+   "player": 24,
+   "squad": 68,
+   "pct": 35.3
+  },
+  "xG": {
+   "player": 17.8075,
+   "squad": 59.34,
+   "pct": 30.0
+  },
+  "shots": {
+   "player": 57,
+   "squad": 369,
+   "pct": 15.4
+  },
+  "sot": {
+   "player": 30,
+   "squad": 146,
+   "pct": 20.5
+  },
+  "kp": {
+   "player": 33,
+   "squad": 310,
+   "pct": 10.6
+  },
+  "xA": {
+   "player": 2.81910167,
+   "squad": 31.32,
+   "pct": 9.0
+  },
+  "bcc": {
+   "player": 11,
+   "squad": 87,
+   "pct": 12.6
+  },
+  "assists": {
+   "player": 5,
+   "squad": 55,
+   "pct": 9.1
+  }
+ },
+ "table": {
+  "matches": 18,
+  "points": 51,
+  "scoresFor": 71,
+  "scoresAgainst": 18,
+  "expectedGoals": 59.32
+ },
+ "goal_share_team": 33.8,
+ "rest": [
+  {
+   "date": "2026-08-27",
+   "opp": "Athletic Club",
+   "days": 4,
+   "minutes": 63,
+   "rating": 7.9,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-08-31",
+   "opp": "Rayo Vallecano",
+   "days": 4,
+   "minutes": 86,
+   "rating": 9.5,
+   "goals": 2,
+   "started": true
+  },
+  {
+   "date": "2026-09-06",
+   "opp": "Valencia",
+   "days": 6,
+   "minutes": 90,
+   "rating": 7,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-09-09",
+   "opp": "Feyenoord",
+   "days": 3,
+   "minutes": 71,
+   "rating": 9.8,
+   "goals": 2,
+   "started": true
+  },
+  {
+   "date": "2026-09-13",
+   "opp": "Levante UD",
+   "days": 4,
+   "minutes": 90,
+   "rating": 7.4,
+   "goals": 0,
+   "started": true
+  },
+  {
+   "date": "2026-09-16",
+   "opp": "Real Racing Club",
+   "days": 3,
+   "minutes": 69,
+   "rating": 10,
+   "goals": 3,
+   "started": true
+  },
+  {
+   "date": "2026-09-19",
+   "opp": "Sevilla",
+   "days": 3,
+   "minutes": 77,
+   "rating": 10,
+   "goals": 3,
+   "started": true
+  },
+  {
+   "date": "2026-10-17",
+   "opp": "Real Betis",
+   "days": 18,
+   "minutes": 20,
+   "rating": 6.8,
+   "goals": 0,
+   "started": false
+  },
+  {
+   "date": "2026-10-20",
+   "opp": "Paris Saint-Germain",
+   "days": 3,
+   "minutes": 60,
+   "rating": 7.1,
+   "goals": 0,
+   "started": true
+  },
+  {
+   "date": "2026-10-25",
+   "opp": "Real Madrid",
+   "days": 5,
+   "minutes": 86,
+   "rating": 7.6,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-10-31",
+   "opp": "Deportivo Alavés",
+   "days": 6,
+   "minutes": 62,
+   "rating": 7.8,
+   "goals": 2,
+   "started": true
+  },
+  {
+   "date": "2026-11-03",
+   "opp": "Aston Villa",
+   "days": 3,
+   "minutes": 70,
+   "rating": 8.3,
+   "goals": 2,
+   "started": true
+  },
+  {
+   "date": "2026-11-08",
+   "opp": "Atlético Madrid",
+   "days": 5,
+   "minutes": 90,
+   "rating": 6.1,
+   "goals": 0,
+   "started": true
+  },
+  {
+   "date": "2026-11-22",
+   "opp": "Villarreal",
+   "days": 8,
+   "minutes": 90,
+   "rating": 7,
+   "goals": 0,
+   "started": true
+  },
+  {
+   "date": "2026-11-25",
+   "opp": "Sabah FK",
+   "days": 3,
+   "minutes": 14,
+   "rating": 6.7,
+   "goals": 0,
+   "started": false
+  },
+  {
+   "date": "2026-11-29",
+   "opp": "Deportivo de A Coruña",
+   "days": 4,
+   "minutes": 90,
+   "rating": 10,
+   "goals": 3,
+   "started": true
+  },
+  {
+   "date": "2026-12-02",
+   "opp": "Atlético Madrid",
+   "days": 3,
+   "minutes": 90,
+   "rating": 7.2,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-12-05",
+   "opp": "Celta Vigo",
+   "days": 3,
+   "minutes": 34,
+   "rating": 8.4,
+   "goals": 2,
+   "started": false
+  },
+  {
+   "date": "2026-12-08",
+   "opp": "Manchester City",
+   "days": 3,
+   "minutes": 90,
+   "rating": 8,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-12-12",
+   "opp": "Málaga CF",
+   "days": 4,
+   "minutes": 74,
+   "rating": 7.5,
+   "goals": 1,
+   "started": true
+  },
+  {
+   "date": "2026-12-19",
+   "opp": "Real Sociedad",
+   "days": 7,
+   "minutes": 72,
+   "rating": 8.7,
+   "goals": 2,
+   "started": true
+  }
+ ],
+ "rest_groups": {
+  "3-4": {
+   "n": 12,
+   "minutes": 930,
+   "goals": 19,
+   "g90": 1.84,
+   "rating": 8.56
+  },
+  "5+": {
+   "n": 6,
+   "minutes": 490,
+   "goals": 6,
+   "g90": 1.1,
+   "rating": 7.37
+  }
+ },
+ "next": [
+  {
+   "date": "2027-01-02",
+   "home": "Espanyol",
+   "away": "FC Barcelona",
+   "comp": "LaLiga",
+   "eventId": 16462582
+  },
+  {
+   "date": "2027-01-07",
+   "home": "Sporting Gijón",
+   "away": "FC Barcelona",
+   "comp": "Copa del Rey",
+   "eventId": 17625377
+  },
+  {
+   "date": "2027-01-10",
+   "home": "Osasuna",
+   "away": "FC Barcelona",
+   "comp": "LaLiga",
+   "eventId": 16462624
+  },
+  {
+   "date": "2027-01-17",
+   "home": "FC Barcelona",
+   "away": "Elche",
+   "comp": "LaLiga",
+   "eventId": 16462646
+  },
+  {
+   "date": "2027-01-20",
+   "home": "Sporting CP",
+   "away": "FC Barcelona",
+   "comp": "UEFA Champions League",
+   "eventId": 16938886
+  },
+  {
+   "date": "2027-01-24",
+   "home": "Deportivo Alavés",
+   "away": "FC Barcelona",
+   "comp": "LaLiga",
+   "eventId": 16462477
+  },
+  {
+   "date": "2027-01-27",
+   "home": "FC Barcelona",
+   "away": "Como",
+   "comp": "UEFA Champions League",
+   "eventId": 16938785
+  },
+  {
+   "date": "2027-01-31",
+   "home": "FC Barcelona",
+   "away": "Valencia",
+   "comp": "LaLiga",
+   "eventId": 16462519
+  },
+  {
+   "date": "2027-02-02",
+   "home": "FC Barcelona",
+   "away": "Atlético Madrid",
+   "comp": "Supercopa de España",
+   "eventId": 16425714
+  },
+  {
+   "date": "2027-02-14",
+   "home": "Villarreal",
+   "away": "FC Barcelona",
+   "comp": "LaLiga",
+   "eventId": 16462596
+  }
+ ]
+}

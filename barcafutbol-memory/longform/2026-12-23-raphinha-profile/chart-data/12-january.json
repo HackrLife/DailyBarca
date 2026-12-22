@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2027-01-02",
+    "home": "Espanyol",
+    "away": "FC Barcelona",
+    "comp": "LaLiga",
+    "eventId": 16462582,
+    "x": 0
+  },
+  {
+    "date": "2027-01-07",
+    "home": "Sporting Gijón",
+    "away": "FC Barcelona",
+    "comp": "Copa del Rey",
+    "eventId": 17625377,
+    "x": 5
+  },
+  {
+    "date": "2027-01-10",
+    "home": "Osasuna",
+    "away": "FC Barcelona",
+    "comp": "LaLiga",
+    "eventId": 16462624,
+    "x": 8
+  },
+  {
+    "date": "2027-01-17",
+    "home": "FC Barcelona",
+    "away": "Elche",
+    "comp": "LaLiga",
+    "eventId": 16462646,
+    "x": 15
+  },
+  {
+    "date": "2027-01-20",
+    "home": "Sporting CP",
+    "away": "FC Barcelona",
+    "comp": "UEFA Champions League",
+    "eventId": 16938886,
+    "x": 18
+  },
+  {
+    "date": "2027-01-24",
+    "home": "Deportivo Alavés",
+    "away": "FC Barcelona",
+    "comp": "LaLiga",
+    "eventId": 16462477,
+    "x": 22
+  },
+  {
+    "date": "2027-01-27",
+    "home": "FC Barcelona",
+    "away": "Como",
+    "comp": "UEFA Champions League",
+    "eventId": 16938785,
+    "x": 25
+  },
+  {
+    "date": "2027-01-31",
+    "home": "FC Barcelona",
+    "away": "Valencia",
+    "comp": "LaLiga",
+    "eventId": 16462519,
+    "x": 29
+  },
+  {
+    "date": "2027-02-02",
+    "home": "FC Barcelona",
+    "away": "Atlético Madrid",
+    "comp": "Supercopa de España",
+    "eventId": 16425714,
+    "x": 31
+  }
+]

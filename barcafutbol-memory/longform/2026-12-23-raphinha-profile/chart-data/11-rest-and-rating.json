@@ -1,0 +1,182 @@
+{
+  "starts": [
+    {
+      "date": "2026-08-27",
+      "opp": "Athletic Club",
+      "days": 4,
+      "minutes": 63,
+      "rating": 7.9,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-08-31",
+      "opp": "Rayo Vallecano",
+      "days": 4,
+      "minutes": 86,
+      "rating": 9.5,
+      "goals": 2,
+      "started": true
+    },
+    {
+      "date": "2026-09-06",
+      "opp": "Valencia",
+      "days": 6,
+      "minutes": 90,
+      "rating": 7,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-09-09",
+      "opp": "Feyenoord",
+      "days": 3,
+      "minutes": 71,
+      "rating": 9.8,
+      "goals": 2,
+      "started": true
+    },
+    {
+      "date": "2026-09-13",
+      "opp": "Levante UD",
+      "days": 4,
+      "minutes": 90,
+      "rating": 7.4,
+      "goals": 0,
+      "started": true
+    },
+    {
+      "date": "2026-09-16",
+      "opp": "Real Racing Club",
+      "days": 3,
+      "minutes": 69,
+      "rating": 10,
+      "goals": 3,
+      "started": true
+    },
+    {
+      "date": "2026-09-19",
+      "opp": "Sevilla",
+      "days": 3,
+      "minutes": 77,
+      "rating": 10,
+      "goals": 3,
+      "started": true
+    },
+    {
+      "date": "2026-10-20",
+      "opp": "Paris Saint-Germain",
+      "days": 3,
+      "minutes": 60,
+      "rating": 7.1,
+      "goals": 0,
+      "started": true
+    },
+    {
+      "date": "2026-10-25",
+      "opp": "Real Madrid",
+      "days": 5,
+      "minutes": 86,
+      "rating": 7.6,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-10-31",
+      "opp": "Deportivo Alavés",
+      "days": 6,
+      "minutes": 62,
+      "rating": 7.8,
+      "goals": 2,
+      "started": true
+    },
+    {
+      "date": "2026-11-03",
+      "opp": "Aston Villa",
+      "days": 3,
+      "minutes": 70,
+      "rating": 8.3,
+      "goals": 2,
+      "started": true
+    },
+    {
+      "date": "2026-11-08",
+      "opp": "Atlético Madrid",
+      "days": 5,
+      "minutes": 90,
+      "rating": 6.1,
+      "goals": 0,
+      "started": true
+    },
+    {
+      "date": "2026-11-22",
+      "opp": "Villarreal",
+      "days": 8,
+      "minutes": 90,
+      "rating": 7,
+      "goals": 0,
+      "started": true
+    },
+    {
+      "date": "2026-11-29",
+      "opp": "Deportivo de A Coruña",
+      "days": 4,
+      "minutes": 90,
+      "rating": 10,
+      "goals": 3,
+      "started": true
+    },
+    {
+      "date": "2026-12-02",
+      "opp": "Atlético Madrid",
+      "days": 3,
+      "minutes": 90,
+      "rating": 7.2,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-12-08",
+      "opp": "Manchester City",
+      "days": 3,
+      "minutes": 90,
+      "rating": 8,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-12-12",
+      "opp": "Málaga CF",
+      "days": 4,
+      "minutes": 74,
+      "rating": 7.5,
+      "goals": 1,
+      "started": true
+    },
+    {
+      "date": "2026-12-19",
+      "opp": "Real Sociedad",
+      "days": 7,
+      "minutes": 72,
+      "rating": 8.7,
+      "goals": 2,
+      "started": true
+    }
+  ],
+  "groups": {
+    "3-4": {
+      "n": 12,
+      "minutes": 930,
+      "goals": 19,
+      "g90": 1.84,
+      "rating": 8.56
+    },
+    "5+": {
+      "n": 6,
+      "minutes": 490,
+      "goals": 6,
+      "g90": 1.1,
+      "rating": 7.37
+    }
+  }
+}

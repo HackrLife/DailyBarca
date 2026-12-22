@@ -1,0 +1,146 @@
+[
+  {
+    "player": "Lamine Yamal",
+    "min": 86,
+    "xg": 0.031,
+    "type": "save",
+    "x": 17.68,
+    "y": 19.32
+  },
+  {
+    "player": "Lamine Yamal",
+    "min": 79,
+    "xg": 0.189,
+    "type": "save",
+    "x": 28.763999999999996,
+    "y": 7.665
+  },
+  {
+    "player": "Ferran Torres",
+    "min": 69,
+    "xg": 0.158,
+    "type": "block",
+    "x": 28.628,
+    "y": 14.805
+  },
+  {
+    "player": "Robert Lewandowski",
+    "min": 61,
+    "xg": 0.487,
+    "type": "goal",
+    "x": 29.988,
+    "y": 11.445
+  },
+  {
+    "player": "Robert Lewandowski",
+    "min": 56,
+    "xg": 0.229,
+    "type": "goal",
+    "x": 36.855999999999995,
+    "y": 2.7300000000000004
+  },
+  {
+    "player": "Fermín López",
+    "min": 51,
+    "xg": 0.636,
+    "type": "goal",
+    "x": 36.583999999999996,
+    "y": 13.440000000000001
+  },
+  {
+    "player": "Lamine Yamal",
+    "min": 45,
+    "xg": 0.788,
+    "type": "goal",
+    "x": 34.0,
+    "y": 12.075000000000001
+  },
+  {
+    "player": "Lamine Yamal",
+    "min": 45,
+    "xg": 0.341,
+    "type": "miss",
+    "x": 32.98,
+    "y": 7.3500000000000005
+  },
+  {
+    "player": "Robert Lewandowski",
+    "min": 43,
+    "xg": 0.031,
+    "type": "save",
+    "x": 37.536,
+    "y": 25.515
+  },
+  {
+    "player": "Robert Lewandowski",
+    "min": 40,
+    "xg": 0.118,
+    "type": "block",
+    "x": 40.188,
+    "y": 11.97
+  },
+  {
+    "player": "Ronald Araújo",
+    "min": 23,
+    "xg": 0.046,
+    "type": "miss",
+    "x": 26.996000000000002,
+    "y": 4.305
+  },
+  {
+    "player": "Ronald Araújo",
+    "min": 22,
+    "xg": 0.054,
+    "type": "block",
+    "x": 27.199999999999996,
+    "y": 4.515
+  },
+  {
+    "player": "Marc Bernal",
+    "min": 18,
+    "xg": 0.254,
+    "type": "goal",
+    "x": 31.552,
+    "y": 5.775
+  },
+  {
+    "player": "Raphinha",
+    "min": 72,
+    "xg": 0.491,
+    "type": "goal",
+    "x": 36.312,
+    "y": 13.965000000000002
+  },
+  {
+    "player": "Raphinha",
+    "min": 50,
+    "xg": 0.137,
+    "type": "save",
+    "x": 39.576,
+    "y": 9.66
+  },
+  {
+    "player": "Raphinha",
+    "min": 49,
+    "xg": 0.043,
+    "type": "save",
+    "x": 21.147999999999996,
+    "y": 8.295
+  },
+  {
+    "player": "Raphinha",
+    "min": 45,
+    "xg": 0.07,
+    "type": "save",
+    "x": 47.532,
+    "y": 14.28
+  },
+  {
+    "player": "Raphinha",
+    "min": 6,
+    "xg": 0.184,
+    "type": "goal",
+    "x": 26.86,
+    "y": 12.81
+  }
+]

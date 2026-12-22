@@ -1,0 +1,42 @@
+{
+  "goals": {
+    "player": 24,
+    "squad": 68,
+    "pct": 35.3
+  },
+  "xG": {
+    "player": 17.8075,
+    "squad": 59.34,
+    "pct": 30.0
+  },
+  "shots": {
+    "player": 57,
+    "squad": 369,
+    "pct": 15.4
+  },
+  "sot": {
+    "player": 30,
+    "squad": 146,
+    "pct": 20.5
+  },
+  "kp": {
+    "player": 33,
+    "squad": 310,
+    "pct": 10.6
+  },
+  "xA": {
+    "player": 2.81910167,
+    "squad": 31.32,
+    "pct": 9.0
+  },
+  "bcc": {
+    "player": 11,
+    "squad": 87,
+    "pct": 12.6
+  },
+  "assists": {
+    "player": 5,
+    "squad": 55,
+    "pct": 9.1
+  }
+}
