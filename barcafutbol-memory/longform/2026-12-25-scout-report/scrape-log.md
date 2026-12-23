@@ -21,8 +21,9 @@ Shortlist: Isaak Touré (Lorient, 609 min, small sample), Valentin Zabransky (Sa
 3. **The jump this season is real but new**: final-third passes per 90 went from 7.79 (25/26) to 17.57, key passes from 0.29 to 1.36, under a new team context. The accurateFinalThirdPasses field is not in the per-match line-up stats, so it cannot be split by role.
 4. Percentiles (`baas_percentiles_eredivisie`) use season totals against 43 Eredivisie centre-backs, so note 1 applies. He is top for passes, opposition-half passes, final-third passes and key passes; weak for long balls (2nd percentile for volume) and interceptions (33rd).
 5. Champions League 25/26: 685 min, rating 6.65. This is the honest counter-argument on level.
-6. He was not in the squad for Go Ahead Eagles 0-0 Ajax (20 Dec) and the data gives no reason. He is not on the missing list for Willem II v Ajax (9 Jan). Do not guess the cause.
+6. He was not in the squad for Go Ahead Eagles 0-0 Ajax (20 Dec). The data gives no reason; Míchel says he had played the last four matches with hamstring complaints (sweep.md item 4). No return date: check again before writing, and allow for it when judging his December games.
 7. Ajax: coach Michel, 2nd in the league (36 points from 17), 17 goals conceded (ranked 1st). Marc-André ter Stegen is one of their goalkeepers.
+8. **Barça link is reported and disputed** (sweep.md): SPORT named him in early November (seen second-hand only), De Telegraaf's Mike Verweij put the chance at about 0.0, Jordi Cruijff denied it, and Laporta said on 10 Dec that Barça will not sign a centre-back. He is therefore not an undiscovered name: attribute the link, state the denials, and do not write that he wants the move.
 
 ## Matches (event ids)
 - Ajax 4-0 FC Utrecht, 6 Dec: https://www.sofascore.com/football/match/afc-ajax-fc-utrecht#id:16312124
