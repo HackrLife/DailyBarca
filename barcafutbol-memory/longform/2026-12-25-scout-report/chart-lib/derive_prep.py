@@ -64,7 +64,7 @@ def agg(R):
 split={k:agg([x for x in role if x['role']==k]) for k in sorted({x['role'] for x in role})}
 split['all']=agg(role)
 D=dict(meta=dict(piece='Scout report, Fri 25 Dec 2026 (Sydney)',pick='Youri Baas (1000228)',pulled='2026-12-23 23:35-23:41 UTC',source='raw/*.json only',pools=dict(eredivisie=f'{len(ned)} listed centre-backs, 600+ league min, pulled 23 Dec UTC',gerFra=f'{len(gf)}, pulled 23 Dec UTC',otherFeeders=f'{len(fee)}, raw of 9-10 Dec UTC (POR, BEL, AUT, SUI, DEN)')),
- shortlist=short,baas_percentiles_eredivisie=pct(ned,1000228),leftFootedU25=cand,baas_season_log=log,baas_career=car,baas_matches=ms,pool_eredivisie=ned,pool_ger_fra=gf,pool_other_feeders=fee)
+ shortlist=short,baas_percentiles_eredivisie=pct(ned,1000228),leftFootedU25=cand,baas_season_log=log,baas_career=car,baas_matches=ms,baas_league_role_log=role,baas_role_split=split,pool_eredivisie=ned,pool_ger_fra=gf,pool_other_feeders=fee)
 json.dump(D,open('data.json','w'),ensure_ascii=False,indent=1)
 print(D['meta']['pools']); print(D['baas_percentiles_eredivisie'])
 for p in short: print({k:p[k] for k in p if k not in('dateOfBirth','strengths','weaknesses','league','id','height')})
