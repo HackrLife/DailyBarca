@@ -1,0 +1,2474 @@
+[
+  {
+    "id": 46900,
+    "name": "Nick Viergever",
+    "team": "PEC Zwolle",
+    "minutes": 1530,
+    "oppHalfPasses_p90": 10.705882,
+    "recoveries_p90": 1.764706
+  },
+  {
+    "id": 927155,
+    "name": "Simon Graves",
+    "team": "PEC Zwolle",
+    "minutes": 1338,
+    "oppHalfPasses_p90": 12.982063,
+    "recoveries_p90": 4.843049
+  },
+  {
+    "id": 1462126,
+    "name": "Abdelnour Soualhia",
+    "team": "SC Telstar",
+    "minutes": 1530,
+    "oppHalfPasses_p90": 21.823529,
+    "recoveries_p90": 4.588235
+  },
+  {
+    "id": 1121931,
+    "name": "Sem Valk",
+    "team": "SC Telstar",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 19.428571,
+    "recoveries_p90": 3.214286
+  },
+  {
+    "id": 1125984,
+    "name": "Finn Stam",
+    "team": "Willem II Tilburg",
+    "minutes": 1166,
+    "oppHalfPasses_p90": 12.349914,
+    "recoveries_p90": 3.782161
+  },
+  {
+    "id": 1137727,
+    "name": "Mats Lemmens",
+    "team": "Willem II Tilburg",
+    "minutes": 769,
+    "oppHalfPasses_p90": 11.235371,
+    "recoveries_p90": 2.925878
+  },
+  {
+    "id": 1119294,
+    "name": "Maxim Dekker",
+    "team": "Willem II Tilburg",
+    "minutes": 1161,
+    "oppHalfPasses_p90": 13.875969,
+    "recoveries_p90": 3.643411
+  },
+  {
+    "id": 1890313,
+    "name": "Ruud Nijstad",
+    "team": "FC Twente",
+    "minutes": 1125,
+    "oppHalfPasses_p90": 32.56,
+    "recoveries_p90": 4.96
+  },
+  {
+    "id": 196082,
+    "name": "Robin Pröpper",
+    "team": "FC Twente",
+    "minutes": 1271,
+    "oppHalfPasses_p90": 27.191188,
+    "recoveries_p90": 4.673485
+  },
+  {
+    "id": 1000228,
+    "name": "Youri Baas",
+    "team": "AFC Ajax",
+    "minutes": 1255,
+    "oppHalfPasses_p90": 38.653386,
+    "recoveries_p90": 5.23506
+  },
+  {
+    "id": 1586649,
+    "name": "Aaron Bouwman",
+    "team": "AFC Ajax",
+    "minutes": 1091,
+    "oppHalfPasses_p90": 30.687443,
+    "recoveries_p90": 4.949588
+  },
+  {
+    "id": 1113071,
+    "name": "Jonas Jensen-Abbew",
+    "team": "ADO Den Haag",
+    "minutes": 601,
+    "oppHalfPasses_p90": 12.279534,
+    "recoveries_p90": 2.545757
+  },
+  {
+    "id": 1064454,
+    "name": "Matteo Waem",
+    "team": "ADO Den Haag",
+    "minutes": 997,
+    "oppHalfPasses_p90": 12.27683,
+    "recoveries_p90": 3.34002
+  },
+  {
+    "id": 1155091,
+    "name": "Pascal Mulder",
+    "team": "ADO Den Haag",
+    "minutes": 1305,
+    "oppHalfPasses_p90": 12.689655,
+    "recoveries_p90": 3.586207
+  },
+  {
+    "id": 1196518,
+    "name": "Milan Hokke",
+    "team": "ADO Den Haag",
+    "minutes": 1183,
+    "oppHalfPasses_p90": 18.41082,
+    "recoveries_p90": 4.336433
+  },
+  {
+    "id": 1648759,
+    "name": "Marvin Young",
+    "team": "Sparta Rotterdam",
+    "minutes": 1423,
+    "oppHalfPasses_p90": 18.278285,
+    "recoveries_p90": 4.111033
+  },
+  {
+    "id": 116947,
+    "name": "Bruno Martins Indi",
+    "team": "Sparta Rotterdam",
+    "minutes": 1114,
+    "oppHalfPasses_p90": 19.389587,
+    "recoveries_p90": 3.150808
+  },
+  {
+    "id": 1523582,
+    "name": "Nick Verschuren",
+    "team": "Sparta Rotterdam",
+    "minutes": 901,
+    "oppHalfPasses_p90": 10.688124,
+    "recoveries_p90": 2.597114
+  },
+  {
+    "id": 996992,
+    "name": "Matisse Didden",
+    "team": "FC Utrecht",
+    "minutes": 1104,
+    "oppHalfPasses_p90": 13.206522,
+    "recoveries_p90": 3.994565
+  },
+  {
+    "id": 949605,
+    "name": "Nikolas Panagiotou",
+    "team": "FC Utrecht",
+    "minutes": 1138,
+    "oppHalfPasses_p90": 15.975395,
+    "recoveries_p90": 3.242531
+  },
+  {
+    "id": 1145987,
+    "name": "Lewis Schouten",
+    "team": "AZ Alkmaar",
+    "minutes": 985,
+    "oppHalfPasses_p90": 26.497462,
+    "recoveries_p90": 5.390863
+  },
+  {
+    "id": 336813,
+    "name": "Wesley Hoedt",
+    "team": "AZ Alkmaar",
+    "minutes": 636,
+    "oppHalfPasses_p90": 22.641509,
+    "recoveries_p90": 4.811321
+  },
+  {
+    "id": 1145982,
+    "name": "Wouter Goes",
+    "team": "AZ Alkmaar",
+    "minutes": 1283,
+    "oppHalfPasses_p90": 28.26968,
+    "recoveries_p90": 5.190959
+  },
+  {
+    "id": 1132765,
+    "name": "Maas Willemsen",
+    "team": "SC Heerenveen",
+    "minutes": 1166,
+    "oppHalfPasses_p90": 24.931389,
+    "recoveries_p90": 4.090909
+  },
+  {
+    "id": 847072,
+    "name": "Sam Kersten",
+    "team": "SC Heerenveen",
+    "minutes": 1452,
+    "oppHalfPasses_p90": 18.285124,
+    "recoveries_p90": 3.409091
+  },
+  {
+    "id": 1545079,
+    "name": "Jan Plug",
+    "team": "Excelsior",
+    "minutes": 1440,
+    "oppHalfPasses_p90": 18.375,
+    "recoveries_p90": 3.8125
+  },
+  {
+    "id": 1031721,
+    "name": "Casper Widell",
+    "team": "Excelsior",
+    "minutes": 1275,
+    "oppHalfPasses_p90": 11.929412,
+    "recoveries_p90": 3.811765
+  },
+  {
+    "id": 1048906,
+    "name": "Rick Meissen",
+    "team": "Excelsior",
+    "minutes": 1379,
+    "oppHalfPasses_p90": 16.185642,
+    "recoveries_p90": 3.459028
+  },
+  {
+    "id": 825838,
+    "name": "Armando Obispo",
+    "team": "PSV Eindhoven",
+    "minutes": 1312,
+    "oppHalfPasses_p90": 31.006098,
+    "recoveries_p90": 3.429878
+  },
+  {
+    "id": 1012661,
+    "name": "Márk Csinger",
+    "team": "FC Groningen",
+    "minutes": 888,
+    "oppHalfPasses_p90": 15.0,
+    "recoveries_p90": 3.040541
+  },
+  {
+    "id": 1121401,
+    "name": "Thijmen Blokzijl",
+    "team": "FC Groningen",
+    "minutes": 1530,
+    "oppHalfPasses_p90": 20.529412,
+    "recoveries_p90": 2.764706
+  },
+  {
+    "id": 1001943,
+    "name": "Julius Dirksen",
+    "team": "Go Ahead Eagles",
+    "minutes": 1169,
+    "oppHalfPasses_p90": 17.091531,
+    "recoveries_p90": 4.157399
+  },
+  {
+    "id": 793742,
+    "name": "Joris Kramer",
+    "team": "Go Ahead Eagles",
+    "minutes": 1522,
+    "oppHalfPasses_p90": 24.717477,
+    "recoveries_p90": 3.666229
+  },
+  {
+    "id": 1390122,
+    "name": "Tobias Storm",
+    "team": "NEC Nijmegen",
+    "minutes": 860,
+    "oppHalfPasses_p90": 26.895349,
+    "recoveries_p90": 3.767442
+  },
+  {
+    "id": 1064177,
+    "name": "Ahmetcan Kaplan",
+    "team": "NEC Nijmegen",
+    "minutes": 794,
+    "oppHalfPasses_p90": 27.997481,
+    "recoveries_p90": 5.667506
+  },
+  {
+    "id": 1112604,
+    "name": "Justin Hubner",
+    "team": "Fortuna Sittard",
+    "minutes": 1350,
+    "oppHalfPasses_p90": 8.466667,
+    "recoveries_p90": 3.066667
+  },
+  {
+    "id": 905458,
+    "name": "Rodrigo Guth",
+    "team": "Fortuna Sittard",
+    "minutes": 1026,
+    "oppHalfPasses_p90": 10.350877,
+    "recoveries_p90": 2.368421
+  },
+  {
+    "id": 961686,
+    "name": "Syb Van Ottele",
+    "team": "Fortuna Sittard",
+    "minutes": 1102,
+    "oppHalfPasses_p90": 11.923775,
+    "recoveries_p90": 4.410163
+  },
+  {
+    "id": 1425326,
+    "name": "Ismaël Baouf",
+    "team": "SC Cambuur",
+    "minutes": 1378,
+    "oppHalfPasses_p90": 14.629898,
+    "recoveries_p90": 4.179971
+  },
+  {
+    "id": 1213381,
+    "name": "Billy van Duijl",
+    "team": "SC Cambuur",
+    "minutes": 1227,
+    "oppHalfPasses_p90": 13.789731,
+    "recoveries_p90": 5.281174
+  },
+  {
+    "id": 787640,
+    "name": "Jeremiah St. Juste",
+    "team": "Feyenoord",
+    "minutes": 664,
+    "oppHalfPasses_p90": 18.298193,
+    "recoveries_p90": 2.439759
+  },
+  {
+    "id": 942213,
+    "name": "Tsuyoshi Watanabe",
+    "team": "Feyenoord",
+    "minutes": 970,
+    "oppHalfPasses_p90": 28.762887,
+    "recoveries_p90": 3.525773
+  },
+  {
+    "id": 979146,
+    "name": "Mika Mármol",
+    "team": "Feyenoord",
+    "minutes": 1493,
+    "oppHalfPasses_p90": 29.176155,
+    "recoveries_p90": 4.038848
+  },
+  {
+    "id": 926506,
+    "name": "Mohamed Abdelmonem",
+    "team": "OGC Nice",
+    "minutes": 1007,
+    "oppHalfPasses_p90": 22.611718,
+    "recoveries_p90": 4.558093
+  },
+  {
+    "id": 35612,
+    "name": "Axel Witsel",
+    "team": "OGC Nice",
+    "minutes": 900,
+    "oppHalfPasses_p90": 22.3,
+    "recoveries_p90": 3.8
+  },
+  {
+    "id": 985934,
+    "name": "Youssouf Ndayishimiye",
+    "team": "OGC Nice",
+    "minutes": 1228,
+    "oppHalfPasses_p90": 18.835505,
+    "recoveries_p90": 4.397394
+  },
+  {
+    "id": 1131448,
+    "name": "CJ Egan-Riley",
+    "team": "Olympique de Marseille",
+    "minutes": 1245,
+    "oppHalfPasses_p90": 19.879518,
+    "recoveries_p90": 4.048193
+  },
+  {
+    "id": 877102,
+    "name": "Nayef Aguerd",
+    "team": "Olympique de Marseille",
+    "minutes": 1048,
+    "oppHalfPasses_p90": 26.020992,
+    "recoveries_p90": 3.60687
+  },
+  {
+    "id": 857740,
+    "name": "Ozan Kabak",
+    "team": "TSG Hoffenheim",
+    "minutes": 811,
+    "oppHalfPasses_p90": 16.979038,
+    "recoveries_p90": 3.440197
+  },
+  {
+    "id": 790977,
+    "name": "Koki Machida",
+    "team": "TSG Hoffenheim",
+    "minutes": 995,
+    "oppHalfPasses_p90": 18.452261,
+    "recoveries_p90": 3.889447
+  },
+  {
+    "id": 1049775,
+    "name": "Alexsandro Ribeiro",
+    "team": "LOSC Lille",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 14.416667,
+    "recoveries_p90": 3.333333
+  },
+  {
+    "id": 1119487,
+    "name": "Nathan Ngoy",
+    "team": "LOSC Lille",
+    "minutes": 1169,
+    "oppHalfPasses_p90": 16.321642,
+    "recoveries_p90": 4.003422
+  },
+  {
+    "id": 798124,
+    "name": "Rasmus Nicolaisen",
+    "team": "Toulouse",
+    "minutes": 759,
+    "oppHalfPasses_p90": 12.56917,
+    "recoveries_p90": 3.557312
+  },
+  {
+    "id": 922759,
+    "name": "Mark McKenzie",
+    "team": "Toulouse",
+    "minutes": 1215,
+    "oppHalfPasses_p90": 21.185185,
+    "recoveries_p90": 3.703704
+  },
+  {
+    "id": 1103079,
+    "name": "Nathaniel Adjei",
+    "team": "Lorient",
+    "minutes": 1046,
+    "oppHalfPasses_p90": 14.885277,
+    "recoveries_p90": 4.302103
+  },
+  {
+    "id": 879618,
+    "name": "Montassar Talbi",
+    "team": "Lorient",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 11.071429,
+    "recoveries_p90": 3.0
+  },
+  {
+    "id": 1012650,
+    "name": "Isaak Touré",
+    "team": "Lorient",
+    "minutes": 609,
+    "oppHalfPasses_p90": 23.64532,
+    "recoveries_p90": 3.103448
+  },
+  {
+    "id": 1003339,
+    "name": "Jarell Quansah",
+    "team": "Bayer 04 Leverkusen",
+    "minutes": 1146,
+    "oppHalfPasses_p90": 19.790576,
+    "recoveries_p90": 3.848168
+  },
+  {
+    "id": 860307,
+    "name": "Facundo Medina",
+    "team": "Bayer 04 Leverkusen",
+    "minutes": 903,
+    "oppHalfPasses_p90": 23.421927,
+    "recoveries_p90": 4.784053
+  },
+  {
+    "id": 883262,
+    "name": "Edmond Tapsoba",
+    "team": "Bayer 04 Leverkusen",
+    "minutes": 1248,
+    "oppHalfPasses_p90": 22.211538,
+    "recoveries_p90": 5.625
+  },
+  {
+    "id": 1083387,
+    "name": "Mattes Hansen",
+    "team": "SC Paderborn 07",
+    "minutes": 1101,
+    "oppHalfPasses_p90": 21.825613,
+    "recoveries_p90": 5.06812
+  },
+  {
+    "id": 1137717,
+    "name": "Tjark Lasse Scheller",
+    "team": "SC Paderborn 07",
+    "minutes": 1255,
+    "oppHalfPasses_p90": 17.139442,
+    "recoveries_p90": 7.673307
+  },
+  {
+    "id": 996951,
+    "name": "Sinaly Diomandé",
+    "team": "AJ Auxerre",
+    "minutes": 630,
+    "oppHalfPasses_p90": 10.428571,
+    "recoveries_p90": 3.285714
+  },
+  {
+    "id": 817979,
+    "name": "Axel Tuanzebe",
+    "team": "AJ Auxerre",
+    "minutes": 767,
+    "oppHalfPasses_p90": 10.795306,
+    "recoveries_p90": 4.458931
+  },
+  {
+    "id": 1387156,
+    "name": "Clement Akpa",
+    "team": "AJ Auxerre",
+    "minutes": 855,
+    "oppHalfPasses_p90": 18.0,
+    "recoveries_p90": 5.052632
+  },
+  {
+    "id": 799046,
+    "name": "Waldemar Anton",
+    "team": "Borussia Dortmund",
+    "minutes": 1033,
+    "oppHalfPasses_p90": 25.614714,
+    "recoveries_p90": 4.617619
+  },
+  {
+    "id": 1471049,
+    "name": "Joane Gadou",
+    "team": "Borussia Dortmund",
+    "minutes": 1073,
+    "oppHalfPasses_p90": 28.60205,
+    "recoveries_p90": 5.116496
+  },
+  {
+    "id": 940871,
+    "name": "Nico Schlotterbeck",
+    "team": "Borussia Dortmund",
+    "minutes": 1067,
+    "oppHalfPasses_p90": 30.787254,
+    "recoveries_p90": 4.301781
+  },
+  {
+    "id": 1049538,
+    "name": "Ousmane Camara",
+    "team": "Angers",
+    "minutes": 1114,
+    "oppHalfPasses_p90": 11.310592,
+    "recoveries_p90": 2.746858
+  },
+  {
+    "id": 363042,
+    "name": "Jordan Lefort",
+    "team": "Angers",
+    "minutes": 959,
+    "oppHalfPasses_p90": 15.672576,
+    "recoveries_p90": 4.129301
+  },
+  {
+    "id": 825771,
+    "name": "Marco Friedl",
+    "team": "SV Werder Bremen",
+    "minutes": 1154,
+    "oppHalfPasses_p90": 18.873484,
+    "recoveries_p90": 4.523397
+  },
+  {
+    "id": 851254,
+    "name": "Amos Pieper",
+    "team": "SV Werder Bremen",
+    "minutes": 1178,
+    "oppHalfPasses_p90": 18.794567,
+    "recoveries_p90": 2.21562
+  },
+  {
+    "id": 805130,
+    "name": "Samuel Yohou",
+    "team": "Le Mans",
+    "minutes": 1006,
+    "oppHalfPasses_p90": 11.451292,
+    "recoveries_p90": 5.188867
+  },
+  {
+    "id": 1389742,
+    "name": "Harold Voyer",
+    "team": "Le Mans",
+    "minutes": 851,
+    "oppHalfPasses_p90": 20.940071,
+    "recoveries_p90": 3.278496
+  },
+  {
+    "id": 979480,
+    "name": "Willian Pacho",
+    "team": "Paris Saint-Germain",
+    "minutes": 848,
+    "oppHalfPasses_p90": 18.148585,
+    "recoveries_p90": 5.306604
+  },
+  {
+    "id": 1023567,
+    "name": "Ilya Zabarnyi",
+    "team": "Paris Saint-Germain",
+    "minutes": 630,
+    "oppHalfPasses_p90": 30.428571,
+    "recoveries_p90": 4.857143
+  },
+  {
+    "id": 155995,
+    "name": "Marquinhos",
+    "team": "Paris Saint-Germain",
+    "minutes": 722,
+    "oppHalfPasses_p90": 28.795014,
+    "recoveries_p90": 5.110803
+  },
+  {
+    "id": 1548910,
+    "name": "Kacper Potulski",
+    "team": "1. FSV Mainz 05",
+    "minutes": 844,
+    "oppHalfPasses_p90": 17.701422,
+    "recoveries_p90": 3.305687
+  },
+  {
+    "id": 1130119,
+    "name": "Fabio Gruber",
+    "team": "1. FSV Mainz 05",
+    "minutes": 900,
+    "oppHalfPasses_p90": 17.6,
+    "recoveries_p90": 4.2
+  },
+  {
+    "id": 97926,
+    "name": "Danny da Costa",
+    "team": "1. FSV Mainz 05",
+    "minutes": 906,
+    "oppHalfPasses_p90": 17.781457,
+    "recoveries_p90": 3.576159
+  },
+  {
+    "id": 1797852,
+    "name": "Karim Coulibaly",
+    "team": "RC Strasbourg",
+    "minutes": 846,
+    "oppHalfPasses_p90": 22.021277,
+    "recoveries_p90": 2.553191
+  },
+  {
+    "id": 1426597,
+    "name": "Lucas Høgsberg",
+    "team": "RC Strasbourg",
+    "minutes": 738,
+    "oppHalfPasses_p90": 28.292683,
+    "recoveries_p90": 5.243902
+  },
+  {
+    "id": 1099285,
+    "name": "Jeyland Mitchell",
+    "team": "RC Strasbourg",
+    "minutes": 730,
+    "oppHalfPasses_p90": 18.739726,
+    "recoveries_p90": 3.945205
+  },
+  {
+    "id": 852096,
+    "name": "Hasan Kuruçay",
+    "team": "FC Schalke 04",
+    "minutes": 1216,
+    "oppHalfPasses_p90": 13.100329,
+    "recoveries_p90": 5.032895
+  },
+  {
+    "id": 831488,
+    "name": "Nikola Katić",
+    "team": "FC Schalke 04",
+    "minutes": 1223,
+    "oppHalfPasses_p90": 7.87408,
+    "recoveries_p90": 2.575634
+  },
+  {
+    "id": 999030,
+    "name": "Warmed Omari",
+    "team": "Hamburger SV",
+    "minutes": 827,
+    "oppHalfPasses_p90": 13.385732,
+    "recoveries_p90": 4.461911
+  },
+  {
+    "id": 826167,
+    "name": "Sebastiaan Bornauw",
+    "team": "Hamburger SV",
+    "minutes": 983,
+    "oppHalfPasses_p90": 9.704985,
+    "recoveries_p90": 2.105799
+  },
+  {
+    "id": 856216,
+    "name": "Ahmed Touba",
+    "team": "Le Havre",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 16.076923,
+    "recoveries_p90": 3.769231
+  },
+  {
+    "id": 873221,
+    "name": "Ayumu Seko",
+    "team": "Le Havre",
+    "minutes": 1051,
+    "oppHalfPasses_p90": 16.784015,
+    "recoveries_p90": 3.339676
+  },
+  {
+    "id": 287887,
+    "name": "Gautier Lloris",
+    "team": "Stade Brestois",
+    "minutes": 1151,
+    "oppHalfPasses_p90": 7.115552,
+    "recoveries_p90": 2.423979
+  },
+  {
+    "id": 863271,
+    "name": "Jeff Chabot",
+    "team": "VfB Stuttgart",
+    "minutes": 867,
+    "oppHalfPasses_p90": 14.740484,
+    "recoveries_p90": 3.425606
+  },
+  {
+    "id": 916943,
+    "name": "Ramon Hendriks",
+    "team": "VfB Stuttgart",
+    "minutes": 879,
+    "oppHalfPasses_p90": 22.423208,
+    "recoveries_p90": 2.764505
+  },
+  {
+    "id": 1418649,
+    "name": "Finn Jeltsch",
+    "team": "VfB Stuttgart",
+    "minutes": 877,
+    "oppHalfPasses_p90": 18.779932,
+    "recoveries_p90": 3.899658
+  },
+  {
+    "id": 976421,
+    "name": "Castello Lukeba",
+    "team": "RB Leipzig",
+    "minutes": 720,
+    "oppHalfPasses_p90": 20.875,
+    "recoveries_p90": 4.0
+  },
+  {
+    "id": 136924,
+    "name": "Willi Orbán",
+    "team": "RB Leipzig",
+    "minutes": 1243,
+    "oppHalfPasses_p90": 29.396621,
+    "recoveries_p90": 2.968624
+  },
+  {
+    "id": 305338,
+    "name": "Adrien Monfray",
+    "team": "Troyes",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 19.214286,
+    "recoveries_p90": 4.714286
+  },
+  {
+    "id": 1400993,
+    "name": "Michel Diaz",
+    "team": "Troyes",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 10.416667,
+    "recoveries_p90": 2.833333
+  },
+  {
+    "id": 846398,
+    "name": "Maximilian Rohr",
+    "team": "SV 07 Elversberg",
+    "minutes": 1251,
+    "oppHalfPasses_p90": 16.18705,
+    "recoveries_p90": 4.316547
+  },
+  {
+    "id": 964603,
+    "name": "Luca Sirch",
+    "team": "SV 07 Elversberg",
+    "minutes": 714,
+    "oppHalfPasses_p90": 15.756303,
+    "recoveries_p90": 5.798319
+  },
+  {
+    "id": 990105,
+    "name": "Lukas Finn Pinckert",
+    "team": "SV 07 Elversberg",
+    "minutes": 1207,
+    "oppHalfPasses_p90": 11.930406,
+    "recoveries_p90": 3.429992
+  },
+  {
+    "id": 576266,
+    "name": "Philipp Lienhart",
+    "team": "SC Freiburg",
+    "minutes": 1226,
+    "oppHalfPasses_p90": 21.141925,
+    "recoveries_p90": 3.450245
+  },
+  {
+    "id": 142259,
+    "name": "Matthias Ginter",
+    "team": "SC Freiburg",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 19.857143,
+    "recoveries_p90": 3.214286
+  },
+  {
+    "id": 758168,
+    "name": "Moussa Niakhaté",
+    "team": "Olympique Lyonnais",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 25.0,
+    "recoveries_p90": 5.833333
+  },
+  {
+    "id": 943525,
+    "name": "Felix Bacher",
+    "team": "Olympique Lyonnais",
+    "minutes": 1061,
+    "oppHalfPasses_p90": 21.96984,
+    "recoveries_p90": 1.866164
+  },
+  {
+    "id": 1408080,
+    "name": "Ismaelo Ganiou",
+    "team": "RC Lens",
+    "minutes": 647,
+    "oppHalfPasses_p90": 20.030912,
+    "recoveries_p90": 4.590417
+  },
+  {
+    "id": 945217,
+    "name": "Jean-Clair Todibo",
+    "team": "RC Lens",
+    "minutes": 697,
+    "oppHalfPasses_p90": 16.011478,
+    "recoveries_p90": 5.423242
+  },
+  {
+    "id": 1099117,
+    "name": "Samson Baidoo",
+    "team": "RC Lens",
+    "minutes": 607,
+    "oppHalfPasses_p90": 14.233937,
+    "recoveries_p90": 4.892916
+  },
+  {
+    "id": 1471683,
+    "name": "Sadibou Sané",
+    "team": "AS Monaco",
+    "minutes": 1245,
+    "oppHalfPasses_p90": 31.879518,
+    "recoveries_p90": 5.783133
+  },
+  {
+    "id": 146101,
+    "name": "Eric Dier",
+    "team": "AS Monaco",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 28.083333,
+    "recoveries_p90": 4.416667
+  },
+  {
+    "id": 1130067,
+    "name": "Fabio Chiarodia",
+    "team": "Borussia M'gladbach",
+    "minutes": 794,
+    "oppHalfPasses_p90": 10.314861,
+    "recoveries_p90": 4.647355
+  },
+  {
+    "id": 583806,
+    "name": "Kevin Diks",
+    "team": "Borussia M'gladbach",
+    "minutes": 1024,
+    "oppHalfPasses_p90": 15.556641,
+    "recoveries_p90": 3.339844
+  },
+  {
+    "id": 1020744,
+    "name": "Charlie Cresswell",
+    "team": "Stade Rennais",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 21.583333,
+    "recoveries_p90": 3.5
+  },
+  {
+    "id": 991479,
+    "name": "Anthony Rouault",
+    "team": "Stade Rennais",
+    "minutes": 900,
+    "oppHalfPasses_p90": 20.6,
+    "recoveries_p90": 3.9
+  },
+  {
+    "id": 1597145,
+    "name": "Abdelhamid Ait Boudlal",
+    "team": "Stade Rennais",
+    "minutes": 630,
+    "oppHalfPasses_p90": 19.714286,
+    "recoveries_p90": 5.0
+  },
+  {
+    "id": 963198,
+    "name": "Chrislain Matsima",
+    "team": "FC Augsburg",
+    "minutes": 870,
+    "oppHalfPasses_p90": 14.068966,
+    "recoveries_p90": 3.724138
+  },
+  {
+    "id": 1128792,
+    "name": "Calvin Brackelmann",
+    "team": "FC Augsburg",
+    "minutes": 880,
+    "oppHalfPasses_p90": 12.681818,
+    "recoveries_p90": 5.318182
+  },
+  {
+    "id": 227672,
+    "name": "Jonathan Tah",
+    "team": "FC Bayern München",
+    "minutes": 822,
+    "oppHalfPasses_p90": 39.087591,
+    "recoveries_p90": 4.708029
+  },
+  {
+    "id": 798583,
+    "name": "Dayot Upamecano",
+    "team": "FC Bayern München",
+    "minutes": 1015,
+    "oppHalfPasses_p90": 37.773399,
+    "recoveries_p90": 6.827586
+  },
+  {
+    "id": 896569,
+    "name": "Kim Min-jae",
+    "team": "FC Bayern München",
+    "minutes": 676,
+    "oppHalfPasses_p90": 31.686391,
+    "recoveries_p90": 5.724852
+  },
+  {
+    "id": 581302,
+    "name": "Robin Koch",
+    "team": "Eintracht Frankfurt",
+    "minutes": 978,
+    "oppHalfPasses_p90": 18.773006,
+    "recoveries_p90": 3.03681
+  },
+  {
+    "id": 988907,
+    "name": "Lilian Brassier",
+    "team": "Eintracht Frankfurt",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 19.153846,
+    "recoveries_p90": 4.076923
+  },
+  {
+    "id": 1103765,
+    "name": "Zeno Van Den Bosch",
+    "team": "1. FC Union Berlin",
+    "minutes": 968,
+    "oppHalfPasses_p90": 7.716942,
+    "recoveries_p90": 2.603306
+  },
+  {
+    "id": 1086547,
+    "name": "Leopold Querfeld",
+    "team": "1. FC Union Berlin",
+    "minutes": 695,
+    "oppHalfPasses_p90": 10.359712,
+    "recoveries_p90": 2.589928
+  },
+  {
+    "id": 1402924,
+    "name": "Jahmai Simpson-Pusey",
+    "team": "1. FC Köln",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 15.428571,
+    "recoveries_p90": 3.214286
+  },
+  {
+    "id": 827473,
+    "name": "Luka Lochoshvili",
+    "team": "1. FC Köln",
+    "minutes": 989,
+    "oppHalfPasses_p90": 14.014156,
+    "recoveries_p90": 3.003033
+  },
+  {
+    "id": 1069159,
+    "name": "Otávio",
+    "team": "Paris FC",
+    "minutes": 684,
+    "oppHalfPasses_p90": 23.947368,
+    "recoveries_p90": 4.473684
+  },
+  {
+    "id": 1050692,
+    "name": "Diego Coppola",
+    "team": "Paris FC",
+    "minutes": 1260,
+    "oppHalfPasses_p90": 21.071429,
+    "recoveries_p90": 4.142857
+  },
+  {
+    "id": 981168,
+    "name": "Samir Chergui",
+    "team": "Paris FC",
+    "minutes": 707,
+    "oppHalfPasses_p90": 18.330976,
+    "recoveries_p90": 3.437058
+  },
+  {
+    "id": 284727,
+    "name": "Jordi Vanlerberghe",
+    "team": "Brøndby IF",
+    "minutes": 895,
+    "oppHalfPasses_p90": 28.458101,
+    "recoveries_p90": 5.731844
+  },
+  {
+    "id": 966560,
+    "name": "Luis Binks",
+    "team": "Brøndby IF",
+    "minutes": 964,
+    "oppHalfPasses_p90": 27.448133,
+    "recoveries_p90": 4.66805
+  },
+  {
+    "id": 988201,
+    "name": "Frederik Alves",
+    "team": "Brøndby IF",
+    "minutes": 906,
+    "oppHalfPasses_p90": 19.569536,
+    "recoveries_p90": 3.874172
+  },
+  {
+    "id": 1174090,
+    "name": "Niklas Pertlwieser",
+    "team": "SC Austria Lustenau",
+    "minutes": 973,
+    "oppHalfPasses_p90": 5.827338,
+    "recoveries_p90": 2.497431
+  },
+  {
+    "id": 1213439,
+    "name": "Robin Voisine",
+    "team": "SC Austria Lustenau",
+    "minutes": 748,
+    "oppHalfPasses_p90": 11.550802,
+    "recoveries_p90": 4.090909
+  },
+  {
+    "id": 121622,
+    "name": "Matthias Maak",
+    "team": "SC Austria Lustenau",
+    "minutes": 710,
+    "oppHalfPasses_p90": 8.746479,
+    "recoveries_p90": 2.028169
+  },
+  {
+    "id": 989887,
+    "name": "Serge-Philippe Raux-Yao",
+    "team": "SK Rapid Wien",
+    "minutes": 1289,
+    "oppHalfPasses_p90": 16.338247,
+    "recoveries_p90": 2.792863
+  },
+  {
+    "id": 878471,
+    "name": "Nenad Cvetković",
+    "team": "SK Rapid Wien",
+    "minutes": 1160,
+    "oppHalfPasses_p90": 21.258621,
+    "recoveries_p90": 3.87931
+  },
+  {
+    "id": 790514,
+    "name": "Tobias Salquist",
+    "team": "FC Nordsjælland",
+    "minutes": 930,
+    "oppHalfPasses_p90": 26.032258,
+    "recoveries_p90": 3.870968
+  },
+  {
+    "id": 1506782,
+    "name": "Noah Markmann",
+    "team": "FC Nordsjælland",
+    "minutes": 1189,
+    "oppHalfPasses_p90": 35.803196,
+    "recoveries_p90": 5.525652
+  },
+  {
+    "id": 846148,
+    "name": "Victor Nelsson",
+    "team": "FC Nordsjælland",
+    "minutes": 800,
+    "oppHalfPasses_p90": 32.2875,
+    "recoveries_p90": 3.4875
+  },
+  {
+    "id": 1484314,
+    "name": "Konstantin Schopp",
+    "team": "TSV Hartberg",
+    "minutes": 1230,
+    "oppHalfPasses_p90": 9.878049,
+    "recoveries_p90": 2.853659
+  },
+  {
+    "id": 2189273,
+    "name": "Habib Anas Coulibaly",
+    "team": "TSV Hartberg",
+    "minutes": 1053,
+    "oppHalfPasses_p90": 10.854701,
+    "recoveries_p90": 5.042735
+  },
+  {
+    "id": 1384232,
+    "name": "Fabian Wilfinger",
+    "team": "TSV Hartberg",
+    "minutes": 623,
+    "oppHalfPasses_p90": 9.967897,
+    "recoveries_p90": 3.17817
+  },
+  {
+    "id": 1048206,
+    "name": "Paul Komposch",
+    "team": "TSV Hartberg",
+    "minutes": 901,
+    "oppHalfPasses_p90": 13.984462,
+    "recoveries_p90": 4.09545
+  },
+  {
+    "id": 1566275,
+    "name": "Magnus Dalpiaz",
+    "team": "TSV Hartberg",
+    "minutes": 906,
+    "oppHalfPasses_p90": 10.231788,
+    "recoveries_p90": 4.569536
+  },
+  {
+    "id": 1005929,
+    "name": "Bujar Pllana",
+    "team": "Grasshopper Club Zürich",
+    "minutes": 1118,
+    "oppHalfPasses_p90": 7.16458,
+    "recoveries_p90": 3.220036
+  },
+  {
+    "id": 1410249,
+    "name": "Yannick Bettkober",
+    "team": "Grasshopper Club Zürich",
+    "minutes": 1067,
+    "oppHalfPasses_p90": 8.181818,
+    "recoveries_p90": 4.301781
+  },
+  {
+    "id": 826169,
+    "name": "Hannes Delcroix",
+    "team": "FC Lugano",
+    "minutes": 688,
+    "oppHalfPasses_p90": 28.125,
+    "recoveries_p90": 3.139535
+  },
+  {
+    "id": 888954,
+    "name": "Antonios Papadopoulos",
+    "team": "FC Lugano",
+    "minutes": 1276,
+    "oppHalfPasses_p90": 15.446708,
+    "recoveries_p90": 4.514107
+  },
+  {
+    "id": 877844,
+    "name": "Lars Lukas Mai",
+    "team": "FC Lugano",
+    "minutes": 1270,
+    "oppHalfPasses_p90": 19.133858,
+    "recoveries_p90": 4.393701
+  },
+  {
+    "id": 801605,
+    "name": "Oliver Steurer",
+    "team": "SV Ried",
+    "minutes": 1268,
+    "oppHalfPasses_p90": 10.291798,
+    "recoveries_p90": 4.329653
+  },
+  {
+    "id": 1434592,
+    "name": "Samuel Johansen Chukwudi",
+    "team": "SV Ried",
+    "minutes": 1350,
+    "oppHalfPasses_p90": 9.066667,
+    "recoveries_p90": 3.266667
+  },
+  {
+    "id": 825958,
+    "name": "Lukas Malicsek",
+    "team": "SV Ried",
+    "minutes": 704,
+    "oppHalfPasses_p90": 18.792614,
+    "recoveries_p90": 3.323864
+  },
+  {
+    "id": 975936,
+    "name": "Liridon Berisha",
+    "team": "FC Vaduz",
+    "minutes": 1173,
+    "oppHalfPasses_p90": 18.797954,
+    "recoveries_p90": 4.987212
+  },
+  {
+    "id": 101880,
+    "name": "Denis Simani",
+    "team": "FC Vaduz",
+    "minutes": 1243,
+    "oppHalfPasses_p90": 17.594529,
+    "recoveries_p90": 4.923572
+  },
+  {
+    "id": 1121247,
+    "name": "Nikolai Soyset Hopland",
+    "team": "Randers FC",
+    "minutes": 900,
+    "oppHalfPasses_p90": 18.9,
+    "recoveries_p90": 2.9
+  },
+  {
+    "id": 53790,
+    "name": "Daniel Høegh",
+    "team": "Randers FC",
+    "minutes": 1195,
+    "oppHalfPasses_p90": 23.573222,
+    "recoveries_p90": 2.786611
+  },
+  {
+    "id": 997980,
+    "name": "Eric Kahl",
+    "team": "AGF",
+    "minutes": 1074,
+    "oppHalfPasses_p90": 29.497207,
+    "recoveries_p90": 5.530726
+  },
+  {
+    "id": 793155,
+    "name": "Daníel Grétarsson",
+    "team": "AGF",
+    "minutes": 911,
+    "oppHalfPasses_p90": 20.845225,
+    "recoveries_p90": 2.469813
+  },
+  {
+    "id": 930722,
+    "name": "Tobias Mølgaard",
+    "team": "AGF",
+    "minutes": 791,
+    "oppHalfPasses_p90": 21.845765,
+    "recoveries_p90": 4.551201
+  },
+  {
+    "id": 907462,
+    "name": "Colin Rösler",
+    "team": "AGF",
+    "minutes": 762,
+    "oppHalfPasses_p90": 24.566929,
+    "recoveries_p90": 3.543307
+  },
+  {
+    "id": 798926,
+    "name": "Cedric Zesiger",
+    "team": "BSC Young Boys",
+    "minutes": 886,
+    "oppHalfPasses_p90": 16.354402,
+    "recoveries_p90": 3.453725
+  },
+  {
+    "id": 801072,
+    "name": "Sandro Lauper",
+    "team": "BSC Young Boys",
+    "minutes": 923,
+    "oppHalfPasses_p90": 20.964247,
+    "recoveries_p90": 3.510293
+  },
+  {
+    "id": 37313,
+    "name": "Aleksandar Dragović",
+    "team": "FK Austria Wien",
+    "minutes": 817,
+    "oppHalfPasses_p90": 17.955936,
+    "recoveries_p90": 4.296206
+  },
+  {
+    "id": 1217910,
+    "name": "Buhari Ibrahim",
+    "team": "FK Austria Wien",
+    "minutes": 604,
+    "oppHalfPasses_p90": 11.771523,
+    "recoveries_p90": 4.321192
+  },
+  {
+    "id": 874842,
+    "name": "Johannes Handl",
+    "team": "FK Austria Wien",
+    "minutes": 850,
+    "oppHalfPasses_p90": 21.282353,
+    "recoveries_p90": 4.658824
+  },
+  {
+    "id": 1029725,
+    "name": "Robin Østrøm",
+    "team": "Silkeborg IF",
+    "minutes": 1530,
+    "oppHalfPasses_p90": 10.0,
+    "recoveries_p90": 3.882353
+  },
+  {
+    "id": 1467416,
+    "name": "Alexander Priesborg",
+    "team": "Silkeborg IF",
+    "minutes": 1395,
+    "oppHalfPasses_p90": 15.096774,
+    "recoveries_p90": 4.258065
+  },
+  {
+    "id": 2049266,
+    "name": "William Møller",
+    "team": "Silkeborg IF",
+    "minutes": 709,
+    "oppHalfPasses_p90": 12.820874,
+    "recoveries_p90": 3.93512
+  },
+  {
+    "id": 1801585,
+    "name": "Cheick Mamadou Diabate",
+    "team": "Wolfsberger AC",
+    "minutes": 694,
+    "oppHalfPasses_p90": 9.207493,
+    "recoveries_p90": 5.057637
+  },
+  {
+    "id": 1988994,
+    "name": "Matteo Kitz",
+    "team": "Wolfsberger AC",
+    "minutes": 906,
+    "oppHalfPasses_p90": 11.523179,
+    "recoveries_p90": 4.569536
+  },
+  {
+    "id": 799723,
+    "name": "Raffael Behounek",
+    "team": "Wolfsberger AC",
+    "minutes": 617,
+    "oppHalfPasses_p90": 17.212318,
+    "recoveries_p90": 5.251216
+  },
+  {
+    "id": 287941,
+    "name": "Andreas Maxsø",
+    "team": "FC Midtjylland",
+    "minutes": 720,
+    "oppHalfPasses_p90": 10.75,
+    "recoveries_p90": 3.625
+  },
+  {
+    "id": 1006409,
+    "name": "Mads Bech Sørensen",
+    "team": "FC Midtjylland",
+    "minutes": 1125,
+    "oppHalfPasses_p90": 22.16,
+    "recoveries_p90": 3.12
+  },
+  {
+    "id": 862712,
+    "name": "Magnus Jensen",
+    "team": "FC Midtjylland",
+    "minutes": 749,
+    "oppHalfPasses_p90": 14.419226,
+    "recoveries_p90": 2.763685
+  },
+  {
+    "id": 1136227,
+    "name": "Tom Gaal",
+    "team": "FC St. Gallen 1879",
+    "minutes": 684,
+    "oppHalfPasses_p90": 11.052632,
+    "recoveries_p90": 4.078947
+  },
+  {
+    "id": 869708,
+    "name": "Jozo Stanić",
+    "team": "FC St. Gallen 1879",
+    "minutes": 1287,
+    "oppHalfPasses_p90": 11.748252,
+    "recoveries_p90": 3.776224
+  },
+  {
+    "id": 974359,
+    "name": "Donovan Pines",
+    "team": "Grazer AK 1902",
+    "minutes": 855,
+    "oppHalfPasses_p90": 9.894737,
+    "recoveries_p90": 4.526316
+  },
+  {
+    "id": 1213470,
+    "name": "Yannick Oberleitner",
+    "team": "Grazer AK 1902",
+    "minutes": 1050,
+    "oppHalfPasses_p90": 14.571429,
+    "recoveries_p90": 5.142857
+  },
+  {
+    "id": 1507454,
+    "name": "Beres Owusu",
+    "team": "Grazer AK 1902",
+    "minutes": 803,
+    "oppHalfPasses_p90": 15.691158,
+    "recoveries_p90": 5.379826
+  },
+  {
+    "id": 1189773,
+    "name": "Munashe Garananga",
+    "team": "Lyngby",
+    "minutes": 664,
+    "oppHalfPasses_p90": 15.993976,
+    "recoveries_p90": 4.743976
+  },
+  {
+    "id": 1640259,
+    "name": "David Aronsson",
+    "team": "Lyngby",
+    "minutes": 941,
+    "oppHalfPasses_p90": 17.024442,
+    "recoveries_p90": 4.399575
+  },
+  {
+    "id": 1146400,
+    "name": "Mikkel Fischer",
+    "team": "Lyngby",
+    "minutes": 1485,
+    "oppHalfPasses_p90": 24.787879,
+    "recoveries_p90": 3.272727
+  },
+  {
+    "id": 1168503,
+    "name": "David Kubatta",
+    "team": "WSG Tirol",
+    "minutes": 908,
+    "oppHalfPasses_p90": 10.110132,
+    "recoveries_p90": 3.469163
+  },
+  {
+    "id": 1065156,
+    "name": "Marco Boras",
+    "team": "WSG Tirol",
+    "minutes": 1345,
+    "oppHalfPasses_p90": 17.799257,
+    "recoveries_p90": 5.152416
+  },
+  {
+    "id": 791091,
+    "name": "David Gugganig",
+    "team": "WSG Tirol",
+    "minutes": 938,
+    "oppHalfPasses_p90": 15.831557,
+    "recoveries_p90": 3.837953
+  },
+  {
+    "id": 1476460,
+    "name": "Drew Murray",
+    "team": "WSG Tirol",
+    "minutes": 862,
+    "oppHalfPasses_p90": 21.090487,
+    "recoveries_p90": 3.758701
+  },
+  {
+    "id": 988276,
+    "name": "Marco Burch",
+    "team": "Servette FC",
+    "minutes": 1350,
+    "oppHalfPasses_p90": 15.066667,
+    "recoveries_p90": 3.733333
+  },
+  {
+    "id": 147699,
+    "name": "Steve Rouiller",
+    "team": "Servette FC",
+    "minutes": 1350,
+    "oppHalfPasses_p90": 11.866667,
+    "recoveries_p90": 4.466667
+  },
+  {
+    "id": 280729,
+    "name": "Asger Sørensen",
+    "team": "FC København",
+    "minutes": 992,
+    "oppHalfPasses_p90": 22.409274,
+    "recoveries_p90": 2.903226
+  },
+  {
+    "id": 1171902,
+    "name": "Junnosuke Suzuki",
+    "team": "FC København",
+    "minutes": 758,
+    "oppHalfPasses_p90": 13.773087,
+    "recoveries_p90": 3.918206
+  },
+  {
+    "id": 791930,
+    "name": "Felix Beijmo",
+    "team": "FC København",
+    "minutes": 1502,
+    "oppHalfPasses_p90": 18.095872,
+    "recoveries_p90": 4.434088
+  },
+  {
+    "id": 66285,
+    "name": "Benedikt Zech",
+    "team": "SCR Altach",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 18.75,
+    "recoveries_p90": 5.416667
+  },
+  {
+    "id": 1402975,
+    "name": "Filip Milojevic",
+    "team": "SCR Altach",
+    "minutes": 1336,
+    "oppHalfPasses_p90": 12.058383,
+    "recoveries_p90": 2.761976
+  },
+  {
+    "id": 580368,
+    "name": "Nicolas Bürgy",
+    "team": "FC Thun",
+    "minutes": 887,
+    "oppHalfPasses_p90": 14.915445,
+    "recoveries_p90": 3.043968
+  },
+  {
+    "id": 814022,
+    "name": "Jan Bamert",
+    "team": "FC Thun",
+    "minutes": 1147,
+    "oppHalfPasses_p90": 16.320837,
+    "recoveries_p90": 3.295554
+  },
+  {
+    "id": 1503377,
+    "name": "Loïc Lüthi",
+    "team": "FC Luzern",
+    "minutes": 638,
+    "oppHalfPasses_p90": 6.77116,
+    "recoveries_p90": 2.821317
+  },
+  {
+    "id": 1831492,
+    "name": "Bung Meng Freimann",
+    "team": "FC Luzern",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 12.0,
+    "recoveries_p90": 5.153846
+  },
+  {
+    "id": 939654,
+    "name": "Žan Zaletel",
+    "team": "Viborg FF",
+    "minutes": 1180,
+    "oppHalfPasses_p90": 22.805085,
+    "recoveries_p90": 3.661017
+  },
+  {
+    "id": 1510441,
+    "name": "Lukas Kirkegaard",
+    "team": "Viborg FF",
+    "minutes": 1529,
+    "oppHalfPasses_p90": 23.427077,
+    "recoveries_p90": 3.413996
+  },
+  {
+    "id": 901885,
+    "name": "Flavius Daniliuc",
+    "team": "Basel",
+    "minutes": 1440,
+    "oppHalfPasses_p90": 22.4375,
+    "recoveries_p90": 5.875
+  },
+  {
+    "id": 940918,
+    "name": "Bećir Omeragić",
+    "team": "Basel",
+    "minutes": 1070,
+    "oppHalfPasses_p90": 22.962617,
+    "recoveries_p90": 4.542056
+  },
+  {
+    "id": 2051886,
+    "name": "Victory Akpe",
+    "team": "Basel",
+    "minutes": 1270,
+    "oppHalfPasses_p90": 17.716535,
+    "recoveries_p90": 4.606299
+  },
+  {
+    "id": 1885927,
+    "name": "Julian Pauli",
+    "team": "Odense Boldklub",
+    "minutes": 609,
+    "oppHalfPasses_p90": 16.995074,
+    "recoveries_p90": 4.433498
+  },
+  {
+    "id": 929599,
+    "name": "Julius Berthel Askou",
+    "team": "Odense Boldklub",
+    "minutes": 1310,
+    "oppHalfPasses_p90": 23.083969,
+    "recoveries_p90": 3.709924
+  },
+  {
+    "id": 1020100,
+    "name": "James Gomez",
+    "team": "Odense Boldklub",
+    "minutes": 817,
+    "oppHalfPasses_p90": 26.548348,
+    "recoveries_p90": 4.516524
+  },
+  {
+    "id": 1127855,
+    "name": "Abdou Karim Sow",
+    "team": "FC Lausanne-Sport",
+    "minutes": 1350,
+    "oppHalfPasses_p90": 12.066667,
+    "recoveries_p90": 2.666667
+  },
+  {
+    "id": 980406,
+    "name": "Étienne Youte Kinkoue",
+    "team": "FC Lausanne-Sport",
+    "minutes": 629,
+    "oppHalfPasses_p90": 9.72973,
+    "recoveries_p90": 2.861685
+  },
+  {
+    "id": 962270,
+    "name": "Paul Koller",
+    "team": "SK Sturm Graz",
+    "minutes": 731,
+    "oppHalfPasses_p90": 14.897401,
+    "recoveries_p90": 3.077975
+  },
+  {
+    "id": 557878,
+    "name": "Albert Vallci",
+    "team": "SK Sturm Graz",
+    "minutes": 850,
+    "oppHalfPasses_p90": 18.952941,
+    "recoveries_p90": 4.976471
+  },
+  {
+    "id": 1394676,
+    "name": "Joshua Quarshie",
+    "team": "SK Sturm Graz",
+    "minutes": 878,
+    "oppHalfPasses_p90": 9.328018,
+    "recoveries_p90": 3.792711
+  },
+  {
+    "id": 1549743,
+    "name": "Pachanga Kristensen",
+    "team": "Sønderjyske Fodbold",
+    "minutes": 802,
+    "oppHalfPasses_p90": 14.812968,
+    "recoveries_p90": 4.0399
+  },
+  {
+    "id": 932230,
+    "name": "Maxime Soulas",
+    "team": "Sønderjyske Fodbold",
+    "minutes": 1530,
+    "oppHalfPasses_p90": 14.529412,
+    "recoveries_p90": 3.058824
+  },
+  {
+    "id": 581064,
+    "name": "Stefan Velkov",
+    "team": "Sønderjyske Fodbold",
+    "minutes": 673,
+    "oppHalfPasses_p90": 16.983655,
+    "recoveries_p90": 3.343239
+  },
+  {
+    "id": 1133522,
+    "name": "Noé Sow",
+    "team": "FC Sion",
+    "minutes": 940,
+    "oppHalfPasses_p90": 13.978723,
+    "recoveries_p90": 3.734043
+  },
+  {
+    "id": 865510,
+    "name": "Jan Kronig",
+    "team": "FC Sion",
+    "minutes": 1440,
+    "oppHalfPasses_p90": 12.3125,
+    "recoveries_p90": 3.6875
+  },
+  {
+    "id": 1567317,
+    "name": "Valentin Zabransky",
+    "team": "Red Bull Salzburg",
+    "minutes": 1113,
+    "oppHalfPasses_p90": 23.28841,
+    "recoveries_p90": 3.477089
+  },
+  {
+    "id": 1152499,
+    "name": "Tim Drexler",
+    "team": "Red Bull Salzburg",
+    "minutes": 799,
+    "oppHalfPasses_p90": 20.725907,
+    "recoveries_p90": 6.082603
+  },
+  {
+    "id": 1049465,
+    "name": "Kévin Boma",
+    "team": "Red Bull Salzburg",
+    "minutes": 845,
+    "oppHalfPasses_p90": 29.289941,
+    "recoveries_p90": 4.792899
+  },
+  {
+    "id": 974020,
+    "name": "Xavier Mbuyamba",
+    "team": "LASK",
+    "minutes": 1195,
+    "oppHalfPasses_p90": 24.702929,
+    "recoveries_p90": 4.142259
+  },
+  {
+    "id": 841802,
+    "name": "Andrés Andrade",
+    "team": "LASK",
+    "minutes": 945,
+    "oppHalfPasses_p90": 29.333333,
+    "recoveries_p90": 5.904762
+  },
+  {
+    "id": 1199402,
+    "name": "Alemão",
+    "team": "LASK",
+    "minutes": 1259,
+    "oppHalfPasses_p90": 23.44718,
+    "recoveries_p90": 6.719619
+  },
+  {
+    "id": 87507,
+    "name": "Victor Pálsson",
+    "team": "AC Horsens",
+    "minutes": 1483,
+    "oppHalfPasses_p90": 17.781524,
+    "recoveries_p90": 3.155765
+  },
+  {
+    "id": 2219589,
+    "name": "Mikkel Kupijbida",
+    "team": "AC Horsens",
+    "minutes": 1207,
+    "oppHalfPasses_p90": 17.224524,
+    "recoveries_p90": 3.206297
+  },
+  {
+    "id": 921153,
+    "name": "Ole Kolskogen",
+    "team": "AC Horsens",
+    "minutes": 756,
+    "oppHalfPasses_p90": 9.166667,
+    "recoveries_p90": 2.857143
+  },
+  {
+    "id": 1103537,
+    "name": "Alagie Saine",
+    "team": "AC Horsens",
+    "minutes": 1375,
+    "oppHalfPasses_p90": 17.476364,
+    "recoveries_p90": 5.170909
+  },
+  {
+    "id": 142208,
+    "name": "Alexander Hack",
+    "team": "FC Zürich",
+    "minutes": 761,
+    "oppHalfPasses_p90": 17.739816,
+    "recoveries_p90": 4.13929
+  },
+  {
+    "id": 930028,
+    "name": "Lindrit Kamberi",
+    "team": "FC Zürich",
+    "minutes": 1440,
+    "oppHalfPasses_p90": 10.0625,
+    "recoveries_p90": 4.0
+  },
+  {
+    "id": 386958,
+    "name": "Shogo Taniguchi",
+    "team": "Sint-Truidense VV",
+    "minutes": 729,
+    "oppHalfPasses_p90": 21.851852,
+    "recoveries_p90": 3.45679
+  },
+  {
+    "id": 891609,
+    "name": "Joedrick Pupe",
+    "team": "Sint-Truidense VV",
+    "minutes": 737,
+    "oppHalfPasses_p90": 22.957938,
+    "recoveries_p90": 4.640434
+  },
+  {
+    "id": 134231,
+    "name": "Visar Musliu",
+    "team": "Sint-Truidense VV",
+    "minutes": 971,
+    "oppHalfPasses_p90": 25.489186,
+    "recoveries_p90": 4.819773
+  },
+  {
+    "id": 859899,
+    "name": "Timothy Eyoma",
+    "team": "Lommel SK",
+    "minutes": 1119,
+    "oppHalfPasses_p90": 11.50134,
+    "recoveries_p90": 3.699732
+  },
+  {
+    "id": 989586,
+    "name": "Shawn Adewoye",
+    "team": "Lommel SK",
+    "minutes": 1003,
+    "oppHalfPasses_p90": 13.459621,
+    "recoveries_p90": 4.39681
+  },
+  {
+    "id": 247321,
+    "name": "Bruno Godeau",
+    "team": "SK Beveren",
+    "minutes": 900,
+    "oppHalfPasses_p90": 12.7,
+    "recoveries_p90": 3.7
+  },
+  {
+    "id": 1498298,
+    "name": "Yoni Gomis",
+    "team": "SK Beveren",
+    "minutes": 784,
+    "oppHalfPasses_p90": 16.071429,
+    "recoveries_p90": 3.903061
+  },
+  {
+    "id": 964759,
+    "name": "Marco Kana",
+    "team": "RSC Anderlecht",
+    "minutes": 623,
+    "oppHalfPasses_p90": 39.871589,
+    "recoveries_p90": 4.044944
+  },
+  {
+    "id": 965331,
+    "name": "Giulian Biancone",
+    "team": "RSC Anderlecht",
+    "minutes": 829,
+    "oppHalfPasses_p90": 33.329312,
+    "recoveries_p90": 5.319662
+  },
+  {
+    "id": 965265,
+    "name": "Aiham Ousou",
+    "team": "RC Sporting Charleroi",
+    "minutes": 990,
+    "oppHalfPasses_p90": 17.363636,
+    "recoveries_p90": 4.727273
+  },
+  {
+    "id": 1407973,
+    "name": "Cheick Keita",
+    "team": "RC Sporting Charleroi",
+    "minutes": 989,
+    "oppHalfPasses_p90": 14.469161,
+    "recoveries_p90": 4.368049
+  },
+  {
+    "id": 1047163,
+    "name": "Rein Van Helden",
+    "team": "Royal Antwerp FC",
+    "minutes": 797,
+    "oppHalfPasses_p90": 17.503137,
+    "recoveries_p90": 3.161857
+  },
+  {
+    "id": 1464652,
+    "name": "Álvaro Cortés",
+    "team": "Royal Antwerp FC",
+    "minutes": 697,
+    "oppHalfPasses_p90": 18.077475,
+    "recoveries_p90": 4.519369
+  },
+  {
+    "id": 1470622,
+    "name": "Yuto Tsunashima",
+    "team": "Royal Antwerp FC",
+    "minutes": 804,
+    "oppHalfPasses_p90": 16.791045,
+    "recoveries_p90": 2.910448
+  },
+  {
+    "id": 248331,
+    "name": "Brandon Mechele",
+    "team": "Club Brugge KV",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 32.461538,
+    "recoveries_p90": 3.384615
+  },
+  {
+    "id": 1002448,
+    "name": "Han-Beom Lee",
+    "team": "Club Brugge KV",
+    "minutes": 642,
+    "oppHalfPasses_p90": 24.813084,
+    "recoveries_p90": 4.626168
+  },
+  {
+    "id": 1396102,
+    "name": "Amando Lapage",
+    "team": "KVC Westerlo",
+    "minutes": 980,
+    "oppHalfPasses_p90": 22.77551,
+    "recoveries_p90": 4.5
+  },
+  {
+    "id": 939399,
+    "name": "Seiji Kimura",
+    "team": "KVC Westerlo",
+    "minutes": 1163,
+    "oppHalfPasses_p90": 22.05503,
+    "recoveries_p90": 3.637145
+  },
+  {
+    "id": 1897832,
+    "name": "Massire Sylla",
+    "team": "Royale Union Saint-Gilloise",
+    "minutes": 989,
+    "oppHalfPasses_p90": 13.832154,
+    "recoveries_p90": 7.371082
+  },
+  {
+    "id": 1392905,
+    "name": "Matte Smets",
+    "team": "KRC Genk",
+    "minutes": 990,
+    "oppHalfPasses_p90": 27.545455,
+    "recoveries_p90": 3.363636
+  },
+  {
+    "id": 1396029,
+    "name": "Josue Ndenge Kongolo",
+    "team": "KRC Genk",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 24.153846,
+    "recoveries_p90": 5.230769
+  },
+  {
+    "id": 887822,
+    "name": "Jakob Kiilerich",
+    "team": "SV Zulte Waregem",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 14.461538,
+    "recoveries_p90": 3.0
+  },
+  {
+    "id": 822698,
+    "name": "Laurent Lemoine",
+    "team": "SV Zulte Waregem",
+    "minutes": 990,
+    "oppHalfPasses_p90": 11.0,
+    "recoveries_p90": 3.363636
+  },
+  {
+    "id": 964757,
+    "name": "Ibe Hautekiet",
+    "team": "Standard Liège",
+    "minutes": 1169,
+    "oppHalfPasses_p90": 14.011976,
+    "recoveries_p90": 3.079555
+  },
+  {
+    "id": 966263,
+    "name": "Ibrahim Karamoko",
+    "team": "Standard Liège",
+    "minutes": 1125,
+    "oppHalfPasses_p90": 13.92,
+    "recoveries_p90": 4.0
+  },
+  {
+    "id": 962625,
+    "name": "José Marsà",
+    "team": "KV Mechelen",
+    "minutes": 1009,
+    "oppHalfPasses_p90": 17.661051,
+    "recoveries_p90": 4.370664
+  },
+  {
+    "id": 947842,
+    "name": "Mike Eerdhuijzen",
+    "team": "KV Mechelen",
+    "minutes": 731,
+    "oppHalfPasses_p90": 15.143639,
+    "recoveries_p90": 4.062927
+  },
+  {
+    "id": 1086107,
+    "name": "Luc Marijnissen",
+    "team": "KV Mechelen",
+    "minutes": 674,
+    "oppHalfPasses_p90": 12.284866,
+    "recoveries_p90": 3.605341
+  },
+  {
+    "id": 1170564,
+    "name": "Djibril Lamego",
+    "team": "RAAL La Louvière",
+    "minutes": 724,
+    "oppHalfPasses_p90": 14.668508,
+    "recoveries_p90": 3.853591
+  },
+  {
+    "id": 1167514,
+    "name": "Yllan Okou",
+    "team": "RAAL La Louvière",
+    "minutes": 792,
+    "oppHalfPasses_p90": 10.340909,
+    "recoveries_p90": 3.636364
+  },
+  {
+    "id": 1394183,
+    "name": "Patrick Nkoa",
+    "team": "RAAL La Louvière",
+    "minutes": 667,
+    "oppHalfPasses_p90": 7.961019,
+    "recoveries_p90": 3.238381
+  },
+  {
+    "id": 957913,
+    "name": "Wagane Faye",
+    "team": "RAAL La Louvière",
+    "minutes": 859,
+    "oppHalfPasses_p90": 13.725262,
+    "recoveries_p90": 5.029104
+  },
+  {
+    "id": 1994822,
+    "name": "Royer Caicedo",
+    "team": "Cercle Brugge",
+    "minutes": 639,
+    "oppHalfPasses_p90": 8.309859,
+    "recoveries_p90": 3.380282
+  },
+  {
+    "id": 1397885,
+    "name": "Geoffrey Kondo",
+    "team": "Cercle Brugge",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 16.0,
+    "recoveries_p90": 5.833333
+  },
+  {
+    "id": 2213526,
+    "name": "Matties Volckaert",
+    "team": "KAA Gent",
+    "minutes": 801,
+    "oppHalfPasses_p90": 9.88764,
+    "recoveries_p90": 2.247191
+  },
+  {
+    "id": 842164,
+    "name": "Siebe Van der Heyden",
+    "team": "KAA Gent",
+    "minutes": 1165,
+    "oppHalfPasses_p90": 16.145923,
+    "recoveries_p90": 3.167382
+  },
+  {
+    "id": 954621,
+    "name": "Maksim Paskotsi",
+    "team": "KAA Gent",
+    "minutes": 648,
+    "oppHalfPasses_p90": 17.361111,
+    "recoveries_p90": 3.333333
+  },
+  {
+    "id": 303634,
+    "name": "Christian Burgess",
+    "team": "KAA Gent",
+    "minutes": 765,
+    "oppHalfPasses_p90": 15.647059,
+    "recoveries_p90": 2.117647
+  },
+  {
+    "id": 1394357,
+    "name": "James Ndjeungoue",
+    "team": "KV Kortrijk",
+    "minutes": 784,
+    "oppHalfPasses_p90": 12.627551,
+    "recoveries_p90": 6.313776
+  },
+  {
+    "id": 1403049,
+    "name": "Harrison Murray-Campbell",
+    "team": "KV Kortrijk",
+    "minutes": 915,
+    "oppHalfPasses_p90": 18.295082,
+    "recoveries_p90": 4.622951
+  },
+  {
+    "id": 1511918,
+    "name": "Axel Drouhin",
+    "team": "KV Kortrijk",
+    "minutes": 793,
+    "oppHalfPasses_p90": 14.300126,
+    "recoveries_p90": 3.064313
+  },
+  {
+    "id": 949101,
+    "name": "Ewoud Pletinckx",
+    "team": "Oud-Heverlee Leuven",
+    "minutes": 923,
+    "oppHalfPasses_p90": 12.968581,
+    "recoveries_p90": 3.900325
+  },
+  {
+    "id": 115569,
+    "name": "Noë Dussenne",
+    "team": "Oud-Heverlee Leuven",
+    "minutes": 693,
+    "oppHalfPasses_p90": 14.545455,
+    "recoveries_p90": 5.324675
+  },
+  {
+    "id": 997206,
+    "name": "Jamie Lawrence",
+    "team": "Oud-Heverlee Leuven",
+    "minutes": 891,
+    "oppHalfPasses_p90": 12.020202,
+    "recoveries_p90": 3.535354
+  },
+  {
+    "id": 1129502,
+    "name": "Roggerio Nyakossi",
+    "team": "Oud-Heverlee Leuven",
+    "minutes": 969,
+    "oppHalfPasses_p90": 12.5387,
+    "recoveries_p90": 3.80805
+  },
+  {
+    "id": 943713,
+    "name": "Javi Sánchez",
+    "team": "FC Arouca",
+    "minutes": 1059,
+    "oppHalfPasses_p90": 23.456091,
+    "recoveries_p90": 2.294618
+  },
+  {
+    "id": 964609,
+    "name": "Jose Fontán",
+    "team": "FC Arouca",
+    "minutes": 1147,
+    "oppHalfPasses_p90": 25.344377,
+    "recoveries_p90": 2.903226
+  },
+  {
+    "id": 1001196,
+    "name": "Gonçalo Inácio",
+    "team": "Sporting CP",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 31.0,
+    "recoveries_p90": 3.583333
+  },
+  {
+    "id": 1112474,
+    "name": "Ze Vitor",
+    "team": "CD Nacional",
+    "minutes": 1125,
+    "oppHalfPasses_p90": 13.2,
+    "recoveries_p90": 2.64
+  },
+  {
+    "id": 1394244,
+    "name": "Francisco Gonçalves",
+    "team": "CD Nacional",
+    "minutes": 810,
+    "oppHalfPasses_p90": 8.222222,
+    "recoveries_p90": 2.333333
+  },
+  {
+    "id": 1087352,
+    "name": "Rafael Fernandes",
+    "team": "CS Marítimo",
+    "minutes": 627,
+    "oppHalfPasses_p90": 8.4689,
+    "recoveries_p90": 3.157895
+  },
+  {
+    "id": 945524,
+    "name": "Romain Correia",
+    "team": "CS Marítimo",
+    "minutes": 989,
+    "oppHalfPasses_p90": 14.196158,
+    "recoveries_p90": 3.731041
+  },
+  {
+    "id": 125625,
+    "name": "Sergi Gómez",
+    "team": "FC Alverca",
+    "minutes": 818,
+    "oppHalfPasses_p90": 6.491443,
+    "recoveries_p90": 2.090465
+  },
+  {
+    "id": 1506777,
+    "name": "Steven Baseya",
+    "team": "FC Alverca",
+    "minutes": 816,
+    "oppHalfPasses_p90": 12.904412,
+    "recoveries_p90": 5.073529
+  },
+  {
+    "id": 1507894,
+    "name": "Yaya Bojang",
+    "team": "FC Alverca",
+    "minutes": 873,
+    "oppHalfPasses_p90": 12.164948,
+    "recoveries_p90": 2.57732
+  },
+  {
+    "id": 838502,
+    "name": "Pedro Pacheco",
+    "team": "Santa Clara",
+    "minutes": 1052,
+    "oppHalfPasses_p90": 16.254753,
+    "recoveries_p90": 4.619772
+  },
+  {
+    "id": 1142576,
+    "name": "Emanuel Fernandes",
+    "team": "Santa Clara",
+    "minutes": 977,
+    "oppHalfPasses_p90": 10.87001,
+    "recoveries_p90": 4.053224
+  },
+  {
+    "id": 1114164,
+    "name": "Marvin Elimbi Gilbert",
+    "team": "Gil Vicente",
+    "minutes": 802,
+    "oppHalfPasses_p90": 17.281796,
+    "recoveries_p90": 2.01995
+  },
+  {
+    "id": 800348,
+    "name": "Jonathan Buatu",
+    "team": "Gil Vicente",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 15.692308,
+    "recoveries_p90": 3.538462
+  },
+  {
+    "id": 892307,
+    "name": "Anthony Correia",
+    "team": "Académico Viseu FC",
+    "minutes": 1033,
+    "oppHalfPasses_p90": 11.587609,
+    "recoveries_p90": 2.700871
+  },
+  {
+    "id": 947318,
+    "name": "Nikolaos Michelis",
+    "team": "Académico Viseu FC",
+    "minutes": 1029,
+    "oppHalfPasses_p90": 13.03207,
+    "recoveries_p90": 3.061224
+  },
+  {
+    "id": 976037,
+    "name": "Jakub Kiwior",
+    "team": "FC Porto",
+    "minutes": 1170,
+    "oppHalfPasses_p90": 27.0,
+    "recoveries_p90": 3.076923
+  },
+  {
+    "id": 286085,
+    "name": "Jan Bednarek",
+    "team": "FC Porto",
+    "minutes": 1083,
+    "oppHalfPasses_p90": 26.592798,
+    "recoveries_p90": 3.3241
+  },
+  {
+    "id": 1153099,
+    "name": "Gilberto Batista",
+    "team": "Moreirense",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 10.416667,
+    "recoveries_p90": 3.333333
+  },
+  {
+    "id": 931485,
+    "name": "Maracás",
+    "team": "Moreirense",
+    "minutes": 700,
+    "oppHalfPasses_p90": 4.242857,
+    "recoveries_p90": 2.185714
+  },
+  {
+    "id": 983542,
+    "name": "Tomás Araújo",
+    "team": "Benfica",
+    "minutes": 1106,
+    "oppHalfPasses_p90": 40.361664,
+    "recoveries_p90": 4.231465
+  },
+  {
+    "id": 580550,
+    "name": "Clément Lenglet",
+    "team": "Benfica",
+    "minutes": 980,
+    "oppHalfPasses_p90": 39.857143,
+    "recoveries_p90": 5.510204
+  },
+  {
+    "id": 965263,
+    "name": "Gustaf Lagerbielke",
+    "team": "Sporting Braga",
+    "minutes": 817,
+    "oppHalfPasses_p90": 27.760098,
+    "recoveries_p90": 3.084455
+  },
+  {
+    "id": 1214249,
+    "name": "Finn van Breemen",
+    "team": "Famalicão",
+    "minutes": 899,
+    "oppHalfPasses_p90": 19.721913,
+    "recoveries_p90": 2.502781
+  },
+  {
+    "id": 977676,
+    "name": "Léo Realpe",
+    "team": "Famalicão",
+    "minutes": 692,
+    "oppHalfPasses_p90": 14.696532,
+    "recoveries_p90": 3.901734
+  },
+  {
+    "id": 1493319,
+    "name": "Victor Rofino",
+    "team": "Famalicão",
+    "minutes": 720,
+    "oppHalfPasses_p90": 11.5,
+    "recoveries_p90": 2.875
+  },
+  {
+    "id": 1005992,
+    "name": "Andreas Ndoj",
+    "team": "Rio Ave",
+    "minutes": 882,
+    "oppHalfPasses_p90": 17.142857,
+    "recoveries_p90": 3.265306
+  },
+  {
+    "id": 2034540,
+    "name": "Gustavo Mancha",
+    "team": "Rio Ave",
+    "minutes": 683,
+    "oppHalfPasses_p90": 13.440703,
+    "recoveries_p90": 2.240117
+  },
+  {
+    "id": 1467139,
+    "name": "Francisco Petrasso",
+    "team": "Rio Ave",
+    "minutes": 930,
+    "oppHalfPasses_p90": 9.483871,
+    "recoveries_p90": 3.096774
+  },
+  {
+    "id": 1002565,
+    "name": "Luan Patrick",
+    "team": "CF Estrela Amadora",
+    "minutes": 1080,
+    "oppHalfPasses_p90": 16.833333,
+    "recoveries_p90": 4.0
+  },
+  {
+    "id": 1146225,
+    "name": "Stefan Leković",
+    "team": "CF Estrela Amadora",
+    "minutes": 900,
+    "oppHalfPasses_p90": 15.8,
+    "recoveries_p90": 3.0
+  },
+  {
+    "id": 357734,
+    "name": "Ferro",
+    "team": "Estoril Praia",
+    "minutes": 828,
+    "oppHalfPasses_p90": 14.673913,
+    "recoveries_p90": 3.478261
+  },
+  {
+    "id": 1137243,
+    "name": "Ismael Sierra Arnal",
+    "team": "Estoril Praia",
+    "minutes": 630,
+    "oppHalfPasses_p90": 12.428571,
+    "recoveries_p90": 3.714286
+  },
+  {
+    "id": 994532,
+    "name": "Antef Tsoungui",
+    "team": "Estoril Praia",
+    "minutes": 788,
+    "oppHalfPasses_p90": 9.251269,
+    "recoveries_p90": 3.19797
+  },
+  {
+    "id": 1148442,
+    "name": "Thiago Balieiro",
+    "team": "Vitória SC",
+    "minutes": 820,
+    "oppHalfPasses_p90": 18.768293,
+    "recoveries_p90": 4.829268
+  },
+  {
+    "id": 1015932,
+    "name": "David Sousa",
+    "team": "Casa Pia",
+    "minutes": 1127,
+    "oppHalfPasses_p90": 14.773736,
+    "recoveries_p90": 4.47205
+  },
+  {
+    "id": 1835218,
+    "name": "Domingos Jose Gabriel Bandeira",
+    "team": "Casa Pia",
+    "minutes": 696,
+    "oppHalfPasses_p90": 7.112069,
+    "recoveries_p90": 3.362069
+  }
+]

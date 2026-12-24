@@ -3,10 +3,10 @@ Reads raw/ only, writes data.json. per90 = total*90/minutesPlayed; percentile = 
 import json,glob
 L=lambda f:json.load(open(f))['items']
 F6='../2026-12-11-scout-report/raw/'
-prof={p['id']:p for f in('raw/feeder-cb-profiles-89.json','raw/ger-fra-cb-profiles-93.json') for p in L(f)}
+prof={p['id']:p for f in('raw/feeder-cb-profiles-89.json','raw/ger-fra-cb-profiles-93.json','raw/pool-cb-profiles-142.json') for p in L(f)}
 def per(s):
     g=lambda k:(s.get(k) or 0); n=90/s['minutesPlayed']
-    r=lambda x,d=2:round(x,d)
+    r=lambda x,d=2:round(x,6)
     return dict(minutes=s['minutesPlayed'],rating=r(g('rating')),passPct=r(g('accuratePassesPercentage'),1),passes_p90=r(g('totalPasses')*n,1),
       finalThirdPasses_p90=r(g('accurateFinalThirdPasses')*n),oppHalfPasses_p90=r(g('accurateOppositionHalfPasses')*n),longBalls_p90=r(g('accurateLongBalls')*n),longBallPct=r(g('accurateLongBallsPercentage'),1),
       keyPasses_p90=r(g('keyPasses')*n),tackles_p90=r(g('tackles')*n),interceptions_p90=r(g('interceptions')*n),recoveries_p90=r(g('ballRecovery')*n),clearances_p90=r(g('clearances')*n),
@@ -44,6 +44,9 @@ def bm(f):
 ms=[bm(f'raw/match-{i}-{s}.json') for i,s in((16312124,'statistics-lineups'),(16316804,'statistics-lineups'),(16945614,'lineups'),(16312144,'lineups'))]
 allp=gf+ned+fee
 cand=[dict(p,dob=prof[p['id']]['dateOfBirth'],foot=prof[p['id']]['preferredFoot'],value=prof[p['id']]['marketValue'],contract=prof[p['id']]['contractUntil']) for p in allp if p['id'] in prof and prof[p['id']]['preferredFoot'] in('Left','Both') and prof[p['id']]['dateOfBirth']>='2001-12-25']
+for pid in(1890313,1064177):
+    q=next(p for p in allp if p['id']==pid); z=prof[pid]
+    short.append(dict(q,dateOfBirth=z['dateOfBirth'],foot=z['preferredFoot'],height=z['height'],marketValueEUR=z['marketValue'],contractUntil=z['contractUntil'],strengths=None,weaknesses=None,league='VriendenLoterij Eredivisie'))
 cand.sort(key=lambda p:-p['rating'])
 
 # --- role split: league matches by starting slot in the back four (lineup order is keeper, then right to left; checked against averageY) ---
@@ -70,7 +73,7 @@ print(D['meta']['pools']); print(D['baas_percentiles_eredivisie'])
 for p in short: print({k:p[k] for k in p if k not in('dateOfBirth','strengths','weaknesses','league','id','height')})
 print([(p['name'],p['team'],p['minutes'],p['rating']) for p in cand])
 for m in ms: print({k:v for k,v in m.items() if k!='stats'}, m['stats'] and {k:m['stats'].get(k) for k in('minutesPlayed','rating','touches','totalPass','accuratePass','duelWon','duelLost','aerialWon','aerialLost','interceptionWon','ballRecovery','totalTackle','challengeLost','goals','errorLeadToAShot')})
-print(car[:4]); d=next(p for p in ned if p['id']==1000228); s=next(p for p in short if p['id']==1000228); print('tie check',d['minutes'],s['minutes'],d['rating'],s['rating'])
+
 
 for x in role: print(x['date'],x['opponent'],x['score'],x['formation'],x['role'],x['avgX'],x['avgY'],x['stats']['minutesPlayed'],x['stats']['rating'],x['backFour'])
 for k,v in split.items(): print(k,v)

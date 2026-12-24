@@ -108,3 +108,14 @@ Actor zen-studio/sofascore-scraper, every run capped at USD 1.00. Runs 2026-12-2
 Refused over 256 KB and re-read one item at a time: several two-item pages of 92lUPodYqnpg59clJ, BkDJ7nVIbq2cHfbwq, 2ZHp9DRuwIIceKCIG, A1gBYun1bbkBBe78i and the grouped heatmap reads.
 Not read: heatmaps of Touré (1012650), Zabransky (1567317), Willemsen (1132765), in mT3QTgTHndHEgfvuu at offsets 3, 1 and 2.
 Reused from 10 Dec: ../2026-12-11-scout-report/raw/*teamstats* for POR, BEL, AUT, SUI, DEN (NED was re-pulled).
+
+## 25 Dec 2026 (Sydney) runs
+| file | dataset | run |
+|---|---|---|
+| refresh-25dec-team-2817-lastMatches.json | QJtwcneU5L1QDE5SQ | osI0En1AAJYoSCO5Y |
+| refresh-25dec-player-1000228-*.json | qgy0kfBbxqqh7EKJk | NEdFwadHa2c40IdXi |
+| pool-cb-profiles-142.json (143 rows) | GgcDaFUdTnAM4W0jQ | xKauMIGTw7ye94i9V |
+| player-1890313-profile-seasonStatistics.json | IuOkkRavUnmiT0K9N | tgZQOgeaAs9QLzZaA |
+| Checker B re-pull (not saved) | 2pGwZdFpLp0kdlm3D, 6xzyf2VmEtWaSpxBE | BZRQLao7XCmYQtUOy, qgSB7HxqYtPK7707w |
+
+Atlético line-up (16462558): ../../2026-12-06-weekly-compilation/raw/atleti_lineups.json. City line-up (16938782): ../../../matches/2026-27/2026-12-08_barcelona-vs-manchester-city_16938782/raw/lineups.json.

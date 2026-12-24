@@ -1,0 +1,44 @@
+[
+  [
+    {
+      "season": "24/25",
+      "comp": "VriendenLoterij Eredivisie",
+      "minutes": 2041,
+      "rating": 7.15
+    },
+    {
+      "season": "24/25",
+      "comp": "UEFA Europa League",
+      "minutes": 795,
+      "rating": 6.77
+    }
+  ],
+  [
+    {
+      "season": "25/26",
+      "comp": "VriendenLoterij Eredivisie",
+      "minutes": 2760,
+      "rating": 7.18
+    },
+    {
+      "season": "25/26",
+      "comp": "UEFA Champions League",
+      "minutes": 685,
+      "rating": 6.65
+    }
+  ],
+  [
+    {
+      "season": "26/27",
+      "comp": "VriendenLoterij Eredivisie",
+      "minutes": 1255,
+      "rating": 7.32
+    },
+    {
+      "season": "26/27",
+      "comp": "UEFA Conference League",
+      "minutes": 445,
+      "rating": 7.25
+    }
+  ]
+]

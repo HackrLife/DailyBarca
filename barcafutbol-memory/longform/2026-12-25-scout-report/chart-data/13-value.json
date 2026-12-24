@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Isaak Touré",
+    "team": "Lorient",
+    "mv_m": 3.2,
+    "y": 23.64532,
+    "minutes": 609
+  },
+  {
+    "name": "Valentin Zabransky",
+    "team": "Red Bull Salzburg",
+    "mv_m": 8.7,
+    "y": 26.034913,
+    "minutes": 1203
+  },
+  {
+    "name": "Ahmetcan Kaplan",
+    "team": "NEC Nijmegen",
+    "mv_m": 6.5,
+    "y": 27.997481,
+    "minutes": 794
+  },
+  {
+    "name": "Youri Baas",
+    "team": "AFC Ajax",
+    "mv_m": 17.5,
+    "y": 38.653386,
+    "minutes": 1255
+  },
+  {
+    "name": "Castello Lukeba",
+    "team": "RB Leipzig",
+    "mv_m": 49.0,
+    "y": 20.875,
+    "minutes": 720
+  },
+  {
+    "name": "Maas Willemsen",
+    "team": "SC Heerenveen",
+    "mv_m": 6.2,
+    "y": 24.931389,
+    "minutes": 1166
+  },
+  {
+    "name": "Álvaro Cortés",
+    "team": "Royal Antwerp FC",
+    "mv_m": 3.6,
+    "y": 18.077475,
+    "minutes": 697
+  },
+  {
+    "name": "Billy van Duijl",
+    "team": "SC Cambuur",
+    "mv_m": 2.9,
+    "y": 13.789731,
+    "minutes": 1227
+  },
+  {
+    "name": "Yannick Oberleitner",
+    "team": "Grazer AK 1902",
+    "mv_m": 0.41,
+    "y": 14.571429,
+    "minutes": 1050
+  },
+  {
+    "name": "Finn van Breemen",
+    "team": "Famalicão",
+    "mv_m": 1.9,
+    "y": 19.721913,
+    "minutes": 899
+  },
+  {
+    "name": "Geoffrey Kondo",
+    "team": "Cercle Brugge",
+    "mv_m": 3.1,
+    "y": 16.0,
+    "minutes": 1080
+  },
+  {
+    "name": "Yoni Gomis",
+    "team": "SK Beveren",
+    "mv_m": 1.9,
+    "y": 16.071429,
+    "minutes": 784
+  },
+  {
+    "name": "Tjark Lasse Scheller",
+    "team": "SC Paderborn 07",
+    "mv_m": 3.2,
+    "y": 17.139442,
+    "minutes": 1255
+  },
+  {
+    "name": "Ruud Nijstad",
+    "team": "FC Twente",
+    "mv_m": 21.0,
+    "y": 32.56,
+    "minutes": 1125
+  },
+  {
+    "name": "Bung Meng Freimann",
+    "team": "FC Luzern",
+    "mv_m": 2.3,
+    "y": 12.0,
+    "minutes": 1170
+  },
+  {
+    "name": "Jan Plug",
+    "team": "Excelsior",
+    "mv_m": 1.5,
+    "y": 18.375,
+    "minutes": 1440
+  },
+  {
+    "name": "Finn Jeltsch",
+    "team": "VfB Stuttgart",
+    "mv_m": 32.0,
+    "y": 18.779932,
+    "minutes": 877
+  },
+  {
+    "name": "Fabio Chiarodia",
+    "team": "Borussia M'gladbach",
+    "mv_m": 3.9,
+    "y": 10.314861,
+    "minutes": 794
+  },
+  {
+    "name": "Syb Van Ottele",
+    "team": "Fortuna Sittard",
+    "mv_m": 1.2,
+    "y": 11.923775,
+    "minutes": 1102
+  },
+  {
+    "name": "Royer Caicedo",
+    "team": "Cercle Brugge",
+    "mv_m": 1.4,
+    "y": 8.309859,
+    "minutes": 639
+  },
+  {
+    "name": "Julius Dirksen",
+    "team": "Go Ahead Eagles",
+    "mv_m": 1.4,
+    "y": 17.091531,
+    "minutes": 1169
+  },
+  {
+    "name": "Emanuel Fernandes",
+    "team": "Santa Clara",
+    "mv_m": 1.1,
+    "y": 10.87001,
+    "minutes": 977
+  },
+  {
+    "name": "Otávio",
+    "team": "Paris FC",
+    "mv_m": 11.5,
+    "y": 23.947368,
+    "minutes": 684
+  },
+  {
+    "name": "James Ndjeungoue",
+    "team": "KV Kortrijk",
+    "mv_m": 0.83,
+    "y": 12.627551,
+    "minutes": 784
+  },
+  {
+    "name": "Justin Hubner",
+    "team": "Fortuna Sittard",
+    "mv_m": 2.1,
+    "y": 8.466667,
+    "minutes": 1350
+  },
+  {
+    "name": "David Aronsson",
+    "team": "Lyngby",
+    "mv_m": 0.41,
+    "y": 17.024442,
+    "minutes": 941
+  },
+  {
+    "name": "David Kubatta",
+    "team": "WSG Tirol",
+    "mv_m": 0.31,
+    "y": 10.110132,
+    "minutes": 908
+  },
+  {
+    "name": "Niklas Pertlwieser",
+    "team": "SC Austria Lustenau",
+    "mv_m": 0.33,
+    "y": 5.827338,
+    "minutes": 973
+  },
+  {
+    "name": "Yllan Okou",
+    "team": "RAAL La Louvière",
+    "mv_m": 2.1,
+    "y": 10.340909,
+    "minutes": 792
+  },
+  {
+    "name": "José Marsà",
+    "team": "KV Mechelen",
+    "mv_m": 3.4,
+    "y": 17.661051,
+    "minutes": 1009
+  },
+  {
+    "name": "Karim Coulibaly",
+    "team": "RC Strasbourg",
+    "mv_m": 18.4,
+    "y": 22.021277,
+    "minutes": 846
+  },
+  {
+    "name": "Andreas Ndoj",
+    "team": "Rio Ave",
+    "mv_m": 5.4,
+    "y": 17.142857,
+    "minutes": 882
+  },
+  {
+    "name": "Habib Anas Coulibaly",
+    "team": "TSV Hartberg",
+    "mv_m": 0.485,
+    "y": 10.854701,
+    "minutes": 1053
+  },
+  {
+    "name": "Maxim Dekker",
+    "team": "Willem II Tilburg",
+    "mv_m": 0.67,
+    "y": 13.875969,
+    "minutes": 1161
+  },
+  {
+    "name": "Gustavo Mancha",
+    "team": "Rio Ave",
+    "mv_m": 1.5,
+    "y": 13.440703,
+    "minutes": 683
+  },
+  {
+    "name": "William Møller",
+    "team": "Silkeborg IF",
+    "mv_m": 0.74,
+    "y": 12.820874,
+    "minutes": 709
+  },
+  {
+    "name": "Pachanga Kristensen",
+    "team": "Sønderjyske Fodbold",
+    "mv_m": 0.39,
+    "y": 14.812968,
+    "minutes": 802
+  },
+  {
+    "name": "Djibril Lamego",
+    "team": "RAAL La Louvière",
+    "mv_m": 0.97,
+    "y": 14.668508,
+    "minutes": 724
+  },
+  {
+    "name": "Paul Koller",
+    "team": "SK Sturm Graz",
+    "mv_m": 1.4,
+    "y": 14.897401,
+    "minutes": 731
+  },
+  {
+    "name": "Antef Tsoungui",
+    "team": "Estoril Praia",
+    "mv_m": 0.97,
+    "y": 9.251269,
+    "minutes": 788
+  },
+  {
+    "name": "Robin Voisine",
+    "team": "SC Austria Lustenau",
+    "mv_m": 0.19,
+    "y": 11.550802,
+    "minutes": 748
+  },
+  {
+    "name": "Milan Hokke",
+    "team": "ADO Den Haag",
+    "mv_m": 1.4,
+    "y": 18.41082,
+    "minutes": 1183
+  }
+]

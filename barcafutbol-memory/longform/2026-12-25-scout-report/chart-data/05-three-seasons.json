@@ -1,0 +1,23 @@
+[
+  {
+    "season": "24/25",
+    "minutes": 2041,
+    "finalThirdPasses_p90": 7.937286,
+    "oppHalfPasses_p90": 30.029397,
+    "keyPasses_p90": 0.308672
+  },
+  {
+    "season": "25/26",
+    "minutes": 2760,
+    "finalThirdPasses_p90": 7.793478,
+    "oppHalfPasses_p90": 25.01087,
+    "keyPasses_p90": 0.293478
+  },
+  {
+    "season": "26/27",
+    "minutes": 1255,
+    "finalThirdPasses_p90": 17.569721,
+    "oppHalfPasses_p90": 38.653386,
+    "keyPasses_p90": 1.36255
+  }
+]

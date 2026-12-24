@@ -204,3 +204,15 @@ All FETCHED.
 - **Baas's height:** 187 cm, 188 cm and 182 cm across sites. Birthplace: Oostvoorne (NEC) v Dirksland (voetbal.com).
 - **Zabransky:** contract to 2030 (club announcement) v 2029 (Soccerway).
 - **Lukeba:** release clause given as €65m, €80m and €90m by different outlets. Do not use a figure.
+
+---
+
+## Added 25 Dec 2026 (all FETCHED via apify/rag-web-browser)
+
+**35. LiveScore / GOAL, Hussein Hamdy, 20 Dec 2026.** https://www.livescore.com/en/news/football/laliga/gerard-martins-suspension-revealed-after-red-card-against-real-sociedad-goal/ Gerard Martín's ban for the red card against Real Sociedad is one match, per GOAL citing Mundo Deportivo. He misses the derby at Espanyol on 2 January and can return for the Copa tie with Sporting Gijón and the league match at Osasuna on 10 January. Referee's report: "In the 38th minute".
+
+**36. Voetbalzone, Fabio van Zeeland, 8 Dec 2026, citing Mundo Deportivo.** https://www.voetbalzone.nl/nieuws/cruijff-schept-duidelijkheid-over-interesse-van-fc-barcelona-in-ajax-sterkhouder/bltb2da0e8c80292a11 Jordi Cruijff on Baas and Barcelona (USABLE, Dutch rendering): "Dat moet je vragen aan degene die dat heeft gezegd of geschreven, die zal er meer van weten dan ik. Er is helemaal niets van waar" / "You should ask whoever said or wrote it, they will know more about it than I do. There is no truth in it at all". Also: Ajax signed Jofre Torrents and Marc-André ter Stegen from Barça in the summer; contract to mid-2028.
+
+**37. Search for a hamstring update, 25 Dec:** nothing newer than item 4.
+
+**38. FETCHED. FCUpdate, Lars Leeftink, 19 Nov 2026, citing Relevo (Miguel Ruiz).** https://www.fcupdate.nl/voetbalnieuws/2026/11/fc-barcelona-krijgt-concurrentie-gevecht-ruud-nijstad Ruud Nijstad (FC Twente, 18, left-footed) is said by Relevo to interest Deco; no bid or agreement. The analysis doubts his aerial duels and his defending of open space behind him. Bayern and Chelsea also named.

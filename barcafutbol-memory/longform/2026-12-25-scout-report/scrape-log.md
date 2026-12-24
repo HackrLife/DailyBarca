@@ -5,7 +5,7 @@ Status: PREP ONLY. Data and sweep are ready; nothing written, charted, checked o
 ## Need
 Left-footed centre-back. Of Barça's senior centre-backs only Gerard Martín is left-footed (listed DC/DL, contract to 30 Jun 2028). Cubarsí, Eric García and Christensen are right-footed. Christensen is out ("Physical Discomfort", expected back Jan 2027). Centre-back was the runner-up need in the 11 Dec report.
 
-## Screen
+## Screen (as of 24 Dec; superseded by the 25 Dec note below: 42 names, not 15)
 - Pool: players whose first listed position is DC, 600+ league minutes: Eredivisie 43 and Bundesliga + Ligue 1 85 (both pulled 23 Dec UTC); Portugal, Belgium, Austria, Switzerland, Denmark 181 (raw of 9-10 Dec UTC, reused from the 11 Dec folder, so a round or two older).
 - Filter: left-footed or both, born on or after 25 Dec 2001 (under 25). 15 names: data.json `leftFootedU25`.
 - Foot/age were pulled only for feeder centre-backs with 700+ min and a rating of 7.00+ (89) and for all 93 German/French ones listed with DC. Feeder players rated under 7.00 were never foot-checked: say so.
@@ -33,3 +33,10 @@ Shortlist: Isaak Touré (Lorient, 609 min, small sample), Valentin Zabransky (Sa
 ## Gaps
 - No pass maps (playerDetails not pulled: over the read limit in earlier pieces). Season heatmaps are in raw for Baas, Gerard Martín, Cubarsí and Lukeba only; the other three are readable one at a time from dataset mT3QTgTHndHEgfvuu.
 - Before writing: re-pull Baas (no league match is due before 9 Jan, so figures should not move) and re-check the manager and injuries.
+
+## Added 25 Dec 2026 (Sydney)
+- Match check: run osI0En1AAJYoSCO5Y (dataset QJtwcneU5L1QDE5SQ): nothing finished since Barça 3-0 Real Sociedad (16462559).
+- Baas re-pull: run NEdFwadHa2c40IdXi (qgy0kfBbxqqh7EKJk): identical to the 23 Dec raw.
+- **Foot check completed.** Checker A found that 143 of the 309 had never been checked (Ruud Nijstad among them). Run xKauMIGTw7ye94i9V (GgcDaFUdTnAM4W0jQ): all 309 now have a profile; one (Mikkel Kupijbida, Horsens) has no listed foot. Left- or two-footed and under 25: 42, not 15. Baas still leads the 42 for opposition-half, final-third and key passes.
+- Nijstad: run tgZQOgeaAs9QLzZaA (IuOkkRavUnmiT0K9N), out with a knee injury, return expected January 2027. Shortlist is now Baas, Nijstad, Kaplan, Zabransky, Touré, Lukeba (Willemsen dropped).
+- data.json is now kept at full precision (two figures had been rounded twice). Press pages: runs bhFgaF8PwGSeZxPLR, x3oBBiWKnxr1TXVsA, VGdfgArV7HuEeUj3H, 19C8JZCfCUYzcZavQ, 550QziHOhDSNevOtX.
