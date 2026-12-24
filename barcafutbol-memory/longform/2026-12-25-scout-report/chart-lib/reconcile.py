@@ -32,6 +32,8 @@ R("The claim is simply that Baas is the best fit within this group, which is a s
 R("Ajax play again on 9 January, yet we have found no diagnosis and no return date, and anybody","Ajax play again on 9 January. We have found no diagnosis and no return date, and anybody")
 R("yet he registers 7.7 completed passes","yet he makes 7.7 completed passes")
 R("Barça have unearthed defenders that way before","Barça have found defenders that way before")
+R("At 23 and 188cm, he is left-footed and under contract","He is 23, 188cm, left-footed and under contract")
+R("At 18, he is left-footed, 195cm and already a regular at FC Twente, sitting second to Baas among the 42 for passes in the opposition half with 32.6 per 90.","He is 18, left-footed, 195cm and already a regular at FC Twente, and he sits second to Baas among the 42 for passes in the opposition half, with 32.6 per 90.")
 open('final.md','w').write(s)
 nums=lambda t:Counter(re.findall(r'\d[\d,.:/-]*\d|\d',re.sub(r'\]\([^)]*\)',']',t)))
 q=lambda t:Counter(re.findall(r'"[^"]+"',re.sub(r'!\[.*?\]','',t))); l=lambda t:Counter(re.findall(r'\]\((http[^)]*)\)',t))
