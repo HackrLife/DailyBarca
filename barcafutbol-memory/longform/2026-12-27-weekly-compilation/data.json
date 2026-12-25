@@ -1,0 +1,178 @@
+{
+ "pulled": "2026-12-25T23:35Z",
+ "manager": "Hans-Dieter Flick",
+ "table": [
+  {
+   "team": "FC Barcelona",
+   "matches": 18,
+   "wins": 17,
+   "draws": 0,
+   "losses": 1,
+   "scoresFor": 71,
+   "scoresAgainst": 18,
+   "points": 51
+  },
+  {
+   "team": "Real Madrid",
+   "matches": 18,
+   "wins": 14,
+   "draws": 1,
+   "losses": 3,
+   "scoresFor": 47,
+   "scoresAgainst": 14,
+   "points": 43
+  },
+  {
+   "team": "Atlético Madrid",
+   "matches": 18,
+   "wins": 12,
+   "draws": 2,
+   "losses": 4,
+   "scoresFor": 39,
+   "scoresAgainst": 22,
+   "points": 38
+  }
+ ],
+ "all_competitions": {
+  "matches": 25,
+  "wins": 23,
+  "goals_for": 94,
+  "goals_against": 26,
+  "clean_sheets": 8,
+  "gf_per_match": 3.76,
+  "ga_per_match": 1.04
+ },
+ "by_competition": {
+  "Copa del Rey": {
+   "matches": 1,
+   "wins": 1,
+   "goals_for": 3,
+   "goals_against": 0,
+   "clean_sheets": 1,
+   "gf_per_match": 3.0,
+   "ga_per_match": 0.0
+  },
+  "LaLiga": {
+   "matches": 18,
+   "wins": 17,
+   "goals_for": 71,
+   "goals_against": 18,
+   "clean_sheets": 6,
+   "gf_per_match": 3.94,
+   "ga_per_match": 1.0
+  },
+  "UEFA Champions League": {
+   "matches": 6,
+   "wins": 5,
+   "goals_for": 20,
+   "goals_against": 8,
+   "clean_sheets": 1,
+   "gf_per_match": 3.33,
+   "ga_per_match": 1.33
+  }
+ },
+ "defence_split": {
+  "before_2_dec": {
+   "matches": 19,
+   "wins": 17,
+   "goals_for": 74,
+   "goals_against": 23,
+   "clean_sheets": 5,
+   "gf_per_match": 3.89,
+   "ga_per_match": 1.21
+  },
+  "since_2_dec": {
+   "matches": 6,
+   "wins": 6,
+   "goals_for": 20,
+   "goals_against": 3,
+   "clean_sheets": 3,
+   "gf_per_match": 3.33,
+   "ga_per_match": 0.5
+  },
+  "since_5_dec": {
+   "matches": 5,
+   "wins": 5,
+   "goals_for": 18,
+   "goals_against": 2,
+   "clean_sheets": 3,
+   "gf_per_match": 3.6,
+   "ga_per_match": 0.4
+  },
+  "note": "six and five matches: small samples, one cup tie against Zaragoza included; say so"
+ },
+ "goal_chase": {
+  "goals": 71,
+  "matches": 18,
+  "per_match": 3.94,
+  "remaining": 20,
+  "needed_to_pass_121": 51,
+  "needed_per_match": 2.55,
+  "formula": "(122-71)/20; the 121 record is the article claim"
+ },
+ "rodri_laliga": {
+  "appearances": 15,
+  "matchesStarted": 12,
+  "minutesPlayed": 1017,
+  "rating": 7.8133333333333,
+  "accuratePasses": 1205,
+  "totalPasses": 1267,
+  "accuratePassesPercentage": 95.106550907656,
+  "ballRecovery": 71,
+  "tackles": 28,
+  "interceptions": 13,
+  "totalDuelsWon": 54,
+  "totalDuelsWonPercentage": 71.052631578947,
+  "possessionLost": 77,
+  "touches": 1403
+ },
+ "olmo_laliga": {
+  "appearances": 15,
+  "matchesStarted": 7,
+  "minutesPlayed": 687,
+  "rating": 7.3333333333333,
+  "goals": 2,
+  "assists": 4,
+  "keyPasses": 24,
+  "bigChancesCreated": 10,
+  "accuratePassesPercentage": 93.820224719101,
+  "ballRecovery": 28
+ },
+ "olmo_four_starts": {
+  "matches": [
+   {
+    "event_id": "16938782",
+    "opponent": "Manchester City",
+    "minutes": 89,
+    "accurate_passes": 46,
+    "passes": 50
+   },
+   {
+    "event_id": "16462535",
+    "opponent": "Málaga",
+    "minutes": 90,
+    "accurate_passes": 113,
+    "passes": 116
+   },
+   {
+    "event_id": "17625402",
+    "opponent": "Real Zaragoza",
+    "minutes": 45,
+    "accurate_passes": 27,
+    "passes": 28
+   },
+   {
+    "event_id": "16462559",
+    "opponent": "Real Sociedad",
+    "minutes": 72,
+    "accurate_passes": 68,
+    "passes": 72
+   }
+  ],
+  "minutes": 296,
+  "accurate": 254,
+  "passes": 266,
+  "pct": 95.5,
+  "source": "saved lineups in the four match folders; plus 18 minutes as a substitute v Celta (16462494)"
+ }
+}
