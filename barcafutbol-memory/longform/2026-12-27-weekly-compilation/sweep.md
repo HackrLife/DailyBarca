@@ -72,3 +72,9 @@ Before writing: run a short top-up search for 26-27 Dec, and swap a pick only fo
 - Lead over Madrid: Relevo says eleven, El País and The Athletic say eight. The table (25 Dec 23:35 UTC pull) says eight: 51 v 43, both after 18 matches.
 - Goal difference: SPORT +55; the table gives +53.
 - Lamine's absence: El Periódico counts five matches without him (from 5 Dec); The Athletic counts six missed. Not resolved. Use "five wins since 5 Dec with neither in the starting XI".
+
+## TOP-UP, Sun 27 Dec (10:35 Sydney)
+- SWAP: Relevo (#3) replaced by La Vanguardia, Santiago Segurola, "Monumental Flick", 26 Dec 2026, 23:34 CET. FETCHED. https://www.lavanguardia.com/deportes/20261226/11717479/monumental-flick.html . Reason: Relevo's Olmo piece repeats our own 17 Dec Olmo profile and has three factual slips.
+- Quotes used: "Un puñado de entrenadores han marcado a fuego al equipo y la institución."; "Quién lo habría sospechado en la fúnebre primavera del 24."
+- Not repeated: Segurola's claim that Real Madrid have won no title since Flick arrived (unverified).
+- Barca Blaugranes index, 26 Dec 18:52 UTC: "Flick blocks January exit from Barca for Balde" (headline only).
