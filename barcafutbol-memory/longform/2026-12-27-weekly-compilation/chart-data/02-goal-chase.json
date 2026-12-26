@@ -1,0 +1,40 @@
+{
+  "cumulative": [
+    0,
+    5,
+    7,
+    12,
+    17,
+    21,
+    28,
+    31,
+    34,
+    39,
+    40,
+    46,
+    48,
+    51,
+    56,
+    58,
+    62,
+    68,
+    71
+  ],
+  "ends": [
+    {
+      "label": "Same scoring rate",
+      "total": 149.9,
+      "per_match": "3.94"
+    },
+    {
+      "label": "Rate of the chances",
+      "total": 136.9,
+      "per_match": "3.30"
+    },
+    {
+      "label": "Just enough",
+      "total": 122,
+      "per_match": "2.55"
+    }
+  ]
+}

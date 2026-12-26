@@ -1,0 +1,210 @@
+{
+ "all_comps_before": {
+  "n": 19,
+  "gf": 74,
+  "ga": 23,
+  "ga_pm": 1.211,
+  "cs": 5
+ },
+ "all_comps_since": {
+  "n": 6,
+  "gf": 20,
+  "ga": 3,
+  "ga_pm": 0.5,
+  "cs": 3
+ },
+ "laliga_opponents_per_match": {
+  "16462558": {
+   "expectedGoals": 0.5734,
+   "bigChanceCreated": 1,
+   "totalShotsOnGoal": 10
+  },
+  "16462494": {
+   "expectedGoals": 1.2728,
+   "bigChanceCreated": 3,
+   "totalShotsOnGoal": 8
+  },
+  "16462535": {
+   "expectedGoals": 1.1063,
+   "bigChanceCreated": 3,
+   "totalShotsOnGoal": 7
+  },
+  "16462559": {
+   "expectedGoals": 0.9031,
+   "bigChanceCreated": 1,
+   "totalShotsOnGoal": 11
+  }
+ },
+ "laliga_since_2dec_4": {
+  "expectedGoals": 3.856,
+  "bigChanceCreated": 8,
+  "totalShotsOnGoal": 36,
+  "ga": 2
+ },
+ "laliga_season_18": {
+  "ga": 18,
+  "expectedGoals": 18.7,
+  "bigChanceCreated": 43,
+  "totalShotsOnGoal": 134
+ },
+ "per_match_before_14": {
+  "ga": 1.143,
+  "expectedGoals": 1.06,
+  "bigChanceCreated": 2.5,
+  "totalShotsOnGoal": 7.0
+ },
+ "per_match_since_4": {
+  "ga": 0.5,
+  "expectedGoals": 0.964,
+  "bigChanceCreated": 2.0,
+  "totalShotsOnGoal": 9.0
+ },
+ "league_goals_by_match": [
+  5,
+  2,
+  5,
+  5,
+  4,
+  7,
+  3,
+  3,
+  5,
+  1,
+  6,
+  2,
+  3,
+  5,
+  2,
+  4,
+  6,
+  3
+ ],
+ "cumulative": [
+  5,
+  7,
+  12,
+  17,
+  21,
+  28,
+  31,
+  34,
+  39,
+  40,
+  46,
+  48,
+  51,
+  56,
+  58,
+  62,
+  68,
+  71
+ ],
+ "three_plus": 14,
+ "need_per_match_for_122": 2.55,
+ "pace_now": 3.9444444444444446,
+ "xg_pm": 3.2955555555555556,
+ "total_if_rest_at_xg_rate": 136.9111111111111,
+ "raphinha": {
+  "laliga_goals": 24,
+  "minutes": 1263,
+  "share": 0.3380281690140845,
+  "teams_with_fewer": [
+   "Espanyol",
+   "Rayo Vallecano",
+   "Deportivo de A Coruña",
+   "Osasuna",
+   "Valencia",
+   "Getafe",
+   "Celta Vigo",
+   "Levante UD",
+   "Elche",
+   "Málaga CF"
+  ]
+ },
+ "rodri_season": {
+  "appearances": 15,
+  "matchesStarted": 12,
+  "minutesPlayed": 1017,
+  "accuratePasses": 1205,
+  "totalPasses": 1267,
+  "totalDuelsWon": 54,
+  "duelLost": 22,
+  "totalDuelsWonPercentage": 71.052631578947,
+  "ballRecovery": 71,
+  "tackles": 28,
+  "interceptions": 13
+ },
+ "rodri_month": {
+  "Deportivo": {
+   "minutesPlayed": 33,
+   "duelWon": 2,
+   "duelLost": 0,
+   "accuratePass": 64,
+   "totalPass": 64,
+   "ballRecovery": 3,
+   "rating": 7.6
+  },
+  "Atlético": {
+   "minutesPlayed": 80,
+   "duelWon": 4,
+   "duelLost": 1,
+   "accuratePass": 76,
+   "totalPass": 80,
+   "ballRecovery": 5,
+   "rating": 7.5
+  },
+  "Celta": {
+   "minutesPlayed": 72,
+   "duelWon": 5,
+   "duelLost": 2,
+   "accuratePass": 63,
+   "totalPass": 65,
+   "ballRecovery": 7,
+   "rating": 7.6
+  },
+  "Man City": {
+   "minutesPlayed": 90,
+   "duelWon": 1,
+   "duelLost": 3,
+   "accuratePass": 64,
+   "totalPass": 69,
+   "ballRecovery": 11,
+   "rating": 7.1
+  },
+  "Málaga": {
+   "minutesPlayed": 45,
+   "duelWon": 3,
+   "duelLost": 2,
+   "accuratePass": 78,
+   "totalPass": 81,
+   "ballRecovery": 6,
+   "rating": 7.4
+  },
+  "Zaragoza": {
+   "minutesPlayed": null,
+   "duelWon": null,
+   "duelLost": null,
+   "accuratePass": null,
+   "totalPass": null,
+   "ballRecovery": null,
+   "rating": null
+  },
+  "Real Sociedad": {
+   "minutesPlayed": 90,
+   "duelWon": 3,
+   "duelLost": 0,
+   "accuratePass": 104,
+   "totalPass": 108,
+   "ballRecovery": 4,
+   "rating": 10
+  }
+ },
+ "rodri_month_sum": {
+  "minutesPlayed": 410,
+  "duelWon": 18,
+  "duelLost": 8,
+  "accuratePass": 449,
+  "totalPass": 467,
+  "ballRecovery": 36
+ }
+}

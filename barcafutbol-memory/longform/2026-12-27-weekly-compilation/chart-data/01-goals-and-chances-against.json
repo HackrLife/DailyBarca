@@ -1,0 +1,26 @@
+[
+  {
+    "metric": "Goals conceded",
+    "before": 1.143,
+    "since": 0.5,
+    "change_pct": -56.3
+  },
+  {
+    "metric": "Expected goals against",
+    "before": 1.06,
+    "since": 0.964,
+    "change_pct": -9.1
+  },
+  {
+    "metric": "Big chances against",
+    "before": 2.5,
+    "since": 2.0,
+    "change_pct": -20.0
+  },
+  {
+    "metric": "Shots against",
+    "before": 7.0,
+    "since": 9.0,
+    "change_pct": 28.6
+  }
+]
