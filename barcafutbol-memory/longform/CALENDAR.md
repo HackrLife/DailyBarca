@@ -32,7 +32,7 @@ Copied from the barcafutbol-longform skill on 12 Nov 2026 (Sydney). Dev's picks 
 | 09 Dec 2026 | Profile | Fermín López |
 | 16 Dec 2026 | Comparison | Rodri vs Marc Bernal |
 | 23 Dec 2026 | Profile | Raphinha |
-| 30 Dec 2026 | Comparison | Pedri vs Frenkie de Jong |
+| 30 Dec 2026 | Comparison | Pedri vs Vitinha (swapped 28 Dec from Pedri vs Frenkie de Jong: De Jong has 383 club minutes, under the 450 rule, and is injured) |
 | 06 Jan 2027 | Profile | Joan García |
 | 13 Jan 2027 | Comparison | João Cancelo vs Jules Koundé |
 | 20 Jan 2027 | Profile | Rodri |

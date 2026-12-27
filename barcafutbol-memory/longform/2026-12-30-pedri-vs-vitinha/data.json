@@ -1,0 +1,6885 @@
+{
+ "piece": "Pedri vs Vitinha (comparison, due Wed 30 Dec 2026 Sydney)",
+ "built": "2026-12-28 (Sydney)",
+ "formulas": {
+  "per90": "total * 90 / minutesPlayed (Sofascore minutesPlayed for that competition-season)",
+  "derived *_pct": "100 * numerator / denominator from the totals: accurateX / totalX; oppHalfShareOfPasses = totalOppositionHalfPasses / totalPasses; finalThirdShare = accurateFinalThirdPasses / accuratePasses",
+  "possessionLostPer100Touches": "100 * possessionLost / touches",
+  "sofascore_rates": "as published by Sofascore (rounded to 2 dp); not recomputed",
+  "Combined league+UCL 26/27": "league + UCL totals summed, per90 = sum * 90 / summed minutes. Rating not combined",
+  "percentile": "100 * (players in the set, other than him, with a lower value + 0.5 * players level with him) / (set size - 1), on unrounded per-90 values. Lower-is-better metrics are inverted, so a high percentile is always good. rank 1 = best"
+ },
+ "players": {
+  "Pedri": {
+   "identity": {
+    "id": 992587,
+    "name": "Pedri",
+    "team": "FC Barcelona",
+    "teamId": 2817,
+    "positions": [
+     "MC",
+     "DM"
+    ],
+    "positionNames": [
+     "Central midfielder",
+     "Defensive midfielder"
+    ],
+    "jerseyNumber": "8",
+    "height": 174,
+    "preferredFoot": "Right",
+    "dateOfBirth": "2002-11-25",
+    "age": 24,
+    "nationality": "Spain",
+    "contractUntil": "2030-06-30",
+    "marketValue": 164000000,
+    "marketValueCurrency": "EUR",
+    "strengths": [
+     "Passing",
+     "Long balls",
+     "Playmaking"
+    ],
+    "weaknesses": null,
+    "url": "https://www.sofascore.com/football/player/pedri/992587"
+   },
+   "attributes": {
+    "playerAttributeOverviews": [
+     {
+      "id": 48580,
+      "attacking": 67,
+      "technical": 74,
+      "tactical": 61,
+      "defending": 45,
+      "creativity": 87,
+      "position": "M",
+      "yearShift": 0
+     },
+     {
+      "id": 64706,
+      "attacking": 65,
+      "technical": 74,
+      "tactical": 62,
+      "defending": 46,
+      "creativity": 82,
+      "position": "M",
+      "yearShift": 1
+     },
+     {
+      "id": 82713,
+      "attacking": 63,
+      "technical": 67,
+      "tactical": 53,
+      "defending": 42,
+      "creativity": 77,
+      "position": "M",
+      "yearShift": 2
+     },
+     {
+      "id": 100214,
+      "attacking": 66,
+      "technical": 76,
+      "tactical": 61,
+      "defending": 42,
+      "creativity": 77,
+      "position": "M",
+      "yearShift": 3
+     }
+    ],
+    "averageAttributeOverviews": [
+     {
+      "id": 19811,
+      "attacking": 52,
+      "technical": 55,
+      "tactical": 39,
+      "defending": 41,
+      "creativity": 50,
+      "position": "M",
+      "yearShift": 0
+     }
+    ],
+    "sportSlug": "football"
+   },
+   "characteristics": {
+    "positive": [
+     {
+      "type": 6,
+      "rank": 5
+     },
+     {
+      "type": 13,
+      "rank": 141
+     },
+     {
+      "type": 7,
+      "rank": 48
+     }
+    ],
+    "negative": [],
+    "positions": [
+     "MC",
+     "DM"
+    ]
+   },
+   "seasons": {
+    "LaLiga 26/27": {
+     "source": "profile-season-laliga2627.json",
+     "minutes": 1168,
+     "appearances": 17,
+     "starts": 13,
+     "totals": {
+      "goals": 1,
+      "assists": 4,
+      "expectedGoals": 0.7357,
+      "expectedAssists": 3.11049122,
+      "totalShots": 12,
+      "shotsOnTarget": 1,
+      "keyPasses": 35,
+      "bigChancesCreated": 2,
+      "bigChancesMissed": 0,
+      "accuratePasses": 1039,
+      "totalPasses": 1136,
+      "accurateOwnHalfPasses": 361,
+      "totalOwnHalfPasses": 380,
+      "accurateOppositionHalfPasses": 678,
+      "totalOppositionHalfPasses": 756,
+      "accurateFinalThirdPasses": 295,
+      "accurateLongBalls": 36,
+      "totalLongBalls": 53,
+      "accurateChippedPasses": 31,
+      "totalChippedPasses": 52,
+      "touches": 1328,
+      "touchesInOppBox": 23,
+      "successfulDribbles": 13,
+      "totalContest": 20,
+      "tackles": 24,
+      "tacklesWon": 13,
+      "interceptions": 4,
+      "ballRecovery": 103,
+      "clearances": 10,
+      "outfielderBlocks": 0,
+      "blockedShots": 3,
+      "defensiveContributions": 38,
+      "possessionWonAttThird": 11,
+      "groundDuelsWon": 54,
+      "aerialDuelsWon": 1,
+      "aerialLost": 2,
+      "totalDuelsWon": 55,
+      "duelLost": 45,
+      "dribbledPast": 19,
+      "possessionLost": 143,
+      "dispossessed": 14,
+      "fouls": 3,
+      "wasFouled": 17,
+      "yellowCards": 1,
+      "redCards": 0,
+      "errorLeadToShot": 2,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 2,
+      "penaltyGoals": 0,
+      "kilometersCovered": 152.33,
+      "numberOfSprints": 101,
+      "metersCoveredHighSpeedRunning": 7029.55,
+      "metersCoveredSprinting": 1452.52
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 91.46,
+      "accurateLongBallsPercentage": 67.92,
+      "groundDuelsWonPercentage": 55.67,
+      "aerialDuelsWonPercentage": 33.33,
+      "totalDuelsWonPercentage": 55,
+      "tacklesWonPercentage": 54.17,
+      "successfulDribblesPercentage": 65,
+      "rating": 7.2,
+      "topSpeed": 34.7,
+      "kilometersCoveredPer90": 11.69,
+      "numberOfSprintsPer90": 7.79
+     },
+     "per90": {
+      "goals": 0.08,
+      "assists": 0.31,
+      "expectedGoals": 0.06,
+      "expectedAssists": 0.24,
+      "totalShots": 0.92,
+      "shotsOnTarget": 0.08,
+      "keyPasses": 2.7,
+      "bigChancesCreated": 0.15,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 80.06,
+      "totalPasses": 87.53,
+      "accurateOwnHalfPasses": 27.82,
+      "totalOwnHalfPasses": 29.28,
+      "accurateOppositionHalfPasses": 52.24,
+      "totalOppositionHalfPasses": 58.25,
+      "accurateFinalThirdPasses": 22.73,
+      "accurateLongBalls": 2.77,
+      "totalLongBalls": 4.08,
+      "accurateChippedPasses": 2.39,
+      "totalChippedPasses": 4.01,
+      "touches": 102.33,
+      "touchesInOppBox": 1.77,
+      "successfulDribbles": 1.0,
+      "totalContest": 1.54,
+      "tackles": 1.85,
+      "tacklesWon": 1.0,
+      "interceptions": 0.31,
+      "ballRecovery": 7.94,
+      "clearances": 0.77,
+      "outfielderBlocks": 0.0,
+      "blockedShots": 0.23,
+      "defensiveContributions": 2.93,
+      "possessionWonAttThird": 0.85,
+      "groundDuelsWon": 4.16,
+      "aerialDuelsWon": 0.08,
+      "aerialLost": 0.15,
+      "totalDuelsWon": 4.24,
+      "duelLost": 3.47,
+      "dribbledPast": 1.46,
+      "possessionLost": 11.02,
+      "dispossessed": 1.08,
+      "fouls": 0.23,
+      "wasFouled": 1.31,
+      "yellowCards": 0.08,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.15,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.15,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 11.74,
+      "numberOfSprints": 7.78,
+      "metersCoveredHighSpeedRunning": 541.66,
+      "metersCoveredSprinting": 111.92
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 91.5,
+      "ownHalfPassAcc_pct": 95.0,
+      "oppHalfPassAcc_pct": 89.7,
+      "oppHalfShareOfPasses_pct": 66.5,
+      "finalThirdShareOfAccuratePasses_pct": 28.4,
+      "longBallShareOfPasses_pct": 4.7,
+      "longBallAcc_pct": 67.9,
+      "possessionLostPer100Touches": 10.8,
+      "aerialDuels_total": 3,
+      "tacklesPlusInterceptions_per90": 2.16,
+      "minutesPerAppearance": 68.7
+     },
+     "seasonRatingBreakdown": {
+      "shotValue": -0.13,
+      "passValue": 0.26,
+      "dribbleValue": 0.29,
+      "defensiveValue": -0.03
+     },
+     "splits": {
+      "home": {
+       "minutes": 619,
+       "apps": 10,
+       "rating": 7.11,
+       "accuratePassesPercentage": 91.3
+      },
+      "away": {
+       "minutes": 549,
+       "apps": 7,
+       "rating": 7.33,
+       "accuratePassesPercentage": 91.6
+      }
+     }
+    },
+    "UCL 26/27": {
+     "source": "ucl2627-full.json",
+     "minutes": 310,
+     "appearances": 5,
+     "starts": 5,
+     "totals": {
+      "goals": 0,
+      "assists": 1,
+      "expectedGoals": 0.3698,
+      "expectedAssists": 1.0167486,
+      "totalShots": 4,
+      "shotsOnTarget": 1,
+      "keyPasses": 10,
+      "bigChancesCreated": 5,
+      "bigChancesMissed": 0,
+      "accuratePasses": 244,
+      "totalPasses": 265,
+      "accurateOwnHalfPasses": 86,
+      "totalOwnHalfPasses": 89,
+      "accurateOppositionHalfPasses": 158,
+      "totalOppositionHalfPasses": 176,
+      "accurateFinalThirdPasses": 81,
+      "accurateLongBalls": 16,
+      "totalLongBalls": 18,
+      "accurateChippedPasses": 13,
+      "totalChippedPasses": 19,
+      "touches": 313,
+      "touchesInOppBox": 4,
+      "successfulDribbles": 1,
+      "totalContest": 5,
+      "tackles": 2,
+      "tacklesWon": 0,
+      "interceptions": 6,
+      "ballRecovery": 23,
+      "clearances": 2,
+      "outfielderBlocks": 1,
+      "blockedShots": 2,
+      "defensiveContributions": 11,
+      "possessionWonAttThird": 2,
+      "groundDuelsWon": 4,
+      "aerialDuelsWon": 0,
+      "aerialLost": 0,
+      "totalDuelsWon": 4,
+      "duelLost": 12,
+      "dribbledPast": 1,
+      "possessionLost": 37,
+      "dispossessed": 7,
+      "fouls": 0,
+      "wasFouled": 1,
+      "yellowCards": 0,
+      "redCards": 0,
+      "errorLeadToShot": 2,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 0,
+      "penaltyGoals": 0,
+      "kilometersCovered": 42.92509,
+      "numberOfSprints": 41,
+      "metersCoveredHighSpeedRunning": 2957.21,
+      "metersCoveredSprinting": 842.94
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 92.08,
+      "accurateLongBallsPercentage": 88.89,
+      "groundDuelsWonPercentage": 25,
+      "aerialDuelsWonPercentage": 0,
+      "totalDuelsWonPercentage": 25,
+      "tacklesWonPercentage": 0,
+      "successfulDribblesPercentage": 20,
+      "rating": 7.04,
+      "topSpeed": 31.28,
+      "kilometersCoveredPer90": 12.46,
+      "numberOfSprintsPer90": 11.9
+     },
+     "per90": {
+      "goals": 0.0,
+      "assists": 0.29,
+      "expectedGoals": 0.11,
+      "expectedAssists": 0.3,
+      "totalShots": 1.16,
+      "shotsOnTarget": 0.29,
+      "keyPasses": 2.9,
+      "bigChancesCreated": 1.45,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 70.84,
+      "totalPasses": 76.94,
+      "accurateOwnHalfPasses": 24.97,
+      "totalOwnHalfPasses": 25.84,
+      "accurateOppositionHalfPasses": 45.87,
+      "totalOppositionHalfPasses": 51.1,
+      "accurateFinalThirdPasses": 23.52,
+      "accurateLongBalls": 4.65,
+      "totalLongBalls": 5.23,
+      "accurateChippedPasses": 3.77,
+      "totalChippedPasses": 5.52,
+      "touches": 90.87,
+      "touchesInOppBox": 1.16,
+      "successfulDribbles": 0.29,
+      "totalContest": 1.45,
+      "tackles": 0.58,
+      "tacklesWon": 0.0,
+      "interceptions": 1.74,
+      "ballRecovery": 6.68,
+      "clearances": 0.58,
+      "outfielderBlocks": 0.29,
+      "blockedShots": 0.58,
+      "defensiveContributions": 3.19,
+      "possessionWonAttThird": 0.58,
+      "groundDuelsWon": 1.16,
+      "aerialDuelsWon": 0.0,
+      "aerialLost": 0.0,
+      "totalDuelsWon": 1.16,
+      "duelLost": 3.48,
+      "dribbledPast": 0.29,
+      "possessionLost": 10.74,
+      "dispossessed": 2.03,
+      "fouls": 0.0,
+      "wasFouled": 0.29,
+      "yellowCards": 0.0,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.58,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.0,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 12.46,
+      "numberOfSprints": 11.9,
+      "metersCoveredHighSpeedRunning": 858.54,
+      "metersCoveredSprinting": 244.72
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 92.1,
+      "ownHalfPassAcc_pct": 96.6,
+      "oppHalfPassAcc_pct": 89.8,
+      "oppHalfShareOfPasses_pct": 66.4,
+      "finalThirdShareOfAccuratePasses_pct": 33.2,
+      "longBallShareOfPasses_pct": 6.8,
+      "longBallAcc_pct": 88.9,
+      "possessionLostPer100Touches": 11.8,
+      "aerialDuels_total": 0,
+      "tacklesPlusInterceptions_per90": 2.32,
+      "minutesPerAppearance": 62.0
+     },
+     "seasonRatingBreakdown": {
+      "shotValue": -0.24,
+      "passValue": 0.36,
+      "dribbleValue": 0.13,
+      "defensiveValue": 0.03
+     },
+     "splits": {
+      "home": {
+       "minutes": 132,
+       "apps": 2,
+       "rating": 7.2,
+       "accuratePassesPercentage": 90.7
+      },
+      "away": {
+       "minutes": 178,
+       "apps": 3,
+       "rating": 6.93,
+       "accuratePassesPercentage": 92.9
+      }
+     }
+    },
+    "Combined league+UCL 26/27": {
+     "minutes": 1478,
+     "appearances": 22,
+     "starts": 18,
+     "totals": {
+      "goals": 1,
+      "assists": 5,
+      "expectedGoals": 1.1055,
+      "expectedAssists": 4.1272,
+      "totalShots": 16,
+      "shotsOnTarget": 2,
+      "keyPasses": 45,
+      "bigChancesCreated": 7,
+      "bigChancesMissed": 0,
+      "accuratePasses": 1283,
+      "totalPasses": 1401,
+      "accurateOwnHalfPasses": 447,
+      "totalOwnHalfPasses": 469,
+      "accurateOppositionHalfPasses": 836,
+      "totalOppositionHalfPasses": 932,
+      "accurateFinalThirdPasses": 376,
+      "accurateLongBalls": 52,
+      "totalLongBalls": 71,
+      "accurateChippedPasses": 44,
+      "totalChippedPasses": 71,
+      "touches": 1641,
+      "touchesInOppBox": 27,
+      "successfulDribbles": 14,
+      "totalContest": 25,
+      "tackles": 26,
+      "tacklesWon": 13,
+      "interceptions": 10,
+      "ballRecovery": 126,
+      "clearances": 12,
+      "outfielderBlocks": 1,
+      "blockedShots": 5,
+      "defensiveContributions": 49,
+      "possessionWonAttThird": 13,
+      "groundDuelsWon": 58,
+      "aerialDuelsWon": 1,
+      "aerialLost": 2,
+      "totalDuelsWon": 59,
+      "duelLost": 57,
+      "dribbledPast": 20,
+      "possessionLost": 180,
+      "dispossessed": 21,
+      "fouls": 3,
+      "wasFouled": 18,
+      "yellowCards": 1,
+      "redCards": 0,
+      "errorLeadToShot": 4,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 2,
+      "penaltyGoals": 0,
+      "kilometersCovered": 195.2551,
+      "numberOfSprints": 142,
+      "metersCoveredHighSpeedRunning": 9986.76,
+      "metersCoveredSprinting": 2295.46
+     },
+     "per90": {
+      "goals": 0.06,
+      "assists": 0.3,
+      "expectedGoals": 0.07,
+      "expectedAssists": 0.25,
+      "totalShots": 0.97,
+      "shotsOnTarget": 0.12,
+      "keyPasses": 2.74,
+      "bigChancesCreated": 0.43,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 78.13,
+      "totalPasses": 85.31,
+      "accurateOwnHalfPasses": 27.22,
+      "totalOwnHalfPasses": 28.56,
+      "accurateOppositionHalfPasses": 50.91,
+      "totalOppositionHalfPasses": 56.75,
+      "accurateFinalThirdPasses": 22.9,
+      "accurateLongBalls": 3.17,
+      "totalLongBalls": 4.32,
+      "accurateChippedPasses": 2.68,
+      "totalChippedPasses": 4.32,
+      "touches": 99.93,
+      "touchesInOppBox": 1.64,
+      "successfulDribbles": 0.85,
+      "totalContest": 1.52,
+      "tackles": 1.58,
+      "tacklesWon": 0.79,
+      "interceptions": 0.61,
+      "ballRecovery": 7.67,
+      "clearances": 0.73,
+      "outfielderBlocks": 0.06,
+      "blockedShots": 0.3,
+      "defensiveContributions": 2.98,
+      "possessionWonAttThird": 0.79,
+      "groundDuelsWon": 3.53,
+      "aerialDuelsWon": 0.06,
+      "aerialLost": 0.12,
+      "totalDuelsWon": 3.59,
+      "duelLost": 3.47,
+      "dribbledPast": 1.22,
+      "possessionLost": 10.96,
+      "dispossessed": 1.28,
+      "fouls": 0.18,
+      "wasFouled": 1.1,
+      "yellowCards": 0.06,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.24,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.12,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 11.89,
+      "numberOfSprints": 8.65,
+      "metersCoveredHighSpeedRunning": 608.12,
+      "metersCoveredSprinting": 139.78
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 91.6,
+      "ownHalfPassAcc_pct": 95.3,
+      "oppHalfPassAcc_pct": 89.7,
+      "oppHalfShareOfPasses_pct": 66.5,
+      "finalThirdShareOfAccuratePasses_pct": 29.3,
+      "longBallShareOfPasses_pct": 5.1,
+      "longBallAcc_pct": 73.2,
+      "possessionLostPer100Touches": 11.0,
+      "aerialDuels_total": 3,
+      "tacklesPlusInterceptions_per90": 2.19
+     }
+    },
+    "LaLiga 25/26": {
+     "source": "careerStatistics-offset1.json",
+     "minutes": 2107,
+     "appearances": 29,
+     "starts": 23,
+     "totals": {
+      "goals": 2,
+      "assists": 9,
+      "expectedGoals": 1.5746,
+      "expectedAssists": 5.39188167,
+      "totalShots": 21,
+      "shotsOnTarget": 10,
+      "keyPasses": 64,
+      "bigChancesCreated": 8,
+      "bigChancesMissed": 4,
+      "accuratePasses": 1882,
+      "totalPasses": 2055,
+      "accurateOwnHalfPasses": 603,
+      "totalOwnHalfPasses": 643,
+      "accurateOppositionHalfPasses": 1279,
+      "totalOppositionHalfPasses": 1412,
+      "accurateFinalThirdPasses": 664,
+      "accurateLongBalls": 94,
+      "totalLongBalls": 137,
+      "accurateChippedPasses": 88,
+      "totalChippedPasses": 140,
+      "touches": 2463,
+      "touchesInOppBox": 37,
+      "successfulDribbles": 38,
+      "totalContest": 56,
+      "tackles": 50,
+      "tacklesWon": 29,
+      "interceptions": 24,
+      "ballRecovery": 163,
+      "clearances": 23,
+      "outfielderBlocks": 2,
+      "defensiveContributions": 99,
+      "possessionWonAttThird": 18,
+      "groundDuelsWon": 131,
+      "aerialDuelsWon": 10,
+      "aerialLost": 2,
+      "totalDuelsWon": 141,
+      "duelLost": 90,
+      "dribbledPast": 32,
+      "possessionLost": 267,
+      "dispossessed": 29,
+      "fouls": 9,
+      "wasFouled": 43,
+      "yellowCards": 0,
+      "redCards": 1,
+      "errorLeadToShot": 1,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 0,
+      "penaltyGoals": 0,
+      "kilometersCovered": 246.34,
+      "numberOfSprints": 280,
+      "metersCoveredHighSpeedRunning": 14212.44,
+      "metersCoveredSprinting": 3617.9
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 91.58,
+      "accurateLongBallsPercentage": 68.61,
+      "groundDuelsWonPercentage": 59.82,
+      "aerialDuelsWonPercentage": 83.33,
+      "totalDuelsWonPercentage": 61.04,
+      "tacklesWonPercentage": 58,
+      "successfulDribblesPercentage": 67.86,
+      "rating": 7.56,
+      "topSpeed": 33.03,
+      "kilometersCoveredPer90": 11.47,
+      "numberOfSprintsPer90": 12.95
+     },
+     "per90": {
+      "goals": 0.09,
+      "assists": 0.38,
+      "expectedGoals": 0.07,
+      "expectedAssists": 0.23,
+      "totalShots": 0.9,
+      "shotsOnTarget": 0.43,
+      "keyPasses": 2.73,
+      "bigChancesCreated": 0.34,
+      "bigChancesMissed": 0.17,
+      "accuratePasses": 80.39,
+      "totalPasses": 87.78,
+      "accurateOwnHalfPasses": 25.76,
+      "totalOwnHalfPasses": 27.47,
+      "accurateOppositionHalfPasses": 54.63,
+      "totalOppositionHalfPasses": 60.31,
+      "accurateFinalThirdPasses": 28.36,
+      "accurateLongBalls": 4.02,
+      "totalLongBalls": 5.85,
+      "accurateChippedPasses": 3.76,
+      "totalChippedPasses": 5.98,
+      "touches": 105.21,
+      "touchesInOppBox": 1.58,
+      "successfulDribbles": 1.62,
+      "totalContest": 2.39,
+      "tackles": 2.14,
+      "tacklesWon": 1.24,
+      "interceptions": 1.03,
+      "ballRecovery": 6.96,
+      "clearances": 0.98,
+      "outfielderBlocks": 0.09,
+      "defensiveContributions": 4.23,
+      "possessionWonAttThird": 0.77,
+      "groundDuelsWon": 5.6,
+      "aerialDuelsWon": 0.43,
+      "aerialLost": 0.09,
+      "totalDuelsWon": 6.02,
+      "duelLost": 3.84,
+      "dribbledPast": 1.37,
+      "possessionLost": 11.4,
+      "dispossessed": 1.24,
+      "fouls": 0.38,
+      "wasFouled": 1.84,
+      "yellowCards": 0.0,
+      "redCards": 0.04,
+      "errorLeadToShot": 0.04,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.0,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 10.52,
+      "numberOfSprints": 11.96,
+      "metersCoveredHighSpeedRunning": 607.08,
+      "metersCoveredSprinting": 154.54
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 91.6,
+      "ownHalfPassAcc_pct": 93.8,
+      "oppHalfPassAcc_pct": 90.6,
+      "oppHalfShareOfPasses_pct": 68.7,
+      "finalThirdShareOfAccuratePasses_pct": 35.3,
+      "longBallShareOfPasses_pct": 6.7,
+      "longBallAcc_pct": 68.6,
+      "possessionLostPer100Touches": 10.8,
+      "aerialDuels_total": 12,
+      "tacklesPlusInterceptions_per90": 3.16,
+      "minutesPerAppearance": 72.7
+     }
+    },
+    "UCL 25/26": {
+     "source": "careerStatistics-offset1.json",
+     "minutes": 695,
+     "appearances": 9,
+     "starts": 9,
+     "totals": {
+      "goals": 0,
+      "assists": 2,
+      "expectedGoals": 0.1701,
+      "expectedAssists": 0.92196613,
+      "totalShots": 3,
+      "shotsOnTarget": 2,
+      "keyPasses": 12,
+      "bigChancesCreated": 1,
+      "bigChancesMissed": 0,
+      "accuratePasses": 528,
+      "totalPasses": 590,
+      "accurateOwnHalfPasses": 187,
+      "totalOwnHalfPasses": 203,
+      "accurateOppositionHalfPasses": 341,
+      "totalOppositionHalfPasses": 387,
+      "accurateFinalThirdPasses": 150,
+      "accurateLongBalls": 24,
+      "totalLongBalls": 38,
+      "accurateChippedPasses": 29,
+      "totalChippedPasses": 42,
+      "touches": 727,
+      "touchesInOppBox": 11,
+      "successfulDribbles": 7,
+      "totalContest": 15,
+      "tackles": 14,
+      "tacklesWon": 9,
+      "interceptions": 7,
+      "ballRecovery": 31,
+      "clearances": 6,
+      "outfielderBlocks": 0,
+      "defensiveContributions": 27,
+      "possessionWonAttThird": 6,
+      "groundDuelsWon": 45,
+      "aerialDuelsWon": 2,
+      "aerialLost": 4,
+      "totalDuelsWon": 47,
+      "duelLost": 27,
+      "dribbledPast": 7,
+      "possessionLost": 93,
+      "dispossessed": 7,
+      "fouls": 1,
+      "wasFouled": 24,
+      "yellowCards": 0,
+      "redCards": 0,
+      "errorLeadToShot": 1,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 0,
+      "penaltyGoals": 0,
+      "kilometersCovered": 89.5924,
+      "numberOfSprints": 55,
+      "metersCoveredHighSpeedRunning": 5302.96,
+      "metersCoveredSprinting": 1121.42
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 89.49,
+      "accurateLongBallsPercentage": 63.16,
+      "groundDuelsWonPercentage": 66.18,
+      "aerialDuelsWonPercentage": 33.33,
+      "totalDuelsWonPercentage": 63.51,
+      "tacklesWonPercentage": 64.29,
+      "successfulDribblesPercentage": 46.67,
+      "rating": 7.16,
+      "topSpeed": 32.0,
+      "kilometersCoveredPer90": 11.6,
+      "numberOfSprintsPer90": 7.12
+     },
+     "per90": {
+      "goals": 0.0,
+      "assists": 0.26,
+      "expectedGoals": 0.02,
+      "expectedAssists": 0.12,
+      "totalShots": 0.39,
+      "shotsOnTarget": 0.26,
+      "keyPasses": 1.55,
+      "bigChancesCreated": 0.13,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 68.37,
+      "totalPasses": 76.4,
+      "accurateOwnHalfPasses": 24.22,
+      "totalOwnHalfPasses": 26.29,
+      "accurateOppositionHalfPasses": 44.16,
+      "totalOppositionHalfPasses": 50.12,
+      "accurateFinalThirdPasses": 19.42,
+      "accurateLongBalls": 3.11,
+      "totalLongBalls": 4.92,
+      "accurateChippedPasses": 3.76,
+      "totalChippedPasses": 5.44,
+      "touches": 94.14,
+      "touchesInOppBox": 1.42,
+      "successfulDribbles": 0.91,
+      "totalContest": 1.94,
+      "tackles": 1.81,
+      "tacklesWon": 1.17,
+      "interceptions": 0.91,
+      "ballRecovery": 4.01,
+      "clearances": 0.78,
+      "outfielderBlocks": 0.0,
+      "defensiveContributions": 3.5,
+      "possessionWonAttThird": 0.78,
+      "groundDuelsWon": 5.83,
+      "aerialDuelsWon": 0.26,
+      "aerialLost": 0.52,
+      "totalDuelsWon": 6.09,
+      "duelLost": 3.5,
+      "dribbledPast": 0.91,
+      "possessionLost": 12.04,
+      "dispossessed": 0.91,
+      "fouls": 0.13,
+      "wasFouled": 3.11,
+      "yellowCards": 0.0,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.13,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.0,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 11.6,
+      "numberOfSprints": 7.12,
+      "metersCoveredHighSpeedRunning": 686.71,
+      "metersCoveredSprinting": 145.22
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 89.5,
+      "ownHalfPassAcc_pct": 92.1,
+      "oppHalfPassAcc_pct": 88.1,
+      "oppHalfShareOfPasses_pct": 65.6,
+      "finalThirdShareOfAccuratePasses_pct": 28.4,
+      "longBallShareOfPasses_pct": 6.4,
+      "longBallAcc_pct": 63.2,
+      "possessionLostPer100Touches": 12.8,
+      "aerialDuels_total": 6,
+      "tacklesPlusInterceptions_per90": 2.72,
+      "minutesPerAppearance": 77.2
+     }
+    }
+   },
+   "squad_injury_flag": null,
+   "match_ratings_league_2627": [
+    {
+     "date": "2026-08-23",
+     "eventId": 16416311,
+     "opponent": "Elche",
+     "home": false,
+     "rating": 6.7
+    },
+    {
+     "date": "2026-08-27",
+     "eventId": 16421059,
+     "opponent": "Athletic Club",
+     "home": true,
+     "rating": 8
+    },
+    {
+     "date": "2026-08-31",
+     "eventId": 16416295,
+     "opponent": "Rayo Vallecano",
+     "home": true,
+     "rating": 6.7
+    },
+    {
+     "date": "2026-09-06",
+     "eventId": 16416325,
+     "opponent": "Valencia",
+     "home": false,
+     "rating": 8.2
+    },
+    {
+     "date": "2026-09-13",
+     "eventId": 16416329,
+     "opponent": "Levante UD",
+     "home": false,
+     "rating": 6.9
+    },
+    {
+     "date": "2026-09-16",
+     "eventId": 16416346,
+     "opponent": "Real Racing Club",
+     "home": true,
+     "rating": 7.1
+    },
+    {
+     "date": "2026-09-19",
+     "eventId": 16416349,
+     "opponent": "Sevilla",
+     "home": false,
+     "rating": 6.7
+    },
+    {
+     "date": "2026-10-10",
+     "eventId": 16421060,
+     "opponent": "Getafe",
+     "home": true,
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-17",
+     "eventId": 16421068,
+     "opponent": "Real Betis",
+     "home": false,
+     "rating": 7.3
+    },
+    {
+     "date": "2026-10-25",
+     "eventId": 16421080,
+     "opponent": "Real Madrid",
+     "home": true,
+     "rating": 6.9
+    },
+    {
+     "date": "2026-10-31",
+     "eventId": 16421091,
+     "opponent": "Deportivo Alavés",
+     "home": true,
+     "rating": 7.2
+    },
+    {
+     "date": "2026-11-08",
+     "eventId": 16421101,
+     "opponent": "Atlético Madrid",
+     "home": false,
+     "rating": 7.4
+    },
+    {
+     "date": "2026-11-22",
+     "eventId": 16421113,
+     "opponent": "Villarreal",
+     "home": true,
+     "rating": 7.8
+    },
+    {
+     "date": "2026-11-29",
+     "eventId": 16421123,
+     "opponent": "Deportivo de A Coruña",
+     "home": false,
+     "rating": 8.1
+    },
+    {
+     "date": "2026-12-02",
+     "eventId": 16462558,
+     "opponent": "Atlético Madrid",
+     "home": true,
+     "rating": 6.8
+    },
+    {
+     "date": "2026-12-05",
+     "eventId": 16462494,
+     "opponent": "Celta Vigo",
+     "home": true,
+     "rating": 6.5
+    },
+    {
+     "date": "2026-12-19",
+     "eventId": 16462559,
+     "opponent": "Real Sociedad",
+     "home": true,
+     "rating": 7
+    }
+   ],
+   "match_ratings_ucl_2627": [
+    {
+     "date": "2026-09-09",
+     "eventId": 16938784,
+     "opponent": "Feyenoord",
+     "home": true,
+     "rating": 7.7
+    },
+    {
+     "date": "2026-10-13",
+     "eventId": 16938979,
+     "opponent": "Galatasaray",
+     "home": false,
+     "rating": 7.2
+    },
+    {
+     "date": "2026-10-20",
+     "eventId": 16938793,
+     "opponent": "Paris Saint-Germain",
+     "home": false,
+     "rating": 6.3
+    },
+    {
+     "date": "2026-11-03",
+     "eventId": 16938783,
+     "opponent": "Aston Villa",
+     "home": true,
+     "rating": 6.7
+    },
+    {
+     "date": "2026-11-25",
+     "eventId": 16939014,
+     "opponent": "Sabah FK",
+     "home": false,
+     "rating": 7.3
+    }
+   ],
+   "career_by_competition": [
+    {
+     "season": "26/27",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 17,
+     "starts": 13,
+     "minutes": 1168,
+     "goals": 1,
+     "assists": 4,
+     "rating": 7.2
+    },
+    {
+     "season": "26/27",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 5,
+     "starts": 5,
+     "minutes": 310,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.04
+    },
+    {
+     "season": "26/27",
+     "team": "Spain",
+     "competition": "UEFA Nations League",
+     "apps": 6,
+     "starts": 2,
+     "minutes": 266,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.2
+    },
+    {
+     "season": "2026",
+     "team": "Spain",
+     "competition": "FIFA World Cup",
+     "apps": 8,
+     "starts": 5,
+     "minutes": 499,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.23
+    },
+    {
+     "season": "2026",
+     "team": "Spain",
+     "competition": "International Friendly Games",
+     "apps": 3,
+     "starts": 2,
+     "minutes": 151,
+     "goals": 1,
+     "assists": 0,
+     "rating": 7.2
+    },
+    {
+     "season": "25/26",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 29,
+     "starts": 23,
+     "minutes": 2107,
+     "goals": 2,
+     "assists": 9,
+     "rating": 7.56
+    },
+    {
+     "season": "25/26",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 9,
+     "starts": 9,
+     "minutes": 695,
+     "goals": 0,
+     "assists": 2,
+     "rating": 7.16
+    },
+    {
+     "season": "25/26",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 3,
+     "starts": 1,
+     "minutes": 127,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.57
+    },
+    {
+     "season": "25/26",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 162,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.2
+    },
+    {
+     "season": "25/26",
+     "team": "Spain",
+     "competition": "World Cup Qual. UEFA",
+     "apps": 4,
+     "starts": 4,
+     "minutes": 301,
+     "goals": 2,
+     "assists": 0,
+     "rating": 8.43
+    },
+    {
+     "season": "24/25",
+     "team": "Spain",
+     "competition": "UEFA Nations League",
+     "apps": 10,
+     "starts": 6,
+     "minutes": 459,
+     "goals": 1,
+     "assists": 2,
+     "rating": 7.04
+    },
+    {
+     "season": "24/25",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 37,
+     "starts": 35,
+     "minutes": 2892,
+     "goals": 4,
+     "assists": 5,
+     "rating": 7.59
+    },
+    {
+     "season": "24/25",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 14,
+     "starts": 13,
+     "minutes": 1117,
+     "goals": 0,
+     "assists": 2,
+     "rating": 7.43
+    },
+    {
+     "season": "24/25",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 455,
+     "goals": 2,
+     "assists": 1,
+     "rating": 7.67
+    },
+    {
+     "season": "24/25",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 180,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.2
+    },
+    {
+     "season": "2024",
+     "team": "Spain",
+     "competition": "EURO",
+     "apps": 4,
+     "starts": 4,
+     "minutes": 190,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.02
+    },
+    {
+     "season": "2024",
+     "team": "Spain",
+     "competition": "International Friendly Games",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 123,
+     "goals": 2,
+     "assists": 0,
+     "rating": 7.75
+    },
+    {
+     "season": "23/24",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 24,
+     "starts": 16,
+     "minutes": 1487,
+     "goals": 4,
+     "assists": 2,
+     "rating": 7.22
+    },
+    {
+     "season": "23/24",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 6,
+     "starts": 3,
+     "minutes": 327,
+     "goals": 0,
+     "assists": 3,
+     "rating": 7.13
+    },
+    {
+     "season": "23/24",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 2,
+     "starts": 1,
+     "minutes": 128,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.7
+    },
+    {
+     "season": "23/24",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 2,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.85
+    },
+    {
+     "season": "22/23",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 26,
+     "starts": 22,
+     "minutes": 1981,
+     "goals": 6,
+     "assists": 1,
+     "rating": 7.28
+    },
+    {
+     "season": "22/23",
+     "team": "FC Barcelona",
+     "competition": "UEFA Europa League",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 41,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.6
+    },
+    {
+     "season": "22/23",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 77,
+     "goals": 0,
+     "assists": null,
+     "rating": 6.6
+    },
+    {
+     "season": "22/23",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 209,
+     "goals": 1,
+     "assists": 0,
+     "rating": 7.25
+    },
+    {
+     "season": "2022",
+     "team": "Spain",
+     "competition": "FIFA World Cup",
+     "apps": 4,
+     "starts": 4,
+     "minutes": 357,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.53
+    },
+    {
+     "season": "22/23",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 5,
+     "starts": 5,
+     "minutes": 404,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.92
+    },
+    {
+     "season": "22/23",
+     "team": "Spain",
+     "competition": "UEFA Nations League",
+     "apps": 2,
+     "starts": 1,
+     "minutes": 100,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.55
+    },
+    {
+     "season": "21/22",
+     "team": "FC Barcelona",
+     "competition": "UEFA Europa League",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 480,
+     "goals": 1,
+     "assists": 0,
+     "rating": 7.13
+    },
+    {
+     "season": "21/22",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 12,
+     "starts": 10,
+     "minutes": 888,
+     "goals": 3,
+     "assists": 1,
+     "rating": 7.23
+    },
+    {
+     "season": "21/22",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 105,
+     "goals": 1,
+     "assists": null,
+     "rating": 7.8
+    },
+    {
+     "season": "21/22",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 1,
+     "starts": 0,
+     "minutes": 75,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.9
+    },
+    {
+     "season": "21/22",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 158,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.85
+    },
+    {
+     "season": "2021",
+     "team": "Spain U23",
+     "competition": "Olympic Games",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 559,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.95
+    },
+    {
+     "season": "2021",
+     "team": "Spain",
+     "competition": "EURO",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 629,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.18
+    },
+    {
+     "season": "2021",
+     "team": "Spain",
+     "competition": "International Friendly Games",
+     "apps": 1,
+     "starts": 0,
+     "minutes": 28,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "season": "20/21",
+     "team": "FC Barcelona",
+     "competition": "LaLiga",
+     "apps": 37,
+     "starts": 28,
+     "minutes": 2428,
+     "goals": 3,
+     "assists": 3,
+     "rating": 6.89
+    },
+    {
+     "season": "20/21",
+     "team": "FC Barcelona",
+     "competition": "Copa del Rey",
+     "apps": 6,
+     "starts": 4,
+     "minutes": 428,
+     "goals": 0,
+     "assists": 2,
+     "rating": 7.05
+    },
+    {
+     "season": "21/22",
+     "team": "Spain",
+     "competition": "World Cup Qual. UEFA",
+     "apps": 3,
+     "starts": 2,
+     "minutes": 185,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.17
+    },
+    {
+     "season": "20/21",
+     "team": "FC Barcelona",
+     "competition": "UEFA Champions League",
+     "apps": 7,
+     "starts": 6,
+     "minutes": 495,
+     "goals": 1,
+     "assists": 1,
+     "rating": 6.84
+    },
+    {
+     "season": "20/21",
+     "team": "FC Barcelona",
+     "competition": "Supercopa de España",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 178,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.95
+    },
+    {
+     "season": "19/20",
+     "team": "UD Las Palmas",
+     "competition": "LaLiga 2",
+     "apps": 36,
+     "starts": 34,
+     "minutes": 2833,
+     "goals": 4,
+     "assists": 6,
+     "rating": 6.92
+    }
+   ],
+   "club_2627_all_competitions": {
+    "minutes": 1478,
+    "apps": 22,
+    "starts": 18,
+    "competitions": [
+     "LaLiga",
+     "UEFA Champions League"
+    ]
+   },
+   "heatmap_league_2627_zones": {
+    "source": "pedri-lastmatches-heatmap.json",
+    "matches": 17,
+    "weighted_points": 1490,
+    "own_third_pct (x<33.3)": 15.0,
+    "middle_third_pct": 61.4,
+    "final_third_pct (x>=66.7)": 23.6,
+    "opposition_half_pct (x>=50)": 62.8,
+    "central_lane_pct (33.3<=y<=66.7)": 43.8,
+    "right_lane_pct (y<33.3)": 22.5,
+    "left_lane_pct (y>66.7)": 33.7,
+    "mean_x": 53.3,
+    "mean_y": 54.3
+   },
+   "heatmap_ucl_2627_zones": null,
+   "team_pass_share_league": {
+    "team_passes_per_match": 707.2,
+    "player_passes_per90": 87.5,
+    "share_pct": 12.4,
+    "matches": 18,
+    "note": "team total = sum of the current squad rows; passes by players who have left are missing"
+   }
+  },
+  "Vitinha": {
+   "identity": {
+    "id": 902029,
+    "name": "Vitinha",
+    "team": "Paris Saint-Germain",
+    "teamId": 1644,
+    "positions": [
+     "MC"
+    ],
+    "positionNames": [
+     "Central midfielder"
+    ],
+    "jerseyNumber": "17",
+    "height": 172,
+    "preferredFoot": "Right",
+    "dateOfBirth": "2000-02-13",
+    "age": 26,
+    "nationality": "Portugal",
+    "contractUntil": "2029-06-30",
+    "marketValue": 130000000,
+    "marketValueCurrency": "EUR",
+    "strengths": [
+     "Long balls",
+     "High pressing",
+     "Playmaking"
+    ],
+    "weaknesses": null,
+    "url": "https://www.sofascore.com/football/player/vitinha/902029"
+   },
+   "attributes": {
+    "playerAttributeOverviews": [
+     {
+      "id": 74831,
+      "attacking": 62,
+      "technical": 71,
+      "tactical": 71,
+      "defending": 48,
+      "creativity": 74,
+      "position": "M",
+      "yearShift": 0
+     },
+     {
+      "id": 91968,
+      "attacking": 64,
+      "technical": 74,
+      "tactical": 71,
+      "defending": 51,
+      "creativity": 74,
+      "position": "M",
+      "yearShift": 1
+     },
+     {
+      "id": 112150,
+      "attacking": 61,
+      "technical": 73,
+      "tactical": 65,
+      "defending": 50,
+      "creativity": 71,
+      "position": "M",
+      "yearShift": 2
+     },
+     {
+      "id": 151844,
+      "attacking": 58,
+      "technical": 65,
+      "tactical": 47,
+      "defending": 42,
+      "creativity": 65,
+      "position": "M",
+      "yearShift": 3
+     }
+    ],
+    "averageAttributeOverviews": [
+     {
+      "id": 19811,
+      "attacking": 52,
+      "technical": 55,
+      "tactical": 39,
+      "defending": 41,
+      "creativity": 50,
+      "position": "M",
+      "yearShift": 0
+     }
+    ],
+    "sportSlug": "football"
+   },
+   "characteristics": {
+    "positive": [
+     {
+      "type": 13,
+      "rank": 66
+     },
+     {
+      "type": 26,
+      "rank": 1488
+     },
+     {
+      "type": 7,
+      "rank": 143
+     }
+    ],
+    "negative": [],
+    "positions": [
+     "MC"
+    ]
+   },
+   "seasons": {
+    "Ligue 1 26/27": {
+     "source": "vitinha-ligue1-2627-full.json",
+     "minutes": 905,
+     "appearances": 12,
+     "starts": 10,
+     "totals": {
+      "goals": 2,
+      "assists": 1,
+      "expectedGoals": 1.5365,
+      "expectedAssists": 2.2957766,
+      "totalShots": 21,
+      "shotsOnTarget": 8,
+      "keyPasses": 19,
+      "bigChancesCreated": 4,
+      "bigChancesMissed": 0,
+      "accuratePasses": 1119,
+      "totalPasses": 1204,
+      "accurateOwnHalfPasses": 453,
+      "totalOwnHalfPasses": 465,
+      "accurateOppositionHalfPasses": 666,
+      "totalOppositionHalfPasses": 739,
+      "accurateFinalThirdPasses": 294,
+      "accurateLongBalls": 96,
+      "totalLongBalls": 126,
+      "accurateChippedPasses": 87,
+      "totalChippedPasses": 121,
+      "touches": 1302,
+      "touchesInOppBox": 11,
+      "successfulDribbles": 5,
+      "totalContest": 7,
+      "tackles": 9,
+      "tacklesWon": 8,
+      "interceptions": 12,
+      "ballRecovery": 57,
+      "clearances": 11,
+      "outfielderBlocks": 1,
+      "blockedShots": 6,
+      "defensiveContributions": 33,
+      "possessionWonAttThird": 6,
+      "groundDuelsWon": 17,
+      "aerialDuelsWon": 1,
+      "aerialLost": 1,
+      "totalDuelsWon": 18,
+      "duelLost": 18,
+      "dribbledPast": 5,
+      "possessionLost": 107,
+      "dispossessed": 5,
+      "fouls": 6,
+      "wasFouled": 3,
+      "yellowCards": 2,
+      "redCards": 0,
+      "errorLeadToShot": 0,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 1,
+      "penaltyGoals": 1,
+      "kilometersCovered": 114.38,
+      "numberOfSprints": 96,
+      "metersCoveredHighSpeedRunning": 4808.22,
+      "metersCoveredSprinting": 1243.55
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 92.94,
+      "accurateLongBallsPercentage": 76.19,
+      "groundDuelsWonPercentage": 50,
+      "aerialDuelsWonPercentage": 50,
+      "totalDuelsWonPercentage": 50,
+      "tacklesWonPercentage": 88.89,
+      "successfulDribblesPercentage": 71.43,
+      "rating": 7.7,
+      "topSpeed": 31.75,
+      "kilometersCoveredPer90": 11.37,
+      "numberOfSprintsPer90": 9.55
+     },
+     "per90": {
+      "goals": 0.2,
+      "assists": 0.1,
+      "expectedGoals": 0.15,
+      "expectedAssists": 0.23,
+      "totalShots": 2.09,
+      "shotsOnTarget": 0.8,
+      "keyPasses": 1.89,
+      "bigChancesCreated": 0.4,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 111.28,
+      "totalPasses": 119.73,
+      "accurateOwnHalfPasses": 45.05,
+      "totalOwnHalfPasses": 46.24,
+      "accurateOppositionHalfPasses": 66.23,
+      "totalOppositionHalfPasses": 73.49,
+      "accurateFinalThirdPasses": 29.24,
+      "accurateLongBalls": 9.55,
+      "totalLongBalls": 12.53,
+      "accurateChippedPasses": 8.65,
+      "totalChippedPasses": 12.03,
+      "touches": 129.48,
+      "touchesInOppBox": 1.09,
+      "successfulDribbles": 0.5,
+      "totalContest": 0.7,
+      "tackles": 0.9,
+      "tacklesWon": 0.8,
+      "interceptions": 1.19,
+      "ballRecovery": 5.67,
+      "clearances": 1.09,
+      "outfielderBlocks": 0.1,
+      "blockedShots": 0.6,
+      "defensiveContributions": 3.28,
+      "possessionWonAttThird": 0.6,
+      "groundDuelsWon": 1.69,
+      "aerialDuelsWon": 0.1,
+      "aerialLost": 0.1,
+      "totalDuelsWon": 1.79,
+      "duelLost": 1.79,
+      "dribbledPast": 0.5,
+      "possessionLost": 10.64,
+      "dispossessed": 0.5,
+      "fouls": 0.6,
+      "wasFouled": 0.3,
+      "yellowCards": 0.2,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.0,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.1,
+      "penaltyGoals": 0.1,
+      "kilometersCovered": 11.37,
+      "numberOfSprints": 9.55,
+      "metersCoveredHighSpeedRunning": 478.17,
+      "metersCoveredSprinting": 123.67
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 92.9,
+      "ownHalfPassAcc_pct": 97.4,
+      "oppHalfPassAcc_pct": 90.1,
+      "oppHalfShareOfPasses_pct": 61.4,
+      "finalThirdShareOfAccuratePasses_pct": 26.3,
+      "longBallShareOfPasses_pct": 10.5,
+      "longBallAcc_pct": 76.2,
+      "possessionLostPer100Touches": 8.2,
+      "aerialDuels_total": 2,
+      "tacklesPlusInterceptions_per90": 2.09,
+      "minutesPerAppearance": 75.4
+     },
+     "seasonRatingBreakdown": {
+      "shotValue": 0.04,
+      "passValue": 0.41,
+      "dribbleValue": 0.3,
+      "defensiveValue": 0.1
+     },
+     "splits": {
+      "home": {
+       "minutes": 457,
+       "apps": 6,
+       "rating": 7.73,
+       "accuratePassesPercentage": 93.0
+      },
+      "away": {
+       "minutes": 448,
+       "apps": 6,
+       "rating": 7.67,
+       "accuratePassesPercentage": 92.8
+      }
+     }
+    },
+    "UCL 26/27": {
+     "source": "vitinha-ucl2627-full.json",
+     "minutes": 524,
+     "appearances": 6,
+     "starts": 6,
+     "totals": {
+      "goals": 2,
+      "assists": 2,
+      "expectedGoals": 0.451,
+      "expectedAssists": 0.929749,
+      "totalShots": 10,
+      "shotsOnTarget": 4,
+      "keyPasses": 9,
+      "bigChancesCreated": 2,
+      "bigChancesMissed": 0,
+      "accuratePasses": 482,
+      "totalPasses": 535,
+      "accurateOwnHalfPasses": 230,
+      "totalOwnHalfPasses": 247,
+      "accurateOppositionHalfPasses": 252,
+      "totalOppositionHalfPasses": 288,
+      "accurateFinalThirdPasses": 105,
+      "accurateLongBalls": 44,
+      "totalLongBalls": 59,
+      "accurateChippedPasses": 39,
+      "totalChippedPasses": 54,
+      "touches": 604,
+      "touchesInOppBox": 6,
+      "successfulDribbles": 4,
+      "totalContest": 7,
+      "tackles": 5,
+      "tacklesWon": 4,
+      "interceptions": 7,
+      "ballRecovery": 38,
+      "clearances": 6,
+      "outfielderBlocks": 2,
+      "blockedShots": 3,
+      "defensiveContributions": 20,
+      "possessionWonAttThird": 4,
+      "groundDuelsWon": 10,
+      "aerialDuelsWon": 1,
+      "aerialLost": 0,
+      "totalDuelsWon": 11,
+      "duelLost": 12,
+      "dribbledPast": 5,
+      "possessionLost": 74,
+      "dispossessed": 3,
+      "fouls": 2,
+      "wasFouled": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "errorLeadToShot": 1,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 0,
+      "penaltyGoals": 0,
+      "kilometersCovered": 71.33726,
+      "numberOfSprints": 69,
+      "metersCoveredHighSpeedRunning": 4545.19,
+      "metersCoveredSprinting": 1379.2
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 90.09,
+      "accurateLongBallsPercentage": 74.58,
+      "groundDuelsWonPercentage": 45.45,
+      "aerialDuelsWonPercentage": 100,
+      "totalDuelsWonPercentage": 47.83,
+      "tacklesWonPercentage": 80,
+      "successfulDribblesPercentage": 57.14,
+      "rating": 7.78,
+      "topSpeed": 32.33,
+      "kilometersCoveredPer90": 12.25,
+      "numberOfSprintsPer90": 11.85
+     },
+     "per90": {
+      "goals": 0.34,
+      "assists": 0.34,
+      "expectedGoals": 0.08,
+      "expectedAssists": 0.16,
+      "totalShots": 1.72,
+      "shotsOnTarget": 0.69,
+      "keyPasses": 1.55,
+      "bigChancesCreated": 0.34,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 82.79,
+      "totalPasses": 91.89,
+      "accurateOwnHalfPasses": 39.5,
+      "totalOwnHalfPasses": 42.42,
+      "accurateOppositionHalfPasses": 43.28,
+      "totalOppositionHalfPasses": 49.47,
+      "accurateFinalThirdPasses": 18.03,
+      "accurateLongBalls": 7.56,
+      "totalLongBalls": 10.13,
+      "accurateChippedPasses": 6.7,
+      "totalChippedPasses": 9.27,
+      "touches": 103.74,
+      "touchesInOppBox": 1.03,
+      "successfulDribbles": 0.69,
+      "totalContest": 1.2,
+      "tackles": 0.86,
+      "tacklesWon": 0.69,
+      "interceptions": 1.2,
+      "ballRecovery": 6.53,
+      "clearances": 1.03,
+      "outfielderBlocks": 0.34,
+      "blockedShots": 0.52,
+      "defensiveContributions": 3.44,
+      "possessionWonAttThird": 0.69,
+      "groundDuelsWon": 1.72,
+      "aerialDuelsWon": 0.17,
+      "aerialLost": 0.0,
+      "totalDuelsWon": 1.89,
+      "duelLost": 2.06,
+      "dribbledPast": 0.86,
+      "possessionLost": 12.71,
+      "dispossessed": 0.52,
+      "fouls": 0.34,
+      "wasFouled": 0.17,
+      "yellowCards": 0.17,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.17,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.0,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 12.25,
+      "numberOfSprints": 11.85,
+      "metersCoveredHighSpeedRunning": 780.66,
+      "metersCoveredSprinting": 236.89
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 90.1,
+      "ownHalfPassAcc_pct": 93.1,
+      "oppHalfPassAcc_pct": 87.5,
+      "oppHalfShareOfPasses_pct": 53.8,
+      "finalThirdShareOfAccuratePasses_pct": 21.8,
+      "longBallShareOfPasses_pct": 11.0,
+      "longBallAcc_pct": 74.6,
+      "possessionLostPer100Touches": 12.3,
+      "aerialDuels_total": 1,
+      "tacklesPlusInterceptions_per90": 2.06,
+      "minutesPerAppearance": 87.3
+     },
+     "seasonRatingBreakdown": {
+      "shotValue": 0.1,
+      "passValue": 0.4,
+      "dribbleValue": 0.29,
+      "defensiveValue": -0.03
+     },
+     "splits": {
+      "home": {
+       "minutes": 270,
+       "apps": 3,
+       "rating": 7.7,
+       "accuratePassesPercentage": 90.9
+      },
+      "away": {
+       "minutes": 254,
+       "apps": 3,
+       "rating": 7.87,
+       "accuratePassesPercentage": 89.2
+      }
+     }
+    },
+    "Combined league+UCL 26/27": {
+     "minutes": 1429,
+     "appearances": 18,
+     "starts": 16,
+     "totals": {
+      "goals": 4,
+      "assists": 3,
+      "expectedGoals": 1.9875,
+      "expectedAssists": 3.2255,
+      "totalShots": 31,
+      "shotsOnTarget": 12,
+      "keyPasses": 28,
+      "bigChancesCreated": 6,
+      "bigChancesMissed": 0,
+      "accuratePasses": 1601,
+      "totalPasses": 1739,
+      "accurateOwnHalfPasses": 683,
+      "totalOwnHalfPasses": 712,
+      "accurateOppositionHalfPasses": 918,
+      "totalOppositionHalfPasses": 1027,
+      "accurateFinalThirdPasses": 399,
+      "accurateLongBalls": 140,
+      "totalLongBalls": 185,
+      "accurateChippedPasses": 126,
+      "totalChippedPasses": 175,
+      "touches": 1906,
+      "touchesInOppBox": 17,
+      "successfulDribbles": 9,
+      "totalContest": 14,
+      "tackles": 14,
+      "tacklesWon": 12,
+      "interceptions": 19,
+      "ballRecovery": 95,
+      "clearances": 17,
+      "outfielderBlocks": 3,
+      "blockedShots": 9,
+      "defensiveContributions": 53,
+      "possessionWonAttThird": 10,
+      "groundDuelsWon": 27,
+      "aerialDuelsWon": 2,
+      "aerialLost": 1,
+      "totalDuelsWon": 29,
+      "duelLost": 30,
+      "dribbledPast": 10,
+      "possessionLost": 181,
+      "dispossessed": 8,
+      "fouls": 8,
+      "wasFouled": 4,
+      "yellowCards": 3,
+      "redCards": 0,
+      "errorLeadToShot": 1,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 1,
+      "penaltyGoals": 1,
+      "kilometersCovered": 185.7173,
+      "numberOfSprints": 165,
+      "metersCoveredHighSpeedRunning": 9353.41,
+      "metersCoveredSprinting": 2622.75
+     },
+     "per90": {
+      "goals": 0.25,
+      "assists": 0.19,
+      "expectedGoals": 0.13,
+      "expectedAssists": 0.2,
+      "totalShots": 1.95,
+      "shotsOnTarget": 0.76,
+      "keyPasses": 1.76,
+      "bigChancesCreated": 0.38,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 100.83,
+      "totalPasses": 109.52,
+      "accurateOwnHalfPasses": 43.02,
+      "totalOwnHalfPasses": 44.84,
+      "accurateOppositionHalfPasses": 57.82,
+      "totalOppositionHalfPasses": 64.68,
+      "accurateFinalThirdPasses": 25.13,
+      "accurateLongBalls": 8.82,
+      "totalLongBalls": 11.65,
+      "accurateChippedPasses": 7.94,
+      "totalChippedPasses": 11.02,
+      "touches": 120.04,
+      "touchesInOppBox": 1.07,
+      "successfulDribbles": 0.57,
+      "totalContest": 0.88,
+      "tackles": 0.88,
+      "tacklesWon": 0.76,
+      "interceptions": 1.2,
+      "ballRecovery": 5.98,
+      "clearances": 1.07,
+      "outfielderBlocks": 0.19,
+      "blockedShots": 0.57,
+      "defensiveContributions": 3.34,
+      "possessionWonAttThird": 0.63,
+      "groundDuelsWon": 1.7,
+      "aerialDuelsWon": 0.13,
+      "aerialLost": 0.06,
+      "totalDuelsWon": 1.83,
+      "duelLost": 1.89,
+      "dribbledPast": 0.63,
+      "possessionLost": 11.4,
+      "dispossessed": 0.5,
+      "fouls": 0.5,
+      "wasFouled": 0.25,
+      "yellowCards": 0.19,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.06,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.06,
+      "penaltyGoals": 0.06,
+      "kilometersCovered": 11.7,
+      "numberOfSprints": 10.39,
+      "metersCoveredHighSpeedRunning": 589.09,
+      "metersCoveredSprinting": 165.18
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 92.1,
+      "ownHalfPassAcc_pct": 95.9,
+      "oppHalfPassAcc_pct": 89.4,
+      "oppHalfShareOfPasses_pct": 59.1,
+      "finalThirdShareOfAccuratePasses_pct": 24.9,
+      "longBallShareOfPasses_pct": 10.6,
+      "longBallAcc_pct": 75.7,
+      "possessionLostPer100Touches": 9.5,
+      "aerialDuels_total": 3,
+      "tacklesPlusInterceptions_per90": 2.08
+     }
+    },
+    "Ligue 1 25/26": {
+     "source": "vitinha-careerStatistics.json",
+     "minutes": 2121,
+     "appearances": 29,
+     "starts": 24,
+     "totals": {
+      "goals": 1,
+      "assists": 7,
+      "expectedGoals": 1.0551,
+      "expectedAssists": 3.74379735,
+      "totalShots": 34,
+      "shotsOnTarget": 10,
+      "keyPasses": 34,
+      "bigChancesCreated": 8,
+      "bigChancesMissed": 0,
+      "accuratePasses": 2572,
+      "totalPasses": 2743,
+      "accurateOwnHalfPasses": 1075,
+      "totalOwnHalfPasses": 1109,
+      "accurateOppositionHalfPasses": 1497,
+      "totalOppositionHalfPasses": 1634,
+      "accurateFinalThirdPasses": 629,
+      "accurateLongBalls": 174,
+      "totalLongBalls": 231,
+      "accurateChippedPasses": 135,
+      "totalChippedPasses": 197,
+      "touches": 2997,
+      "touchesInOppBox": 8,
+      "successfulDribbles": 13,
+      "totalContest": 18,
+      "tackles": 24,
+      "tacklesWon": 18,
+      "interceptions": 27,
+      "ballRecovery": 137,
+      "clearances": 22,
+      "outfielderBlocks": 5,
+      "defensiveContributions": 78,
+      "possessionWonAttThird": 17,
+      "groundDuelsWon": 58,
+      "aerialDuelsWon": 4,
+      "aerialLost": 3,
+      "totalDuelsWon": 62,
+      "duelLost": 43,
+      "dribbledPast": 14,
+      "possessionLost": 227,
+      "dispossessed": 10,
+      "fouls": 14,
+      "wasFouled": 21,
+      "yellowCards": 2,
+      "redCards": 0,
+      "errorLeadToShot": 2,
+      "errorLeadToGoal": 0,
+      "cornersTaken": 2,
+      "penaltyGoals": 0,
+      "kilometersCovered": 268.8,
+      "numberOfSprints": 347,
+      "metersCoveredHighSpeedRunning": 15336.46,
+      "metersCoveredSprinting": 4369.44
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 93.77,
+      "accurateLongBallsPercentage": 75.32,
+      "groundDuelsWonPercentage": 59.18,
+      "aerialDuelsWonPercentage": 57.14,
+      "totalDuelsWonPercentage": 59.05,
+      "tacklesWonPercentage": 75,
+      "successfulDribblesPercentage": 72.22,
+      "rating": 7.58,
+      "topSpeed": 32.98,
+      "kilometersCoveredPer90": 11.54,
+      "numberOfSprintsPer90": 14.87
+     },
+     "per90": {
+      "goals": 0.04,
+      "assists": 0.3,
+      "expectedGoals": 0.04,
+      "expectedAssists": 0.16,
+      "totalShots": 1.44,
+      "shotsOnTarget": 0.42,
+      "keyPasses": 1.44,
+      "bigChancesCreated": 0.34,
+      "bigChancesMissed": 0.0,
+      "accuratePasses": 109.14,
+      "totalPasses": 116.39,
+      "accurateOwnHalfPasses": 45.62,
+      "totalOwnHalfPasses": 47.06,
+      "accurateOppositionHalfPasses": 63.52,
+      "totalOppositionHalfPasses": 69.34,
+      "accurateFinalThirdPasses": 26.69,
+      "accurateLongBalls": 7.38,
+      "totalLongBalls": 9.8,
+      "accurateChippedPasses": 5.73,
+      "totalChippedPasses": 8.36,
+      "touches": 127.17,
+      "touchesInOppBox": 0.34,
+      "successfulDribbles": 0.55,
+      "totalContest": 0.76,
+      "tackles": 1.02,
+      "tacklesWon": 0.76,
+      "interceptions": 1.15,
+      "ballRecovery": 5.81,
+      "clearances": 0.93,
+      "outfielderBlocks": 0.21,
+      "defensiveContributions": 3.31,
+      "possessionWonAttThird": 0.72,
+      "groundDuelsWon": 2.46,
+      "aerialDuelsWon": 0.17,
+      "aerialLost": 0.13,
+      "totalDuelsWon": 2.63,
+      "duelLost": 1.82,
+      "dribbledPast": 0.59,
+      "possessionLost": 9.63,
+      "dispossessed": 0.42,
+      "fouls": 0.59,
+      "wasFouled": 0.89,
+      "yellowCards": 0.08,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.08,
+      "errorLeadToGoal": 0.0,
+      "cornersTaken": 0.08,
+      "penaltyGoals": 0.0,
+      "kilometersCovered": 11.41,
+      "numberOfSprints": 14.72,
+      "metersCoveredHighSpeedRunning": 650.77,
+      "metersCoveredSprinting": 185.41
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 93.8,
+      "ownHalfPassAcc_pct": 96.9,
+      "oppHalfPassAcc_pct": 91.6,
+      "oppHalfShareOfPasses_pct": 59.6,
+      "finalThirdShareOfAccuratePasses_pct": 24.5,
+      "longBallShareOfPasses_pct": 8.4,
+      "longBallAcc_pct": 75.3,
+      "possessionLostPer100Touches": 7.6,
+      "aerialDuels_total": 7,
+      "tacklesPlusInterceptions_per90": 2.16,
+      "minutesPerAppearance": 73.1
+     }
+    },
+    "UCL 25/26": {
+     "source": "vitinha-careerStatistics.json",
+     "minutes": 1544,
+     "appearances": 17,
+     "starts": 17,
+     "totals": {
+      "goals": 6,
+      "assists": 1,
+      "expectedGoals": 3.3567,
+      "expectedAssists": 2.8032332,
+      "totalShots": 43,
+      "shotsOnTarget": 14,
+      "keyPasses": 26,
+      "bigChancesCreated": 4,
+      "bigChancesMissed": 1,
+      "accuratePasses": 1589,
+      "totalPasses": 1703,
+      "accurateOwnHalfPasses": 688,
+      "totalOwnHalfPasses": 725,
+      "accurateOppositionHalfPasses": 901,
+      "totalOppositionHalfPasses": 978,
+      "accurateFinalThirdPasses": 391,
+      "accurateLongBalls": 80,
+      "totalLongBalls": 116,
+      "accurateChippedPasses": 60,
+      "totalChippedPasses": 93,
+      "touches": 1898,
+      "touchesInOppBox": 14,
+      "successfulDribbles": 6,
+      "totalContest": 8,
+      "tackles": 25,
+      "tacklesWon": 14,
+      "interceptions": 17,
+      "ballRecovery": 95,
+      "clearances": 19,
+      "outfielderBlocks": 1,
+      "defensiveContributions": 62,
+      "possessionWonAttThird": 17,
+      "groundDuelsWon": 43,
+      "aerialDuelsWon": 3,
+      "aerialLost": 7,
+      "totalDuelsWon": 46,
+      "duelLost": 52,
+      "dribbledPast": 23,
+      "possessionLost": 154,
+      "dispossessed": 10,
+      "fouls": 11,
+      "wasFouled": 12,
+      "yellowCards": 0,
+      "redCards": 0,
+      "errorLeadToShot": 0,
+      "errorLeadToGoal": 2,
+      "cornersTaken": 2,
+      "penaltyGoals": 1,
+      "kilometersCovered": 198.46991,
+      "numberOfSprints": 139,
+      "metersCoveredHighSpeedRunning": 11173.18,
+      "metersCoveredSprinting": 2784.84
+     },
+     "sofascore_rates": {
+      "accuratePassesPercentage": 93.31,
+      "accurateLongBallsPercentage": 68.97,
+      "groundDuelsWonPercentage": 48.86,
+      "aerialDuelsWonPercentage": 30,
+      "totalDuelsWonPercentage": 46.94,
+      "tacklesWonPercentage": 56,
+      "successfulDribblesPercentage": 75,
+      "rating": 7.58,
+      "topSpeed": 31.9,
+      "kilometersCoveredPer90": 11.57,
+      "numberOfSprintsPer90": 8.1
+     },
+     "per90": {
+      "goals": 0.35,
+      "assists": 0.06,
+      "expectedGoals": 0.2,
+      "expectedAssists": 0.16,
+      "totalShots": 2.51,
+      "shotsOnTarget": 0.82,
+      "keyPasses": 1.52,
+      "bigChancesCreated": 0.23,
+      "bigChancesMissed": 0.06,
+      "accuratePasses": 92.62,
+      "totalPasses": 99.27,
+      "accurateOwnHalfPasses": 40.1,
+      "totalOwnHalfPasses": 42.26,
+      "accurateOppositionHalfPasses": 52.52,
+      "totalOppositionHalfPasses": 57.01,
+      "accurateFinalThirdPasses": 22.79,
+      "accurateLongBalls": 4.66,
+      "totalLongBalls": 6.76,
+      "accurateChippedPasses": 3.5,
+      "totalChippedPasses": 5.42,
+      "touches": 110.63,
+      "touchesInOppBox": 0.82,
+      "successfulDribbles": 0.35,
+      "totalContest": 0.47,
+      "tackles": 1.46,
+      "tacklesWon": 0.82,
+      "interceptions": 0.99,
+      "ballRecovery": 5.54,
+      "clearances": 1.11,
+      "outfielderBlocks": 0.06,
+      "defensiveContributions": 3.61,
+      "possessionWonAttThird": 0.99,
+      "groundDuelsWon": 2.51,
+      "aerialDuelsWon": 0.17,
+      "aerialLost": 0.41,
+      "totalDuelsWon": 2.68,
+      "duelLost": 3.03,
+      "dribbledPast": 1.34,
+      "possessionLost": 8.98,
+      "dispossessed": 0.58,
+      "fouls": 0.64,
+      "wasFouled": 0.7,
+      "yellowCards": 0.0,
+      "redCards": 0.0,
+      "errorLeadToShot": 0.0,
+      "errorLeadToGoal": 0.12,
+      "cornersTaken": 0.12,
+      "penaltyGoals": 0.06,
+      "kilometersCovered": 11.57,
+      "numberOfSprints": 8.1,
+      "metersCoveredHighSpeedRunning": 651.29,
+      "metersCoveredSprinting": 162.33
+     },
+     "derived": {
+      "passAcc_pct_recomputed": 93.3,
+      "ownHalfPassAcc_pct": 94.9,
+      "oppHalfPassAcc_pct": 92.1,
+      "oppHalfShareOfPasses_pct": 57.4,
+      "finalThirdShareOfAccuratePasses_pct": 24.6,
+      "longBallShareOfPasses_pct": 6.8,
+      "longBallAcc_pct": 69.0,
+      "possessionLostPer100Touches": 8.1,
+      "aerialDuels_total": 10,
+      "tacklesPlusInterceptions_per90": 2.45,
+      "minutesPerAppearance": 90.8
+     }
+    }
+   },
+   "match_ratings_league_2627": [
+    {
+     "date": "2026-08-23",
+     "eventId": 16311125,
+     "opponent": "Stade Rennais",
+     "home": false,
+     "rating": 7.9
+    },
+    {
+     "date": "2026-08-28",
+     "eventId": 16310930,
+     "opponent": "LOSC Lille",
+     "home": false,
+     "rating": 8.7
+    },
+    {
+     "date": "2026-09-04",
+     "eventId": 16310944,
+     "opponent": "AS Monaco",
+     "home": true,
+     "rating": 7.9
+    },
+    {
+     "date": "2026-09-13",
+     "eventId": 16310948,
+     "opponent": "Stade Brestois",
+     "home": false,
+     "rating": 7.6
+    },
+    {
+     "date": "2026-09-20",
+     "eventId": 16310960,
+     "opponent": "Olympique de Marseille",
+     "home": false,
+     "rating": 7.4
+    },
+    {
+     "date": "2026-10-10",
+     "eventId": 16310972,
+     "opponent": "Le Mans",
+     "home": true,
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-17",
+     "eventId": 16310982,
+     "opponent": "RC Strasbourg",
+     "home": false,
+     "rating": 7.1
+    },
+    {
+     "date": "2026-10-26",
+     "eventId": 16310990,
+     "opponent": "Olympique Lyonnais",
+     "home": true,
+     "rating": 8.1
+    },
+    {
+     "date": "2026-11-07",
+     "eventId": 16311008,
+     "opponent": "Troyes",
+     "home": true,
+     "rating": 8.1
+    },
+    {
+     "date": "2026-11-28",
+     "eventId": 16311027,
+     "opponent": "Lorient",
+     "home": true,
+     "rating": 7.7
+    },
+    {
+     "date": "2026-12-04",
+     "eventId": 16311036,
+     "opponent": "Toulouse",
+     "home": false,
+     "rating": 7.3
+    },
+    {
+     "date": "2026-12-12",
+     "eventId": 16311045,
+     "opponent": "Paris FC",
+     "home": true,
+     "rating": 7.5
+    }
+   ],
+   "match_ratings_ucl_2627": [
+    {
+     "date": "2026-09-09",
+     "eventId": 16938796,
+     "opponent": "ŠK Slovan Bratislava",
+     "home": true,
+     "rating": 7.8
+    },
+    {
+     "date": "2026-10-14",
+     "eventId": 16938772,
+     "opponent": "Manchester City",
+     "home": false,
+     "rating": 8.2
+    },
+    {
+     "date": "2026-10-20",
+     "eventId": 16938793,
+     "opponent": "FC Barcelona",
+     "home": true,
+     "rating": 7.9
+    },
+    {
+     "date": "2026-11-03",
+     "eventId": 16938922,
+     "opponent": "Villarreal",
+     "home": false,
+     "rating": 7.4
+    },
+    {
+     "date": "2026-11-25",
+     "eventId": 16938794,
+     "opponent": "AS Roma",
+     "home": true,
+     "rating": 7.4
+    },
+    {
+     "date": "2026-12-08",
+     "eventId": 16938850,
+     "opponent": "Aston Villa",
+     "home": false,
+     "rating": 8
+    }
+   ],
+   "career_by_competition": [
+    {
+     "season": "26/27",
+     "team": "Paris Saint-Germain",
+     "competition": "FIFA Intercontinental Cup",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.7
+    },
+    {
+     "season": "26/27",
+     "team": "Paris Saint-Germain",
+     "competition": "Ligue 1",
+     "apps": 12,
+     "starts": 10,
+     "minutes": 905,
+     "goals": 2,
+     "assists": 1,
+     "rating": 7.7
+    },
+    {
+     "season": "26/27",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Champions League",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 524,
+     "goals": 2,
+     "assists": 2,
+     "rating": 7.78
+    },
+    {
+     "season": "26/27",
+     "team": "Portugal",
+     "competition": "UEFA Nations League",
+     "apps": 6,
+     "starts": 5,
+     "minutes": 455,
+     "goals": 1,
+     "assists": 0,
+     "rating": 7.1
+    },
+    {
+     "season": "26/27",
+     "team": "Paris Saint-Germain",
+     "competition": "Trophée des Champions",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7
+    },
+    {
+     "season": "26/27",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Super Cup",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.3
+    },
+    {
+     "season": "2026",
+     "team": "Portugal",
+     "competition": "FIFA World Cup",
+     "apps": 5,
+     "starts": 5,
+     "minutes": 381,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.3
+    },
+    {
+     "season": "2026",
+     "team": "Portugal",
+     "competition": "International Friendly Games",
+     "apps": 3,
+     "starts": 2,
+     "minutes": 135,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.3
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Champions League",
+     "apps": 17,
+     "starts": 17,
+     "minutes": 1544,
+     "goals": 6,
+     "assists": 1,
+     "rating": 7.58
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "Ligue 1",
+     "apps": 29,
+     "starts": 24,
+     "minutes": 2121,
+     "goals": 1,
+     "assists": 7,
+     "rating": 7.58
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "Coupe de France",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 8
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "Trophée des Champions",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.7
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "FIFA Intercontinental Cup",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 120,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.5
+    },
+    {
+     "season": "25/26",
+     "team": "Portugal",
+     "competition": "World Cup Qual. UEFA",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 485,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.6
+    },
+    {
+     "season": "25/26",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Super Cup",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 1,
+     "rating": 6.5
+    },
+    {
+     "season": "24/25",
+     "team": "Paris Saint-Germain",
+     "competition": "FIFA Club World Cup",
+     "apps": 7,
+     "starts": 7,
+     "minutes": 630,
+     "goals": 1,
+     "assists": 1,
+     "rating": 7.7
+    },
+    {
+     "season": "24/25",
+     "team": "Portugal",
+     "competition": "UEFA Nations League",
+     "apps": 8,
+     "starts": 6,
+     "minutes": 653,
+     "goals": 0,
+     "assists": 3,
+     "rating": 7.5
+    },
+    {
+     "season": "24/25",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Champions League",
+     "apps": 17,
+     "starts": 16,
+     "minutes": 1448,
+     "goals": 2,
+     "assists": 2,
+     "rating": 7.5
+    },
+    {
+     "season": "24/25",
+     "team": "Paris Saint-Germain",
+     "competition": "Coupe de France",
+     "apps": 5,
+     "starts": 3,
+     "minutes": 318,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.32
+    },
+    {
+     "season": "24/25",
+     "team": "Paris Saint-Germain",
+     "competition": "Ligue 1",
+     "apps": 29,
+     "starts": 20,
+     "minutes": 2035,
+     "goals": 5,
+     "assists": 1,
+     "rating": 7.47
+    },
+    {
+     "season": "24/25",
+     "team": "Paris Saint-Germain",
+     "competition": "Trophée des Champions",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.5
+    },
+    {
+     "season": "2024",
+     "team": "Portugal",
+     "competition": "EURO",
+     "apps": 4,
+     "starts": 4,
+     "minutes": 361,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.35
+    },
+    {
+     "season": "2024",
+     "team": "Portugal",
+     "competition": "International Friendly Games",
+     "apps": 3,
+     "starts": 3,
+     "minutes": 264,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.7
+    },
+    {
+     "season": "23/24",
+     "team": "Paris Saint-Germain",
+     "competition": "Coupe de France",
+     "apps": 5,
+     "starts": 5,
+     "minutes": 427,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.44
+    },
+    {
+     "season": "23/24",
+     "team": "Paris Saint-Germain",
+     "competition": "Ligue 1",
+     "apps": 28,
+     "starts": 23,
+     "minutes": 2130,
+     "goals": 7,
+     "assists": 4,
+     "rating": 7.49
+    },
+    {
+     "season": "23/24",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Champions League",
+     "apps": 12,
+     "starts": 10,
+     "minutes": 914,
+     "goals": 2,
+     "assists": 1,
+     "rating": 7.48
+    },
+    {
+     "season": "23/24",
+     "team": "Paris Saint-Germain",
+     "competition": "Trophée des Champions",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 90,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.9
+    },
+    {
+     "season": "23/24",
+     "team": "Portugal",
+     "competition": "EURO, Qualification",
+     "apps": 6,
+     "starts": 1,
+     "minutes": 137,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.77
+    },
+    {
+     "season": "22/23",
+     "team": "Paris Saint-Germain",
+     "competition": "Ligue 1",
+     "apps": 36,
+     "starts": 29,
+     "minutes": 2457,
+     "goals": 2,
+     "assists": 3,
+     "rating": 6.85
+    },
+    {
+     "season": "22/23",
+     "team": "Paris Saint-Germain",
+     "competition": "UEFA Champions League",
+     "apps": 8,
+     "starts": 7,
+     "minutes": 589,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.78
+    },
+    {
+     "season": "22/23",
+     "team": "Paris Saint-Germain",
+     "competition": "Coupe de France",
+     "apps": 3,
+     "starts": 3,
+     "minutes": 243,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.07
+    },
+    {
+     "season": "2022",
+     "team": "Portugal",
+     "competition": "FIFA World Cup",
+     "apps": 3,
+     "starts": 1,
+     "minutes": 118,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.93
+    },
+    {
+     "season": "2022",
+     "team": "Portugal",
+     "competition": "International Friendly Games",
+     "apps": 1,
+     "starts": 0,
+     "minutes": 45,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.7
+    },
+    {
+     "season": "22/23",
+     "team": "Portugal",
+     "competition": "UEFA Nations League",
+     "apps": 3,
+     "starts": 1,
+     "minutes": 95,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.53
+    },
+    {
+     "season": "22/23",
+     "team": "Paris Saint-Germain",
+     "competition": "Trophée des Champions",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 68,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.9
+    },
+    {
+     "season": "21/22",
+     "team": "FC Porto",
+     "competition": "Taça de Portugal",
+     "apps": 4,
+     "starts": 4,
+     "minutes": 357,
+     "goals": 2,
+     "assists": 0,
+     "rating": 7.23
+    },
+    {
+     "season": "21/22",
+     "team": "FC Porto",
+     "competition": "Liga Portugal Betclic",
+     "apps": 30,
+     "starts": 27,
+     "minutes": 2262,
+     "goals": 2,
+     "assists": 3,
+     "rating": 7.47
+    },
+    {
+     "season": "21/22",
+     "team": "Portugal",
+     "competition": "World Cup Qual. UEFA",
+     "apps": 1,
+     "starts": 0,
+     "minutes": 1,
+     "goals": 0,
+     "assists": 0,
+     "rating": null
+    },
+    {
+     "season": "21/22",
+     "team": "FC Porto",
+     "competition": "UEFA Europa League",
+     "apps": 4,
+     "starts": 2,
+     "minutes": 224,
+     "goals": 0,
+     "assists": 0,
+     "rating": 7.13
+    },
+    {
+     "season": "21/22",
+     "team": "FC Porto",
+     "competition": "UEFA Champions League",
+     "apps": 6,
+     "starts": 1,
+     "minutes": 217,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.52
+    },
+    {
+     "season": "2021",
+     "team": "Portugal U21",
+     "competition": "U21 European Championship",
+     "apps": 6,
+     "starts": 6,
+     "minutes": 505,
+     "goals": 0,
+     "assists": 1,
+     "rating": 7.27
+    },
+    {
+     "season": "20/21",
+     "team": "Wolverhampton",
+     "competition": "Premier League",
+     "apps": 19,
+     "starts": 5,
+     "minutes": 537,
+     "goals": 0,
+     "assists": 1,
+     "rating": 6.7
+    },
+    {
+     "season": "20/21",
+     "team": "Wolverhampton",
+     "competition": "FA Cup",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 138,
+     "goals": 1,
+     "assists": 0,
+     "rating": 7
+    },
+    {
+     "season": "19/20",
+     "team": "Portugal U21",
+     "competition": "U21 Euro Qualification",
+     "apps": 3,
+     "starts": 3,
+     "minutes": 264,
+     "goals": 1,
+     "assists": 2,
+     "rating": 7.37
+    },
+    {
+     "season": "20/21",
+     "team": "Wolverhampton",
+     "competition": "EFL Cup",
+     "apps": 1,
+     "starts": 1,
+     "minutes": 60,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.7
+    },
+    {
+     "season": "19/20",
+     "team": "FC Porto",
+     "competition": "Liga Portugal Betclic",
+     "apps": 8,
+     "starts": 0,
+     "minutes": 124,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.68
+    },
+    {
+     "season": "19/20",
+     "team": "FC Porto",
+     "competition": "Taça de Portugal",
+     "apps": 2,
+     "starts": 2,
+     "minutes": 180,
+     "goals": 0,
+     "assists": 1,
+     "rating": 8
+    },
+    {
+     "season": "19/20",
+     "team": "FC Porto",
+     "competition": "Taça da Liga",
+     "apps": 1,
+     "starts": 0,
+     "minutes": 13,
+     "goals": 0,
+     "assists": 0,
+     "rating": 6.5
+    }
+   ],
+   "club_2627_all_competitions": {
+    "minutes": 1699,
+    "apps": 21,
+    "starts": 19,
+    "competitions": [
+     "FIFA Intercontinental Cup",
+     "Ligue 1",
+     "UEFA Champions League",
+     "Trophée des Champions",
+     "UEFA Super Cup"
+    ]
+   },
+   "heatmap_league_2627_zones": {
+    "source": "vitinha-ligue1-2627-heatmap-full.json",
+    "matches": 12,
+    "weighted_points": 1393,
+    "own_third_pct (x<33.3)": 14.9,
+    "middle_third_pct": 64.9,
+    "final_third_pct (x>=66.7)": 20.2,
+    "opposition_half_pct (x>=50)": 57.6,
+    "central_lane_pct (33.3<=y<=66.7)": 45.8,
+    "right_lane_pct (y<33.3)": 26.6,
+    "left_lane_pct (y>66.7)": 27.6,
+    "mean_x": 51.7,
+    "mean_y": 50.5
+   },
+   "heatmap_ucl_2627_zones": {
+    "source": "vitinha-ucl2627-full.json",
+    "matches": 6,
+    "weighted_points": 663,
+    "own_third_pct (x<33.3)": 25.8,
+    "middle_third_pct": 59.6,
+    "final_third_pct (x>=66.7)": 14.6,
+    "opposition_half_pct (x>=50)": 46.0,
+    "central_lane_pct (33.3<=y<=66.7)": 43.4,
+    "right_lane_pct (y<33.3)": 32.0,
+    "left_lane_pct (y>66.7)": 24.6,
+    "mean_x": 47.0,
+    "mean_y": 48.0
+   },
+   "team_pass_share_league": {
+    "team_passes_per_match": 731.8,
+    "player_passes_per90": 119.7,
+    "share_pct": 16.4,
+    "matches": 14,
+    "note": "team total = sum of the current squad rows; passes by players who have left are missing"
+   }
+  }
+ },
+ "heatmap_note": "Shares of heatmap points weighted by count; x=0 own goal, x=100 opponent goal; y<33.3 is the right lane (checked: in event 16938793 right-back Hakimi averages y=18, Espart y=17, left-back Lucas Hernández y=78). Not the touches stat.",
+ "percentiles": {
+  "Pedri": {
+   "league": "LaLiga 26/27",
+   "clubs": 20,
+   "squad_players_read": 509,
+   "minimum_minutes": 450,
+   "all_midfielders": {
+    "definition": "Sofascore position M (includes wide midfielders and many wingers), 450+ league minutes",
+    "set_size": 138,
+    "metrics": {
+     "goals": {
+      "value": 0.08,
+      "percentile": 46,
+      "rank": 75,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.09,
+      "lower_is_better": false
+     },
+     "assists": {
+      "value": 0.31,
+      "percentile": 87,
+      "rank": 19,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.1,
+      "lower_is_better": false
+     },
+     "expectedGoals": {
+      "value": 0.06,
+      "percentile": 30,
+      "rank": 97,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.1,
+      "lower_is_better": false
+     },
+     "expectedAssists": {
+      "value": 0.24,
+      "percentile": 91,
+      "rank": 14,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.11,
+      "lower_is_better": false
+     },
+     "totalShots": {
+      "value": 0.92,
+      "percentile": 34,
+      "rank": 92,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.33,
+      "lower_is_better": false
+     },
+     "keyPasses": {
+      "value": 2.7,
+      "percentile": 93,
+      "rank": 11,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.24,
+      "lower_is_better": false
+     },
+     "bigChancesCreated": {
+      "value": 0.15,
+      "percentile": 44,
+      "rank": 78,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.18,
+      "lower_is_better": false
+     },
+     "accuratePasses": {
+      "value": 80.06,
+      "percentile": 99,
+      "rank": 2,
+      "of": 138,
+      "ties": 0,
+      "set_median": 39.15,
+      "lower_is_better": false
+     },
+     "accurateOppositionHalfPasses": {
+      "value": 52.24,
+      "percentile": 99,
+      "rank": 2,
+      "of": 138,
+      "ties": 0,
+      "set_median": 20.96,
+      "lower_is_better": false
+     },
+     "accurateFinalThirdPasses": {
+      "value": 22.73,
+      "percentile": 97,
+      "rank": 5,
+      "of": 138,
+      "ties": 0,
+      "set_median": 10.55,
+      "lower_is_better": false
+     },
+     "accurateLongBalls": {
+      "value": 2.77,
+      "percentile": 77,
+      "rank": 32,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.5,
+      "lower_is_better": false
+     },
+     "touches": {
+      "value": 102.33,
+      "percentile": 99,
+      "rank": 2,
+      "of": 138,
+      "ties": 0,
+      "set_median": 61.39,
+      "lower_is_better": false
+     },
+     "successfulDribbles": {
+      "value": 1.0,
+      "percentile": 61,
+      "rank": 54,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.78,
+      "lower_is_better": false
+     },
+     "tackles": {
+      "value": 1.85,
+      "percentile": 61,
+      "rank": 54,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.61,
+      "lower_is_better": false
+     },
+     "interceptions": {
+      "value": 0.31,
+      "percentile": 12,
+      "rank": 122,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.77,
+      "lower_is_better": false
+     },
+     "tacklesPlusInterceptions": {
+      "value": 2.16,
+      "percentile": 35,
+      "rank": 90,
+      "of": 138,
+      "ties": 0,
+      "set_median": 2.51,
+      "lower_is_better": false
+     },
+     "ballRecovery": {
+      "value": 7.94,
+      "percentile": 100,
+      "rank": 1,
+      "of": 138,
+      "ties": 0,
+      "set_median": 4.3,
+      "lower_is_better": false
+     },
+     "defensiveContributions": {
+      "value": 2.93,
+      "percentile": 29,
+      "rank": 98,
+      "of": 138,
+      "ties": 0,
+      "set_median": 3.84,
+      "lower_is_better": false
+     },
+     "possessionWonAttThird": {
+      "value": 0.85,
+      "percentile": 89,
+      "rank": 16,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.48,
+      "lower_is_better": false
+     },
+     "groundDuelsWon": {
+      "value": 4.16,
+      "percentile": 55,
+      "rank": 62,
+      "of": 138,
+      "ties": 0,
+      "set_median": 4.04,
+      "lower_is_better": false
+     },
+     "totalDuelsWon": {
+      "value": 4.24,
+      "percentile": 35,
+      "rank": 90,
+      "of": 138,
+      "ties": 0,
+      "set_median": 4.73,
+      "lower_is_better": false
+     },
+     "wasFouled": {
+      "value": 1.31,
+      "percentile": 55,
+      "rank": 62,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.26,
+      "lower_is_better": false
+     },
+     "possessionLost": {
+      "value": 11.02,
+      "percentile": 58,
+      "rank": 58,
+      "of": 138,
+      "ties": 0,
+      "set_median": 12.0,
+      "lower_is_better": true
+     },
+     "dribbledPast": {
+      "value": 1.46,
+      "percentile": 17,
+      "rank": 115,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.96,
+      "lower_is_better": true
+     },
+     "dispossessed": {
+      "value": 1.08,
+      "percentile": 36,
+      "rank": 88,
+      "of": 138,
+      "ties": 0,
+      "set_median": 0.86,
+      "lower_is_better": true
+     },
+     "fouls": {
+      "value": 0.23,
+      "percentile": 100,
+      "rank": 1,
+      "of": 138,
+      "ties": 0,
+      "set_median": 1.26,
+      "lower_is_better": true
+     },
+     "kilometersCovered": {
+      "value": 11.74,
+      "percentile": 91,
+      "rank": 13,
+      "of": 138,
+      "ties": 0,
+      "set_median": 10.93,
+      "lower_is_better": false
+     },
+     "numberOfSprints": {
+      "value": 7.78,
+      "percentile": 27,
+      "rank": 101,
+      "of": 138,
+      "ties": 0,
+      "set_median": 11.0,
+      "lower_is_better": false
+     },
+     "rating": {
+      "value": 7.2,
+      "percentile": 90,
+      "rank": 15,
+      "of": 138,
+      "ties": 0,
+      "set_median": 6.84,
+      "lower_is_better": false
+     },
+     "accuratePassesPercentage": {
+      "value": 91.46,
+      "percentile": 91,
+      "rank": 13,
+      "of": 138,
+      "ties": 0,
+      "set_median": 85.35,
+      "lower_is_better": false
+     },
+     "accurateLongBallsPercentage": {
+      "value": 67.92,
+      "percentile": 78,
+      "rank": 31,
+      "of": 138,
+      "ties": 0,
+      "set_median": 55.78,
+      "lower_is_better": false
+     },
+     "totalDuelsWonPercentage": {
+      "value": 55,
+      "percentile": 77,
+      "rank": 32,
+      "of": 138,
+      "ties": 2,
+      "set_median": 49.07,
+      "lower_is_better": false
+     },
+     "possessionLostPer100Touches": {
+      "value": 10.77,
+      "percentile": 90,
+      "rank": 15,
+      "of": 138,
+      "ties": 0,
+      "set_median": 19.09,
+      "lower_is_better": true
+     }
+    }
+   },
+   "central_midfielders": {
+    "definition": "position M and first detailed position MC, DM or AM, 450+ league minutes",
+    "set_size": 89,
+    "metrics": {
+     "goals": {
+      "value": 0.08,
+      "percentile": 52,
+      "rank": 43,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.07,
+      "lower_is_better": false
+     },
+     "assists": {
+      "value": 0.31,
+      "percentile": 90,
+      "rank": 10,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.07,
+      "lower_is_better": false
+     },
+     "expectedGoals": {
+      "value": 0.06,
+      "percentile": 43,
+      "rank": 51,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.07,
+      "lower_is_better": false
+     },
+     "expectedAssists": {
+      "value": 0.24,
+      "percentile": 95,
+      "rank": 5,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.07,
+      "lower_is_better": false
+     },
+     "totalShots": {
+      "value": 0.92,
+      "percentile": 45,
+      "rank": 49,
+      "of": 89,
+      "ties": 0,
+      "set_median": 1.08,
+      "lower_is_better": false
+     },
+     "keyPasses": {
+      "value": 2.7,
+      "percentile": 94,
+      "rank": 6,
+      "of": 89,
+      "ties": 0,
+      "set_median": 1.03,
+      "lower_is_better": false
+     },
+     "bigChancesCreated": {
+      "value": 0.15,
+      "percentile": 56,
+      "rank": 40,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.13,
+      "lower_is_better": false
+     },
+     "accuratePasses": {
+      "value": 80.06,
+      "percentile": 99,
+      "rank": 2,
+      "of": 89,
+      "ties": 0,
+      "set_median": 44.43,
+      "lower_is_better": false
+     },
+     "accurateOppositionHalfPasses": {
+      "value": 52.24,
+      "percentile": 99,
+      "rank": 2,
+      "of": 89,
+      "ties": 0,
+      "set_median": 23.16,
+      "lower_is_better": false
+     },
+     "accurateFinalThirdPasses": {
+      "value": 22.73,
+      "percentile": 97,
+      "rank": 4,
+      "of": 89,
+      "ties": 0,
+      "set_median": 10.57,
+      "lower_is_better": false
+     },
+     "accurateLongBalls": {
+      "value": 2.77,
+      "percentile": 67,
+      "rank": 30,
+      "of": 89,
+      "ties": 0,
+      "set_median": 2.09,
+      "lower_is_better": false
+     },
+     "touches": {
+      "value": 102.33,
+      "percentile": 99,
+      "rank": 2,
+      "of": 89,
+      "ties": 0,
+      "set_median": 65.19,
+      "lower_is_better": false
+     },
+     "successfulDribbles": {
+      "value": 1.0,
+      "percentile": 73,
+      "rank": 25,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.59,
+      "lower_is_better": false
+     },
+     "tackles": {
+      "value": 1.85,
+      "percentile": 51,
+      "rank": 44,
+      "of": 89,
+      "ties": 0,
+      "set_median": 1.84,
+      "lower_is_better": false
+     },
+     "interceptions": {
+      "value": 0.31,
+      "percentile": 5,
+      "rank": 85,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.89,
+      "lower_is_better": false
+     },
+     "tacklesPlusInterceptions": {
+      "value": 2.16,
+      "percentile": 26,
+      "rank": 66,
+      "of": 89,
+      "ties": 0,
+      "set_median": 2.75,
+      "lower_is_better": false
+     },
+     "ballRecovery": {
+      "value": 7.94,
+      "percentile": 100,
+      "rank": 1,
+      "of": 89,
+      "ties": 0,
+      "set_median": 4.58,
+      "lower_is_better": false
+     },
+     "defensiveContributions": {
+      "value": 2.93,
+      "percentile": 18,
+      "rank": 73,
+      "of": 89,
+      "ties": 0,
+      "set_median": 4.27,
+      "lower_is_better": false
+     },
+     "possessionWonAttThird": {
+      "value": 0.85,
+      "percentile": 94,
+      "rank": 6,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.39,
+      "lower_is_better": false
+     },
+     "groundDuelsWon": {
+      "value": 4.16,
+      "percentile": 62,
+      "rank": 34,
+      "of": 89,
+      "ties": 0,
+      "set_median": 4.0,
+      "lower_is_better": false
+     },
+     "totalDuelsWon": {
+      "value": 4.24,
+      "percentile": 38,
+      "rank": 56,
+      "of": 89,
+      "ties": 0,
+      "set_median": 4.71,
+      "lower_is_better": false
+     },
+     "wasFouled": {
+      "value": 1.31,
+      "percentile": 61,
+      "rank": 35,
+      "of": 89,
+      "ties": 0,
+      "set_median": 1.22,
+      "lower_is_better": false
+     },
+     "possessionLost": {
+      "value": 11.02,
+      "percentile": 39,
+      "rank": 55,
+      "of": 89,
+      "ties": 0,
+      "set_median": 10.15,
+      "lower_is_better": true
+     },
+     "dribbledPast": {
+      "value": 1.46,
+      "percentile": 15,
+      "rank": 76,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.99,
+      "lower_is_better": true
+     },
+     "dispossessed": {
+      "value": 1.08,
+      "percentile": 28,
+      "rank": 64,
+      "of": 89,
+      "ties": 0,
+      "set_median": 0.77,
+      "lower_is_better": true
+     },
+     "fouls": {
+      "value": 0.23,
+      "percentile": 100,
+      "rank": 1,
+      "of": 89,
+      "ties": 0,
+      "set_median": 1.35,
+      "lower_is_better": true
+     },
+     "kilometersCovered": {
+      "value": 11.74,
+      "percentile": 88,
+      "rank": 12,
+      "of": 89,
+      "ties": 0,
+      "set_median": 11.1,
+      "lower_is_better": false
+     },
+     "numberOfSprints": {
+      "value": 7.78,
+      "percentile": 41,
+      "rank": 53,
+      "of": 89,
+      "ties": 0,
+      "set_median": 8.59,
+      "lower_is_better": false
+     },
+     "rating": {
+      "value": 7.2,
+      "percentile": 89,
+      "rank": 11,
+      "of": 89,
+      "ties": 0,
+      "set_median": 6.85,
+      "lower_is_better": false
+     },
+     "accuratePassesPercentage": {
+      "value": 91.46,
+      "percentile": 86,
+      "rank": 13,
+      "of": 89,
+      "ties": 0,
+      "set_median": 87.41,
+      "lower_is_better": false
+     },
+     "accurateLongBallsPercentage": {
+      "value": 67.92,
+      "percentile": 75,
+      "rank": 23,
+      "of": 89,
+      "ties": 0,
+      "set_median": 61.54,
+      "lower_is_better": false
+     },
+     "totalDuelsWonPercentage": {
+      "value": 55,
+      "percentile": 65,
+      "rank": 31,
+      "of": 89,
+      "ties": 2,
+      "set_median": 51.26,
+      "lower_is_better": false
+     },
+     "possessionLostPer100Touches": {
+      "value": 10.77,
+      "percentile": 84,
+      "rank": 15,
+      "of": 89,
+      "ties": 0,
+      "set_median": 15.62,
+      "lower_is_better": true
+     }
+    },
+    "members": [
+     {
+      "name": "Oihan Sancet",
+      "team": "Athletic Club",
+      "minutes": 973
+     },
+     {
+      "name": "Iñigo Ruiz de Galarreta",
+      "team": "Athletic Club",
+      "minutes": 747
+     },
+     {
+      "name": "Beñat Gerenabarrena",
+      "team": "Athletic Club",
+      "minutes": 899
+     },
+     {
+      "name": "Peio Canales",
+      "team": "Athletic Club",
+      "minutes": 903
+     },
+     {
+      "name": "Orel Mangala",
+      "team": "Getafe",
+      "minutes": 950
+     },
+     {
+      "name": "Mario Martín",
+      "team": "Getafe",
+      "minutes": 933
+     },
+     {
+      "name": "Francho Serrano",
+      "team": "Getafe",
+      "minutes": 786
+     },
+     {
+      "name": "Ramón Terrats",
+      "team": "Getafe",
+      "minutes": 1116
+     },
+     {
+      "name": "Álex Calatrava",
+      "team": "Espanyol",
+      "minutes": 570
+     },
+     {
+      "name": "Urko González",
+      "team": "Espanyol",
+      "minutes": 504
+     },
+     {
+      "name": "Pol Lozano",
+      "team": "Espanyol",
+      "minutes": 779
+     },
+     {
+      "name": "Edu Expósito",
+      "team": "Espanyol",
+      "minutes": 1240
+     },
+     {
+      "name": "Javier Hernández",
+      "team": "Espanyol",
+      "minutes": 1188
+     },
+     {
+      "name": "André Almeida",
+      "team": "Real Racing Club",
+      "minutes": 510
+     },
+     {
+      "name": "Matteo Prati",
+      "team": "Real Racing Club",
+      "minutes": 999
+     },
+     {
+      "name": "Sergio Canales",
+      "team": "Real Racing Club",
+      "minutes": 1259
+     },
+     {
+      "name": "Iván Martín",
+      "team": "Real Racing Club",
+      "minutes": 1160
+     },
+     {
+      "name": "Fermín López",
+      "team": "FC Barcelona",
+      "minutes": 1074
+     },
+     {
+      "name": "Marc Bernal",
+      "team": "FC Barcelona",
+      "minutes": 570
+     },
+     {
+      "name": "Dani Olmo",
+      "team": "FC Barcelona",
+      "minutes": 687
+     },
+     {
+      "name": "Pedri",
+      "team": "FC Barcelona",
+      "minutes": 1168
+     },
+     {
+      "name": "Rodri",
+      "team": "FC Barcelona",
+      "minutes": 1017
+     },
+     {
+      "name": "Arda Güler",
+      "team": "Real Madrid",
+      "minutes": 1209
+     },
+     {
+      "name": "Bernardo Silva",
+      "team": "Real Madrid",
+      "minutes": 781
+     },
+     {
+      "name": "Federico Valverde",
+      "team": "Real Madrid",
+      "minutes": 1374
+     },
+     {
+      "name": "Eduardo Camavinga",
+      "team": "Real Madrid",
+      "minutes": 692
+     },
+     {
+      "name": "Aurélien Tchouaméni",
+      "team": "Real Madrid",
+      "minutes": 886
+     },
+     {
+      "name": "Jude Bellingham",
+      "team": "Real Madrid",
+      "minutes": 1392
+     },
+     {
+      "name": "Carlos Dotor",
+      "team": "Málaga CF",
+      "minutes": 898
+     },
+     {
+      "name": "Ramón Enríquez",
+      "team": "Málaga CF",
+      "minutes": 470
+     },
+     {
+      "name": "Dani Lorenzo",
+      "team": "Málaga CF",
+      "minutes": 929
+     },
+     {
+      "name": "Izan Merino",
+      "team": "Málaga CF",
+      "minutes": 653
+     },
+     {
+      "name": "Pablo Martínez",
+      "team": "Málaga CF",
+      "minutes": 867
+     },
+     {
+      "name": "Guido Rodríguez",
+      "team": "Valencia",
+      "minutes": 1052
+     },
+     {
+      "name": "Filip Ugrinić",
+      "team": "Valencia",
+      "minutes": 889
+     },
+     {
+      "name": "Pepelu",
+      "team": "Valencia",
+      "minutes": 1331
+     },
+     {
+      "name": "Javier Guerra",
+      "team": "Valencia",
+      "minutes": 1398
+     },
+     {
+      "name": "Luka Sučić",
+      "team": "Real Sociedad",
+      "minutes": 1319
+     },
+     {
+      "name": "Carlos Soler",
+      "team": "Real Sociedad",
+      "minutes": 1129
+     },
+     {
+      "name": "Yangel Herrera",
+      "team": "Real Sociedad",
+      "minutes": 583
+     },
+     {
+      "name": "Beñat Turrientes",
+      "team": "Real Sociedad",
+      "minutes": 660
+     },
+     {
+      "name": "Jon Gorrotxategi",
+      "team": "Real Sociedad",
+      "minutes": 772
+     },
+     {
+      "name": "Thomas Lemar",
+      "team": "Elche",
+      "minutes": 488
+     },
+     {
+      "name": "Gonzalo Villar",
+      "team": "Elche",
+      "minutes": 1152
+     },
+     {
+      "name": "Federico Redondo",
+      "team": "Elche",
+      "minutes": 960
+     },
+     {
+      "name": "Marc Aguado",
+      "team": "Elche",
+      "minutes": 557
+     },
+     {
+      "name": "Javi Morcillo",
+      "team": "Elche",
+      "minutes": 1081
+     },
+     {
+      "name": "Martim Neto",
+      "team": "Elche",
+      "minutes": 648
+     },
+     {
+      "name": "Miguel Román",
+      "team": "Celta Vigo",
+      "minutes": 579
+     },
+     {
+      "name": "Aleix Febas",
+      "team": "Celta Vigo",
+      "minutes": 579
+     },
+     {
+      "name": "Ilaix Moriba",
+      "team": "Celta Vigo",
+      "minutes": 1258
+     },
+     {
+      "name": "Isi Palazón",
+      "team": "Rayo Vallecano",
+      "minutes": 650
+     },
+     {
+      "name": "Gnangoro Bouaré",
+      "team": "Rayo Vallecano",
+      "minutes": 525
+     },
+     {
+      "name": "Óscar Valentín",
+      "team": "Rayo Vallecano",
+      "minutes": 669
+     },
+     {
+      "name": "Unai López",
+      "team": "Rayo Vallecano",
+      "minutes": 1284
+     },
+     {
+      "name": "Pedro Díaz",
+      "team": "Rayo Vallecano",
+      "minutes": 822
+     },
+     {
+      "name": "Pathé Ismaël Ciss",
+      "team": "Rayo Vallecano",
+      "minutes": 1440
+     },
+     {
+      "name": "Oriol Rey",
+      "team": "Levante UD",
+      "minutes": 820
+     },
+     {
+      "name": "Daniel Requena",
+      "team": "Levante UD",
+      "minutes": 909
+     },
+     {
+      "name": "Enzo Bardeli",
+      "team": "Levante UD",
+      "minutes": 638
+     },
+     {
+      "name": "Jon Ander Olasagasti",
+      "team": "Levante UD",
+      "minutes": 1425
+     },
+     {
+      "name": "Santi Comesaña",
+      "team": "Villarreal",
+      "minutes": 917
+     },
+     {
+      "name": "Pape Gueye",
+      "team": "Villarreal",
+      "minutes": 1184
+     },
+     {
+      "name": "Carlos Maciá",
+      "team": "Villarreal",
+      "minutes": 669
+     },
+     {
+      "name": "Diego Villares",
+      "team": "Deportivo de A Coruña",
+      "minutes": 491
+     },
+     {
+      "name": "Lorenzo Amatucci",
+      "team": "Deportivo de A Coruña",
+      "minutes": 1184
+     },
+     {
+      "name": "Marc Casadó",
+      "team": "Deportivo de A Coruña",
+      "minutes": 461
+     },
+     {
+      "name": "Mario Soriano",
+      "team": "Deportivo de A Coruña",
+      "minutes": 1264
+     },
+     {
+      "name": "Pablo Fornals",
+      "team": "Real Betis",
+      "minutes": 1027
+     },
+     {
+      "name": "Facundo Bernal",
+      "team": "Real Betis",
+      "minutes": 472
+     },
+     {
+      "name": "Nelson Deossa",
+      "team": "Real Betis",
+      "minutes": 745
+     },
+     {
+      "name": "Marc Roca",
+      "team": "Real Betis",
+      "minutes": 1226
+     },
+     {
+      "name": "Isco",
+      "team": "Real Betis",
+      "minutes": 1003
+     },
+     {
+      "name": "Lucas Torró",
+      "team": "Osasuna",
+      "minutes": 698
+     },
+     {
+      "name": "Iker Muñoz",
+      "team": "Osasuna",
+      "minutes": 730
+     },
+     {
+      "name": "Moi Gómez",
+      "team": "Osasuna",
+      "minutes": 847
+     },
+     {
+      "name": "Aimar Oroz",
+      "team": "Osasuna",
+      "minutes": 553
+     },
+     {
+      "name": "Jon Moncayola",
+      "team": "Osasuna",
+      "minutes": 1289
+     },
+     {
+      "name": "Antonio Blanco",
+      "team": "Deportivo Alavés",
+      "minutes": 1284
+     },
+     {
+      "name": "Denis Suárez",
+      "team": "Deportivo Alavés",
+      "minutes": 875
+     },
+     {
+      "name": "Pablo Ibáñez",
+      "team": "Deportivo Alavés",
+      "minutes": 1262
+     },
+     {
+      "name": "Morten Hjulmand",
+      "team": "Atlético Madrid",
+      "minutes": 702
+     },
+     {
+      "name": "Koke",
+      "team": "Atlético Madrid",
+      "minutes": 906
+     },
+     {
+      "name": "Pablo Barrios",
+      "team": "Atlético Madrid",
+      "minutes": 1039
+     },
+     {
+      "name": "Johnny Cardoso",
+      "team": "Atlético Madrid",
+      "minutes": 678
+     },
+     {
+      "name": "Giorgi Kochorashvili",
+      "team": "Sevilla",
+      "minutes": 522
+     },
+     {
+      "name": "Jon Guridi",
+      "team": "Sevilla",
+      "minutes": 588
+     },
+     {
+      "name": "Youssouf Fofana",
+      "team": "Sevilla",
+      "minutes": 1157
+     },
+     {
+      "name": "Lucien Agoumé",
+      "team": "Sevilla",
+      "minutes": 1485
+     }
+    ]
+   }
+  },
+  "Vitinha": {
+   "league": "Ligue 1 26/27",
+   "clubs": 18,
+   "squad_players_read": 447,
+   "minimum_minutes": 450,
+   "all_midfielders": {
+    "definition": "Sofascore position M (includes wide midfielders and many wingers), 450+ league minutes",
+    "set_size": 103,
+    "metrics": {
+     "goals": {
+      "value": 0.2,
+      "percentile": 82,
+      "rank": 19,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.0,
+      "lower_is_better": false
+     },
+     "assists": {
+      "value": 0.1,
+      "percentile": 58,
+      "rank": 44,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.08,
+      "lower_is_better": false
+     },
+     "expectedGoals": {
+      "value": 0.15,
+      "percentile": 69,
+      "rank": 33,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.1,
+      "lower_is_better": false
+     },
+     "expectedAssists": {
+      "value": 0.23,
+      "percentile": 91,
+      "rank": 10,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.11,
+      "lower_is_better": false
+     },
+     "totalShots": {
+      "value": 2.09,
+      "percentile": 90,
+      "rank": 11,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.19,
+      "lower_is_better": false
+     },
+     "keyPasses": {
+      "value": 1.89,
+      "percentile": 78,
+      "rank": 23,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.18,
+      "lower_is_better": false
+     },
+     "bigChancesCreated": {
+      "value": 0.4,
+      "percentile": 82,
+      "rank": 19,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.17,
+      "lower_is_better": false
+     },
+     "accuratePasses": {
+      "value": 111.28,
+      "percentile": 100,
+      "rank": 1,
+      "of": 103,
+      "ties": 0,
+      "set_median": 37.8,
+      "lower_is_better": false
+     },
+     "accurateOppositionHalfPasses": {
+      "value": 66.23,
+      "percentile": 100,
+      "rank": 1,
+      "of": 103,
+      "ties": 0,
+      "set_median": 20.67,
+      "lower_is_better": false
+     },
+     "accurateFinalThirdPasses": {
+      "value": 29.24,
+      "percentile": 100,
+      "rank": 1,
+      "of": 103,
+      "ties": 0,
+      "set_median": 10.78,
+      "lower_is_better": false
+     },
+     "accurateLongBalls": {
+      "value": 9.55,
+      "percentile": 100,
+      "rank": 1,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.52,
+      "lower_is_better": false
+     },
+     "touches": {
+      "value": 129.48,
+      "percentile": 100,
+      "rank": 1,
+      "of": 103,
+      "ties": 0,
+      "set_median": 61.47,
+      "lower_is_better": false
+     },
+     "successfulDribbles": {
+      "value": 0.5,
+      "percentile": 32,
+      "rank": 70,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.69,
+      "lower_is_better": false
+     },
+     "tackles": {
+      "value": 0.9,
+      "percentile": 6,
+      "rank": 97,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.83,
+      "lower_is_better": false
+     },
+     "interceptions": {
+      "value": 1.19,
+      "percentile": 61,
+      "rank": 41,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.95,
+      "lower_is_better": false
+     },
+     "tacklesPlusInterceptions": {
+      "value": 2.09,
+      "percentile": 22,
+      "rank": 81,
+      "of": 103,
+      "ties": 0,
+      "set_median": 2.99,
+      "lower_is_better": false
+     },
+     "ballRecovery": {
+      "value": 5.67,
+      "percentile": 78,
+      "rank": 23,
+      "of": 103,
+      "ties": 0,
+      "set_median": 4.65,
+      "lower_is_better": false
+     },
+     "defensiveContributions": {
+      "value": 3.28,
+      "percentile": 29,
+      "rank": 73,
+      "of": 103,
+      "ties": 0,
+      "set_median": 4.35,
+      "lower_is_better": false
+     },
+     "possessionWonAttThird": {
+      "value": 0.6,
+      "percentile": 59,
+      "rank": 43,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.51,
+      "lower_is_better": false
+     },
+     "groundDuelsWon": {
+      "value": 1.69,
+      "percentile": 1,
+      "rank": 102,
+      "of": 103,
+      "ties": 0,
+      "set_median": 3.86,
+      "lower_is_better": false
+     },
+     "totalDuelsWon": {
+      "value": 1.79,
+      "percentile": 0,
+      "rank": 103,
+      "of": 103,
+      "ties": 0,
+      "set_median": 4.61,
+      "lower_is_better": false
+     },
+     "wasFouled": {
+      "value": 0.3,
+      "percentile": 3,
+      "rank": 100,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.0,
+      "lower_is_better": false
+     },
+     "possessionLost": {
+      "value": 10.64,
+      "percentile": 61,
+      "rank": 41,
+      "of": 103,
+      "ties": 0,
+      "set_median": 11.46,
+      "lower_is_better": true
+     },
+     "dribbledPast": {
+      "value": 0.5,
+      "percentile": 81,
+      "rank": 20,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.87,
+      "lower_is_better": true
+     },
+     "dispossessed": {
+      "value": 0.5,
+      "percentile": 78,
+      "rank": 23,
+      "of": 103,
+      "ties": 0,
+      "set_median": 0.78,
+      "lower_is_better": true
+     },
+     "fouls": {
+      "value": 0.6,
+      "percentile": 89,
+      "rank": 12,
+      "of": 103,
+      "ties": 0,
+      "set_median": 1.25,
+      "lower_is_better": true
+     },
+     "kilometersCovered": {
+      "value": 11.37,
+      "percentile": 60,
+      "rank": 42,
+      "of": 103,
+      "ties": 0,
+      "set_median": 11.14,
+      "lower_is_better": false
+     },
+     "numberOfSprints": {
+      "value": 9.55,
+      "percentile": 40,
+      "rank": 62,
+      "of": 103,
+      "ties": 0,
+      "set_median": 10.7,
+      "lower_is_better": false
+     },
+     "rating": {
+      "value": 7.7,
+      "percentile": 99,
+      "rank": 2,
+      "of": 103,
+      "ties": 0,
+      "set_median": 6.88,
+      "lower_is_better": false
+     },
+     "accuratePassesPercentage": {
+      "value": 92.94,
+      "percentile": 97,
+      "rank": 4,
+      "of": 103,
+      "ties": 0,
+      "set_median": 85.35,
+      "lower_is_better": false
+     },
+     "accurateLongBallsPercentage": {
+      "value": 76.19,
+      "percentile": 93,
+      "rank": 8,
+      "of": 103,
+      "ties": 0,
+      "set_median": 58.33,
+      "lower_is_better": false
+     },
+     "totalDuelsWonPercentage": {
+      "value": 50,
+      "percentile": 50,
+      "rank": 51,
+      "of": 103,
+      "ties": 2,
+      "set_median": 50.0,
+      "lower_is_better": false
+     },
+     "possessionLostPer100Touches": {
+      "value": 8.22,
+      "percentile": 99,
+      "rank": 2,
+      "of": 103,
+      "ties": 0,
+      "set_median": 19.14,
+      "lower_is_better": true
+     }
+    }
+   },
+   "central_midfielders": {
+    "definition": "position M and first detailed position MC, DM or AM, 450+ league minutes",
+    "set_size": 71,
+    "metrics": {
+     "goals": {
+      "value": 0.2,
+      "percentile": 84,
+      "rank": 12,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.0,
+      "lower_is_better": false
+     },
+     "assists": {
+      "value": 0.1,
+      "percentile": 69,
+      "rank": 23,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.0,
+      "lower_is_better": false
+     },
+     "expectedGoals": {
+      "value": 0.15,
+      "percentile": 71,
+      "rank": 21,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.09,
+      "lower_is_better": false
+     },
+     "expectedAssists": {
+      "value": 0.23,
+      "percentile": 94,
+      "rank": 5,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.08,
+      "lower_is_better": false
+     },
+     "totalShots": {
+      "value": 2.09,
+      "percentile": 94,
+      "rank": 5,
+      "of": 71,
+      "ties": 0,
+      "set_median": 1.19,
+      "lower_is_better": false
+     },
+     "keyPasses": {
+      "value": 1.89,
+      "percentile": 77,
+      "rank": 17,
+      "of": 71,
+      "ties": 0,
+      "set_median": 1.14,
+      "lower_is_better": false
+     },
+     "bigChancesCreated": {
+      "value": 0.4,
+      "percentile": 87,
+      "rank": 10,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.14,
+      "lower_is_better": false
+     },
+     "accuratePasses": {
+      "value": 111.28,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 39.28,
+      "lower_is_better": false
+     },
+     "accurateOppositionHalfPasses": {
+      "value": 66.23,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 22.12,
+      "lower_is_better": false
+     },
+     "accurateFinalThirdPasses": {
+      "value": 29.24,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 11.38,
+      "lower_is_better": false
+     },
+     "accurateLongBalls": {
+      "value": 9.55,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 1.73,
+      "lower_is_better": false
+     },
+     "touches": {
+      "value": 129.48,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 61.76,
+      "lower_is_better": false
+     },
+     "successfulDribbles": {
+      "value": 0.5,
+      "percentile": 36,
+      "rank": 46,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.59,
+      "lower_is_better": false
+     },
+     "tackles": {
+      "value": 0.9,
+      "percentile": 4,
+      "rank": 68,
+      "of": 71,
+      "ties": 0,
+      "set_median": 1.97,
+      "lower_is_better": false
+     },
+     "interceptions": {
+      "value": 1.19,
+      "percentile": 61,
+      "rank": 28,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.96,
+      "lower_is_better": false
+     },
+     "tacklesPlusInterceptions": {
+      "value": 2.09,
+      "percentile": 17,
+      "rank": 59,
+      "of": 71,
+      "ties": 0,
+      "set_median": 3.2,
+      "lower_is_better": false
+     },
+     "ballRecovery": {
+      "value": 5.67,
+      "percentile": 71,
+      "rank": 21,
+      "of": 71,
+      "ties": 0,
+      "set_median": 5.02,
+      "lower_is_better": false
+     },
+     "defensiveContributions": {
+      "value": 3.28,
+      "percentile": 24,
+      "rank": 54,
+      "of": 71,
+      "ties": 0,
+      "set_median": 4.52,
+      "lower_is_better": false
+     },
+     "possessionWonAttThird": {
+      "value": 0.6,
+      "percentile": 60,
+      "rank": 29,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.5,
+      "lower_is_better": false
+     },
+     "groundDuelsWon": {
+      "value": 1.69,
+      "percentile": 0,
+      "rank": 71,
+      "of": 71,
+      "ties": 0,
+      "set_median": 3.72,
+      "lower_is_better": false
+     },
+     "totalDuelsWon": {
+      "value": 1.79,
+      "percentile": 0,
+      "rank": 71,
+      "of": 71,
+      "ties": 0,
+      "set_median": 4.6,
+      "lower_is_better": false
+     },
+     "wasFouled": {
+      "value": 0.3,
+      "percentile": 0,
+      "rank": 71,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.95,
+      "lower_is_better": false
+     },
+     "possessionLost": {
+      "value": 10.64,
+      "percentile": 51,
+      "rank": 35,
+      "of": 71,
+      "ties": 0,
+      "set_median": 10.7,
+      "lower_is_better": true
+     },
+     "dribbledPast": {
+      "value": 0.5,
+      "percentile": 84,
+      "rank": 12,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.92,
+      "lower_is_better": true
+     },
+     "dispossessed": {
+      "value": 0.5,
+      "percentile": 76,
+      "rank": 18,
+      "of": 71,
+      "ties": 0,
+      "set_median": 0.76,
+      "lower_is_better": true
+     },
+     "fouls": {
+      "value": 0.6,
+      "percentile": 91,
+      "rank": 7,
+      "of": 71,
+      "ties": 0,
+      "set_median": 1.29,
+      "lower_is_better": true
+     },
+     "kilometersCovered": {
+      "value": 11.37,
+      "percentile": 43,
+      "rank": 41,
+      "of": 71,
+      "ties": 0,
+      "set_median": 11.51,
+      "lower_is_better": false
+     },
+     "numberOfSprints": {
+      "value": 9.55,
+      "percentile": 54,
+      "rank": 33,
+      "of": 71,
+      "ties": 0,
+      "set_median": 9.14,
+      "lower_is_better": false
+     },
+     "rating": {
+      "value": 7.7,
+      "percentile": 99,
+      "rank": 2,
+      "of": 71,
+      "ties": 0,
+      "set_median": 6.88,
+      "lower_is_better": false
+     },
+     "accuratePassesPercentage": {
+      "value": 92.94,
+      "percentile": 97,
+      "rank": 3,
+      "of": 71,
+      "ties": 0,
+      "set_median": 86.38,
+      "lower_is_better": false
+     },
+     "accurateLongBallsPercentage": {
+      "value": 76.19,
+      "percentile": 91,
+      "rank": 7,
+      "of": 71,
+      "ties": 0,
+      "set_median": 60.0,
+      "lower_is_better": false
+     },
+     "totalDuelsWonPercentage": {
+      "value": 50,
+      "percentile": 51,
+      "rank": 35,
+      "of": 71,
+      "ties": 1,
+      "set_median": 50.0,
+      "lower_is_better": false
+     },
+     "possessionLostPer100Touches": {
+      "value": 8.22,
+      "percentile": 100,
+      "rank": 1,
+      "of": 71,
+      "ties": 0,
+      "set_median": 16.99,
+      "lower_is_better": true
+     }
+    },
+    "members": [
+     {
+      "name": "Michaël Cuisance",
+      "team": "RC Lens",
+      "minutes": 705
+     },
+     {
+      "name": "Amadou Haidara",
+      "team": "RC Lens",
+      "minutes": 692
+     },
+     {
+      "name": "Yassine Titraoui",
+      "team": "RC Lens",
+      "minutes": 788
+     },
+     {
+      "name": "Mahdi Camara",
+      "team": "Stade Rennais",
+      "minutes": 706
+     },
+     {
+      "name": "Adrien Thomasson",
+      "team": "Stade Rennais",
+      "minutes": 830
+     },
+     {
+      "name": "Sebastian Szymański",
+      "team": "Stade Rennais",
+      "minutes": 833
+     },
+     {
+      "name": "Valentin Rongier",
+      "team": "Stade Rennais",
+      "minutes": 1116
+     },
+     {
+      "name": "Fabián Ruiz",
+      "team": "Paris Saint-Germain",
+      "minutes": 613
+     },
+     {
+      "name": "Vitinha",
+      "team": "Paris Saint-Germain",
+      "minutes": 905
+     },
+     {
+      "name": "Warren Zaïre-Emery",
+      "team": "Paris Saint-Germain",
+      "minutes": 1108
+     },
+     {
+      "name": "João Neves",
+      "team": "Paris Saint-Germain",
+      "minutes": 722
+     },
+     {
+      "name": "Cristian Cásseres Jr.",
+      "team": "Toulouse",
+      "minutes": 1260
+     },
+     {
+      "name": "Thomas Jørgensen",
+      "team": "Toulouse",
+      "minutes": 1236
+     },
+     {
+      "name": "Aleksandr Golovin",
+      "team": "AS Monaco",
+      "minutes": 852
+     },
+     {
+      "name": "Lamine Camara",
+      "team": "AS Monaco",
+      "minutes": 1226
+     },
+     {
+      "name": "Denis Zakaria",
+      "team": "AS Monaco",
+      "minutes": 1048
+     },
+     {
+      "name": "Branco Van den Boomen",
+      "team": "Angers",
+      "minutes": 1231
+     },
+     {
+      "name": "Yassin Belkhdim",
+      "team": "Angers",
+      "minutes": 1174
+     },
+     {
+      "name": "Haris Belkebla",
+      "team": "Angers",
+      "minutes": 662
+     },
+     {
+      "name": "Noah Cadiou",
+      "team": "Lorient",
+      "minutes": 1221
+     },
+     {
+      "name": "Arthur Avom Ebong",
+      "team": "Lorient",
+      "minutes": 1046
+     },
+     {
+      "name": "Hugo Magnetti",
+      "team": "Stade Brestois",
+      "minutes": 1077
+     },
+     {
+      "name": "Joris Chotard",
+      "team": "Stade Brestois",
+      "minutes": 1202
+     },
+     {
+      "name": "Lucas Tousart",
+      "team": "Stade Brestois",
+      "minutes": 952
+     },
+     {
+      "name": "Kamory Doumbia",
+      "team": "Stade Brestois",
+      "minutes": 976
+     },
+     {
+      "name": "Hakon Arnar Haraldsson",
+      "team": "LOSC Lille",
+      "minutes": 1060
+     },
+     {
+      "name": "Benjamin André",
+      "team": "LOSC Lille",
+      "minutes": 888
+     },
+     {
+      "name": "Ngal'ayel Mukau",
+      "team": "LOSC Lille",
+      "minutes": 789
+     },
+     {
+      "name": "Nabil Bentaleb",
+      "team": "LOSC Lille",
+      "minutes": 1125
+     },
+     {
+      "name": "Tyler Morton",
+      "team": "Olympique Lyonnais",
+      "minutes": 532
+     },
+     {
+      "name": "Corentin Tolisso",
+      "team": "Olympique Lyonnais",
+      "minutes": 1114
+     },
+     {
+      "name": "Khalis Merah",
+      "team": "Olympique Lyonnais",
+      "minutes": 575
+     },
+     {
+      "name": "Tanner Tessmann",
+      "team": "Olympique Lyonnais",
+      "minutes": 771
+     },
+     {
+      "name": "Mads Bidstrup",
+      "team": "Olympique Lyonnais",
+      "minutes": 731
+     },
+     {
+      "name": "Daouda Traore",
+      "team": "Le Mans",
+      "minutes": 503
+     },
+     {
+      "name": "Lucas Bretelle",
+      "team": "Le Mans",
+      "minutes": 1034
+     },
+     {
+      "name": "Jean Vercruysse",
+      "team": "Le Mans",
+      "minutes": 727
+     },
+     {
+      "name": "Alexandre Lauray",
+      "team": "Le Mans",
+      "minutes": 489
+     },
+     {
+      "name": "Junior Mwanga",
+      "team": "Le Havre",
+      "minutes": 820
+     },
+     {
+      "name": "Amir Richardson",
+      "team": "Le Havre",
+      "minutes": 988
+     },
+     {
+      "name": "Simon Ebonog",
+      "team": "Le Havre",
+      "minutes": 969
+     },
+     {
+      "name": "Kaito Mizuta",
+      "team": "Le Havre",
+      "minutes": 573
+     },
+     {
+      "name": "Rassoul Ndiaye",
+      "team": "Le Havre",
+      "minutes": 674
+     },
+     {
+      "name": "Diogo Sousa",
+      "team": "RC Strasbourg",
+      "minutes": 647
+     },
+     {
+      "name": "Sebastian Nanasi",
+      "team": "RC Strasbourg",
+      "minutes": 658
+     },
+     {
+      "name": "Pape Diop",
+      "team": "RC Strasbourg",
+      "minutes": 870
+     },
+     {
+      "name": "Dário Essugo",
+      "team": "RC Strasbourg",
+      "minutes": 518
+     },
+     {
+      "name": "Giovanni Reyna",
+      "team": "RC Strasbourg",
+      "minutes": 771
+     },
+     {
+      "name": "Samir El Mourabet",
+      "team": "RC Strasbourg",
+      "minutes": 717
+     },
+     {
+      "name": "Pierre Ekwah",
+      "team": "AJ Auxerre",
+      "minutes": 465
+     },
+     {
+      "name": "Romain Faivre",
+      "team": "AJ Auxerre",
+      "minutes": 842
+     },
+     {
+      "name": "Arthur Piedfort",
+      "team": "AJ Auxerre",
+      "minutes": 685
+     },
+     {
+      "name": "Kévin Danois",
+      "team": "AJ Auxerre",
+      "minutes": 872
+     },
+     {
+      "name": "Naouirou Ahamada",
+      "team": "AJ Auxerre",
+      "minutes": 1042
+     },
+     {
+      "name": "Angel Gomes",
+      "team": "Olympique de Marseille",
+      "minutes": 558
+     },
+     {
+      "name": "Tochukwu Nnadi",
+      "team": "Olympique de Marseille",
+      "minutes": 755
+     },
+     {
+      "name": "Pierre-Emile Højbjerg",
+      "team": "Olympique de Marseille",
+      "minutes": 984
+     },
+     {
+      "name": "Himad Abdelli",
+      "team": "Olympique de Marseille",
+      "minutes": 1124
+     },
+     {
+      "name": "Rudy Matondo",
+      "team": "Paris FC",
+      "minutes": 471
+     },
+     {
+      "name": "Maxime López",
+      "team": "Paris FC",
+      "minutes": 1186
+     },
+     {
+      "name": "Pierre Lees Melou",
+      "team": "Paris FC",
+      "minutes": 1218
+     },
+     {
+      "name": "Ilan Kebbal",
+      "team": "Paris FC",
+      "minutes": 1000
+     },
+     {
+      "name": "Adama Camara",
+      "team": "Paris FC",
+      "minutes": 871
+     },
+     {
+      "name": "Antoine Mille",
+      "team": "Troyes",
+      "minutes": 1163
+     },
+     {
+      "name": "Mouhamed Diop",
+      "team": "Troyes",
+      "minutes": 1167
+     },
+     {
+      "name": "Karim Dermane",
+      "team": "Troyes",
+      "minutes": 1071
+     },
+     {
+      "name": "Merwan Ifnaoui",
+      "team": "Troyes",
+      "minutes": 884
+     },
+     {
+      "name": "Djibril Coulibaly",
+      "team": "OGC Nice",
+      "minutes": 758
+     },
+     {
+      "name": "Hicham Boudaoui",
+      "team": "OGC Nice",
+      "minutes": 688
+     },
+     {
+      "name": "Sofiane Diop",
+      "team": "OGC Nice",
+      "minutes": 590
+     },
+     {
+      "name": "Gauthier Hein",
+      "team": "OGC Nice",
+      "minutes": 883
+     }
+    ]
+   }
+  }
+ },
+ "discrepancy_blockedShots": "careerStatistics blockedShots differs from the season page (Pedri LaLiga 0 v 3, Vitinha Ligue 1 1 v 6). The season page adds up (Pedri 1 on + 8 off + 3 blocked = 12 shots), so it is used; blockedShots is dropped from the 25/26 blocks, which come from the career table.",
+ "direct_matches": {
+  "2026-10-20": {
+   "source": "raw/match-16938793/",
+   "eventId": 16938793,
+   "date_utc": "2026-10-20",
+   "competition": "UEFA Champions League",
+   "season": "UEFA Champions League 26/27",
+   "round": 3,
+   "home": "Paris Saint-Germain",
+   "away": "FC Barcelona",
+   "score": "4-2",
+   "half_time": "1-0",
+   "venue": "Parc des Princes",
+   "formations": "4-3-3 v 4-2-3-1",
+   "players": {
+    "Vitinha": {
+     "started": true,
+     "stats": {
+      "totalPass": 65,
+      "accuratePass": 56,
+      "totalLongBalls": 9,
+      "accurateLongBalls": 4,
+      "goalAssist": 0,
+      "accurateOwnHalfPasses": 29,
+      "totalOwnHalfPasses": 30,
+      "accurateOppositionHalfPasses": 27,
+      "totalOppositionHalfPasses": 35,
+      "totalCross": 1,
+      "accurateCross": 0,
+      "aerialLost": 0,
+      "aerialWon": 0,
+      "duelLost": 1,
+      "duelWon": 0,
+      "challengeLost": 1,
+      "dispossessed": 0,
+      "totalContest": 0,
+      "wonContest": 0,
+      "bigChanceCreated": 0,
+      "bigChanceMissed": 0,
+      "shotOffTarget": 0,
+      "onTargetScoringAttempt": 1,
+      "blockedScoringAttempt": 0,
+      "hitWoodwork": 0,
+      "goals": 1,
+      "totalClearance": 1,
+      "clearanceOffLine": 0,
+      "outfielderBlock": 0,
+      "interceptionWon": 0,
+      "ballRecovery": 4,
+      "lastManTackle": 0,
+      "totalTackle": 0,
+      "wonTackle": 0,
+      "errorLeadToAGoal": 0,
+      "errorLeadToAShot": 0,
+      "ownGoals": 0,
+      "unsuccessfulTouch": 0,
+      "penaltyConceded": 0,
+      "wasFouled": 0,
+      "fouls": 0,
+      "penaltyWon": 0,
+      "totalOffside": 0,
+      "crossNotClaimed": 0,
+      "goalsConceded": 2,
+      "goodHighClaim": 0,
+      "savedShotsFromInsideTheBox": 0,
+      "penaltySave": 0,
+      "penaltyFaced": 0,
+      "saves": 0,
+      "punches": 0,
+      "totalKeeperSweeper": 0,
+      "accurateKeeperSweeper": 0,
+      "minutesPlayed": 90,
+      "touches": 69,
+      "rating": 7.9,
+      "possessionLostCtrl": 10,
+      "expectedGoals": 0.0333,
+      "expectedGoalsOnTarget": 0.0491,
+      "expectedAssists": 0.268678,
+      "topSpeed": 29.16,
+      "kilometersCovered": 12.54825,
+      "numberOfSprints": 12,
+      "totalBallCarriesDistance": 204.88325713002,
+      "ballCarriesCount": 28,
+      "totalProgression": 54.407786982866,
+      "progressiveBallCarriesCount": 0,
+      "totalShots": 1,
+      "shotValueNormalized": 0.51,
+      "passValueNormalized": 0.35,
+      "dribbleValueNormalized": 0.14,
+      "defensiveValueNormalized": -0.12,
+      "metersCoveredWalkingKm": 2.4,
+      "metersCoveredJoggingKm": 6.89,
+      "metersCoveredRunningKm": 2.42,
+      "metersCoveredHighSpeedRunningKm": 0.75,
+      "metersCoveredSprintingKm": 0.23,
+      "passAcc_pct": 86.2
+     },
+     "average_position": {
+      "x": 46.2,
+      "y": 42.5,
+      "points": 74
+     },
+     "shots": [
+      {
+       "minute": 81,
+       "type": "goal",
+       "xg": 0.033,
+       "situation": "regular",
+       "bodyPart": "right-foot"
+      }
+     ]
+    },
+    "Pedri": {
+     "started": true,
+     "stats": {
+      "totalPass": 38,
+      "accuratePass": 36,
+      "totalLongBalls": 1,
+      "accurateLongBalls": 1,
+      "goalAssist": 0,
+      "accurateOwnHalfPasses": 17,
+      "totalOwnHalfPasses": 17,
+      "accurateOppositionHalfPasses": 19,
+      "totalOppositionHalfPasses": 21,
+      "totalCross": 0,
+      "accurateCross": 0,
+      "aerialLost": 0,
+      "aerialWon": 0,
+      "duelLost": 2,
+      "duelWon": 0,
+      "challengeLost": 0,
+      "dispossessed": 1,
+      "totalContest": 1,
+      "wonContest": 0,
+      "bigChanceCreated": 1,
+      "bigChanceMissed": 0,
+      "shotOffTarget": 1,
+      "onTargetScoringAttempt": 0,
+      "blockedScoringAttempt": 1,
+      "hitWoodwork": 0,
+      "goals": 0,
+      "totalClearance": 0,
+      "clearanceOffLine": 0,
+      "outfielderBlock": 1,
+      "interceptionWon": 3,
+      "ballRecovery": 7,
+      "lastManTackle": 0,
+      "totalTackle": 0,
+      "wonTackle": 0,
+      "errorLeadToAGoal": 0,
+      "errorLeadToAShot": 2,
+      "ownGoals": 0,
+      "unsuccessfulTouch": 0,
+      "penaltyConceded": 0,
+      "wasFouled": 0,
+      "fouls": 0,
+      "penaltyWon": 0,
+      "totalOffside": 0,
+      "crossNotClaimed": 0,
+      "goalsConceded": 1,
+      "goodHighClaim": 0,
+      "savedShotsFromInsideTheBox": 0,
+      "penaltySave": 0,
+      "penaltyFaced": 0,
+      "saves": 0,
+      "punches": 0,
+      "totalKeeperSweeper": 0,
+      "accurateKeeperSweeper": 0,
+      "minutesPlayed": 60,
+      "touches": 51,
+      "rating": 6.3,
+      "possessionLostCtrl": 4,
+      "expectedGoals": 0.1936,
+      "expectedAssists": 0.226393,
+      "topSpeed": 29.736,
+      "kilometersCovered": 8.7433,
+      "numberOfSprints": 10,
+      "totalBallCarriesDistance": 163.21832428894,
+      "ballCarriesCount": 18,
+      "totalProgression": 74.846942053251,
+      "bestBallCarryProgression": 32.652302716573,
+      "totalProgressiveBallCarriesDistance": 32.763688498092,
+      "progressiveBallCarriesCount": 1,
+      "keyPass": 1,
+      "totalShots": 2,
+      "shotValueNormalized": -0.52,
+      "passValueNormalized": 0.11,
+      "dribbleValueNormalized": 0.27,
+      "defensiveValueNormalized": -0.15,
+      "metersCoveredWalkingKm": 1.59,
+      "metersCoveredJoggingKm": 4.47,
+      "metersCoveredRunningKm": 1.87,
+      "metersCoveredHighSpeedRunningKm": 0.66,
+      "metersCoveredSprintingKm": 0.17,
+      "passAcc_pct": 94.7
+     },
+     "average_position": {
+      "x": 45.7,
+      "y": 60.1,
+      "points": 62
+     },
+     "shots": [
+      {
+       "minute": 20,
+       "type": "miss",
+       "xg": 0.097,
+       "situation": "assisted",
+       "bodyPart": "right-foot"
+      },
+      {
+       "minute": 7,
+       "type": "block",
+       "xg": 0.096,
+       "situation": "assisted",
+       "bodyPart": "right-foot"
+      }
+     ]
+    }
+   },
+   "team_stats": {
+    "Ball possession": [
+     "47%",
+     "53%"
+    ],
+    "Distance covered": [
+     "122.9 km",
+     "126.3 km"
+    ],
+    "Expected goals": [
+     "3.70",
+     "2.23"
+    ],
+    "Big chances": [
+     "7",
+     "5"
+    ],
+    "Total shots": [
+     "22",
+     "18"
+    ],
+    "Goalkeeper saves": [
+     "3",
+     "10"
+    ],
+    "Number of sprints": [
+     "154",
+     "174"
+    ],
+    "Corner kicks": [
+     "2",
+     "3"
+    ],
+    "Fouls": [
+     "11",
+     "10"
+    ],
+    "Passes": [
+     "477",
+     "539"
+    ],
+    "Tackles": [
+     "17",
+     "9"
+    ],
+    "Free kicks": [
+     "10",
+     "11"
+    ],
+    "Yellow cards": [
+     "0",
+     "1"
+    ],
+    "Average rating": [
+     "7.34",
+     "6.76"
+    ],
+    "Shots on target": [
+     "14",
+     "5"
+    ],
+    "Expected goals on target": [
+     "4.69",
+     "1.21"
+    ],
+    "Hit woodwork": [
+     "2",
+     "0"
+    ],
+    "Shots off target": [
+     "3",
+     "8"
+    ],
+    "Blocked shots": [
+     "5",
+     "5"
+    ],
+    "Shots inside box": [
+     "13",
+     "12"
+    ],
+    "Shots outside box": [
+     "9",
+     "6"
+    ],
+    "Big chances scored": [
+     "1",
+     "1"
+    ],
+    "Big chances missed": [
+     "6",
+     "4"
+    ],
+    "Through balls": [
+     "4",
+     "2"
+    ],
+    "Touches in penalty area": [
+     "32",
+     "32"
+    ],
+    "Fouled in final third": [
+     "1",
+     "3"
+    ],
+    "Offsides": [
+     "2",
+     "1"
+    ],
+    "Accurate passes": [
+     "406",
+     "472"
+    ],
+    "Throw-ins": [
+     "18",
+     "10"
+    ],
+    "Final third entries": [
+     "40",
+     "47"
+    ],
+    "Final third phase": [
+     "91/123 (74%)",
+     "98/124 (79%)"
+    ],
+    "Long balls": [
+     "27/57 (47%)",
+     "21/35 (60%)"
+    ],
+    "Crosses": [
+     "1/6 (17%)",
+     "2/4 (50%)"
+    ],
+    "Duels": [
+     "49%",
+     "51%"
+    ],
+    "Dispossessed": [
+     "4",
+     "10"
+    ],
+    "Ground duels": [
+     "29/58 (50%)",
+     "29/58 (50%)"
+    ],
+    "Aerial duels": [
+     "3/7 (43%)",
+     "4/7 (57%)"
+    ],
+    "Dribbles": [
+     "3/8 (38%)",
+     "9/16 (56%)"
+    ],
+    "Tackles won": [
+     "65%",
+     "56%"
+    ],
+    "Total tackles": [
+     "17",
+     "9"
+    ],
+    "Interceptions": [
+     "12",
+     "12"
+    ],
+    "Recoveries": [
+     "59",
+     "66"
+    ],
+    "Clearances": [
+     "9",
+     "14"
+    ],
+    "Errors lead to a shot": [
+     "1",
+     "2"
+    ],
+    "Errors lead to a goal": [
+     "1",
+     "1"
+    ],
+    "Total saves": [
+     "3",
+     "10"
+    ],
+    "Goals prevented": [
+     "-0.79",
+     "0.69"
+    ],
+    "Big saves": [
+     "1",
+     "1"
+    ],
+    "Goal kicks": [
+     "8",
+     "3"
+    ],
+    "High-speed running": [
+     "8.3 km",
+     "9.2 km"
+    ],
+    "Sprinting": [
+     "3.1 km",
+     "3.5 km"
+    ],
+    "Top speed": [
+     "32.8 km/h",
+     "32.8 km/h"
+    ]
+   },
+   "goals_and_subs": [
+    {
+     "minute": 20,
+     "type": "substitution",
+     "side": "home",
+     "in": "Ferran Torres",
+     "out": "Ousmane Dembélé",
+     "injury": true
+    },
+    {
+     "minute": 27,
+     "type": "substitution",
+     "side": "away",
+     "in": "Fermín López",
+     "out": "Dani Olmo",
+     "injury": true
+    },
+    {
+     "minute": 38,
+     "type": "goal",
+     "side": "home",
+     "scorer": "Désiré Doué",
+     "assist": "João Neves",
+     "score": "1-0"
+    },
+    {
+     "minute": 55,
+     "type": "goal",
+     "side": "away",
+     "scorer": "Xavi Espart",
+     "assist": "Fermín López",
+     "score": "1-1"
+    },
+    {
+     "minute": 59,
+     "type": "substitution",
+     "side": "home",
+     "in": "Maghnes Akliouche",
+     "out": "Khvicha Kvaratskhelia",
+     "injury": true
+    },
+    {
+     "minute": 59,
+     "type": "substitution",
+     "side": "home",
+     "in": "Ilya Zabarnyi",
+     "out": "Marquinhos",
+     "injury": true
+    },
+    {
+     "minute": 60,
+     "type": "substitution",
+     "side": "away",
+     "in": "Rodri",
+     "out": "Marc Bernal",
+     "injury": false
+    },
+    {
+     "minute": 60,
+     "type": "substitution",
+     "side": "away",
+     "in": "Gavi",
+     "out": "Pedri",
+     "injury": false
+    },
+    {
+     "minute": 60,
+     "type": "substitution",
+     "side": "away",
+     "in": "Karim Adeyemi",
+     "out": "Raphinha",
+     "injury": false
+    },
+    {
+     "minute": 72,
+     "type": "goal",
+     "side": "home",
+     "scorer": "Lucas Hernández",
+     "assist": "Désiré Doué",
+     "score": "2-1"
+    },
+    {
+     "minute": 74,
+     "type": "substitution",
+     "side": "away",
+     "in": "Alejandro Balde",
+     "out": "Xavi Espart",
+     "injury": false
+    },
+    {
+     "minute": 78,
+     "type": "substitution",
+     "side": "home",
+     "in": "Senny Mayulu",
+     "out": "Désiré Doué",
+     "injury": false
+    },
+    {
+     "minute": 78,
+     "type": "substitution",
+     "side": "home",
+     "in": "Warren Zaïre-Emery",
+     "out": "Lucas Hernández",
+     "injury": false
+    },
+    {
+     "minute": 79,
+     "type": "goal",
+     "side": "away",
+     "scorer": "Lamine Yamal",
+     "assist": null,
+     "score": "2-2"
+    },
+    {
+     "minute": 81,
+     "type": "goal",
+     "side": "home",
+     "scorer": "Vitinha",
+     "assist": null,
+     "score": "3-2"
+    },
+    {
+     "minute": 86,
+     "type": "goal",
+     "side": "home",
+     "scorer": "Fabián Ruiz",
+     "assist": "Achraf Hakimi",
+     "score": "4-2"
+    }
+   ]
+  },
+  "2025-10-01": {
+   "source": "raw/match-14566650-psg-2526.json",
+   "eventId": 14566650,
+   "date_utc": "2025-10-01",
+   "competition": "UEFA Champions League",
+   "season": "UEFA Champions League 25/26",
+   "round": 2,
+   "home": "FC Barcelona",
+   "away": "Paris Saint-Germain",
+   "score": "1-2",
+   "half_time": "1-1",
+   "venue": "Olímpic Lluís Companys",
+   "formations": "4-2-3-1 v 4-3-3",
+   "players": {
+    "Pedri": {
+     "started": true,
+     "stats": {
+      "totalPass": 44,
+      "accuratePass": 42,
+      "totalLongBalls": 3,
+      "accurateLongBalls": 2,
+      "goalAssist": 0,
+      "accurateOwnHalfPasses": 22,
+      "totalOwnHalfPasses": 24,
+      "accurateOppositionHalfPasses": 20,
+      "totalOppositionHalfPasses": 20,
+      "totalCross": 1,
+      "accurateCross": 0,
+      "aerialLost": 0,
+      "aerialWon": 0,
+      "duelLost": 3,
+      "duelWon": 9,
+      "challengeLost": 1,
+      "dispossessed": 0,
+      "totalContest": 4,
+      "wonContest": 2,
+      "bigChanceCreated": 0,
+      "bigChanceMissed": 0,
+      "shotOffTarget": 0,
+      "onTargetScoringAttempt": 0,
+      "blockedScoringAttempt": 0,
+      "hitWoodwork": 0,
+      "goals": 0,
+      "totalClearance": 0,
+      "clearanceOffLine": 0,
+      "outfielderBlock": 0,
+      "interceptionWon": 0,
+      "ballRecovery": 3,
+      "lastManTackle": 0,
+      "totalTackle": 3,
+      "wonTackle": 1,
+      "errorLeadToAGoal": 0,
+      "errorLeadToAShot": 0,
+      "ownGoals": 0,
+      "unsuccessfulTouch": 2,
+      "penaltyConceded": 0,
+      "wasFouled": 4,
+      "fouls": 0,
+      "penaltyWon": 0,
+      "totalOffside": 0,
+      "crossNotClaimed": 0,
+      "goalsConceded": 1,
+      "goodHighClaim": 0,
+      "savedShotsFromInsideTheBox": 0,
+      "penaltySave": 0,
+      "penaltyFaced": 0,
+      "saves": 0,
+      "punches": 0,
+      "totalKeeperSweeper": 0,
+      "accurateKeeperSweeper": 0,
+      "minutesPlayed": 79,
+      "touches": 60,
+      "rating": 7.2,
+      "possessionLostCtrl": 7,
+      "expectedAssists": 0.0264012,
+      "topSpeed": 27.72,
+      "kilometersCovered": 11.21464,
+      "numberOfSprints": 7,
+      "keyPass": 2,
+      "totalShots": 0,
+      "passValueNormalized": 0.2,
+      "dribbleValueNormalized": 0,
+      "defensiveValueNormalized": -0.09,
+      "metersCoveredWalkingKm": 1.87,
+      "metersCoveredJoggingKm": 5.74,
+      "metersCoveredRunningKm": 2.79,
+      "metersCoveredHighSpeedRunningKm": 0.68,
+      "metersCoveredSprintingKm": 0.14,
+      "passAcc_pct": 95.5
+     },
+     "average_position": {
+      "x": 49.5,
+      "y": 57.8,
+      "points": 65
+     }
+    },
+    "Vitinha": {
+     "started": true,
+     "stats": {
+      "totalPass": 65,
+      "accuratePass": 54,
+      "totalLongBalls": 11,
+      "accurateLongBalls": 7,
+      "goalAssist": 0,
+      "accurateOwnHalfPasses": 22,
+      "totalOwnHalfPasses": 25,
+      "accurateOppositionHalfPasses": 32,
+      "totalOppositionHalfPasses": 40,
+      "totalCross": 0,
+      "accurateCross": 0,
+      "aerialLost": 0,
+      "aerialWon": 0,
+      "duelLost": 2,
+      "duelWon": 4,
+      "challengeLost": 2,
+      "dispossessed": 0,
+      "totalContest": 0,
+      "wonContest": 0,
+      "bigChanceCreated": 0,
+      "bigChanceMissed": 0,
+      "shotOffTarget": 1,
+      "onTargetScoringAttempt": 0,
+      "blockedScoringAttempt": 0,
+      "hitWoodwork": 0,
+      "goals": 0,
+      "totalClearance": 0,
+      "clearanceOffLine": 0,
+      "outfielderBlock": 0,
+      "interceptionWon": 1,
+      "ballRecovery": 11,
+      "lastManTackle": 0,
+      "totalTackle": 4,
+      "wonTackle": 4,
+      "errorLeadToAGoal": 1,
+      "errorLeadToAShot": 0,
+      "ownGoals": 0,
+      "unsuccessfulTouch": 2,
+      "penaltyConceded": 0,
+      "wasFouled": 0,
+      "fouls": 0,
+      "penaltyWon": 0,
+      "totalOffside": 0,
+      "crossNotClaimed": 0,
+      "goalsConceded": 1,
+      "goodHighClaim": 0,
+      "savedShotsFromInsideTheBox": 0,
+      "penaltySave": 0,
+      "penaltyFaced": 0,
+      "saves": 0,
+      "punches": 0,
+      "totalKeeperSweeper": 0,
+      "accurateKeeperSweeper": 0,
+      "minutesPlayed": 90,
+      "touches": 75,
+      "rating": 6.5,
+      "possessionLostCtrl": 14,
+      "expectedGoals": 0.0099,
+      "expectedAssists": 0.0252943,
+      "topSpeed": 28.584,
+      "kilometersCovered": 12.01991,
+      "numberOfSprints": 6,
+      "totalShots": 1,
+      "shotValueNormalized": -0.04,
+      "passValueNormalized": -0.01,
+      "dribbleValueNormalized": 0.26,
+      "defensiveValueNormalized": -0.38,
+      "metersCoveredWalkingKm": 2.74,
+      "metersCoveredJoggingKm": 6.36,
+      "metersCoveredRunningKm": 2.07,
+      "metersCoveredHighSpeedRunningKm": 0.68,
+      "metersCoveredSprintingKm": 0.18,
+      "passAcc_pct": 83.1
+     },
+     "average_position": {
+      "x": 50.4,
+      "y": 50.1,
+      "points": 91
+     }
+    }
+   },
+   "team_stats": {
+    "Ball possession": [
+     "47%",
+     "53%"
+    ],
+    "Distance covered": [
+     "119.0 km",
+     "114.3 km"
+    ],
+    "Expected goals": [
+     "1.27",
+     "1.67"
+    ],
+    "Big chances": [
+     "3",
+     "5"
+    ],
+    "Total shots": [
+     "12",
+     "16"
+    ],
+    "Goalkeeper saves": [
+     "5",
+     "0"
+    ],
+    "Number of sprints": [
+     "133",
+     "114"
+    ],
+    "Corner kicks": [
+     "4",
+     "9"
+    ],
+    "Fouls": [
+     "12",
+     "14"
+    ],
+    "Passes": [
+     "422",
+     "471"
+    ],
+    "Tackles": [
+     "18",
+     "21"
+    ],
+    "Free kicks": [
+     "14",
+     "12"
+    ],
+    "Yellow cards": [
+     "4",
+     "2"
+    ],
+    "Average rating": [
+     "6.79",
+     "7.00"
+    ],
+    "Shots on target": [
+     "3",
+     "7"
+    ],
+    "Expected goals on target": [
+     "0.61",
+     "1.49"
+    ],
+    "Hit woodwork": [
+     "0",
+     "1"
+    ],
+    "Shots off target": [
+     "5",
+     "5"
+    ],
+    "Blocked shots": [
+     "4",
+     "4"
+    ],
+    "Shots inside box": [
+     "8",
+     "11"
+    ],
+    "Shots outside box": [
+     "4",
+     "5"
+    ],
+    "Big chances scored": [
+     "1",
+     "2"
+    ],
+    "Big chances missed": [
+     "2",
+     "3"
+    ],
+    "Through balls": [
+     "1",
+     "2"
+    ],
+    "Touches in penalty area": [
+     "26",
+     "39"
+    ],
+    "Fouled in final third": [
+     "3",
+     "3"
+    ],
+    "Offsides": [
+     "0",
+     "2"
+    ],
+    "Accurate passes": [
+     "366",
+     "413"
+    ],
+    "Throw-ins": [
+     "15",
+     "14"
+    ],
+    "Final third entries": [
+     "31",
+     "46"
+    ],
+    "Final third phase": [
+     "61/82 (74%)",
+     "99/124 (80%)"
+    ],
+    "Long balls": [
+     "18/40 (45%)",
+     "19/37 (51%)"
+    ],
+    "Crosses": [
+     "1/5 (20%)",
+     "3/15 (20%)"
+    ],
+    "Duels": [
+     "54%",
+     "46%"
+    ],
+    "Dispossessed": [
+     "10",
+     "7"
+    ],
+    "Ground duels": [
+     "46/87 (53%)",
+     "41/87 (47%)"
+    ],
+    "Aerial duels": [
+     "7/11 (64%)",
+     "4/11 (36%)"
+    ],
+    "Dribbles": [
+     "14/25 (56%)",
+     "9/20 (45%)"
+    ],
+    "Tackles won": [
+     "67%",
+     "57%"
+    ],
+    "Total tackles": [
+     "18",
+     "21"
+    ],
+    "Interceptions": [
+     "12",
+     "6"
+    ],
+    "Recoveries": [
+     "44",
+     "55"
+    ],
+    "Clearances": [
+     "17",
+     "9"
+    ],
+    "Errors lead to a shot": [
+     "0",
+     "1"
+    ],
+    "Errors lead to a goal": [
+     "0",
+     "1"
+    ],
+    "Total saves": [
+     "5",
+     "0"
+    ],
+    "Goals prevented": [
+     "-0.51",
+     "-0.39"
+    ],
+    "Big saves": [
+     "1",
+     "0"
+    ],
+    "High claims": [
+     "0",
+     "1"
+    ],
+    "Punches": [
+     "0",
+     "1"
+    ],
+    "Goal kicks": [
+     "9",
+     "6"
+    ],
+    "High-speed running": [
+     "8.0 km",
+     "6.7 km"
+    ],
+    "Sprinting": [
+     "2.9 km",
+     "2.7 km"
+    ],
+    "Top speed": [
+     "32.7 km/h",
+     "33.1 km/h"
+    ]
+   },
+   "goals_and_subs": [
+    {
+     "minute": 19,
+     "type": "goal",
+     "side": "home",
+     "scorer": "Ferran Torres",
+     "assist": "Marcus Rashford",
+     "score": "1-0"
+    },
+    {
+     "minute": 38,
+     "type": "goal",
+     "side": "away",
+     "scorer": "Senny Mayulu",
+     "assist": "Nuno Mendes",
+     "score": "1-1"
+    },
+    {
+     "minute": 65,
+     "type": "substitution",
+     "side": "away",
+     "in": "Lucas Hernández",
+     "out": "Ibrahim Mbaye",
+     "injury": false
+    },
+    {
+     "minute": 72,
+     "type": "substitution",
+     "side": "away",
+     "in": "Gonçalo Ramos",
+     "out": "Fabián Ruiz",
+     "injury": false
+    },
+    {
+     "minute": 72,
+     "type": "substitution",
+     "side": "home",
+     "in": "Alejandro Balde",
+     "out": "Gerard Martín",
+     "injury": false
+    },
+    {
+     "minute": 72,
+     "type": "substitution",
+     "side": "home",
+     "in": "Marc Casadó",
+     "out": "Dani Olmo",
+     "injury": false
+    },
+    {
+     "minute": 72,
+     "type": "substitution",
+     "side": "home",
+     "in": "Robert Lewandowski",
+     "out": "Marcus Rashford",
+     "injury": false
+    },
+    {
+     "minute": 79,
+     "type": "substitution",
+     "side": "home",
+     "in": "Marc Bernal",
+     "out": "Pedri",
+     "injury": false
+    },
+    {
+     "minute": 80,
+     "type": "substitution",
+     "side": "away",
+     "in": "Kang-in Lee",
+     "out": "Senny Mayulu",
+     "injury": false
+    },
+    {
+     "minute": 80,
+     "type": "substitution",
+     "side": "away",
+     "in": "Quentin Ndjantou",
+     "out": "Bradley Barcola",
+     "injury": false
+    },
+    {
+     "minute": 86,
+     "type": "substitution",
+     "side": "home",
+     "in": "Andreas Christensen",
+     "out": "Eric García",
+     "injury": true
+    },
+    {
+     "minute": 90,
+     "type": "goal",
+     "side": "away",
+     "scorer": "Gonçalo Ramos",
+     "assist": "Achraf Hakimi",
+     "score": "1-2"
+    }
+   ]
+  }
+ },
+ "pedri_match_log_2627": {
+  "source": "23 lineup files of the Rodri-Bernal folder + Real Sociedad (19 Dec); substitution data from raw files already in the repo",
+  "matches": [
+   {
+    "date": "2026-08-23",
+    "eventId": 16416311,
+    "competition": "LaLiga",
+    "match": "Elche 0-5 FC Barcelona",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset09-match-16416311.json",
+    "status": "sub on",
+    "minutes": 46,
+    "rating": 6.7,
+    "touches": 53,
+    "accuratePass": 41,
+    "totalPass": 46,
+    "keyPass": 1,
+    "ballRecovery": 2,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Marc Bernal",
+     "Gavi",
+     "Lamine Yamal",
+     "Fermín López",
+     "Karim Adeyemi"
+    ],
+    "substitution": [
+     {
+      "minute": 45,
+      "in": "Pedri",
+      "out": "Gavi",
+      "injury_flag": true
+     }
+    ]
+   },
+   {
+    "date": "2026-08-27",
+    "eventId": 16421059,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 2-0 Athletic Club",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset07-match-16421059.json",
+    "status": "started",
+    "minutes": 85,
+    "rating": 8,
+    "touches": 67,
+    "accuratePass": 52,
+    "totalPass": 54,
+    "keyPass": 3,
+    "ballRecovery": 3,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Marc Bernal",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 85,
+      "in": "João Cancelo",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-08-31",
+    "eventId": 16416295,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 5-2 Rayo Vallecano",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset11-match-16416295.json",
+    "status": "started",
+    "minutes": 77,
+    "rating": 6.7,
+    "touches": 87,
+    "accuratePass": 68,
+    "totalPass": 72,
+    "keyPass": 2,
+    "ballRecovery": 8,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Marc Bernal",
+     "Pedri",
+     "Lamine Yamal",
+     "Dani Olmo",
+     "Anthony Gordon"
+    ],
+    "substitution": [
+     {
+      "minute": 77,
+      "in": "João Cancelo",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-09-06",
+    "eventId": 16416325,
+    "competition": "LaLiga",
+    "match": "Valencia 0-5 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset04-match-16416325.json",
+    "status": "started",
+    "minutes": 81,
+    "rating": 8.2,
+    "touches": 86,
+    "accuratePass": 69,
+    "totalPass": 72,
+    "keyPass": 0,
+    "ballRecovery": 8,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 81,
+      "in": "Gabriel Jesus",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-09-09",
+    "eventId": 16938784,
+    "competition": "UEFA Champions League",
+    "match": "FC Barcelona 5-1 Feyenoord",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset12-match-16938784.json",
+    "status": "started",
+    "minutes": 63,
+    "rating": 7.7,
+    "touches": 67,
+    "accuratePass": 51,
+    "totalPass": 56,
+    "keyPass": 3,
+    "ballRecovery": 3,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Dani Olmo",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 63,
+      "in": "Marc Bernal",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-09-13",
+    "eventId": 16416329,
+    "competition": "LaLiga",
+    "match": "Levante UD 2-4 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset03-match-16416329.json",
+    "status": "started",
+    "minutes": 66,
+    "rating": 6.9,
+    "touches": 79,
+    "accuratePass": 53,
+    "totalPass": 63,
+    "keyPass": 0,
+    "ballRecovery": 7,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 66,
+      "in": "Marc Bernal",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-09-16",
+    "eventId": 16416346,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 7-2 Real Racing Club",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset06-match-16416346.json",
+    "status": "started",
+    "minutes": 61,
+    "rating": 7.1,
+    "touches": 56,
+    "accuratePass": 48,
+    "totalPass": 50,
+    "keyPass": 5,
+    "ballRecovery": 7,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Dani Olmo",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 61,
+      "in": "Gavi",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-09-19",
+    "eventId": 16416349,
+    "competition": "LaLiga",
+    "match": "Sevilla 1-3 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset17-match-16416349.json",
+    "status": "started",
+    "minutes": 86,
+    "rating": 6.7,
+    "touches": 78,
+    "accuratePass": 60,
+    "totalPass": 66,
+    "keyPass": 4,
+    "ballRecovery": 9,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 86,
+      "in": "Marc Bernal",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-10-10",
+    "eventId": 16421060,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 3-0 Getafe",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset02-match-16421060.json",
+    "status": "sub on",
+    "minutes": 29,
+    "rating": 7.1,
+    "touches": 54,
+    "accuratePass": 46,
+    "totalPass": 50,
+    "keyPass": 1,
+    "ballRecovery": 5,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Dani Olmo",
+     "Rodri",
+     "Gavi"
+    ]
+   },
+   {
+    "date": "2026-10-13",
+    "eventId": 16938979,
+    "competition": "UEFA Champions League",
+    "match": "Galatasaray 1-4 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset10-match-16938979.json",
+    "status": "started",
+    "minutes": 73,
+    "rating": 7.2,
+    "touches": 85,
+    "accuratePass": 69,
+    "totalPass": 76,
+    "keyPass": 2,
+    "ballRecovery": 5,
+    "captain": true,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ]
+   },
+   {
+    "date": "2026-10-17",
+    "eventId": 16421068,
+    "competition": "LaLiga",
+    "match": "Real Betis 2-5 FC Barcelona",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset19-match-16421068.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 7.3,
+    "touches": 131,
+    "accuratePass": 103,
+    "totalPass": 112,
+    "keyPass": 2,
+    "ballRecovery": 5,
+    "captain": true,
+    "starting_midfielders_M": [
+     "Rodri",
+     "Pedri",
+     "Lamine Yamal",
+     "Fermín López",
+     "Karim Adeyemi"
+    ]
+   },
+   {
+    "date": "2026-10-20",
+    "eventId": 16938793,
+    "competition": "UEFA Champions League",
+    "match": "Paris Saint-Germain 4-2 FC Barcelona",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset15-match-16938793.json",
+    "status": "started",
+    "minutes": 60,
+    "rating": 6.3,
+    "touches": 51,
+    "accuratePass": 36,
+    "totalPass": 38,
+    "keyPass": 1,
+    "ballRecovery": 7,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Marc Bernal",
+     "Pedri",
+     "Lamine Yamal",
+     "Dani Olmo",
+     "Anthony Gordon"
+    ],
+    "substitution": [
+     {
+      "minute": 60,
+      "in": "Gavi",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-10-25",
+    "eventId": 16421080,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 1-2 Real Madrid",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset01-match-16421080.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 6.9,
+    "touches": 97,
+    "accuratePass": 78,
+    "totalPass": 87,
+    "keyPass": 4,
+    "ballRecovery": 7,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ]
+   },
+   {
+    "date": "2026-10-31",
+    "eventId": 16421091,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 6-1 Deportivo Alavés",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset20-match-16421091.json",
+    "status": "started",
+    "minutes": 45,
+    "rating": 7.2,
+    "touches": 44,
+    "accuratePass": 34,
+    "totalPass": 40,
+    "keyPass": 1,
+    "ballRecovery": 3,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 46,
+      "in": "Marc Bernal",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-11-03",
+    "eventId": 16938783,
+    "competition": "UEFA Champions League",
+    "match": "FC Barcelona 3-0 Aston Villa",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset22-match-16938783.json",
+    "status": "started",
+    "minutes": 69,
+    "rating": 6.7,
+    "touches": 48,
+    "accuratePass": 37,
+    "totalPass": 41,
+    "keyPass": 2,
+    "ballRecovery": 2,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Rodri",
+     "Pedri",
+     "Lamine Yamal",
+     "Fermín López",
+     "Anthony Gordon"
+    ],
+    "substitution": [
+     {
+      "minute": 69,
+      "in": "Frenkie de Jong",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-11-08",
+    "eventId": 16421101,
+    "competition": "LaLiga",
+    "match": "Atlético Madrid 1-2 FC Barcelona",
+    "barca_formation": "4-1-4-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset18-match-16421101.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 7.4,
+    "touches": 88,
+    "accuratePass": 66,
+    "totalPass": 74,
+    "keyPass": 1,
+    "ballRecovery": 5,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Marc Bernal",
+     "Lamine Yamal",
+     "Fermín López",
+     "Pedri",
+     "Anthony Gordon"
+    ]
+   },
+   {
+    "date": "2026-11-22",
+    "eventId": 16421113,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 3-2 Villarreal",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset14-match-16421113.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 7.8,
+    "touches": 108,
+    "accuratePass": 80,
+    "totalPass": 91,
+    "keyPass": 6,
+    "ballRecovery": 10,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Marc Bernal",
+     "Pedri"
+    ]
+   },
+   {
+    "date": "2026-11-25",
+    "eventId": 16939014,
+    "competition": "UEFA Champions League",
+    "match": "Sabah FK 1-4 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset13-match-16939014.json",
+    "status": "started",
+    "minutes": 45,
+    "rating": 7.3,
+    "touches": 62,
+    "accuratePass": 51,
+    "totalPass": 54,
+    "keyPass": 2,
+    "ballRecovery": 6,
+    "captain": true,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Gavi",
+     "Pedri"
+    ],
+    "substitution": [
+     {
+      "minute": 46,
+      "in": "Dani Olmo",
+      "out": "Pedri",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-11-29",
+    "eventId": 16421123,
+    "competition": "LaLiga",
+    "match": "Deportivo de A Coruña 1-5 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset05-match-16421123.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 8.1,
+    "touches": 133,
+    "accuratePass": 109,
+    "totalPass": 114,
+    "keyPass": 3,
+    "ballRecovery": 6,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Dani Olmo",
+     "Frenkie de Jong",
+     "Pedri"
+    ]
+   },
+   {
+    "date": "2026-12-02",
+    "eventId": 16462558,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 2-1 Atlético Madrid",
+    "barca_formation": "4-2-3-1",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset21-match-16462558.json",
+    "status": "started",
+    "minutes": 90,
+    "rating": 6.8,
+    "touches": 91,
+    "accuratePass": 69,
+    "totalPass": 78,
+    "keyPass": 1,
+    "ballRecovery": 10,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Rodri",
+     "Pedri",
+     "Lamine Yamal",
+     "Dani Olmo",
+     "Anthony Gordon"
+    ]
+   },
+   {
+    "date": "2026-12-05",
+    "eventId": 16462494,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 4-1 Celta Vigo",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset00-match-16462494.json",
+    "status": "sub on",
+    "minutes": 34,
+    "rating": 6.5,
+    "touches": 34,
+    "accuratePass": 26,
+    "totalPass": 28,
+    "keyPass": 0,
+    "ballRecovery": 5,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Gavi"
+    ],
+    "substitution": [
+     {
+      "minute": 56,
+      "in": "Pedri",
+      "out": "Gavi",
+      "injury_flag": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "eventId": 16938782,
+    "competition": "UEFA Champions League",
+    "match": "FC Barcelona 2-1 Manchester City",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset08-match-16938782.json",
+    "status": "out: Muscle Injury",
+    "minutes": 0
+   },
+   {
+    "date": "2026-12-12",
+    "eventId": 16462535,
+    "competition": "LaLiga",
+    "match": "Málaga CF 0-6 FC Barcelona",
+    "barca_formation": "4-3-3",
+    "file": "longform/2026-12-16-rodri-vs-marc-bernal/raw/lineups/offset16-match-16462535.json",
+    "status": "out: Muscle Injury",
+    "minutes": 0
+   },
+   {
+    "date": "2026-12-19",
+    "eventId": 16462559,
+    "competition": "LaLiga",
+    "match": "FC Barcelona 3-0 Real Sociedad",
+    "barca_formation": "4-3-3",
+    "file": "matches/2026-27/2026-12-19_barcelona-vs-real-sociedad_16462559/raw/lineups.json",
+    "status": "sub on",
+    "minutes": 18,
+    "rating": 7,
+    "touches": 42,
+    "accuratePass": 37,
+    "totalPass": 39,
+    "keyPass": 1,
+    "ballRecovery": 3,
+    "captain": false,
+    "starting_midfielders_M": [
+     "Fermín López",
+     "Rodri",
+     "Dani Olmo"
+    ],
+    "substitution": [
+     {
+      "minute": 72,
+      "in": "Pedri",
+      "out": "Dani Olmo",
+      "injury_flag": false
+     }
+    ]
+   }
+  ]
+ },
+ "checks": [
+  {
+   "check": "Pedri LaLiga 26/27: career row equals season page (blockedShots excluded: known mismatch)",
+   "ok": true,
+   "detail": "1168 min; differing fields: []"
+  },
+  {
+   "check": "Pedri UCL 26/27: career row equals season page (blockedShots excluded: known mismatch)",
+   "ok": true,
+   "detail": "310 min; differing fields: []"
+  },
+  {
+   "check": "Pedri LaLiga 26/27: number of match ratings equals appearances",
+   "ok": true,
+   "detail": "17 ratings, 17 appearances"
+  },
+  {
+   "check": "Pedri UCL 26/27: number of match ratings equals appearances",
+   "ok": true,
+   "detail": "5 ratings, 5 appearances"
+  },
+  {
+   "check": "Vitinha Ligue 1 26/27: career row equals season page (blockedShots excluded: known mismatch)",
+   "ok": true,
+   "detail": "905 min; differing fields: []"
+  },
+  {
+   "check": "Vitinha UCL 26/27: career row equals season page (blockedShots excluded: known mismatch)",
+   "ok": true,
+   "detail": "524 min; differing fields: []"
+  },
+  {
+   "check": "Vitinha Ligue 1 26/27: number of match ratings equals appearances",
+   "ok": true,
+   "detail": "12 ratings, 12 appearances"
+  },
+  {
+   "check": "Vitinha UCL 26/27: number of match ratings equals appearances",
+   "ok": true,
+   "detail": "6 ratings, 6 appearances"
+  },
+  {
+   "check": "laliga: clubs read match the league team list",
+   "ok": true,
+   "detail": "20 clubs, season field in file: None (97268)"
+  },
+  {
+   "check": "laliga: no player has more games or minutes than his club has league matches (league data, not another competition)",
+   "ok": true,
+   "detail": "[]; clubs with an ever-present on exactly 90 x matches: 12"
+  },
+  {
+   "check": "laliga: no player listed twice",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Pedri: row in the laliga team set equals his season page",
+   "ok": true,
+   "detail": "1168 min; differing fields: []"
+  },
+  {
+   "check": "ligue1: clubs read match the league team list",
+   "ok": true,
+   "detail": "18 clubs, season field in file: Ligue 1 26/27 (96127)"
+  },
+  {
+   "check": "ligue1: no player has more games or minutes than his club has league matches (league data, not another competition)",
+   "ok": true,
+   "detail": "[]; clubs with an ever-present on exactly 90 x matches: 12"
+  },
+  {
+   "check": "ligue1: no player listed twice",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "Vitinha: row in the ligue1 team set equals his season page",
+   "ok": true,
+   "detail": "905 min; differing fields: []"
+  },
+  {
+   "check": "direct match identity",
+   "ok": true,
+   "detail": "event 16938793"
+  },
+  {
+   "check": "Pedri LaLiga: lineup minutes, apps and starts sum to season page",
+   "ok": true,
+   "detail": "lineups 1168/17/13, season 1168/17/13"
+  },
+  {
+   "check": "Pedri UEFA Champions League: lineup minutes, apps and starts sum to season page",
+   "ok": true,
+   "detail": "lineups 310/5/5, season 310/5/5"
+  },
+  {
+   "check": "Vitinha: UCL minutes for this match within season total",
+   "ok": true,
+   "detail": "no PSG lineups pulled: his minutes are checked against career row and team row only"
+  }
+ ]
+}

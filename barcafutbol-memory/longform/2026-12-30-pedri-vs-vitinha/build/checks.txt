@@ -1,0 +1,20 @@
+OK   Pedri LaLiga 26/27: career row equals season page (blockedShots excluded: known mismatch) | 1168 min; differing fields: []
+OK   Pedri UCL 26/27: career row equals season page (blockedShots excluded: known mismatch) | 310 min; differing fields: []
+OK   Pedri LaLiga 26/27: number of match ratings equals appearances | 17 ratings, 17 appearances
+OK   Pedri UCL 26/27: number of match ratings equals appearances | 5 ratings, 5 appearances
+OK   Vitinha Ligue 1 26/27: career row equals season page (blockedShots excluded: known mismatch) | 905 min; differing fields: []
+OK   Vitinha UCL 26/27: career row equals season page (blockedShots excluded: known mismatch) | 524 min; differing fields: []
+OK   Vitinha Ligue 1 26/27: number of match ratings equals appearances | 12 ratings, 12 appearances
+OK   Vitinha UCL 26/27: number of match ratings equals appearances | 6 ratings, 6 appearances
+OK   laliga: clubs read match the league team list | 20 clubs, season field in file: None (97268)
+OK   laliga: no player has more games or minutes than his club has league matches (league data, not another competition) | []; clubs with an ever-present on exactly 90 x matches: 12
+OK   laliga: no player listed twice | []
+OK   Pedri: row in the laliga team set equals his season page | 1168 min; differing fields: []
+OK   ligue1: clubs read match the league team list | 18 clubs, season field in file: Ligue 1 26/27 (96127)
+OK   ligue1: no player has more games or minutes than his club has league matches (league data, not another competition) | []; clubs with an ever-present on exactly 90 x matches: 12
+OK   ligue1: no player listed twice | []
+OK   Vitinha: row in the ligue1 team set equals his season page | 905 min; differing fields: []
+OK   direct match identity | event 16938793
+OK   Pedri LaLiga: lineup minutes, apps and starts sum to season page | lineups 1168/17/13, season 1168/17/13
+OK   Pedri UEFA Champions League: lineup minutes, apps and starts sum to season page | lineups 310/5/5, season 310/5/5
+OK   Vitinha: UCL minutes for this match within season total | no PSG lineups pulled: his minutes are checked against career row and team row only
