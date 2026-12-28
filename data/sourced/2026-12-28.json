@@ -1,0 +1,2093 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T13:15:20.169818+00:00",
+  "source_pool": 50,
+  "articles_kept": 245,
+  "clusters": 201,
+  "failed_sources": [
+    "UEFA – Barcelona",
+    "LaLiga – Barcelona",
+    "Reuters",
+    "Associated Press",
+    "ESPN",
+    "Sky Sports",
+    "CBS Sports",
+    "FOX Sports",
+    "The Independent",
+    "Goal",
+    "Football España",
+    "Get Spanish Football News",
+    "Barça News Network",
+    "SPORT",
+    "Esport3",
+    "RAC1",
+    "Cadena SER",
+    "AS",
+    "Relevo",
+    "El Periódico",
+    "El Nacional",
+    "Món Esport",
+    "Onda Cero",
+    "COPE",
+    "FotMob",
+    "Sofascore",
+    "FBref",
+    "WhoScored",
+    "Transfermarkt",
+    "OneFootball",
+    "LiveScore",
+    "Opta Analyst"
+  ],
+  "stories": [
+    {
+      "headline": "www.barcablaugranes.com • 17h Who was Barcelona’s most underrated player in 2026? Time to talk unsung heroes",
+      "summary": "www.barcablaugranes.com • 17h Who was Barcelona’s most underrated player in 2026? Time to talk unsung heroes",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141949/who-was-barcelona-most-underrated-player-in-2026?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141949/who-was-barcelona-most-underrated-player-in-2026",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 17h Who was Barcelona’s most underrated player in 2026? Time to talk unsung heroes",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141949/who-was-barcelona-most-underrated-player-in-2026?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 1d What is your most painful moment as a Barcelona fan in 2026? Time for a tough choice",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141880/what-is-your-most-painful-moment-as-a-barcelona-fan-in-2026?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Who was Barcelona’s most underrated player in 2026?Who was Barcelona’s most underrated player in 2026?",
+          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/141949/who-was-barcelona-most-underrated-player-in-2026",
+          "summary": "Barcelona enjoyed a very good 2026 with two titles, plenty of wins, a staggering number of goals and a lot of promise and hope for what’s to come in 2027. And despite the huge number of superstars, Barça had a few players whose contributions went under the radar. We will spend the final days of […]Barcelona enjoyed a very good 2026 with two titles, plenty of wins, a staggering number of goals and ",
+          "published": "2026-12-27T14:00:00-05:002026-12-27T14:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Transfer Rumors: Man Utd Join Lewandowski Chase; European Giants Eye Garnacho",
+      "summary": "Transfer Rumors: Man Utd Join Lewandowski Chase; European Giants Eye Garnacho",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/transfer-rumors-man-utd-lewandowski-chase-european-giants-garnacho",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/transfer-rumors-man-utd-lewandowski-chase-european-giants-garnacho",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Man Utd Join Lewandowski Chase; European Giants Eye Garnacho",
+          "url": "https://www.si.com/soccer/transfer-rumors-man-utd-lewandowski-chase-european-giants-garnacho",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Transfer Rumors: Man Utd Join Lewandowski Chase; European Giants Eye Garnacho",
+          "url": "https://www.si.com/soccer/transfer-rumors-man-utd-lewandowski-chase-european-giants-garnacho",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Six Alternative Left Backs for Liverpool to Target After Alejandro Balde ‘Blow’",
+      "summary": "Six Alternative Left Backs for Liverpool to Target After Alejandro Balde ‘Blow’",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/six-alternative-left-backs-liverpool-alejandro-balde-blow",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/six-alternative-left-backs-liverpool-alejandro-balde-blow",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Six Alternative Left Backs for Liverpool to Target After Alejandro Balde ‘Blow’",
+          "url": "https://www.si.com/soccer/six-alternative-left-backs-liverpool-alejandro-balde-blow",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Six Alternative Left Backs for Liverpool to Target After Alejandro Balde ‘Blow’",
+          "url": "https://www.si.com/soccer/six-alternative-left-backs-liverpool-alejandro-balde-blow",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "How Barcelona’s Summer Lautaro Martinez Pursuit Hit a Dead End",
+      "summary": "How Barcelona’s Summer Lautaro Martinez Pursuit Hit a Dead End",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/how-barcelona-lautaro-martinez-pursuit-hit-dead-end",
+          "tier": "major"
+        },
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/how-barcelona-lautaro-martinez-pursuit-hit-dead-end",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "How Barcelona’s Summer Lautaro Martinez Pursuit Hit a Dead End",
+          "url": "https://www.si.com/soccer/how-barcelona-lautaro-martinez-pursuit-hit-dead-end",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "How Barcelona’s Summer Lautaro Martinez Pursuit Hit a Dead End",
+          "url": "https://www.si.com/soccer/how-barcelona-lautaro-martinez-pursuit-hit-dead-end",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Hansi Flick faces selection dilemmas across four key areas as Barcelona prepare for Espanyol derby barcauniversal.com 1h",
+      "summary": "Bleacher Report Hansi Flick faces selection dilemmas across four key areas as Barcelona prepare for Espanyol derby barcauniversal.com 1h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://barcauniversal.com/hansi-flick-faces-selection-dilemmas-across-four-key-areas-as-barcelona-prepare-for-espanyol-derby/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/hansi-flick-faces-selection-dilemmas-across-four-key-areas-as-barcelona-prepare-for-espanyol-derby/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Hansi Flick faces selection dilemmas across four key areas as Barcelona prepare for Espanyol derby barcauniversal.com 1h",
+          "url": "https://barcauniversal.com/hansi-flick-faces-selection-dilemmas-across-four-key-areas-as-barcelona-prepare-for-espanyol-derby/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Hansi Flick faces selection dilemmas across four key areas as Barcelona prepare for Espanyol derby",
+          "url": "https://barcauniversal.com/hansi-flick-faces-selection-dilemmas-across-four-key-areas-as-barcelona-prepare-for-espanyol-derby/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Barcelona plan regular first-team training for 17-year-old academy gem under Hansi Flick barcauniversal.com 1h",
+      "summary": "Bleacher Report Barcelona plan regular first-team training for 17-year-old academy gem under Hansi Flick barcauniversal.com 1h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://barcauniversal.com/barcelona-plan-regular-first-team-training-for-17-year-old-academy-gem-under-hansi-flick/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/barcelona-plan-regular-first-team-training-for-17-year-old-academy-gem-under-hansi-flick/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Barcelona plan regular first-team training for 17-year-old academy gem under Hansi Flick barcauniversal.com 1h",
+          "url": "https://barcauniversal.com/barcelona-plan-regular-first-team-training-for-17-year-old-academy-gem-under-hansi-flick/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona plan regular first-team training for 17-year-old academy gem under Hansi Flick",
+          "url": "https://barcauniversal.com/barcelona-plan-regular-first-team-training-for-17-year-old-academy-gem-under-hansi-flick/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Barcelona refuse to set comeback date for injury-prone defender despite expected training return barcauniversal.com 1h",
+      "summary": "Bleacher Report Barcelona refuse to set comeback date for injury-prone defender despite expected training return barcauniversal.com 1h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://barcauniversal.com/barcelona-refuse-to-set-comeback-date-for-injury-prone-defender-despite-expected-training-return/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/barcelona-refuse-to-set-comeback-date-for-injury-prone-defender-despite-expected-training-return/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Barcelona refuse to set comeback date for injury-prone defender despite expected training return barcauniversal.com 1h",
+          "url": "https://barcauniversal.com/barcelona-refuse-to-set-comeback-date-for-injury-prone-defender-despite-expected-training-return/?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona refuse to set comeback date for injury-prone defender despite expected training return",
+          "url": "https://barcauniversal.com/barcelona-refuse-to-set-comeback-date-for-injury-prone-defender-despite-expected-training-return/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Bleacher Report Why Hansi Flick's sudden U-turn on Alejandro Balde just wrecked Liverpool's January transfer plans everythingbarca.com 1h",
+      "summary": "Bleacher Report Why Hansi Flick's sudden U-turn on Alejandro Balde just wrecked Liverpool's January transfer plans everythingbarca.com 1h",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://everythingbarca.com/why-hansi-flick-s-sudden-u-turn-on-alejandro-balde-just-wrecked-liverpool-s-january-transfer-plans?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/why-hansi-flick-s-sudden-u-turn-on-alejandro-balde-just-wrecked-liverpool-s-january-transfer-plans",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Bleacher Report Why Hansi Flick's sudden U-turn on Alejandro Balde just wrecked Liverpool's January transfer plans everythingbarca.com 1h",
+          "url": "https://everythingbarca.com/why-hansi-flick-s-sudden-u-turn-on-alejandro-balde-just-wrecked-liverpool-s-january-transfer-plans?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Why Hansi Flick's sudden U-turn on Alejandro Balde just wrecked Liverpool's January transfer plans",
+          "url": "https://everythingbarca.com/why-hansi-flick-s-sudden-u-turn-on-alejandro-balde-just-wrecked-liverpool-s-january-transfer-plans",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 2h Lamine Yamal beats Vitinha in shooting challenge as Barcelona star trains in Dubai The two players have been working out together.",
+      "summary": "www.barcablaugranes.com • 2h Lamine Yamal beats Vitinha in shooting challenge as Barcelona star trains in Dubai The two players have been working out together.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/142004/lamine-yamal-vitinha-shooting-challenge-trains-in-dubai?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/142004/lamine-yamal-vitinha-shooting-challenge-trains-in-dubai",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 2h Lamine Yamal beats Vitinha in shooting challenge as Barcelona star trains in Dubai The two players have been working out together.",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/142004/lamine-yamal-vitinha-shooting-challenge-trains-in-dubai?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Lamine Yamal beats Vitinha in shooting challenge as Barcelona star trains in DubaiLamine Yamal beats Vitinha in shooting challenge as Barcelona star trains in Dubai",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/142004/lamine-yamal-vitinha-shooting-challenge-trains-in-dubai",
+          "summary": "Lamine Yamal has been training in Dubai as he enjoys some warm weather over the festive period and has revealed he beat Paris Saint-Germain star Vitinha in a shooting challenge. The Barcelona teenager has already shown off footage of a session with goalkeeper Bono and has now been working out with another familiar face. Yamal […]Lamine Yamal has been training in Dubai as he enjoys some warm weathe",
+          "published": "2026-12-28T05:05:07-05:002026-12-28T05:05:07-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 14h Alejandro Balde sends out message amid talk of Barcelona exit The defender is trying to keep focus.",
+      "summary": "www.barcablaugranes.com • 14h Alejandro Balde sends out message amid talk of Barcelona exit The defender is trying to keep focus.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141992/alejandro-balde-sends-out-message-amid-talk-of-barcelona-exit?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141992/alejandro-balde-sends-out-message-amid-talk-of-barcelona-exit",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 14h Alejandro Balde sends out message amid talk of Barcelona exit The defender is trying to keep focus.",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141992/alejandro-balde-sends-out-message-amid-talk-of-barcelona-exit?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Alejandro Balde sends out message amid talk of Barcelona exitAlejandro Balde sends out message amid talk of Barcelona exit",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141992/alejandro-balde-sends-out-message-amid-talk-of-barcelona-exit",
+          "summary": "Alejandro Balde has sent out a message amid continued talk about his future at Barcelona ahead of the January transfer window. The latest updates have claimed Hansi Flick wants Balde to stay for the rest of the season and has blocked a winter exit for the left-back. Balde has been enjoying some time off over […]Alejandro Balde has sent out a message amid continued talk about his future at Barcelon",
+          "published": "2026-12-27T17:11:40-05:002026-12-27T17:11:40-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 18h Hansi Flick told Barcelona need two more signings by former Barcelona star Edmilson The Brazilian thinks a defender and an attacker are needed.",
+      "summary": "www.barcablaugranes.com • 18h Hansi Flick told Barcelona need two more signings by former Barcelona star Edmilson The Brazilian thinks a defender and an attacker are needed.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141932/need-two-more-signings-by-former-barcelona-star-edmilson?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141932/need-two-more-signings-by-former-barcelona-star-edmilson",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 18h Hansi Flick told Barcelona need two more signings by former Barcelona star Edmilson The Brazilian thinks a defender and an attacker are needed.",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141932/need-two-more-signings-by-former-barcelona-star-edmilson?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Hansi Flick told Barcelona need two more signings by former Barcelona star EdmilsonHansi Flick told Barcelona need two more signings by former Barcelona star Edmilson",
+          "url": "https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/141932/need-two-more-signings-by-former-barcelona-star-edmilson",
+          "summary": "Former Barcelona midfielder Edmilson has analyzed Hansi Flick’s squad and feels that the club still need to strengthen by making two more signings. Hansi Flick said earlier this season the club were working on signing a new defender but talk of a January transfer has gone quiet and the club may decide to wait until […]Former Barcelona midfielder Edmilson has analyzed Hansi Flick’s squad and feels ",
+          "published": "2026-12-27T11:30:00-05:002026-12-27T11:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 22h Xavi Espart talks scoring for Barcelona vs PSG, Pau Cubarsi and Hansi Flick It’s been a great year for the youngster.",
+      "summary": "www.barcablaugranes.com • 22h Xavi Espart talks scoring for Barcelona vs PSG, Pau Cubarsi and Hansi Flick It’s been a great year for the youngster.",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/141907/xavi-espart-scoring-vs-psg-pau-cubarsi-and-hansi-flick?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        },
+        {
+          "name": "Barça Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/141907/xavi-espart-scoring-vs-psg-pau-cubarsi-and-hansi-flick",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 22h Xavi Espart talks scoring for Barcelona vs PSG, Pau Cubarsi and Hansi Flick It’s been a great year for the youngster.",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/141907/xavi-espart-scoring-vs-psg-pau-cubarsi-and-hansi-flick?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 21,
+          "source": "Barça Blaugranes",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Xavi Espart talks scoring for Barcelona vs PSG, Pau Cubarsi and Hansi FlickXavi Espart talks scoring for Barcelona vs PSG, Pau Cubarsi and Hansi Flick",
+          "url": "https://www.barcablaugranes.com/barcelona-team-news/141907/xavi-espart-scoring-vs-psg-pau-cubarsi-and-hansi-flick",
+          "summary": "Xavi Espart has been reflecting on what’s been a great year for the young defender at Barcelona and says it’s hard to believe what he’s achieved in 2026. The 19-year-old has played his way into the first team at Barcelona and impressed, scoring against Levante in La Liga and PSG in the Champions League. Espart […]Xavi Espart has been reflecting on what’s been a great year for the young defender at",
+          "published": "2026-12-27T09:00:00-05:002026-12-27T09:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "headline": "Three talking points ahead of Barcelona vs Real Sociedad | La Liga MD 17",
+      "summary": "Three talking points ahead of Barcelona vs Real Sociedad | La Liga MD 17",
+      "source_count": 2,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-barcelona-vs-real-sociedad-la-liga-md-17/",
+          "tier": "specialist"
+        },
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/barcelona-vs-real-sociedad-la-liga-preview-predictions-team-news-and-tv-info",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Three talking points ahead of Barcelona vs Real Sociedad | La Liga MD 17",
+          "url": "https://barcauniversal.com/three-talking-points-ahead-of-barcelona-vs-real-sociedad-la-liga-md-17/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona vs Real Sociedad: La Liga preview, predictions, team news and TV info",
+          "url": "https://everythingbarca.com/barcelona-vs-real-sociedad-la-liga-preview-predictions-team-news-and-tv-info",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Oficial: Esmee Brugts renueva hasta 2030 Oficial: Esmee Brugts renueva hasta 2030",
+      "summary": "Siguen las alegrías en forma de renovación en el Barça femenino . Tras asegurar la continuidad de la capitana Patri Guijarro (28 años) hasta 2029 , el club azulgrana anunció este lunes la ampliación de contrato de la neerlandesa Esmee Brugts (23) para las próximas tres temporadas, hasta 2030 . Una renovación importante para un equipo que quiere seguir cosechando éxitos.Siguen las alegrías en forma",
+      "source_count": 2,
+      "languages": [
+        "ca",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267444/oficial-esmee-brugts-renueva-2030.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267444/oficial-esmee-brugts-renueva-2030.html",
+          "tier": "local"
+        },
+        {
+          "name": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/deportes/20261228/11718091/esmee-brugts-amplia-contrato-2030.htmlhttps://www.lavanguardia.com/deportes/20261228/11718091/esmee-brugts-amplia-contrato-2030.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 26,
+          "source": "Mundo Deportivo",
+          "tier": "local",
+          "lang": [
+            "es"
+          ],
+          "title": "Oficial: Esmee Brugts renueva hasta 2030 Oficial: Esmee Brugts renueva hasta 2030",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267444/oficial-esmee-brugts-renueva-2030.htmlhttps://www.mundodeportivo.com/futbol/fc-barcelona/20261228/1004267444/oficial-esmee-brugts-renueva-2030.html",
+          "summary": "Siguen las alegrías en forma de renovación en el Barça femenino . Tras asegurar la continuidad de la capitana Patri Guijarro (28 años) hasta 2029 , el club azulgrana anunció este lunes la ampliación de contrato de la neerlandesa Esmee Brugts (23) para las próximas tres temporadas, hasta 2030 . Una renovación importante para un equipo que quiere seguir cosechando éxitos.Siguen las alegrías en forma",
+          "published": "28 Dec 2026 11:29:14 +010028 Dec 2026 11:29:14 +0100"
+        },
+        {
+          "source_id": 31,
+          "source": "La Vanguardia",
+          "tier": "national",
+          "lang": [
+            "es",
+            "ca"
+          ],
+          "title": "Esmee Brugts amplía su contrato hasta el 2030 Esmee Brugts amplía su contrato hasta el 2030",
+          "url": "https://www.lavanguardia.com/deportes/20261228/11718091/esmee-brugts-amplia-contrato-2030.htmlhttps://www.lavanguardia.com/deportes/20261228/11718091/esmee-brugts-amplia-contrato-2030.html",
+          "summary": "La futbolista neerlandesa prolonga su relación con el club blaugrana por tres temporadas La futbolista neerlandesa prolonga su relación con el club blaugrana por tres temporadas",
+          "published": "28 Dec 2026 11:37:15 +010028 Dec 2026 11:37:15 +0100"
+        }
+      ]
+    },
+    {
+      "headline": "Triunfo del Real Madrid y pañolada al BarcelonaTriunfo del Real Madrid y pañolada al Barcelona",
+      "summary": "El equipo blanco mantiene la ecuación de victoria por duelo tras someter a un rival abroncado (89-107)El equipo blanco mantiene la ecuación de victoria por duelo tras someter a un rival abroncado (89-107)",
+      "source_count": 2,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "El País",
+          "url": "https://elpais.com/deportes/baloncesto/2026-12-27/triunfo-del-real-madrid-y-panolada-al-barcelona.htmlhttps://elpais.com/deportes/baloncesto/2026-12-27/triunfo-del-real-madrid-y-panolada-al-barcelona.html",
+          "tier": "national"
+        },
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/real-madrid/2026/10/06/tebas-real-madrid-tv-diga-negreira-sigue-influyendo-actualidad-barbaridad.htmlhttps://www.marca.com/futbol/real-madrid/2026/10/06/tebas-real-madrid-tv-diga-negreira-sigue-influyendo-actualidad-barbaridad.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 30,
+          "source": "El País",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "Triunfo del Real Madrid y pañolada al BarcelonaTriunfo del Real Madrid y pañolada al Barcelona",
+          "url": "https://elpais.com/deportes/baloncesto/2026-12-27/triunfo-del-real-madrid-y-panolada-al-barcelona.htmlhttps://elpais.com/deportes/baloncesto/2026-12-27/triunfo-del-real-madrid-y-panolada-al-barcelona.html",
+          "summary": "El equipo blanco mantiene la ecuación de victoria por duelo tras someter a un rival abroncado (89-107)El equipo blanco mantiene la ecuación de victoria por duelo tras someter a un rival abroncado (89-107)",
+          "published": "Sun, 27 Dec 2026 22:28:20 GMTSun, 27 Dec 2026 22:28:20 GMT"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "REAL MADRIDREAL MADRID",
+          "url": "https://www.marca.com/futbol/real-madrid/2026/10/06/tebas-real-madrid-tv-diga-negreira-sigue-influyendo-actualidad-barbaridad.htmlhttps://www.marca.com/futbol/real-madrid/2026/10/06/tebas-real-madrid-tv-diga-negreira-sigue-influyendo-actualidad-barbaridad.html",
+          "summary": "El presidente de LaLiga vuelve a referirse a la investigación sobre los pagos del Barcelona al que fuera vicepresidente del CTAEl presidente de LaLiga vuelve a referirse a la investigación sobre los pagos del Barcelona al que fuera vicepresidente del CTA",
+          "published": "Tue, 06 Oct 2026 09:31:37 +0200Tue, 06 Oct 2026 09:31:37 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "BARÇABARÇA",
+      "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.htmlhttps://www.marca.com/futbol/barcelona/2026/10/06/kounde-nuevo-escenario.html",
+          "summary": "No encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido pesoNo encadenaba dos suplencias con la selección desde 2022 y en el Barça ha perdido peso",
+          "published": "Tue, 06 Oct 2026 11:11:22 +0200Tue, 06 Oct 2026 11:11:22 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/cancelo-revienta-paron-vuelve-barca-pletorico-exhibicion-portugal.html",
+          "summary": "Ha jugado los cuatro partidos y ha marcado dos golazosHa jugado los cuatro partidos y ha marcado dos golazos",
+          "published": "Mon, 05 Oct 2026 19:42:58 +0200Mon, 05 Oct 2026 19:42:58 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/creador-oliver-benji-recrea-boceto-figura-lamine-yamal.html",
+          "summary": "El artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp NouEl artista japonés Yoichi Takahashi ha estado de visita en el Spotify Camp Nou",
+          "published": "Mon, 05 Oct 2026 17:43:42 +0200Mon, 05 Oct 2026 17:43:42 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/lamine-yamal-aun-cuenta-pendiente-barca.html",
+          "summary": "Tiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecuciónTiene un aumento de ficha pactado, pero deberá esperar aún unos meses para su ejecución",
+          "published": "Mon, 05 Oct 2026 16:00:31 +0200Mon, 05 Oct 2026 16:00:31 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/hugo-galdeano-talento-gigante-barca.html",
+          "summary": "El menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoríaEl menudo atacante de La Masía brilla por su nivel de juego y su garra… siendo el más chiquito de toda la categoría",
+          "published": "Mon, 05 Oct 2026 14:22:20 +0200Mon, 05 Oct 2026 14:22:20 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.htmlhttps://www.marca.com/futbol/barcelona/2026/10/05/barca-vuelve-trabajo-unica-novedad-eric-garcia.html",
+          "summary": "Los no internacionales han tenido nueve días de descansoLos no internacionales han tenido nueve días de descanso",
+          "published": "Mon, 05 Oct 2026 11:48:13 +0200Mon, 05 Oct 2026 11:48:13 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-regresa-lunes-trabajo-mini-vacaciones.html",
+          "summary": "Los jugadores no internacionales disfrutaron de nueve días de descansoLos jugadores no internacionales disfrutaron de nueve días de descanso",
+          "published": "Sun, 04 Oct 2026 17:46:34 +0200Sun, 04 Oct 2026 17:46:34 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "BARÇABARÇA",
+          "url": "https://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.htmlhttps://www.marca.com/futbol/barcelona/2026/10/04/barca-domina-europa-ritmo-gol.html",
+          "summary": "Los culés, el equipo con mejor porcentaje realizador de las grandes ligasLos culés, el equipo con mejor porcentaje realizador de las grandes ligas",
+          "published": "Sun, 04 Oct 2026 16:48:34 +0200Sun, 04 Oct 2026 16:48:34 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+      "summary": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Alejandro Balde reaches verdict on joining Liverpool over Man Utd with Barcelona double deal ON",
+          "url": "https://www.football365.com/news/alejandro-balde-reaches-verdict-joining-liverpool-man-utd-barcelona-double-deal-on",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona star picks Liverpool over Man Utd with January deal likely to be agreed",
+          "url": "https://www.football365.com/news/barcelona-alejandro-balde-picks-liverpool-over-man-utd-january-likely-agreed",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Alejandro Balde reaches Liverpool, Man Utd transfer decision after offer is confirmed",
+          "url": "https://www.football365.com/news/liverpool-alejandro-balde-man-utd-transfer-decision-offer-confirmed",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd: Alejandro Balde to leave Barcelona in January on one condition as priority transfer chosen",
+          "url": "https://www.football365.com/news/man-utd-alejandro-balde-leave-barcelona-january-one-condition-priority-transfer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "FC BARCELONAFC BARCELONA",
+      "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+      "source_count": 1,
+      "languages": [
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "MARCA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "tier": "national"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/barcelona-ter-stegen-maxima-tension.html",
+          "summary": "El portero está a la espera de que el club le comunique cómo queda su situaciónEl portero está a la espera de que el club le comunique cómo queda su situación",
+          "published": "Mon, 09 Jun 2025 20:07:06 +0200Mon, 09 Jun 2025 20:07:06 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lewandowski-me-dijeron-me-quitaban-brazalete-acostando-mis-hijos.html",
+          "summary": "El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"El delantero afirma que&nbsp; Michal Probierz \"ha traicionado mi confianza\"",
+          "published": "Mon, 09 Jun 2025 18:51:43 +0200Mon, 09 Jun 2025 18:51:43 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/laporta-tira-diplomacia-evitar-sancion-uefa.html",
+          "summary": "Se reunió con Ceferin para intentar mitigar el castigo por irregularidades financierasSe reunió con Ceferin para intentar mitigar el castigo por irregularidades financieras",
+          "published": "Mon, 09 Jun 2025 12:34:03 +0200Mon, 09 Jun 2025 12:34:03 +0200"
+        },
+        {
+          "source_id": 34,
+          "source": "MARCA",
+          "tier": "national",
+          "lang": [
+            "es"
+          ],
+          "title": "FC BARCELONAFC BARCELONA",
+          "url": "https://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.htmlhttps://www.marca.com/futbol/barcelona/2025/06/09/lenglet-deja-barca.html",
+          "summary": "Principio de acuerdo para la rescisión del contrato del futbolistaPrincipio de acuerdo para la rescisión del contrato del futbolista",
+          "published": "Mon, 09 Jun 2025 13:47:01 +0200Mon, 09 Jun 2025 13:47:01 +0200"
+        }
+      ]
+    },
+    {
+      "headline": "www.barcablaugranes.com • 2h FC Barcelona News: 28 December 2026 A round-up of the latest Barcelona news and rumors",
+      "summary": "www.barcablaugranes.com • 2h FC Barcelona News: 28 December 2026 A round-up of the latest Barcelona news and rumors",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Bleacher Report",
+          "url": "https://www.barcablaugranes.com/barcelona-news/141997/fc-barcelona-news-28-december-2026-lamine-yamal-closing-in-on-return-ahead-of-espanyol-derby?utm_source=bleacherreport&amp;utm_medium=referral",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 2h FC Barcelona News: 28 December 2026 A round-up of the latest Barcelona news and rumors",
+          "url": "https://www.barcablaugranes.com/barcelona-news/141997/fc-barcelona-news-28-december-2026-lamine-yamal-closing-in-on-return-ahead-of-espanyol-derby?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 1d FC Barcelona News: 27 December 2026 A round-up of the latest Barcelona news and rumors",
+          "url": "https://www.barcablaugranes.com/barcelona-news/141895/fc-barcelona-news-27-december-2026-hansi-flick-blocks-alejandro-balde-departure-liverpool-rumors?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 16,
+          "source": "Bleacher Report",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "www.barcablaugranes.com • 2d FC Barcelona News: 26 December 2026 A round-up of the latest Barcelona news and rumors",
+          "url": "https://www.barcablaugranes.com/barcelona-news/141851/fc-barcelona-news-26-december-2026-raphinha-champions-league-hopes-hamza-abdelkarim-ajax-loan?utm_source=bleacherreport&amp;utm_medium=referral",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+      "summary": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Liverpool: Barcelona star Balde makes U-turn on Reds transfer amid Man Utd interest",
+          "url": "https://www.football365.com/news/liverpool-barcelona-balde-u-turn-january-transfer-man-utd",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd and Barcelona in talks for Alejandro Balde transfer as fee revealed",
+          "url": "https://www.football365.com/news/man-utd-barcelona-in-talks-alejandro-balde-transfer-fee-revealed",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
+      "summary": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Football365",
+          "url": "https://www.football365.com/news/man-utd-romano-truth-revealed-barcelona-martinez-balde-swap",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd: Romano reveals truth on Barcelona swap deal for Lisandro Martinez",
+          "url": "https://www.football365.com/news/man-utd-romano-truth-revealed-barcelona-martinez-balde-swap",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 17,
+          "source": "Football365",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Man Utd gearing up for Barcelona swap deal as Lisandro Martinez is done",
+          "url": "https://www.football365.com/news/man-utd-lisandro-martinez-alejandro-balde-swap",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Rodri, Raphinha start in a 4-3-3: How Barcelona can line up against Real Sociedad",
+      "summary": "Rodri, Raphinha start in a 4-3-3: How Barcelona can line up against Real Sociedad",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/rodri-raphinha-start-in-a-4-3-3-how-barcelona-can-line-up-against-real-sociedad/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Rodri, Raphinha start in a 4-3-3: How Barcelona can line up against Real Sociedad",
+          "url": "https://barcauniversal.com/rodri-raphinha-start-in-a-4-3-3-how-barcelona-can-line-up-against-real-sociedad/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Bernal, Farinas start in a 4-2-3-1: How Barcelona can line up against Real Zaragoza",
+          "url": "https://barcauniversal.com/bernal-farinas-start-in-a-4-2-3-1-how-barcelona-can-line-up-against-real-zaragoza/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Masterclass with ten men, Rodri and Raphinha’s dominance | Three takeaways from Barcelona 3-0 Real Sociedad",
+      "summary": "Masterclass with ten men, Rodri and Raphinha’s dominance | Three takeaways from Barcelona 3-0 Real Sociedad",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Barça Universal",
+          "url": "https://barcauniversal.com/masterclass-with-ten-men-rodri-and-raphinhas-dominance-three-takeaways-from-barcelona-3-0-real-sociedad/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Masterclass with ten men, Rodri and Raphinha’s dominance | Three takeaways from Barcelona 3-0 Real Sociedad",
+          "url": "https://barcauniversal.com/masterclass-with-ten-men-rodri-and-raphinhas-dominance-three-takeaways-from-barcelona-3-0-real-sociedad/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 20,
+          "source": "Barça Universal",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Rodri 9, Raphinha 9 | Barcelona 3-0 Real Sociedad: Player Ratings",
+          "url": "https://barcauniversal.com/rodri-9-raphinha-9-barcelona-3-0-real-sociedad-player-ratings/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Raphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barcelona’s 3-0 Real Sociedad WinRaphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barcelona’s 3-0 Real Sociedad Win",
+      "summary": "On episode 887, Barcelona started with two Raphinha goals in five minutes, but the twists and turns were only beginning. A red card for Gerard Martin, an injury to Joan Garcia, and João Cancelo with a vengeful celebration was quite the way to head into the holiday break! Check out the Euskobarça feature on Patreon! […] The post Raphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barce",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BarçaBlog",
+          "url": "https://barcablog.com/2026/12/raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-winhttps://barcablog.com/2026/12/raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barcelona’s 3-0 Real Sociedad WinRaphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barcelona’s 3-0 Real Sociedad Win",
+          "url": "https://barcablog.com/2026/12/raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-winhttps://barcablog.com/2026/12/raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinha-dominates-and-cancelo-gets-vengeance-5-headlines-from-barcelonas-3-0-real-sociedad-win",
+          "summary": "On episode 887, Barcelona started with two Raphinha goals in five minutes, but the twists and turns were only beginning. A red card for Gerard Martin, an injury to Joan Garcia, and João Cancelo with a vengeful celebration was quite the way to head into the holiday break! Check out the Euskobarça feature on Patreon! […] The post Raphinha Dominates and Cancelo Gets Vengeance | 5 Headlines from Barce",
+          "published": "Sun, 20 Dec 2026 08:32:08 +0000Sun, 20 Dec 2026 08:32:08 +0000"
+        },
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo WinRaphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Celta de Vigo Win",
+          "url": "https://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-winhttps://barcablog.com/2026/12/raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win.html?utm_source=rss&utm_medium=rss&utm_campaign=raphinhas-100th-goal-and-gavis-glory-5-headlines-from-barcelonas-4-1-celta-de-vigo-win",
+          "summary": "On episode 881, a heavily rotated Barcelona didn’t blow away Celta de Vigo at first, but Gavi’s glorious goal opened up the opposition and Hansi Flick’s men were off to the races. Plus, Raphinha arrived from the bench to score his 100th goal for the club with another brace. Check out the Euskobarça feature on […] The post Raphinha’s 100th Goal and Gavi’s Glory | 5 Headlines from Barcelona’s 4-1 Ce",
+          "published": "Sun, 06 Dec 2026 02:55:40 +0000Sun, 06 Dec 2026 02:55:40 +0000"
+        }
+      ]
+    },
+    {
+      "headline": "Man City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & PredictionsMan City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & Predictions",
+      "summary": "On episode 882, Dan is joined by Crunk from Shades of Blue ahead of Tuesday’s Champions League match-up with Manchester City. They talk about the threat of Erling Haaland, the highs and lows of the post-Guardiola era, and line-up predictions based on all the Barcelona absences. Check out the Euskobarça feature on Patreon! New Store! […] The post Man City Cometh | Barcelona vs. City Preview | Tacti",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BarçaBlog",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Man City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & PredictionsMan City Cometh | Barcelona vs. City Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=man-city-cometh-barcelona-vs-city-preview-tactics-line-ups-predictions",
+          "summary": "On episode 882, Dan is joined by Crunk from Shades of Blue ahead of Tuesday’s Champions League match-up with Manchester City. They talk about the threat of Erling Haaland, the highs and lows of the post-Guardiola era, and line-up predictions based on all the Barcelona absences. Check out the Euskobarça feature on Patreon! New Store! […] The post Man City Cometh | Barcelona vs. City Preview | Tacti",
+          "published": "Mon, 07 Dec 2026 21:20:08 +0000Mon, 07 Dec 2026 21:20:08 +0000"
+        },
+        {
+          "source_id": 23,
+          "source": "BarçaBlog",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & PredictionsRound Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions",
+          "url": "https://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictionshttps://barcablog.com/2026/12/round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions.html?utm_source=rss&utm_medium=rss&utm_campaign=round-two-too-soon-barcelona-vs-atletico-madrid-preview-tactics-line-ups-predictions",
+          "summary": "On episode 878, Dan is joined again by Jeremy Beren ahead of Wednesday’s match-up with Atlético Madrid. They talk about the return of Cuti Romero, the handling of Pablo Barrios, and some thoughts about the U-17 World Cup. New Store! – HERE Join the Discord server! The post Round Two Too Soon | Barcelona vs. Atlético Madrid Preview | Tactics, Line-ups, & Predictions appeared first on BarcaBlog . On",
+          "published": "Tue, 01 Dec 2026 05:04:03 +0000Tue, 01 Dec 2026 05:04:03 +0000"
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona Femeni vs. Lyon: The 2026 Women's Champions League Final",
+      "summary": "Barcelona Femeni vs. Lyon: The 2026 Women's Champions League Final",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Everything Barça",
+          "url": "https://everythingbarca.com/barcelona-femeni-vs-lyon-uwcl-final-preview-how-to-watch",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona Femeni vs. Lyon: The 2026 Women's Champions League Final",
+          "url": "https://everythingbarca.com/barcelona-femeni-vs-lyon-uwcl-final-preview-how-to-watch",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 24,
+          "source": "Everything Barça",
+          "tier": "specialist",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona handed brutal Women's Champions League route to the final as draw is made",
+          "url": "https://everythingbarca.com/barcelona-handed-brutal-womens-champions-league-route-to-the-final-as-draw-is-made",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "summary": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona Noticias",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "tier": "specialist"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "Barcelona 2-0 Athletic Club: el proyecto de Hansi Flick firma un triunfo contundente en el Camp Nou",
+          "url": "https://www.fcbarcelonanoticias.com/barcelona-2-0-athletic-club-el-proyecto-de-hansi-flick-firma-un-triunfo-contundente-en-el-camp-nou/",
+          "summary": "",
+          "published": ""
+        },
+        {
+          "source_id": 40,
+          "source": "FC Barcelona Noticias",
+          "tier": "specialist",
+          "lang": [
+            "es",
+            "en"
+          ],
+          "title": "FC Barcelona – Athletic Club: Todo listo en el Camp Nou para un choque de altura",
+          "url": "https://www.fcbarcelonanoticias.com/fc-barcelona-athletic-club-todo-listo-en-el-camp-nou-para-un-choque-de-altura/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "ticket-vip BARÇA BUSINESS External link",
+      "summary": "ticket-vip BARÇA BUSINESS External link",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "ticket-vip BARÇA BUSINESS External link",
+          "url": "https://www.fcbarcelona.com/en/tickets/hospitality?int=WB_26-27_K0-272&btm_source=WebBarca&btm_medium=SliderMenu&btm_campaign=barcabusiness_EN_TKT_B2B_WW",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "summary": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Academy The flagship Barça school. Teaching Barça values to boys and girls",
+          "url": "https://barcaacademy.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=BarcaAcademy_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Foundation The Official site of the Barça Foundation.",
+      "summary": "Barça Foundation The Official site of the Barça Foundation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Foundation The Official site of the Barça Foundation.",
+          "url": "https://foundation.fcbarcelona.com/home?ext=OCM_880&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=Fundacio_ORG_DIG_WEB_TXT_WW_EN&utm_term=BarcaSitesFundacio",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "summary": "Barça Innovation Hub The center for sports knowledge and innovation.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Innovation Hub The center for sports knowledge and innovation.",
+          "url": "https://barcainnovationhub.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Bihub_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "summary": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcamobile.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Mobile The virtual mobile network operator of FC Barcelona",
+          "url": "https://barcamobile.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Espai Barça The largest and most innovative sports and entertainment space",
+      "summary": "Espai Barça The largest and most innovative sports and entertainment space",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Espai Barça The largest and most innovative sports and entertainment space",
+          "url": "https://espaibarca.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=EspaiBarca_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "summary": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://memorialfcbarcelona.com/en",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Memorial FC Barcelona FC Barcelona Memorial Official Website",
+          "url": "https://memorialfcbarcelona.com/en",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "summary": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Vision Barça Vision is an innovative platform that uses emerging technologies like Web3 and Artificial intelligence to revolutionise the fan experience.",
+          "url": "https://barcavision.fcbarcelona.com/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Barca-Vision_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "summary": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Official Store Camp Nou Shop now at Barça's Official Store Camp Nou",
+          "url": "https://store.fcbarcelona.com/en/?ext=OCM_2913&utm_source=WebBarca&utm_medium=BarcaSites&utm_campaign=BLM_ORG_BLM_HOME_OCM_webBarca_TXT_WW_EN&utm_content=&utm_term=BarcaSitesBLM",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "summary": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Penyes All the official information of the FC Barcelona Supporters' Clubs",
+          "url": "https://penyes.fcbarcelona.com/en/",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "summary": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Agrupació Jugadors The organisation that unites ex-players from all FC Barcelona football teams.",
+          "url": "https://agrupaciojugadors.fcbarcelona.com/en/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=ABJ_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Players Find all the players that have played for Barça!",
+      "summary": "Barça Players Find all the players that have played for Barça!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Players Find all the players that have played for Barça!",
+          "url": "https://players.fcbarcelona.com/en?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Players_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barça Rookies Barça's most special fans!",
+      "summary": "Barça Rookies Barça's most special fans!",
+      "source_count": 1,
+      "languages": [
+        "ca",
+        "en",
+        "es"
+      ],
+      "sources": [
+        {
+          "name": "FC Barcelona News",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "tier": "official"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 1,
+          "source": "FC Barcelona News",
+          "tier": "official",
+          "lang": [
+            "en",
+            "es",
+            "ca"
+          ],
+          "title": "Barça Rookies Barça's most special fans!",
+          "url": "https://www.fcbrookies.cat/?btm_source=WebBarca&btm_medium=BarcaSites&btm_campaign=Rookies_ORG_DIG_WEB_WebBarca_TXT_WW_EN",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant seasonChasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 6,
+          "source": "BBC Sport",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant seasonChasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rsshttps://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+          "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+          "published": "Thu, 24 Dec 2026 07:57:18 GMTThu, 24 Dec 2026 07:57:18 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "The 100 best male footballers in the world 2026The 100 best male footballers in the world 2026",
+      "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading... Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to fin",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "The 100 best male footballers in the world 2026The 100 best male footballers in the world 2026",
+          "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+          "summary": "Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to finish top 2025 edition | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 | 2018 | 2017 | 2016 | 2015 | 2014 | 2013 | 2012 Meet the judges | The top 100 female players for 2026 Continue reading... Harry Kane becomes the first British player to win our award, beating Lamine Yamal and Kylian Mbappé to fin",
+          "published": "Thu, 24 Dec 2026 08:00:07 GMTThu, 24 Dec 2026 08:00:07 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcastBrilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+      "summary": "Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: Sid joins from Spain to discuss Barcelona’s seemingly unassailable lead at the top of La Liga. Why are José Mourinho’s Madrid so strong in Europe but unable to catch",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcasthttps://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 7,
+          "source": "The Guardian",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Brilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcastBrilliant Barça, Lazio’s lead and Bayern in fourth: Football Weekly – podcast",
+          "url": "https://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcasthttps://www.theguardian.com/football/audio/2026/dec/22/brilliant-barca-lazio-lead-bayern-fourth-football-weekly-podcast",
+          "summary": "Max Rushden is joined by Nicky Bandini , Mark Langdon, Paul Watson and Sid Lowe for updates from around Europe as the winter break begins Rate, review, share on Apple Podcasts and join the conversation on email . On the podcast today: Sid joins from Spain to discuss Barcelona’s seemingly unassailable lead at the top of La Liga. Why are José Mourinho’s Madrid so strong in Europe but unable to catch",
+          "published": "Tue, 22 Dec 2026 05:00:56 GMTTue, 22 Dec 2026 05:00:56 GMT"
+        }
+      ]
+    },
+    {
+      "headline": "Robert Lewandowski Should Learn From David Beckham’s Mistake Amid Transfer Offer",
+      "summary": "Robert Lewandowski Should Learn From David Beckham’s Mistake Amid Transfer Offer",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/robert-lewandowski-learn-david-beckham-mistake-transfer",
+          "tier": "major"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 10,
+          "source": "Sports Illustrated",
+          "tier": "major",
+          "lang": [
+            "en"
+          ],
+          "title": "Robert Lewandowski Should Learn From David Beckham’s Mistake Amid Transfer Offer",
+          "url": "https://www.si.com/soccer/robert-lewandowski-learn-david-beckham-mistake-transfer",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Raphinha Makes Major Lionel Messi Admission As Barcelona Forward Chases Scoring Record",
+      "summary": "Raphinha Makes Major Lionel Messi Admission As Barcelona Forward Chases Scoring Record",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/raphinha-major-lionel-messi-admission-barcelona-forward-scoring-record",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Raphinha Makes Major Lionel Messi Admission As Barcelona Forward Chases Scoring Record",
+          "url": "https://www.si.com/soccer/raphinha-major-lionel-messi-admission-barcelona-forward-scoring-record",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Barcelona’s 2027 January Transfer Wishlist: Flick Needs Defensive Upgrades to Complement Attack",
+      "summary": "Barcelona’s 2027 January Transfer Wishlist: Flick Needs Defensive Upgrades to Complement Attack",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-2027-january-transfer-wishlist-flick-defensive-upgrades-complement-attack",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Barcelona’s 2027 January Transfer Wishlist: Flick Needs Defensive Upgrades to Complement Attack",
+          "url": "https://www.si.com/soccer/barcelona-2027-january-transfer-wishlist-flick-defensive-upgrades-complement-attack",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "How Raphinha Went From Villain to the World’s Best Striker at Barcelona",
+      "summary": "How Raphinha Went From Villain to the World’s Best Striker at Barcelona",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/how-raphinha-villain-world-best-striker-barcelona",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "How Raphinha Went From Villain to the World’s Best Striker at Barcelona",
+          "url": "https://www.si.com/soccer/how-raphinha-villain-world-best-striker-barcelona",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
+      "summary": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "La Liga 2026 Calendar Year Standings: Barcelona Smash Real Madrid Out of the Park",
+          "url": "https://www.si.com/soccer/la-liga-2026-calendar-year-standings-barcelona-smash-real-madrid",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "‘Probably My Last’—Barcelona Veteran Expecting Summer Departure",
+      "summary": "‘Probably My Last’—Barcelona Veteran Expecting Summer Departure",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/barcelona-veteran-expecting-summer-departure",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "‘Probably My Last’—Barcelona Veteran Expecting Summer Departure",
+          "url": "https://www.si.com/soccer/barcelona-veteran-expecting-summer-departure",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    },
+    {
+      "headline": "Luis Enrique Makes Head-Turning Admission on Potential Barcelona Return",
+      "summary": "Luis Enrique Makes Head-Turning Admission on Potential Barcelona Return",
+      "source_count": 1,
+      "languages": [
+        "en"
+      ],
+      "sources": [
+        {
+          "name": "90min",
+          "url": "https://www.si.com/soccer/luis-enrique-admission-potential-barcelona-return",
+          "tier": "volume"
+        }
+      ],
+      "articles": [
+        {
+          "source_id": 15,
+          "source": "90min",
+          "tier": "volume",
+          "lang": [
+            "en"
+          ],
+          "title": "Luis Enrique Makes Head-Turning Admission on Potential Barcelona Return",
+          "url": "https://www.si.com/soccer/luis-enrique-admission-potential-barcelona-return",
+          "summary": "",
+          "published": ""
+        }
+      ]
+    }
+  ]
+}
