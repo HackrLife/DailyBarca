@@ -1,0 +1,101 @@
+[
+  {
+    "label": "Minutes",
+    "oct2025": [
+      79,
+      90
+    ],
+    "oct2026": [
+      60,
+      90
+    ]
+  },
+  {
+    "label": "Touches",
+    "oct2025": [
+      60,
+      75
+    ],
+    "oct2026": [
+      51,
+      69
+    ]
+  },
+  {
+    "label": "Completed passes",
+    "oct2025": [
+      42,
+      54
+    ],
+    "oct2026": [
+      36,
+      56
+    ]
+  },
+  {
+    "label": "Completed long balls",
+    "oct2025": [
+      2,
+      7
+    ],
+    "oct2026": [
+      1,
+      4
+    ]
+  },
+  {
+    "label": "Key passes",
+    "oct2025": [
+      2,
+      0
+    ],
+    "oct2026": [
+      1,
+      0
+    ]
+  },
+  {
+    "label": "Ball recoveries",
+    "oct2025": [
+      3,
+      11
+    ],
+    "oct2026": [
+      7,
+      4
+    ]
+  },
+  {
+    "label": "Possession lost",
+    "oct2025": [
+      7,
+      14
+    ],
+    "oct2026": [
+      4,
+      10
+    ]
+  },
+  {
+    "label": "Duels won",
+    "oct2025": [
+      9,
+      4
+    ],
+    "oct2026": [
+      0,
+      0
+    ]
+  },
+  {
+    "label": "Goals",
+    "oct2025": [
+      0,
+      0
+    ],
+    "oct2026": [
+      0,
+      1
+    ]
+  }
+]

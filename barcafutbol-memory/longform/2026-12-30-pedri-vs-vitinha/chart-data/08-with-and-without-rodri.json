@@ -1,0 +1,224 @@
+{
+  "with": {
+    "touches": 95.3071253071253,
+    "accuratePass": 74.1891891891892,
+    "totalPass": 81.92874692874693,
+    "accurateOppositionHalfPasses": 50.08599508599509,
+    "accurateLongBalls": 3.4275184275184274,
+    "keyPass": 2.6535626535626538,
+    "ballRecovery": 7.297297297297297,
+    "possessionLostCtrl": 11.941031941031941,
+    "duelWon": 2.6535626535626538,
+    "expectedAssists": 0.25647651597051596,
+    "n": 11,
+    "min": 814
+  },
+  "without": {
+    "touches": 99.88826815642459,
+    "accuratePass": 77.43016759776536,
+    "totalPass": 83.29608938547486,
+    "accurateOppositionHalfPasses": 50.94972067039106,
+    "accurateLongBalls": 2.011173184357542,
+    "keyPass": 3.016759776536313,
+    "ballRecovery": 7.5418994413407825,
+    "possessionLostCtrl": 9.217877094972067,
+    "duelWon": 4.860335195530726,
+    "expectedAssists": 0.2646733743016759,
+    "n": 7,
+    "min": 537
+  },
+  "log": [
+    {
+      "date": "2026-08-23",
+      "comp": "LaLiga",
+      "match": "Elche 0-5 FC Barcelona",
+      "status": "sub on",
+      "rodri_started": false,
+      "rodri_min": 0
+    },
+    {
+      "date": "2026-08-27",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 2-0 Athletic Club",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 27
+    },
+    {
+      "date": "2026-08-31",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 5-2 Rayo Vallecano",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 26
+    },
+    {
+      "date": "2026-09-06",
+      "comp": "LaLiga",
+      "match": "Valencia 0-5 FC Barcelona",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 62
+    },
+    {
+      "date": "2026-09-09",
+      "comp": "UEFA Champions League",
+      "match": "FC Barcelona 5-1 Feyenoord",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 83
+    },
+    {
+      "date": "2026-09-13",
+      "comp": "LaLiga",
+      "match": "Levante UD 2-4 FC Barcelona",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-09-16",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 7-2 Real Racing Club",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 61
+    },
+    {
+      "date": "2026-09-19",
+      "comp": "LaLiga",
+      "match": "Sevilla 1-3 FC Barcelona",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-10-10",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 3-0 Getafe",
+      "status": "sub on",
+      "rodri_started": true,
+      "rodri_min": 71
+    },
+    {
+      "date": "2026-10-13",
+      "comp": "UEFA Champions League",
+      "match": "Galatasaray 1-4 FC Barcelona",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-10-17",
+      "comp": "LaLiga",
+      "match": "Real Betis 2-5 FC Barcelona",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-10-20",
+      "comp": "UEFA Champions League",
+      "match": "Paris Saint-Germain 4-2 FC Barcelona",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 30
+    },
+    {
+      "date": "2026-10-25",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 1-2 Real Madrid",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-10-31",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 6-1 Deportivo Alavés",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-11-03",
+      "comp": "UEFA Champions League",
+      "match": "FC Barcelona 3-0 Aston Villa",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 45
+    },
+    {
+      "date": "2026-11-08",
+      "comp": "LaLiga",
+      "match": "Atlético Madrid 1-2 FC Barcelona",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 0
+    },
+    {
+      "date": "2026-11-22",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 3-2 Villarreal",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 0
+    },
+    {
+      "date": "2026-11-25",
+      "comp": "UEFA Champions League",
+      "match": "Sabah FK 1-4 FC Barcelona",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 0
+    },
+    {
+      "date": "2026-11-29",
+      "comp": "LaLiga",
+      "match": "Deportivo de A Coruña 1-5 FC Barcelona",
+      "status": "started",
+      "rodri_started": false,
+      "rodri_min": 33
+    },
+    {
+      "date": "2026-12-02",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 2-1 Atlético Madrid",
+      "status": "started",
+      "rodri_started": true,
+      "rodri_min": 80
+    },
+    {
+      "date": "2026-12-05",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 4-1 Celta Vigo",
+      "status": "sub on",
+      "rodri_started": true,
+      "rodri_min": 72
+    },
+    {
+      "date": "2026-12-08",
+      "comp": "UEFA Champions League",
+      "match": "FC Barcelona 2-1 Manchester City",
+      "status": "out: Muscle Injury",
+      "rodri_started": true,
+      "rodri_min": 90
+    },
+    {
+      "date": "2026-12-12",
+      "comp": "LaLiga",
+      "match": "Málaga CF 0-6 FC Barcelona",
+      "status": "out: Muscle Injury",
+      "rodri_started": true,
+      "rodri_min": 45
+    },
+    {
+      "date": "2026-12-19",
+      "comp": "LaLiga",
+      "match": "FC Barcelona 3-0 Real Sociedad",
+      "status": "sub on",
+      "rodri_started": true,
+      "rodri_min": 90
+    }
+  ]
+}

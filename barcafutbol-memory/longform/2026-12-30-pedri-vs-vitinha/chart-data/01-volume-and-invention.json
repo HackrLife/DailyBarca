@@ -1,0 +1,1442 @@
+[
+  {
+    "league": "LaLiga",
+    "id": 966801,
+    "name": "Oihan Sancet",
+    "team": "Athletic Club",
+    "min": 973,
+    "accPass": 24.049331963001027,
+    "key": 1.9424460431654675
+  },
+  {
+    "league": "LaLiga",
+    "id": 96365,
+    "name": "Iñigo Ruiz de Galarreta",
+    "team": "Athletic Club",
+    "min": 747,
+    "accPass": 57.83132530120482,
+    "key": 1.8072289156626506
+  },
+  {
+    "league": "LaLiga",
+    "id": 1171619,
+    "name": "Beñat Gerenabarrena",
+    "team": "Athletic Club",
+    "min": 899,
+    "accPass": 40.244716351501665,
+    "key": 0.40044493882091214
+  },
+  {
+    "league": "LaLiga",
+    "id": 1464648,
+    "name": "Peio Canales",
+    "team": "Athletic Club",
+    "min": 903,
+    "accPass": 46.34551495016611,
+    "key": 1.0963455149501662
+  },
+  {
+    "league": "LaLiga",
+    "id": 793988,
+    "name": "Orel Mangala",
+    "team": "Getafe",
+    "min": 950,
+    "accPass": 22.54736842105263,
+    "key": 0.18947368421052632
+  },
+  {
+    "league": "LaLiga",
+    "id": 1154549,
+    "name": "Mario Martín",
+    "team": "Getafe",
+    "min": 933,
+    "accPass": 24.5016077170418,
+    "key": 0.5787781350482315
+  },
+  {
+    "league": "LaLiga",
+    "id": 1000676,
+    "name": "Francho Serrano",
+    "team": "Getafe",
+    "min": 786,
+    "accPass": 23.244274809160306,
+    "key": 0.3435114503816794
+  },
+  {
+    "league": "LaLiga",
+    "id": 1088565,
+    "name": "Ramón Terrats",
+    "team": "Getafe",
+    "min": 1116,
+    "accPass": 20.64516129032258,
+    "key": 1.7741935483870968
+  },
+  {
+    "league": "LaLiga",
+    "id": 1136863,
+    "name": "Álex Calatrava",
+    "team": "Espanyol",
+    "min": 570,
+    "accPass": 19.894736842105264,
+    "key": 1.105263157894737
+  },
+  {
+    "league": "LaLiga",
+    "id": 1064009,
+    "name": "Urko González",
+    "team": "Espanyol",
+    "min": 504,
+    "accPass": 31.607142857142858,
+    "key": 0.17857142857142858
+  },
+  {
+    "league": "LaLiga",
+    "id": 826010,
+    "name": "Pol Lozano",
+    "team": "Espanyol",
+    "min": 779,
+    "accPass": 39.16559691912708,
+    "key": 0.4621309370988447
+  },
+  {
+    "league": "LaLiga",
+    "id": 877262,
+    "name": "Edu Expósito",
+    "team": "Espanyol",
+    "min": 1240,
+    "accPass": 41.87903225806452,
+    "key": 2.1048387096774195
+  },
+  {
+    "league": "LaLiga",
+    "id": 1514913,
+    "name": "Javier Hernández",
+    "team": "Espanyol",
+    "min": 1188,
+    "accPass": 18.71212121212121,
+    "key": 2.121212121212121
+  },
+  {
+    "league": "LaLiga",
+    "id": 845693,
+    "name": "André Almeida",
+    "team": "Real Racing Club",
+    "min": 510,
+    "accPass": 56.470588235294116,
+    "key": 1.411764705882353
+  },
+  {
+    "league": "LaLiga",
+    "id": 1111640,
+    "name": "Matteo Prati",
+    "team": "Real Racing Club",
+    "min": 999,
+    "accPass": 41.891891891891895,
+    "key": 0.7207207207207207
+  },
+  {
+    "league": "LaLiga",
+    "id": 41560,
+    "name": "Sergio Canales",
+    "team": "Real Racing Club",
+    "min": 1259,
+    "accPass": 47.82366957903098,
+    "key": 1.215250198570294
+  },
+  {
+    "league": "LaLiga",
+    "id": 973699,
+    "name": "Iván Martín",
+    "team": "Real Racing Club",
+    "min": 1160,
+    "accPass": 53.224137931034484,
+    "key": 0.3879310344827586
+  },
+  {
+    "league": "LaLiga",
+    "id": 1153270,
+    "name": "Fermín López",
+    "team": "FC Barcelona",
+    "min": 1074,
+    "accPass": 45.167597765363126,
+    "key": 2.2625698324022347
+  },
+  {
+    "league": "LaLiga",
+    "id": 1526618,
+    "name": "Marc Bernal",
+    "team": "FC Barcelona",
+    "min": 570,
+    "accPass": 62.526315789473685,
+    "key": 1.4210526315789473
+  },
+  {
+    "league": "LaLiga",
+    "id": 789071,
+    "name": "Dani Olmo",
+    "team": "FC Barcelona",
+    "min": 687,
+    "accPass": 65.63318777292577,
+    "key": 3.1441048034934496
+  },
+  {
+    "league": "LaLiga",
+    "id": 992587,
+    "name": "Pedri",
+    "team": "FC Barcelona",
+    "min": 1168,
+    "accPass": 80.05993150684931,
+    "key": 2.6969178082191783
+  },
+  {
+    "league": "LaLiga",
+    "id": 827606,
+    "name": "Rodri",
+    "team": "FC Barcelona",
+    "min": 1017,
+    "accPass": 106.63716814159292,
+    "key": 1.5044247787610618
+  },
+  {
+    "league": "LaLiga",
+    "id": 1091116,
+    "name": "Arda Güler",
+    "team": "Real Madrid",
+    "min": 1209,
+    "accPass": 47.71712158808933,
+    "key": 4.987593052109181
+  },
+  {
+    "league": "LaLiga",
+    "id": 331209,
+    "name": "Bernardo Silva",
+    "team": "Real Madrid",
+    "min": 781,
+    "accPass": 55.65941101152369,
+    "key": 1.382842509603073
+  },
+  {
+    "league": "LaLiga",
+    "id": 831808,
+    "name": "Federico Valverde",
+    "team": "Real Madrid",
+    "min": 1374,
+    "accPass": 49.65065502183406,
+    "key": 0.9170305676855895
+  },
+  {
+    "league": "LaLiga",
+    "id": 973887,
+    "name": "Eduardo Camavinga",
+    "team": "Real Madrid",
+    "min": 692,
+    "accPass": 53.58381502890173,
+    "key": 0.6502890173410405
+  },
+  {
+    "league": "LaLiga",
+    "id": 859025,
+    "name": "Aurélien Tchouaméni",
+    "team": "Real Madrid",
+    "min": 886,
+    "accPass": 51.8058690744921,
+    "key": 0.6094808126410836
+  },
+  {
+    "league": "LaLiga",
+    "id": 991011,
+    "name": "Jude Bellingham",
+    "team": "Real Madrid",
+    "min": 1392,
+    "accPass": 41.37931034482759,
+    "key": 2.3922413793103448
+  },
+  {
+    "league": "LaLiga",
+    "id": 997221,
+    "name": "Carlos Dotor",
+    "team": "Málaga CF",
+    "min": 898,
+    "accPass": 41.492204899777285,
+    "key": 0.9020044543429844
+  },
+  {
+    "league": "LaLiga",
+    "id": 990800,
+    "name": "Ramón Enríquez",
+    "team": "Málaga CF",
+    "min": 470,
+    "accPass": 74.68085106382979,
+    "key": 0.7659574468085106
+  },
+  {
+    "league": "LaLiga",
+    "id": 1465424,
+    "name": "Dani Lorenzo",
+    "team": "Málaga CF",
+    "min": 929,
+    "accPass": 48.05166846071044,
+    "key": 1.16254036598493
+  },
+  {
+    "league": "LaLiga",
+    "id": 1493488,
+    "name": "Izan Merino",
+    "team": "Málaga CF",
+    "min": 653,
+    "accPass": 52.64931087289433,
+    "key": 0.5513016845329249
+  },
+  {
+    "league": "LaLiga",
+    "id": 927066,
+    "name": "Pablo Martínez",
+    "team": "Málaga CF",
+    "min": 867,
+    "accPass": 33.84083044982699,
+    "key": 2.906574394463668
+  },
+  {
+    "league": "LaLiga",
+    "id": 609752,
+    "name": "Guido Rodríguez",
+    "team": "Valencia",
+    "min": 1052,
+    "accPass": 39.18250950570342,
+    "key": 0.25665399239543724
+  },
+  {
+    "league": "LaLiga",
+    "id": 857482,
+    "name": "Filip Ugrinić",
+    "team": "Valencia",
+    "min": 889,
+    "accPass": 40.29246344206974,
+    "key": 0.9111361079865017
+  },
+  {
+    "league": "LaLiga",
+    "id": 826948,
+    "name": "Pepelu",
+    "team": "Valencia",
+    "min": 1331,
+    "accPass": 44.42524417731029,
+    "key": 0.20285499624342598
+  },
+  {
+    "league": "LaLiga",
+    "id": 1122610,
+    "name": "Javier Guerra",
+    "team": "Valencia",
+    "min": 1398,
+    "accPass": 19.699570815450645,
+    "key": 1.8025751072961373
+  },
+  {
+    "league": "LaLiga",
+    "id": 949156,
+    "name": "Luka Sučić",
+    "team": "Real Sociedad",
+    "min": 1319,
+    "accPass": 42.10007581501137,
+    "key": 1.4329037149355572
+  },
+  {
+    "league": "LaLiga",
+    "id": 832427,
+    "name": "Carlos Soler",
+    "team": "Real Sociedad",
+    "min": 1129,
+    "accPass": 57.475642161204604,
+    "key": 2.2320637732506645
+  },
+  {
+    "league": "LaLiga",
+    "id": 839585,
+    "name": "Yangel Herrera",
+    "team": "Real Sociedad",
+    "min": 583,
+    "accPass": 47.084048027444254,
+    "key": 0.4631217838765009
+  },
+  {
+    "league": "LaLiga",
+    "id": 980410,
+    "name": "Beñat Turrientes",
+    "team": "Real Sociedad",
+    "min": 660,
+    "accPass": 56.86363636363637,
+    "key": 1.5
+  },
+  {
+    "league": "LaLiga",
+    "id": 1216309,
+    "name": "Jon Gorrotxategi",
+    "team": "Real Sociedad",
+    "min": 772,
+    "accPass": 65.40155440414507,
+    "key": 0.6994818652849741
+  },
+  {
+    "league": "LaLiga",
+    "id": 191182,
+    "name": "Thomas Lemar",
+    "team": "Elche",
+    "min": 488,
+    "accPass": 51.454918032786885,
+    "key": 1.290983606557377
+  },
+  {
+    "league": "LaLiga",
+    "id": 914765,
+    "name": "Gonzalo Villar",
+    "team": "Elche",
+    "min": 1152,
+    "accPass": 44.609375,
+    "key": 1.484375
+  },
+  {
+    "league": "LaLiga",
+    "id": 1117026,
+    "name": "Federico Redondo",
+    "team": "Elche",
+    "min": 960,
+    "accPass": 60.5625,
+    "key": 0.28125
+  },
+  {
+    "league": "LaLiga",
+    "id": 1014595,
+    "name": "Marc Aguado",
+    "team": "Elche",
+    "min": 557,
+    "accPass": 46.535008976660684,
+    "key": 0.3231597845601436
+  },
+  {
+    "league": "LaLiga",
+    "id": 1832076,
+    "name": "Javi Morcillo",
+    "team": "Elche",
+    "min": 1081,
+    "accPass": 41.211840888066604,
+    "key": 0.16651248843663274
+  },
+  {
+    "league": "LaLiga",
+    "id": 1100646,
+    "name": "Martim Neto",
+    "team": "Elche",
+    "min": 648,
+    "accPass": 37.916666666666664,
+    "key": 1.3888888888888888
+  },
+  {
+    "league": "LaLiga",
+    "id": 1398526,
+    "name": "Miguel Román",
+    "team": "Celta Vigo",
+    "min": 579,
+    "accPass": 57.04663212435233,
+    "key": 1.0880829015544042
+  },
+  {
+    "league": "LaLiga",
+    "id": 286167,
+    "name": "Aleix Febas",
+    "team": "Celta Vigo",
+    "min": 579,
+    "accPass": 41.50259067357513,
+    "key": 0.0
+  },
+  {
+    "league": "LaLiga",
+    "id": 962890,
+    "name": "Ilaix Moriba",
+    "team": "Celta Vigo",
+    "min": 1258,
+    "accPass": 46.64546899841017,
+    "key": 0.5723370429252782
+  },
+  {
+    "league": "LaLiga",
+    "id": 899982,
+    "name": "Isi Palazón",
+    "team": "Rayo Vallecano",
+    "min": 650,
+    "accPass": 24.50769230769231,
+    "key": 1.6615384615384616
+  },
+  {
+    "league": "LaLiga",
+    "id": 2725780,
+    "name": "Gnangoro Bouaré",
+    "team": "Rayo Vallecano",
+    "min": 525,
+    "accPass": 44.91428571428571,
+    "key": 1.0285714285714285
+  },
+  {
+    "league": "LaLiga",
+    "id": 900008,
+    "name": "Óscar Valentín",
+    "team": "Rayo Vallecano",
+    "min": 669,
+    "accPass": 37.66816143497758,
+    "key": 0.672645739910314
+  },
+  {
+    "league": "LaLiga",
+    "id": 588566,
+    "name": "Unai López",
+    "team": "Rayo Vallecano",
+    "min": 1284,
+    "accPass": 58.03738317757009,
+    "key": 2.453271028037383
+  },
+  {
+    "league": "LaLiga",
+    "id": 900669,
+    "name": "Pedro Díaz",
+    "team": "Rayo Vallecano",
+    "min": 822,
+    "accPass": 31.423357664233578,
+    "key": 1.8613138686131387
+  },
+  {
+    "league": "LaLiga",
+    "id": 913679,
+    "name": "Pathé Ismaël Ciss",
+    "team": "Rayo Vallecano",
+    "min": 1440,
+    "accPass": 47.875,
+    "key": 0.375
+  },
+  {
+    "league": "LaLiga",
+    "id": 859769,
+    "name": "Oriol Rey",
+    "team": "Levante UD",
+    "min": 820,
+    "accPass": 39.6219512195122,
+    "key": 0.43902439024390244
+  },
+  {
+    "league": "LaLiga",
+    "id": 1521658,
+    "name": "Daniel Requena",
+    "team": "Levante UD",
+    "min": 909,
+    "accPass": 27.425742574257427,
+    "key": 0.594059405940594
+  },
+  {
+    "league": "LaLiga",
+    "id": 996974,
+    "name": "Enzo Bardeli",
+    "team": "Levante UD",
+    "min": 638,
+    "accPass": 22.99373040752351,
+    "key": 1.5517241379310345
+  },
+  {
+    "league": "LaLiga",
+    "id": 1010383,
+    "name": "Jon Ander Olasagasti",
+    "team": "Levante UD",
+    "min": 1425,
+    "accPass": 33.473684210526315,
+    "key": 1.894736842105263
+  },
+  {
+    "league": "LaLiga",
+    "id": 843678,
+    "name": "Santi Comesaña",
+    "team": "Villarreal",
+    "min": 917,
+    "accPass": 54.17666303162486,
+    "key": 0.7851690294438386
+  },
+  {
+    "league": "LaLiga",
+    "id": 879694,
+    "name": "Pape Gueye",
+    "team": "Villarreal",
+    "min": 1184,
+    "accPass": 53.817567567567565,
+    "key": 1.5962837837837838
+  },
+  {
+    "league": "LaLiga",
+    "id": 2238900,
+    "name": "Carlos Maciá",
+    "team": "Villarreal",
+    "min": 669,
+    "accPass": 48.16143497757847,
+    "key": 0.40358744394618834
+  },
+  {
+    "league": "LaLiga",
+    "id": 964849,
+    "name": "Diego Villares",
+    "team": "Deportivo de A Coruña",
+    "min": 491,
+    "accPass": 40.87576374745417,
+    "key": 0.5498981670061099
+  },
+  {
+    "league": "LaLiga",
+    "id": 1100207,
+    "name": "Lorenzo Amatucci",
+    "team": "Deportivo de A Coruña",
+    "min": 1184,
+    "accPass": 46.59628378378378,
+    "key": 0.6081081081081081
+  },
+  {
+    "league": "LaLiga",
+    "id": 1000483,
+    "name": "Marc Casadó",
+    "team": "Deportivo de A Coruña",
+    "min": 461,
+    "accPass": 34.36008676789588,
+    "key": 0.19522776572668113
+  },
+  {
+    "league": "LaLiga",
+    "id": 984622,
+    "name": "Mario Soriano",
+    "team": "Deportivo de A Coruña",
+    "min": 1264,
+    "accPass": 56.107594936708864,
+    "key": 1.2104430379746836
+  },
+  {
+    "league": "LaLiga",
+    "id": 816763,
+    "name": "Pablo Fornals",
+    "team": "Real Betis",
+    "min": 1027,
+    "accPass": 55.73515092502434,
+    "key": 2.015579357351509
+  },
+  {
+    "league": "LaLiga",
+    "id": 1177404,
+    "name": "Facundo Bernal",
+    "team": "Real Betis",
+    "min": 472,
+    "accPass": 41.75847457627118,
+    "key": 0.1906779661016949
+  },
+  {
+    "league": "LaLiga",
+    "id": 1129401,
+    "name": "Nelson Deossa",
+    "team": "Real Betis",
+    "min": 745,
+    "accPass": 43.24832214765101,
+    "key": 0.9664429530201343
+  },
+  {
+    "league": "LaLiga",
+    "id": 847128,
+    "name": "Marc Roca",
+    "team": "Real Betis",
+    "min": 1226,
+    "accPass": 57.33278955954323,
+    "key": 0.5872756933115824
+  },
+  {
+    "league": "LaLiga",
+    "id": 103417,
+    "name": "Isco",
+    "team": "Real Betis",
+    "min": 1003,
+    "accPass": 53.12063808574277,
+    "key": 3.140578265204387
+  },
+  {
+    "league": "LaLiga",
+    "id": 187313,
+    "name": "Lucas Torró",
+    "team": "Osasuna",
+    "min": 698,
+    "accPass": 34.16905444126075,
+    "key": 0.12893982808022922
+  },
+  {
+    "league": "LaLiga",
+    "id": 1119586,
+    "name": "Iker Muñoz",
+    "team": "Osasuna",
+    "min": 730,
+    "accPass": 38.95890410958904,
+    "key": 0.863013698630137
+  },
+  {
+    "league": "LaLiga",
+    "id": 149370,
+    "name": "Moi Gómez",
+    "team": "Osasuna",
+    "min": 847,
+    "accPass": 48.66587957497048,
+    "key": 1.062573789846517
+  },
+  {
+    "league": "LaLiga",
+    "id": 985329,
+    "name": "Aimar Oroz",
+    "team": "Osasuna",
+    "min": 553,
+    "accPass": 25.877034358047016,
+    "key": 1.6274864376130198
+  },
+  {
+    "league": "LaLiga",
+    "id": 976141,
+    "name": "Jon Moncayola",
+    "team": "Osasuna",
+    "min": 1289,
+    "accPass": 31.768813033359194,
+    "key": 0.6982156710628394
+  },
+  {
+    "league": "LaLiga",
+    "id": 855832,
+    "name": "Antonio Blanco",
+    "team": "Deportivo Alavés",
+    "min": 1284,
+    "accPass": 39.1822429906542,
+    "key": 0.7009345794392523
+  },
+  {
+    "league": "LaLiga",
+    "id": 138383,
+    "name": "Denis Suárez",
+    "team": "Deportivo Alavés",
+    "min": 875,
+    "accPass": 33.84,
+    "key": 3.1885714285714286
+  },
+  {
+    "league": "LaLiga",
+    "id": 1084381,
+    "name": "Pablo Ibáñez",
+    "team": "Deportivo Alavés",
+    "min": 1262,
+    "accPass": 24.746434231378764,
+    "key": 0.5705229793977813
+  },
+  {
+    "league": "LaLiga",
+    "id": 859917,
+    "name": "Morten Hjulmand",
+    "team": "Atlético Madrid",
+    "min": 702,
+    "accPass": 58.717948717948715,
+    "key": 1.1538461538461537
+  },
+  {
+    "league": "LaLiga",
+    "id": 84539,
+    "name": "Koke",
+    "team": "Atlético Madrid",
+    "min": 906,
+    "accPass": 78.37748344370861,
+    "key": 1.7880794701986755
+  },
+  {
+    "league": "LaLiga",
+    "id": 1142588,
+    "name": "Pablo Barrios",
+    "team": "Atlético Madrid",
+    "min": 1039,
+    "accPass": 58.29643888354187,
+    "key": 1.2993262752646775
+  },
+  {
+    "league": "LaLiga",
+    "id": 990169,
+    "name": "Johnny Cardoso",
+    "team": "Atlético Madrid",
+    "min": 678,
+    "accPass": 60.663716814159294,
+    "key": 0.7964601769911505
+  },
+  {
+    "league": "LaLiga",
+    "id": 886402,
+    "name": "Giorgi Kochorashvili",
+    "team": "Sevilla",
+    "min": 522,
+    "accPass": 38.62068965517241,
+    "key": 2.413793103448276
+  },
+  {
+    "league": "LaLiga",
+    "id": 788141,
+    "name": "Jon Guridi",
+    "team": "Sevilla",
+    "min": 588,
+    "accPass": 25.408163265306122,
+    "key": 1.3775510204081634
+  },
+  {
+    "league": "LaLiga",
+    "id": 945062,
+    "name": "Youssouf Fofana",
+    "team": "Sevilla",
+    "min": 1157,
+    "accPass": 24.42523768366465,
+    "key": 0.9334485738980121
+  },
+  {
+    "league": "LaLiga",
+    "id": 960006,
+    "name": "Lucien Agoumé",
+    "team": "Sevilla",
+    "min": 1485,
+    "accPass": 36.121212121212125,
+    "key": 0.5454545454545454
+  },
+  {
+    "league": "Ligue 1",
+    "id": 826208,
+    "name": "Michaël Cuisance",
+    "team": "RC Lens",
+    "min": 705,
+    "accPass": 34.723404255319146,
+    "key": 1.148936170212766
+  },
+  {
+    "league": "Ligue 1",
+    "id": 822708,
+    "name": "Amadou Haidara",
+    "team": "RC Lens",
+    "min": 692,
+    "accPass": 39.27745664739884,
+    "key": 0.3901734104046243
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1094538,
+    "name": "Yassine Titraoui",
+    "team": "RC Lens",
+    "min": 788,
+    "accPass": 48.88324873096447,
+    "key": 0.11421319796954314
+  },
+  {
+    "league": "Ligue 1",
+    "id": 916041,
+    "name": "Mahdi Camara",
+    "team": "Stade Rennais",
+    "min": 706,
+    "accPass": 39.13597733711048,
+    "key": 0.6373937677053825
+  },
+  {
+    "league": "Ligue 1",
+    "id": 231946,
+    "name": "Adrien Thomasson",
+    "team": "Stade Rennais",
+    "min": 830,
+    "accPass": 46.40963855421687,
+    "key": 3.144578313253012
+  },
+  {
+    "league": "Ligue 1",
+    "id": 847983,
+    "name": "Sebastian Szymański",
+    "team": "Stade Rennais",
+    "min": 833,
+    "accPass": 40.40816326530612,
+    "key": 3.1332533013205284
+  },
+  {
+    "league": "Ligue 1",
+    "id": 581314,
+    "name": "Valentin Rongier",
+    "team": "Stade Rennais",
+    "min": 1116,
+    "accPass": 63.62903225806452,
+    "key": 1.2903225806451613
+  },
+  {
+    "league": "Ligue 1",
+    "id": 784655,
+    "name": "Fabián Ruiz",
+    "team": "Paris Saint-Germain",
+    "min": 613,
+    "accPass": 73.84991843393148,
+    "key": 2.495921696574225
+  },
+  {
+    "league": "Ligue 1",
+    "id": 902029,
+    "name": "Vitinha",
+    "team": "Paris Saint-Germain",
+    "min": 905,
+    "accPass": 111.2817679558011,
+    "key": 1.8895027624309393
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1142672,
+    "name": "Warren Zaïre-Emery",
+    "team": "Paris Saint-Germain",
+    "min": 1108,
+    "accPass": 69.2870036101083,
+    "key": 1.3808664259927799
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1190933,
+    "name": "João Neves",
+    "team": "Paris Saint-Germain",
+    "min": 722,
+    "accPass": 72.17451523545706,
+    "key": 0.7479224376731302
+  },
+  {
+    "league": "Ligue 1",
+    "id": 878938,
+    "name": "Cristian Cásseres Jr.",
+    "team": "Toulouse",
+    "min": 1260,
+    "accPass": 69.28571428571429,
+    "key": 2.4285714285714284
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1403186,
+    "name": "Thomas Jørgensen",
+    "team": "Toulouse",
+    "min": 1236,
+    "accPass": 26.067961165048544,
+    "key": 1.4563106796116505
+  },
+  {
+    "league": "Ligue 1",
+    "id": 318963,
+    "name": "Aleksandr Golovin",
+    "team": "AS Monaco",
+    "min": 852,
+    "accPass": 30.316901408450704,
+    "key": 2.007042253521127
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1389846,
+    "name": "Lamine Camara",
+    "team": "AS Monaco",
+    "min": 1226,
+    "accPass": 59.68189233278956,
+    "key": 0.9543230016313213
+  },
+  {
+    "league": "Ligue 1",
+    "id": 770677,
+    "name": "Denis Zakaria",
+    "team": "AS Monaco",
+    "min": 1048,
+    "accPass": 43.969465648854964,
+    "key": 0.1717557251908397
+  },
+  {
+    "league": "Ligue 1",
+    "id": 190883,
+    "name": "Branco Van den Boomen",
+    "team": "Angers",
+    "min": 1231,
+    "accPass": 44.81722177091795,
+    "key": 1.6084484159220147
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1195241,
+    "name": "Yassin Belkhdim",
+    "team": "Angers",
+    "min": 1174,
+    "accPass": 25.98807495741056,
+    "key": 0.4599659284497445
+  },
+  {
+    "league": "Ligue 1",
+    "id": 580642,
+    "name": "Haris Belkebla",
+    "team": "Angers",
+    "min": 662,
+    "accPass": 33.85196374622357,
+    "key": 0.5438066465256798
+  },
+  {
+    "league": "Ligue 1",
+    "id": 993952,
+    "name": "Noah Cadiou",
+    "team": "Lorient",
+    "min": 1221,
+    "accPass": 52.334152334152336,
+    "key": 0.7371007371007371
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1465307,
+    "name": "Arthur Avom Ebong",
+    "team": "Lorient",
+    "min": 1046,
+    "accPass": 58.766730401529635,
+    "key": 1.7208413001912046
+  },
+  {
+    "league": "Ligue 1",
+    "id": 861324,
+    "name": "Hugo Magnetti",
+    "team": "Stade Brestois",
+    "min": 1077,
+    "accPass": 39.192200557103064,
+    "key": 1.0027855153203342
+  },
+  {
+    "league": "Ligue 1",
+    "id": 976396,
+    "name": "Joris Chotard",
+    "team": "Stade Brestois",
+    "min": 1202,
+    "accPass": 38.86023294509151,
+    "key": 2.2462562396006653
+  },
+  {
+    "league": "Ligue 1",
+    "id": 787889,
+    "name": "Lucas Tousart",
+    "team": "Stade Brestois",
+    "min": 952,
+    "accPass": 42.63655462184874,
+    "key": 0.4726890756302521
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1156353,
+    "name": "Kamory Doumbia",
+    "team": "Stade Brestois",
+    "min": 976,
+    "accPass": 27.387295081967213,
+    "key": 1.1987704918032787
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1138804,
+    "name": "Hakon Arnar Haraldsson",
+    "team": "LOSC Lille",
+    "min": 1060,
+    "accPass": 31.92452830188679,
+    "key": 2.1226415094339623
+  },
+  {
+    "league": "Ligue 1",
+    "id": 51665,
+    "name": "Benjamin André",
+    "team": "LOSC Lille",
+    "min": 888,
+    "accPass": 42.36486486486486,
+    "key": 1.114864864864865
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1391541,
+    "name": "Ngal'ayel Mukau",
+    "team": "LOSC Lille",
+    "min": 789,
+    "accPass": 33.650190114068444,
+    "key": 0.22813688212927757
+  },
+  {
+    "league": "Ligue 1",
+    "id": 368120,
+    "name": "Nabil Bentaleb",
+    "team": "LOSC Lille",
+    "min": 1125,
+    "accPass": 54.96,
+    "key": 1.28
+  },
+  {
+    "league": "Ligue 1",
+    "id": 979118,
+    "name": "Tyler Morton",
+    "team": "Olympique Lyonnais",
+    "min": 532,
+    "accPass": 39.92481203007519,
+    "key": 1.1842105263157894
+  },
+  {
+    "league": "Ligue 1",
+    "id": 343067,
+    "name": "Corentin Tolisso",
+    "team": "Olympique Lyonnais",
+    "min": 1114,
+    "accPass": 45.80789946140036,
+    "key": 2.1005385996409336
+  },
+  {
+    "league": "Ligue 1",
+    "id": 2127096,
+    "name": "Khalis Merah",
+    "team": "Olympique Lyonnais",
+    "min": 575,
+    "accPass": 46.017391304347825,
+    "key": 0.6260869565217392
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1022084,
+    "name": "Tanner Tessmann",
+    "team": "Olympique Lyonnais",
+    "min": 771,
+    "accPass": 57.782101167315176,
+    "key": 1.0505836575875487
+  },
+  {
+    "league": "Ligue 1",
+    "id": 918429,
+    "name": "Mads Bidstrup",
+    "team": "Olympique Lyonnais",
+    "min": 731,
+    "accPass": 18.837209302325583,
+    "key": 0.49247606019151846
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1390279,
+    "name": "Daouda Traore",
+    "team": "Le Mans",
+    "min": 503,
+    "accPass": 30.238568588469185,
+    "key": 0.8946322067594433
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1389913,
+    "name": "Lucas Bretelle",
+    "team": "Le Mans",
+    "min": 1034,
+    "accPass": 40.99613152804642,
+    "key": 1.2185686653771761
+  },
+  {
+    "league": "Ligue 1",
+    "id": 976404,
+    "name": "Jean Vercruysse",
+    "team": "Le Mans",
+    "min": 727,
+    "accPass": 25.254470426409902,
+    "key": 0.7427785419532325
+  },
+  {
+    "league": "Ligue 1",
+    "id": 981280,
+    "name": "Alexandre Lauray",
+    "team": "Le Mans",
+    "min": 489,
+    "accPass": 34.785276073619634,
+    "key": 1.4723926380368098
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1197153,
+    "name": "Junior Mwanga",
+    "team": "Le Havre",
+    "min": 820,
+    "accPass": 36.21951219512195,
+    "key": 0.43902439024390244
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1121333,
+    "name": "Amir Richardson",
+    "team": "Le Havre",
+    "min": 988,
+    "accPass": 34.4331983805668,
+    "key": 1.548582995951417
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1490783,
+    "name": "Simon Ebonog",
+    "team": "Le Havre",
+    "min": 969,
+    "accPass": 37.80185758513932,
+    "key": 1.021671826625387
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1066020,
+    "name": "Kaito Mizuta",
+    "team": "Le Havre",
+    "min": 573,
+    "accPass": 26.073298429319372,
+    "key": 3.612565445026178
+  },
+  {
+    "league": "Ligue 1",
+    "id": 992026,
+    "name": "Rassoul Ndiaye",
+    "team": "Le Havre",
+    "min": 674,
+    "accPass": 32.18100890207715,
+    "key": 2.2700296735905043
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1434543,
+    "name": "Diogo Sousa",
+    "team": "RC Strasbourg",
+    "min": 647,
+    "accPass": 34.497681607418855,
+    "key": 1.2519319938176199
+  },
+  {
+    "league": "Ligue 1",
+    "id": 962068,
+    "name": "Sebastian Nanasi",
+    "team": "RC Strasbourg",
+    "min": 658,
+    "accPass": 33.37386018237082,
+    "key": 2.188449848024316
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1410217,
+    "name": "Pape Diop",
+    "team": "RC Strasbourg",
+    "min": 870,
+    "accPass": 67.03448275862068,
+    "key": 1.1379310344827587
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1110006,
+    "name": "Dário Essugo",
+    "team": "RC Strasbourg",
+    "min": 518,
+    "accPass": 30.92664092664093,
+    "key": 0.8687258687258688
+  },
+  {
+    "league": "Ligue 1",
+    "id": 989056,
+    "name": "Giovanni Reyna",
+    "team": "RC Strasbourg",
+    "min": 771,
+    "accPass": 37.47081712062257,
+    "key": 1.6342412451361867
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1605921,
+    "name": "Samir El Mourabet",
+    "team": "RC Strasbourg",
+    "min": 717,
+    "accPass": 62.38493723849373,
+    "key": 0.7531380753138075
+  },
+  {
+    "league": "Ligue 1",
+    "id": 996908,
+    "name": "Pierre Ekwah",
+    "team": "AJ Auxerre",
+    "min": 465,
+    "accPass": 40.25806451612903,
+    "key": 1.1612903225806452
+  },
+  {
+    "league": "Ligue 1",
+    "id": 913942,
+    "name": "Romain Faivre",
+    "team": "AJ Auxerre",
+    "min": 842,
+    "accPass": 32.92161520190024,
+    "key": 2.4584323040380047
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1149123,
+    "name": "Arthur Piedfort",
+    "team": "AJ Auxerre",
+    "min": 685,
+    "accPass": 29.43065693430657,
+    "key": 0.7883211678832117
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1151803,
+    "name": "Kévin Danois",
+    "team": "AJ Auxerre",
+    "min": 872,
+    "accPass": 44.48394495412844,
+    "key": 1.548165137614679
+  },
+  {
+    "league": "Ligue 1",
+    "id": 997104,
+    "name": "Naouirou Ahamada",
+    "team": "AJ Auxerre",
+    "min": 1042,
+    "accPass": 33.42610364683301,
+    "key": 1.036468330134357
+  },
+  {
+    "league": "Ligue 1",
+    "id": 867441,
+    "name": "Angel Gomes",
+    "team": "Olympique de Marseille",
+    "min": 558,
+    "accPass": 38.87096774193548,
+    "key": 0.8064516129032258
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1191892,
+    "name": "Tochukwu Nnadi",
+    "team": "Olympique de Marseille",
+    "min": 755,
+    "accPass": 46.49006622516556,
+    "key": 0.4768211920529801
+  },
+  {
+    "league": "Ligue 1",
+    "id": 149593,
+    "name": "Pierre-Emile Højbjerg",
+    "team": "Olympique de Marseille",
+    "min": 984,
+    "accPass": 68.6890243902439,
+    "key": 0.9146341463414634
+  },
+  {
+    "league": "Ligue 1",
+    "id": 945830,
+    "name": "Himad Abdelli",
+    "team": "Olympique de Marseille",
+    "min": 1124,
+    "accPass": 47.48220640569395,
+    "key": 1.0409252669039146
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1961626,
+    "name": "Rudy Matondo",
+    "team": "Paris FC",
+    "min": 471,
+    "accPass": 35.35031847133758,
+    "key": 1.5286624203821657
+  },
+  {
+    "league": "Ligue 1",
+    "id": 352802,
+    "name": "Maxime López",
+    "team": "Paris FC",
+    "min": 1186,
+    "accPass": 88.93760539629005,
+    "key": 1.1382799325463744
+  },
+  {
+    "league": "Ligue 1",
+    "id": 801306,
+    "name": "Pierre Lees Melou",
+    "team": "Paris FC",
+    "min": 1218,
+    "accPass": 63.8423645320197,
+    "key": 0.6650246305418719
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1049442,
+    "name": "Ilan Kebbal",
+    "team": "Paris FC",
+    "min": 1000,
+    "accPass": 43.92,
+    "key": 2.34
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1507384,
+    "name": "Adama Camara",
+    "team": "Paris FC",
+    "min": 871,
+    "accPass": 40.50516647531573,
+    "key": 0.9299655568312285
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1129045,
+    "name": "Antoine Mille",
+    "team": "Troyes",
+    "min": 1163,
+    "accPass": 30.567497850386932,
+    "key": 1.934651762682717
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1141091,
+    "name": "Mouhamed Diop",
+    "team": "Troyes",
+    "min": 1167,
+    "accPass": 24.524421593830333,
+    "key": 0.6940874035989717
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1130307,
+    "name": "Karim Dermane",
+    "team": "Troyes",
+    "min": 1071,
+    "accPass": 40.924369747899156,
+    "key": 0.5882352941176471
+  },
+  {
+    "league": "Ligue 1",
+    "id": 1528107,
+    "name": "Merwan Ifnaoui",
+    "team": "Troyes",
+    "min": 884,
+    "accPass": 28.506787330316744,
+    "key": 2.341628959276018
+  },
+  {
+    "league": "Ligue 1",
+    "id": 2020789,
+    "name": "Djibril Coulibaly",
+    "team": "OGC Nice",
+    "min": 758,
+    "accPass": 35.263852242744065,
+    "key": 0.712401055408971
+  },
+  {
+    "league": "Ligue 1",
+    "id": 985923,
+    "name": "Hicham Boudaoui",
+    "team": "OGC Nice",
+    "min": 688,
+    "accPass": 34.92732558139535,
+    "key": 0.9156976744186046
+  },
+  {
+    "league": "Ligue 1",
+    "id": 944164,
+    "name": "Sofiane Diop",
+    "team": "OGC Nice",
+    "min": 590,
+    "accPass": 35.08474576271186,
+    "key": 2.593220338983051
+  },
+  {
+    "league": "Ligue 1",
+    "id": 842391,
+    "name": "Gauthier Hein",
+    "team": "OGC Nice",
+    "min": 883,
+    "accPass": 53.61268403171008,
+    "key": 1.6308040770101926
+  }
+]
