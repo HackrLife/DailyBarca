@@ -1,7 +1,18 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/", "has": [{ "type": "query", "key": "date", "value": "(?<day>\\d{4}-\\d{2}-\\d{2})" }], "destination": "/editions/:day", "permanent": true },
+    { "source": "/archive", "destination": "/previous-editions", "permanent": true },
+    { "source": "/archive.html", "destination": "/previous-editions", "permanent": true },
+    { "source": "/edition-352", "destination": "/editions/2026-12-30", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/design/preview/img/fcb/:path*", "destination": "https://www.fcbarcelona.com/photo-resources/:path*" },
-    { "source": "/design/preview/img/bf/:path*", "destination": "https://www.barcafutbol.com/content/images/:path*" }
+    { "source": "/design/preview/img/bf/:path*", "destination": "https://www.barcafutbol.com/content/images/:path*" },
+    { "source": "/img/fcb/:path*", "destination": "https://www.fcbarcelona.com/photo-resources/:path*" },
+    { "source": "/img/bf/:path*", "destination": "https://www.barcafutbol.com/content/images/:path*" }
+  ],
+  "headers": [
+    { "source": "/:dir(barcafutbol-memory|data|docs|content|design|emails|scripts|search)/:path*", "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }] }
   ]
 }
