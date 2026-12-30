@@ -9,3 +9,9 @@ document.querySelectorAll('[data-poll]').forEach(p=>{const bs=[...p.querySelecto
 bs.forEach(b=>{const t=document.createElement('span');t.textContent=b.textContent;b.replaceChildren(t);b.setAttribute('aria-pressed','false');
 b.addEventListener('click',()=>{bs.forEach(o=>{if(!o.querySelector('.bar')){const r=document.createElement('i');r.className='bar';o.prepend(r);const n=document.createElement('b');n.textContent=o.dataset.v+'%';o.append(n);r.offsetWidth;r.style.width=o.dataset.v+'%'}
 o.classList.toggle('mine',o===b);o.setAttribute('aria-pressed',o===b)});p.querySelector('.pnote').textContent='Example results. Votes are not counted in this mockup.'})})});
+
+// Light and dark mode. X posts are redrawn because their theme is fixed when they load.
+const root=document.documentElement,mode=document.querySelector('.mode'),posts=[...document.querySelectorAll('.em.x')].map(e=>[e,e.innerHTML]);
+const paint=redraw=>{const d=root.dataset.theme==='dark';mode.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');
+if(d||redraw)posts.forEach(([e,h])=>{e.innerHTML=h.replace('data-theme="light"','data-theme="'+(d?'dark':'light')+'"')});if(redraw&&window.twttr&&twttr.widgets)twttr.widgets.load()};
+mode.addEventListener('click',()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}paint(true)});paint(false);
