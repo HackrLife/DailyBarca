@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>dailybarca homepage mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.pad{padding-left:max(20px,calc(50vw - 600px));padding-right:max(20px,calc(50vw - 600px))}
+.hero{padding-top:72px;padding-bottom:56px;background:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;border-bottom:1px solid var(--line)}
+.kick{font-size:13px;font-weight:700;letter-spacing:2px;color:var(--grana);text-transform:uppercase;margin-bottom:18px}
+h1{font-size:60px;line-height:1.04;font-weight:900;letter-spacing:-2.2px;text-wrap:balance}h1 em{font-style:normal;color:var(--blau)}
+.lead{font-size:20px;color:var(--mute);margin:22px 0 30px;line-height:1.5;max-width:560px}
+.form{display:flex;gap:10px;max-width:540px}.form input{flex:1;border:2px solid var(--line);border-radius:10px;padding:16px 18px;background:#fff}
+.form .btn{padding:18px 26px;border-radius:10px;font-size:16px}.proof{margin-top:16px;font-size:14px;color:var(--mute)}
+.schem{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{border-radius:14px;padding:22px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+.tile .n{font-size:38px;font-weight:900;letter-spacing:-1px}.tile .l{font-size:14px;font-weight:600;line-height:1.3}
+.t1{background:var(--grana)}.t2{background:var(--blau)}.t3{background:var(--gold);color:var(--ink)}
+.t4{background:#fff;border:2px solid var(--line);color:var(--ink);grid-column:span 3;min-height:0;padding:18px 22px}.t4 .l{font-size:15px}
+main{padding-top:56px;padding-bottom:80px}
+.lab{font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--mute);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.live{width:9px;height:9px;border-radius:50%;background:var(--grana)}
+.feat{background:#fff;border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 28px rgba(0,0,0,.06);display:grid;grid-template-columns:8px 1fr 320px;overflow:hidden;margin-bottom:56px;transition:box-shadow .2s}
+.feat:hover{box-shadow:0 1px 2px rgba(0,0,0,.05),0 14px 40px rgba(0,0,0,.12)}
+.bar{background:linear-gradient(var(--grana) 0 50%,var(--blau) 50% 100%)}.fb{padding:36px 40px}
+.meta{font-size:14px;color:var(--mute);font-weight:600;margin-bottom:12px}.meta b{color:var(--grana)}
+.feat h2{font-size:36px;font-weight:800;letter-spacing:-1px;line-height:1.12;margin-bottom:20px;text-wrap:balance}.feat ul{list-style:none;display:grid;gap:11px}
+.feat li{font-size:17px;line-height:1.45;padding-left:22px;position:relative;font-family:'Source Serif 4',serif}
+.feat li:before{content:'';position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:2px;background:var(--gold)}
+.fside{background:#F4F5F7;padding:36px 32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+.q{font-family:'Source Serif 4',serif;font-size:19px;line-height:1.45}.who{font-size:13px;color:var(--mute);margin-top:10px;font-weight:600;line-height:1.4}
+.read{background:var(--ink);color:#fff;text-align:center;padding:15px;border-radius:10px;font-weight:700;font-size:15px}
+.list{display:grid;gap:12px}.row{background:#fff;border-radius:14px;padding:22px 28px;display:grid;grid-template-columns:120px 1fr 90px;align-items:center;gap:24px;border:1px solid var(--line);transition:border-color .2s}
+.row:hover{border-color:var(--blau)}
+.d{font-size:13px;font-weight:800;color:var(--blau);letter-spacing:.5px;text-transform:uppercase;line-height:1.4}.d span{display:block;font-size:24px;color:var(--ink);letter-spacing:-.5px}
+.row h3{font-size:20px;font-weight:700;letter-spacing:-.3px;margin-bottom:5px;line-height:1.3}.row p{font-size:15px;color:var(--mute);line-height:1.45}.rt{font-size:14px;color:var(--mute);text-align:right;font-weight:600}
+.more{text-align:center;margin-top:28px;font-weight:700;color:var(--blau)}
+.cta{margin:0 max(20px,calc(50vw - 600px)) 80px;background:var(--blau);color:#fff;border-radius:20px;padding:48px 56px;display:flex;justify-content:space-between;align-items:center;gap:28px}
+.cta h4{font-size:32px;font-weight:800;letter-spacing:-.8px;line-height:1.15}.cta p{margin-top:8px;font-size:17px;color:#DCE8F4}.cta .btn{background:var(--gold);color:var(--ink);padding:18px 30px;font-size:17px;border-radius:10px}
+@media(max-width:960px){.hero{grid-template-columns:1fr;gap:40px}.feat{grid-template-columns:8px 1fr}.fside{grid-column:2}}
+@media(max-width:600px){.hero{padding-top:40px;padding-bottom:36px}h1{font-size:40px;letter-spacing:-1.4px}.lead{font-size:18px}.form{flex-direction:column}.form .btn{text-align:center}
+.schem{gap:8px}.tile{padding:14px;min-height:128px}.tile .n{font-size:30px}.tile .l{font-size:12.5px}
+main{padding-top:36px;padding-bottom:48px}.fb{padding:24px 20px}.feat h2{font-size:26px;letter-spacing:-.6px}.fside{padding:24px 20px}
+.row{grid-template-columns:1fr;gap:8px;padding:18px 20px}.row h3{font-size:18px}.d span{display:inline;font-size:13px;letter-spacing:.5px;margin-left:5px}.rt{text-align:left}
+.cta{flex-direction:column;align-items:flex-start;padding:32px 24px;margin-bottom:40px}.cta h4{font-size:26px}}
+</style></head><body><div class="stripe"></div>
+<nav><a class="logo" href="./" aria-label="dailybarca home"><b>daily</b><span>barca</span></a><div class="navr"><a class="nl" href="#editions">Editions</a><a class="nl" href="#" data-soon="About page: not part of this mockup.">About</a><a class="btn" href="#subscribe">Subscribe free</a></div></nav>
+<section class="hero pad"><div><div class="kick">Free · Every morning</div><h1>Every Barça story that matters. <em>Five minutes.</em></h1>
+<p class="lead">The day's news, the quotes worth reading and one sharp take, in a briefing you can finish before your coffee cools.</p>
+<form class="form" id="subscribe"><label class="sr" for="em">Email address</label><input id="em" type="email" placeholder="you@email.com"><button class="btn">Subscribe</button></form><p class="proof">No spam. One email a day. Unsubscribe in one click.</p></div>
+<div class="schem"><div class="tile t1"><div class="n">50</div><div class="l">news sources read every day</div></div><div class="tile t2"><div class="n">101</div><div class="l">reporters and accounts tracked on X</div></div><div class="tile t3"><div class="n">1</div><div class="l">email, five minutes, every morning</div></div><div class="tile t4"><div class="l"><b>→</b>&nbsp; We read everything so you don't have to.</div></div></div></section>
+<main class="pad" id="editions"><div class="lab"><span class="live"></span>Today's edition</div>
+<a class="feat" href="edition-352.html"><div class="bar"></div><div class="fb"><div class="meta"><b>Wed 30 Dec</b> · Edition #352 · 8 stories</div><h2>Yamal trains with the group again, Joan García tries his mask and the derby is three days away</h2>
+<ul><li>Lamine Yamal finished the whole open session on Tuesday, four weeks after his hamstring injury.</li><li>Joan García took the mask off before the end and watched the last game from the side.</li><li>Barça have not lost any of their last 30 league derbies. Espanyol are next, on Saturday at 21:00.</li></ul></div>
+<div class="fside"><div><div class="q">"El del Espanyol será un partido muy especial para todos."</div><div class="who">Eric García on Saturday's derby, to the club's media, via Mundo Deportivo</div></div><div class="read">Read today's edition →</div></div></a>
+<div class="lab">Previous editions</div><div class="list" id="list"></div><a class="more" style="display:block" href="#" data-soon="The full archive opens here.">See all editions →</a></main>
+<section class="cta"><div><h4>Get tomorrow's edition in your inbox.</h4><p>Join the Culers who start the day with dailybarca.</p></div><a class="btn" href="#subscribe">Subscribe free</a></section>
+<div class="toast" role="status"></div>
+<script>
+const rows=[
+["Tue","29 Dec",351,"Open training today as Yamal targets the group and Globe Soccer honours arrive","Yamal is named LaLiga's best player in Dubai and Jorge Mendes says Balde is staying."],
+["Mon","28 Dec",350,"Flick calls the injured returns the best January signings as Yamal targets the open training","Pedri and Espart are ready for Espanyol. De Jong points to Osasuna."],
+["Sun","27 Dec",349,"Flick blocks Balde's January exit as Yamal tours Abu Dhabi","The coach tells Laporta and Deco he wants the left-back to stay this winter."],
+["Sat","26 Dec",348,"Yamal ringside in Dubai as Opta tips a Clásico Champions League final","Opta gives Barça an 85% chance of retaining LaLiga and 20% of winning the European Cup."],
+["Fri","25 Dec",347,"Flick writes Bon Nadal in Catalan as Barça close 2026 eight points clear","A Christmas message from the coach, and a look back at Yamal's year."],
+["Thu","24 Dec",346,"Bernal extends to 2031 as Szczęsny hints at last Christmas at Barça","The 19-year-old from Berga signs a new deal to 30 June 2031."]];
+document.getElementById('list').innerHTML=rows.map(r=>`<a class="row" href="#" data-soon="Edition #${r[2]} opens like today's card once it is moved to this design."><div class="d">${r[0]}<span>${r[1]}</span></div><div><h3>${r[3]}</h3><p>${r[4]}</p></div><div class="rt">#${r[2]}</div></a>`).join('');
+</script><script src="mock.js"></script></body></html>
