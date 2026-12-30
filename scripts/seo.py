@@ -170,7 +170,7 @@ def build(out):
                                                                 'mainEntity': {'@type': 'ItemList', 'numberOfItems': len(eds), 'itemListElement': [
                                                                     {'@type': 'ListItem', 'position': i, 'url': SITE + e['path'], 'name': e['title']} for i, e in enumerate(reversed(eds), 1)]}},
                                                                WEB, ORG, crumbs(('Previous editions', '/previous-editions'))]))
-    lost = re.sub(r'<main.*?</main>', lambda m: '<main class="wrap"><h1>That page isn\'t here</h1><p>Try <a href="/today">today\'s edition</a> or look through the <a href="/previous-editions">previous editions</a>.</p></main>',
+    lost = re.sub(r'<main.*?</main>', lambda m: '<main class="wrap"><div class="sec"><h1>That page isn\'t here</h1><p>Try <a href="/today">today\'s edition</a> or look through the <a href="/previous-editions">previous editions</a>.</p></div></main>',
                   clean(read(SRC + '/about.html')), flags=re.S).replace(' aria-current=page', '').replace('href="#subscribe"', 'href="/#subscribe"')
     save('404.html', re.sub(r'<title>.*?</title>', '<title>Page not found | dailybarca</title>', lost))
 
