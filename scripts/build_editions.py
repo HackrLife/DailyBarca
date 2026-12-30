@@ -1,0 +1,298 @@
+#!/usr/bin/env python3
+"""Build the edition pages, the homepage's previous-edition cards and the archive.
+
+Reads content/editions/DATE.md. A day that has only the older data/DATE.json
+(the format the morning push still uses) is rendered from that file instead,
+so a new morning edition never breaks the site.
+
+content/editions/DATE.md, one block per "## " line:
+
+  title: Headline of the edition, with *the last part* in colour
+  ## lead | BarcaFutbol slug | Headline | Short name | image | image caption   (image and caption optional)
+  ## story | Tag | Short name | Headline | Italic line | source url            (its title and outlet are looked up)
+  ## quick
+  - La Masia watch: text with [links](https://...)
+  ## chart | BarcaFutbol slug | chart number in that piece | Headline | How to read it
+  ## tweet | post id | Headline
+  ## poll | Question | option | option | option
+  ## next is filled in from content/fixtures.json
+
+Paragraphs follow each block. "x: ID" embeds a post, "img: path | caption" a
+photo, "> quote | who" a pull quote, "yt: ID | title" a video.
+"""
+import glob, html, json, os, re, sys
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'design/preview')
+BF = 'https://www.barcafutbol.com/'
+IMG = '/design/preview/img/bf/'
+E = lambda s: html.escape(s, quote=True)
+POSTS = json.load(open(os.path.join(ROOT, 'content/posts.json')))
+PIECES = json.load(open(os.path.join(ROOT, 'content/barcafutbol.json')))
+FIX = sorted(json.load(open(os.path.join(ROOT, 'content/fixtures.json'))), key=lambda f: f['date_utc'])
+# The source reports' own headlines, by address. An address that isn't here shows "Read the report".
+TITLES = json.load(open(os.path.join(ROOT, 'content/source-titles.json')))
+OUTLET = {'mundodeportivo.com': 'Mundo Deportivo', 'sport.es': 'SPORT', 'barcablaugranes.com': 'Barca Blaugranes', 'fcbarcelona.com': 'FC Barcelona', 'fcbarcelona.es': 'FC Barcelona',
+          'marca.com': 'Marca', 'si.com': 'Sports Illustrated', 'lavanguardia.com': 'La Vanguardia', 'barcauniversal.com': 'Barça Universal', 'as.com': 'AS', 'en.as.com': 'AS',
+          'cadenaser.com': 'Cadena SER', 'reuters.com': 'Reuters', 'everythingbarca.com': 'Everything Barça', 'espn.com': 'ESPN', 'espn.co.uk': 'ESPN', 'espn.com.sg': 'ESPN',
+          'elpais.com': 'El País', 'elnacional.cat': 'El Nacional', 'nytimes.com': 'The Athletic', 'infobae.com': 'Infobae', 'football365.com': 'Football365', 'europapress.es': 'Europa Press',
+          'cronicaglobal.elespanol.com': 'Crónica Global', 'elperiodico.com': 'El Periódico', 'eldesmarque.com': 'El Desmarque', 'sportsmole.co.uk': 'Sports Mole', 'aljazeera.com': 'Al Jazeera',
+          'beinsports.com': 'beIN Sports', 'rtve.es': 'RTVE', 'goal.com': 'Goal', 'theguardian.com': 'The Guardian', 'cope.es': 'COPE', 'skysports.com': 'Sky Sports', 'bbc.com': 'BBC Sport',
+          'laliga.com': 'LaLiga', 'uefa.com': 'UEFA', 'realmadrid.com': 'Real Madrid', 'mancity.com': 'Manchester City', 'ara.cat': 'Ara', 'apnews.com': 'AP', 'efe.com': 'EFE', 'football-espana.net': 'Football España',
+          'estadiodeportivo.com': 'Estadio Deportivo', 'futbolfantasy.com': 'FútbolFantasy', 'elespanol.com': 'El Español', 'elconfidencial.com': 'El Confidencial', 'gazzetta.it': 'La Gazzetta dello Sport',
+          'elcorreo.com': 'El Correo', 'sportaragon.com': 'SportAragón', 'cbssports.com': 'CBS Sports', 'sportstar.thehindu.com': 'Sportstar', 'fcbarcelonanoticias.com': 'FCBarcelonaNoticias', 'nbcsports.com': 'NBC Sports',
+          'planetfootball.com': 'Planet Football', 'worldsoccertalk.com': 'World Soccer Talk', 'dpa-international.com': 'dpa', 'en.atleticodemadrid.com': 'Atlético de Madrid', 'barcafutbol.com': 'BarcaFutbol'}
+
+
+def outlet(u):
+    h = re.sub(r'^www\.', '', re.sub(r'^https?://([^/]+).*', r'\1', u))
+    return OUTLET.get(h, h)
+
+
+def next_match(d):
+    f = next((f for f in FIX if f['date_utc'][:10] >= d), None)
+    if not f:
+        return None
+    t = datetime.fromisoformat(f['date_utc'].replace('Z', '+00:00')).astimezone(ZoneInfo('Europe/Madrid'))
+    r = f['round']
+    comp = f['comp'].replace('UEFA ', '') + (f', Matchday {r}' if isinstance(r, int) and 'Super' not in f['comp'] else f', {r}' if isinstance(r, str) else '')
+    n = lambda x: x.replace('FC Barcelona', 'Barcelona')
+    day = 'Today' if t.date().isoformat() == d else f'{t:%A} {t.day} {t:%B}'
+    return {'k': 'next', 'f': [f'{n(f["home"])} vs {n(f["away"])}', comp, f'{t:%a} {t.day} {t:%b} · {t:%H:%M}', f'{day}, {t:%H:%M} Barcelona time'], 'b': []}
+
+
+def inline(s):
+    s = html.escape(s, quote=False)
+    s = re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+)\)', lambda m: f'<a href="{m[2]}">{m[1]}</a>', s)
+    return re.sub(r'\*([^*]+)\*', r'<em>\1</em>', s)
+
+
+def photo(p):
+    return p if p.startswith(('/', 'http')) else IMG + ('size/w1000/' if 'size/' not in p else '') + p
+
+
+def post(i):
+    h = POSTS[i]['h']
+    return (f'<div class="em x"><blockquote class="twitter-tweet" data-dnt="true" data-theme="light" data-align="center">'
+            f'<a href="https://twitter.com/{h}/status/{i}">Post by @{h} on X</a></blockquote></div>')
+
+
+def body(lines):
+    out = []
+    for l in lines:
+        l = l.strip()
+        if not l:
+            continue
+        if l.startswith('x: '):
+            out.append(post(l[3:].strip()))
+        elif l.startswith('img: '):
+            p, c = [x.strip() for x in l[5:].split('|', 1)]
+            out.append(f'<figure><img loading="lazy" src="{E(photo(p))}" alt="{E(c)}"><figcaption>{inline(c)}</figcaption></figure>')
+        elif l.startswith('yt: '):
+            v, t = [x.strip() for x in l[4:].split('|', 1)]
+            out.append(f'<div class="em vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{v}" title="{E(t)}" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="cap">{inline(t)}</div></div>')
+        elif l.startswith('> '):
+            q, w = [x.strip() for x in l[2:].rsplit('|', 1)]
+            out.append(f'<blockquote class="q">"{inline(q)}"<cite>{inline(w)}</cite></blockquote>')
+        else:
+            out.append(f'<p>{inline(l)}</p>')
+    return '\n'.join(out)
+
+
+def number(d):
+    return NUM[d]
+
+
+def parse(d):
+    ed = {'date': d, 'blocks': []}
+    cur = None
+    for l in open(os.path.join(ROOT, f'content/editions/{d}.md')).read().split('\n'):
+        if l.startswith('## '):
+            f = [x.strip() for x in l[3:].split('|')]
+            cur = {'k': f[0], 'f': f[1:], 'b': []}
+            ed['blocks'].append(cur)
+        elif cur is None:
+            if l.startswith('title: '):
+                ed['title'] = l[7:].strip()
+        else:
+            cur['b'].append(l)
+    return ed
+
+
+def legacy(d):
+    try:
+        j = json.JSONDecoder().raw_decode(open(os.path.join(ROOT, f'data/{d}.json')).read())[0]
+        assert j.get('stories') or j.get('cards')
+    except Exception:
+        return None
+    en = lambda x: (x.get('en') if isinstance(x, dict) else x) or ''
+    ed = {'date': d, 'title': en(j.get('title')) or en((j.get('stories') or j['cards'])[0]['headline']), 'blocks': []}
+    for s in j.get('stories') or j.get('cards') or []:
+        src = next((x for x in s.get('sources') or [] if x.get('url')), None)
+        b = [en(s.get('summary'))] + [p for p in en(s.get('body')).split('\n') if p.strip()]
+        ids = [str(t['id']) for t in s.get('tweets') or [] if str(t.get('id', '')).isdigit()]
+        for t in (s.get('tweets') or []):
+            POSTS.setdefault(str(t.get('id')), {'h': (t.get('handle') or 'i').lstrip('@')})
+        if ids:
+            b.insert(1, 'x: ' + ids[0])
+        h = en(s['headline'])
+        ed['blocks'].append({'k': 'story', 'f': [en(s.get('kicker')) or 'News', ' '.join(h.split()[:3]), h, '',
+                             src['url'] if src else '', 'Read the source report' if src else '', (src.get('label') or src.get('name') or '') if src else ''], 'b': b})
+    return ed
+
+
+def full(slug, small):
+    p = PIECES[slug]
+    return (f'<a class="full" href="{BF}{slug}/"><span><small>{small}, by Dev Das</small>{E(p["t"])}</span><b>Read it on BarcaFutbol →</b></a>')
+
+
+FORM = lambda n, t='Subscribe': f'<form><label class="sr" for="e{n}">Email address</label><input id="e{n}" type="email" placeholder="you@email.com"><button class="btn">{t}</button></form>'
+SUB = '<div class="sub"><div><h4>Like this? Get it every morning.</h4><p>One email. Five minutes. Free.</p></div>' + FORM(1) + '</div>'
+TAGC = {'lead': '', 'chart': ' g', 'tweet': ' k', 'story': ' b', 'next': ' b'}
+
+
+def render(ed):
+    d = ed['date']
+    if not any(b['k'] == 'next' for b in ed['blocks']) and next_match(d):
+        ed['blocks'].append(next_match(d))
+    toc, out, n = [], [], 0
+    for b in ed['blocks']:
+        k, f, t = b['k'], b['f'], body(b['b'])
+        if k == 'lead':
+            slug, h, short, im, cap = (f + [''] * 5)[:5]
+            im = im or PIECES[slug]['img']
+            cap = cap or PIECES[slug]['t']
+            toc.append(('lead', short))
+            fig = f'<figure><img src="{E(photo(im))}" alt="{E(cap)}"><figcaption>{inline(cap)}. Image: BarcaFutbol</figcaption></figure>' if im else ''
+            out.append(f'<section class="sec" id="lead"><span class="tag">From BarcaFutbol</span><h2>{inline(h)}</h2>\n{fig}\n{t}\n{full(slug, "The full piece")}</section>\n\n{SUB}')
+        elif k == 'story':
+            n += 1
+            tag, short, h, dek, url, st, out_ = (f + [''] * 7)[:7]
+            st, out_ = st or TITLES.get(url, 'Read the report'), out_ or (outlet(url) if url else '')
+            toc.append((f's{n}', short))
+            src = f'<p class="srcl"><span aria-hidden="true">🔗</span> <a href="{E(url)}">{inline(st)}</a> <b>{E(out_)}</b></p>' if url else ''
+            dk = f'<p class="dek">{inline(dek)}</p>' if dek else ''
+            out.append(f'<section class="sec lb" id="s{n}"><span class="tag b">{E(tag)}</span><h2>{inline(h)}</h2>{dk}{src}\n{t}</section>')
+        elif k == 'quick':
+            toc.append(('quick', 'Quick Hits'))
+            li = []
+            for l in b['b']:
+                if l.startswith('- '):
+                    a, z = l[2:].split(': ', 1)
+                    li.append(f'<li><b>{E(a)}</b><span>{inline(z)}</span></li>')
+            out.append('<section class="sec" id="quick"><div class="qh"><h2>Quick Hits</h2><ul>\n' + '\n'.join(li) + '</ul></div></section>')
+        elif k == 'chart':
+            slug, num, h, how = f[:4]
+            im, alt = PIECES[slug]['figs'][int(num) - 1]
+            toc.append(('chart', 'Chart of the day'))
+            out.append(f'<section class="sec" id="chart"><span class="tag g">Chart of the day</span><h2>{inline(h)}</h2>\n<figure class="ch"><a href="{BF}{slug}/"><img loading="lazy" src="{E(IMG + im)}" alt="{E(alt)}"></a><figcaption>{E(alt)}. Chart: Dev Das, BarcaFutbol. Data: Sofascore</figcaption></figure>\n<div class="how"><b>How to read it</b><p>{inline(how)}</p></div>\n{t}\n{full(slug, "More charts")}</section>')
+        elif k == 'tweet':
+            toc.append(('tweet', 'Tweet of the day'))
+            out.append(f'<section class="sec" id="tweet"><span class="tag k">Tweet of the day</span><h2>{inline(f[1])}</h2>\n{post(f[0])}\n{t}</section>')
+        elif k == 'poll':
+            toc.append(('poll', 'Poll'))
+            op = ''.join(f'<button type="button">{inline(o)}</button>' for o in f[1:])
+            out.append(f'<section class="sec" id="poll"><div class="poll" data-poll="closed"><span class="tag">The poll</span><h2>{inline(f[0])}</h2>\n<div class="opts">{op}</div>\n<p class="pnote" aria-live="polite">Pick the one you agree with.</p></div></section>')
+        elif k == 'next':
+            toc.append(('next', 'Next match'))
+            m, c, ko, note = (f + [''] * 4)[:4]
+            out.append(f'<section class="sec" id="next"><span class="tag b">Next match</span><div class="next"><div><div class="m">{inline(m)}</div><div class="s">{inline(c)}{"<br>" + inline(note) if note else ""}</div></div><div class="k">{E(ko)}</div></div></section>')
+    y = date.fromisoformat(d)
+    i = DATES.index(d)
+    link = lambda j: ('../edition-352' if DATES[j] == '2026-12-30' else DATES[j]) + '.html'
+    pv = f'<a href="{link(i-1)}"><small>← Previous</small><b>{strip(EDS[DATES[i-1]]["title"])}</b></a>' if i else '<span></span>'
+    nx = f'<a style="text-align:right" href="{link(i+1)}"><small>Next →</small><b>{strip(EDS[DATES[i+1]]["title"])}</b></a>' if i + 1 < len(DATES) else '<span></span>'
+    cnt = n + any(b['k'] == 'lead' for b in ed['blocks'])
+    page = (HEAD.replace('dailybarca newsletter mockup, 30 December 2026', f'{strip(ed["title"])} | dailybarca, {y.day} {y:%B %Y}')
+            + f'''<header class="hero"><div><a class="back" href="../previous-editions.html">← Previous editions</a><div class="kick">Free · Every morning</div><div class="meta"><b>{y:%a} {y.day} {y:%b %Y}</b> · Edition #{number(d)} · {cnt} stories</div>
+<h1>{inline(ed["title"])}</h1>
+''' + HERO + '\n<div class="wrap"><div class="toc">' + ''.join(f'<a href="#{a}">{E(z)}</a>' for a, z in toc) + '</div>\n\n' + '\n\n'.join(out)
+            + '\n\n' + END + f'<div class="pn">{pv}{nx}</div></div>\n' + FOOT)
+    return page
+
+
+strip = lambda s: E(s.replace('*', ''))
+T = open(os.path.join(OUT, 'edition-352.html')).read()
+rel = lambda s: re.sub(r'(href|src)="(?!https?:|/|#|\.\./)(\./)?([^"]*)"', r'\1="../\3"', s)
+HEAD = rel(T[:T.index('<header class="hero">')])
+HERO = T[T.index('<p class="lead">'):T.index('<div class="wrap">')]
+END = T[T.index('<div class="end" id="subscribe">'):T.index('<div class="pn">')]
+FOOT = rel(T[T.index('<footer>'):])
+
+DATES, EDS = [], {}
+for p in sorted(glob.glob(os.path.join(ROOT, 'data/2026-??-??.json')) + glob.glob(os.path.join(ROOT, 'content/editions/*.md'))):
+    d = os.path.basename(p).split('.')[0]
+    if d in EDS:
+        continue
+    if os.path.exists(os.path.join(ROOT, f'content/editions/{d}.md')):
+        EDS[d] = parse(d)
+    elif '--legacy' in sys.argv or d > '2026-12-30':
+        old = legacy(d)
+        if not old:
+            print('skipped, no readable stories:', d)
+            continue
+        EDS[d] = old
+    elif d == '2026-12-30':
+        EDS[d] = {'date': d, 'title': re.sub('<.*?>', '', re.search('<h1>(.*?)</h1>', T, re.S)[1]), 'blocks': [], 'own': 1}
+    else:
+        continue
+DATES = sorted(EDS)
+# The first edition in the archive, 28 August, is number 240 and every edition day after it adds one.
+ALL = sorted({os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, 'data/2026-*.json'))} | set(DATES))
+NUM = {d: 240 + i for i, d in enumerate(ALL)}
+# 29 and 30 November were both sent out as 323, so every number after that is one lower than the count.
+NUM = {d: n - (d >= '2026-11-30') for d, n in NUM.items()}
+
+
+def thumb(ed):
+    for b in ed['blocks']:
+        if b.get('k') == 'lead':
+            return photo((b['f'] + [''] * 4)[3] or PIECES[b['f'][0]]['img']).replace('w1000', 'w600')
+        for l in b['b']:
+            if l.startswith('img: '):
+                return photo(l[5:].split('|')[0].strip())
+    return ''
+
+
+def card(d):
+    ed = EDS[d]
+    y = date.fromisoformat(d)
+    if ed.get('own'):
+        return re.search(r'<a class="card" href="edition-352.html">.*?</div></div></a>', ARCH, re.S)[0]
+    st = [b for b in ed['blocks'] if b['k'] == 'story']
+    lis = ''.join(f'<li>{inline(b["f"][2])}</li>' for b in st[:2])
+    c = len(st) + any(b['k'] == 'lead' for b in ed['blocks'])
+    im = thumb(ed)
+    im = f'<img loading="lazy" src="{E(im)}" alt="">' if im else ''
+    return (f'<a class="card" href="editions/{d}.html">{im}<div class="cb"><div class="cd"><b>{y:%a} {y.day} {y:%b}</b><span>#{number(d)}</span></div>'
+            f'<h3>{strip(ed["title"])}</h3><ul>{lis}</ul><div class="go">Read all {c} stories →</div></div></a>')
+
+
+ARCH = open(os.path.join(OUT, 'previous-editions.html')).read()
+
+if __name__ == '__main__':
+    os.makedirs(os.path.join(OUT, 'editions'), exist_ok=True)
+    for d in DATES:
+        if not EDS[d].get('own'):
+            open(os.path.join(OUT, f'editions/{d}.html'), 'w').write(render(EDS[d]))
+    rows, months = '', []
+    for d in reversed(DATES):
+        m = f'{date.fromisoformat(d):%B %Y}'
+        if m not in months:
+            rows += ('</div>' if months else '') + f'<div class="mon">{m}</div><div class="cards four">\n'
+            months.append(m)
+        rows += card(d) + '\n'
+    a = ARCH[:ARCH.index('<div class="mon">')] + rows + '</div></main>\n' + ARCH[ARCH.index('<footer>'):]
+    open(os.path.join(OUT, 'previous-editions.html'), 'w').write(a)
+    ix = open(os.path.join(OUT, 'index.html')).read()
+    i, j = ix.index('<div class="cards three">'), ix.index('</div></section>', ix.index('<div class="cards three">'))
+    last = [d for d in reversed(DATES) if d < '2026-12-30'][:6]
+    open(os.path.join(OUT, 'index.html'), 'w').write(ix[:i] + '<div class="cards three">\n' + '\n'.join(card(d) for d in last) + '\n' + ix[j:])
+    p = os.path.join(OUT, 'edition-352.html')
+    t = open(p).read()
+    if '2026-12-29' in EDS:
+        t = re.sub(r'<div class="pn"><a href="[^"]*"[^>]*><small>← Previous</small><b>.*?</b></a>', lambda m: f'<div class="pn"><a href="editions/2026-12-29.html"><small>← Previous</small><b>{strip(EDS["2026-12-29"]["title"])}</b></a>', t, flags=re.S)
+        open(p, 'w').write(t)
+    print(len(DATES), 'editions built')

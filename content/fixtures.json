@@ -1,0 +1,345 @@
+[
+{
+"date_utc": "2026-08-23T19:30:00Z",
+"home": "Elche",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 2
+},
+{
+"date_utc": "2026-08-27T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Athletic Club",
+"comp": "LaLiga",
+"round": 1
+},
+{
+"date_utc": "2026-08-31T19:30:00Z",
+"home": "FC Barcelona",
+"away": "Rayo Vallecano",
+"comp": "LaLiga",
+"round": 3
+},
+{
+"date_utc": "2026-09-06T14:15:00Z",
+"home": "Valencia",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 4
+},
+{
+"date_utc": "2026-09-09T16:45:00Z",
+"home": "FC Barcelona",
+"away": "Feyenoord",
+"comp": "UEFA Champions League",
+"round": 1
+},
+{
+"date_utc": "2026-09-13T14:15:00Z",
+"home": "Levante UD",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 5
+},
+{
+"date_utc": "2026-09-16T19:30:00Z",
+"home": "FC Barcelona",
+"away": "Real Racing Club",
+"comp": "LaLiga",
+"round": 6
+},
+{
+"date_utc": "2026-09-19T19:00:00Z",
+"home": "Sevilla",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 7
+},
+{
+"date_utc": "2026-10-10T16:30:00Z",
+"home": "FC Barcelona",
+"away": "Getafe",
+"comp": "LaLiga",
+"round": 8
+},
+{
+"date_utc": "2026-10-13T19:00:00Z",
+"home": "Galatasaray",
+"away": "FC Barcelona",
+"comp": "UEFA Champions League",
+"round": 2
+},
+{
+"date_utc": "2026-10-17T16:30:00Z",
+"home": "Real Betis",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 9
+},
+{
+"date_utc": "2026-10-20T19:00:00Z",
+"home": "Paris Saint-Germain",
+"away": "FC Barcelona",
+"comp": "UEFA Champions League",
+"round": 3
+},
+{
+"date_utc": "2026-10-25T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Real Madrid",
+"comp": "LaLiga",
+"round": 10
+},
+{
+"date_utc": "2026-10-31T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Deportivo Alavés",
+"comp": "LaLiga",
+"round": 11
+},
+{
+"date_utc": "2026-11-03T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Aston Villa",
+"comp": "UEFA Champions League",
+"round": 4
+},
+{
+"date_utc": "2026-11-08T20:00:00Z",
+"home": "Atlético Madrid",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 12
+},
+{
+"date_utc": "2026-11-22T13:00:00Z",
+"home": "FC Barcelona",
+"away": "Villarreal",
+"comp": "LaLiga",
+"round": 13
+},
+{
+"date_utc": "2026-11-25T17:45:00Z",
+"home": "Sabah FK",
+"away": "FC Barcelona",
+"comp": "UEFA Champions League",
+"round": 5
+},
+{
+"date_utc": "2026-11-29T15:15:00Z",
+"home": "Deportivo de A Coruña",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 14
+},
+{
+"date_utc": "2026-12-02T20:30:00Z",
+"home": "FC Barcelona",
+"away": "Atlético Madrid",
+"comp": "LaLiga",
+"round": 23
+},
+{
+"date_utc": "2026-12-05T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Celta Vigo",
+"comp": "LaLiga",
+"round": 15
+},
+{
+"date_utc": "2026-12-08T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Manchester City",
+"comp": "UEFA Champions League",
+"round": 6
+},
+{
+"date_utc": "2026-12-12T17:30:00Z",
+"home": "Málaga CF",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 16
+},
+{
+"date_utc": "2026-12-19T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Real Sociedad",
+"comp": "LaLiga",
+"round": 17
+},
+{
+"date_utc": "2026-12-15T20:00:00Z",
+"home": "Real Zaragoza",
+"away": "FC Barcelona",
+"comp": "Copa del Rey",
+"round": "Round of 32"
+},
+{
+"date_utc": "2027-01-02T20:00:00Z",
+"home": "Espanyol",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 18
+},
+{
+"date_utc": "2027-01-07T20:00:00Z",
+"home": "Sporting Gijón",
+"away": "FC Barcelona",
+"comp": "Copa del Rey",
+"round": "Round of 16"
+},
+{
+"date_utc": "2027-01-10T20:00:00Z",
+"home": "Osasuna",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 19
+},
+{
+"date_utc": "2027-01-17T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Elche",
+"comp": "LaLiga",
+"round": 20
+},
+{
+"date_utc": "2027-01-20T20:00:00Z",
+"home": "Sporting CP",
+"away": "FC Barcelona",
+"comp": "UEFA Champions League",
+"round": 7
+},
+{
+"date_utc": "2027-01-24T19:00:00Z",
+"home": "Deportivo Alavés",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 21
+},
+{
+"date_utc": "2027-01-27T20:00:00Z",
+"home": "FC Barcelona",
+"away": "Como",
+"comp": "UEFA Champions League",
+"round": 8
+},
+{
+"date_utc": "2027-01-31T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Valencia",
+"comp": "LaLiga",
+"round": 22
+},
+{
+"date_utc": "2027-02-02T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Atlético Madrid",
+"comp": "Supercopa de España",
+"round": 28
+},
+{
+"date_utc": "2027-02-14T19:00:00Z",
+"home": "Villarreal",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 24
+},
+{
+"date_utc": "2027-02-21T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Levante UD",
+"comp": "LaLiga",
+"round": 25
+},
+{
+"date_utc": "2027-02-28T19:00:00Z",
+"home": "Athletic Club",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 26
+},
+{
+"date_utc": "2027-03-07T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Real Betis",
+"comp": "LaLiga",
+"round": 27
+},
+{
+"date_utc": "2027-03-14T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Deportivo de A Coruña",
+"comp": "LaLiga",
+"round": 28
+},
+{
+"date_utc": "2027-03-21T19:00:00Z",
+"home": "Rayo Vallecano",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 29
+},
+{
+"date_utc": "2027-04-04T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Sevilla",
+"comp": "LaLiga",
+"round": 30
+},
+{
+"date_utc": "2027-04-11T19:00:00Z",
+"home": "Real Racing Club",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 31
+},
+{
+"date_utc": "2027-04-18T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Espanyol",
+"comp": "LaLiga",
+"round": 32
+},
+{
+"date_utc": "2027-04-21T19:00:00Z",
+"home": "Celta Vigo",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 33
+},
+{
+"date_utc": "2027-05-02T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Osasuna",
+"comp": "LaLiga",
+"round": 34
+},
+{
+"date_utc": "2027-05-09T19:00:00Z",
+"home": "Real Madrid",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 35
+},
+{
+"date_utc": "2027-05-16T19:00:00Z",
+"home": "Real Sociedad",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 36
+},
+{
+"date_utc": "2027-05-23T19:00:00Z",
+"home": "FC Barcelona",
+"away": "Málaga CF",
+"comp": "LaLiga",
+"round": 37
+},
+{
+"date_utc": "2027-05-30T19:00:00Z",
+"home": "Getafe",
+"away": "FC Barcelona",
+"comp": "LaLiga",
+"round": 38
+}
+]
