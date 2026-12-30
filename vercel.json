@@ -1,3 +1,7 @@
 {
-  "cleanUrls": true
+  "cleanUrls": true,
+  "rewrites": [
+    { "source": "/design/preview/img/fcb/:path*", "destination": "https://www.fcbarcelona.com/photo-resources/:path*" },
+    { "source": "/design/preview/img/bf/:path*", "destination": "https://www.barcafutbol.com/content/images/:path*" }
+  ]
 }
