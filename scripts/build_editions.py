@@ -278,7 +278,7 @@ END = rel(T[T.index('<div class="end" id="subscribe">'):T.index('<div class="pn"
 FOOT = rel(T[T.index('<footer>'):])
 
 DATES, EDS = [], {}
-for p in sorted(glob.glob(os.path.join(ROOT, 'data/2026-??-??.json')) + glob.glob(os.path.join(ROOT, 'content/editions/*.md'))):
+for p in sorted(glob.glob(os.path.join(ROOT, 'data/20??-??-??.json')) + glob.glob(os.path.join(ROOT, 'content/editions/*.md'))):
     d = os.path.basename(p).split('.')[0]
     if d in EDS:
         continue
@@ -307,7 +307,7 @@ for p in glob.glob(os.path.join(ROOT, 'content/matches/*.md')):
         EDS[d]['blocks'][at:at] = parse(d, 'matches')['blocks']
 DATES = sorted(EDS)
 # The first edition in the archive, 28 August, is number 240 and every edition day after it adds one.
-ALL = sorted({os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, 'data/2026-*.json'))} | set(DATES))
+ALL = sorted({os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, 'data/20??-??-??.json'))} | set(DATES))
 NUM = {d: 240 + i for i, d in enumerate(ALL)}
 # 29 and 30 November were both sent out as 323, so every number after that is one lower than the count.
 NUM = {d: n - (d >= '2026-11-30') for d, n in NUM.items()}
