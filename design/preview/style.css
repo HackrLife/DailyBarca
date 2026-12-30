@@ -48,3 +48,4 @@ footer{border-top:1px solid var(--line);background:var(--card);padding:44px max(
 @media(max-width:960px){nav{flex-wrap:wrap;gap:12px 16px}.mode{margin-left:auto;order:1}.navr{order:2;width:100%;margin:0;overflow-x:auto;scrollbar-width:none;gap:20px;padding:4px 0}.navr a{white-space:nowrap}.fg{grid-template-columns:1fr 1fr}.fb{grid-column:1/-1}}
 [data-theme=dark] input{background:var(--bg);color:var(--ink);border-color:var(--line)}
 iframe{color-scheme:light}
+.fg>div:not(.fb) p{font-family:Inter,sans-serif;font-size:14px;padding:5px 0}
