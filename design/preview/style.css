@@ -49,3 +49,36 @@ footer{border-top:1px solid var(--line);background:var(--card);padding:44px max(
 [data-theme=dark] input{background:var(--bg);color:var(--ink);border-color:var(--line)}
 iframe{color-scheme:light}
 .fg>div:not(.fb) p{font-family:Inter,sans-serif;font-size:14px;padding:5px 0}
+
+/* Menu with the BarcaFutbol channels as icons */
+nav{gap:0}.navr{margin:0 auto 0 52px;gap:32px;font-size:16px}nav .btn{margin-left:20px}nav .mode{margin-left:14px}
+.ics{display:flex;align-items:center;gap:4px;padding-right:20px;border-right:1px solid var(--line)}.ics a{width:34px;height:36px;display:grid;place-items:center;color:var(--mute);border-radius:8px}.ics a:hover{color:var(--granaT)}
+.ics svg,.mi svg{width:18px;height:18px;fill:currentColor}.ics a:first-child{width:46px}.ics img{height:36px;width:auto;border-radius:6px}
+@media(max-width:1120px){nav .btn{display:none}}
+@media(max-width:960px){.navr{margin:0;order:3;font-size:15px;gap:22px}.ics{margin-left:auto;order:1;padding-right:14px}nav .mode{margin-left:0;order:2}}
+@media(max-width:600px){nav{gap:10px 0}.ics{gap:0;padding-right:8px;margin-right:8px}.ics a{width:30px}.ics a:first-child{width:40px}.ics img{height:31px}.navr{gap:0;justify-content:space-between}}
+/* More from BarcaFutbol */
+.more5{margin:36px 0 0}.more5 h4{font-size:22px;font-weight:800;letter-spacing:-.5px;margin-bottom:14px}.m5{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.m5 a{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 14px;display:flex;flex-direction:column;gap:6px}.m5 a:hover{border-color:var(--blau)}.m5 b{font-size:15px;font-weight:700}.m5 small{font-size:13px;line-height:1.4;color:var(--mute);overflow-wrap:anywhere}
+.mi{height:44px;width:44px;border-radius:10px;background:var(--grana);color:#fff;display:grid;place-items:center;margin-bottom:6px}.m5 a:nth-child(even) .mi{background:var(--blau)}.m5 a:first-child .mi{background:none;width:auto;justify-content:start}.mi img{height:44px;width:auto;border-radius:6px}
+@media(max-width:760px){.m5{grid-template-columns:1fr 1fr}.m5 a:first-child{grid-column:1/-1}}
+/* Home */
+.hero.home h1{font-size:60px;letter-spacing:-2.2px;line-height:1.04}
+.hm{width:min(1200px,100% - 40px);margin:0 auto;padding:56px 0 80px}
+.feat{background:var(--card);border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.05),0 8px 28px rgba(0,0,0,.06);display:grid;grid-template-columns:8px 390px 1fr 270px;overflow:hidden;margin-bottom:56px}
+.bar1{background:linear-gradient(var(--grana) 0 50%,var(--blau) 50% 100%)}.fi{position:relative;min-height:350px;background:var(--ph)}.fi img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 20%}
+.fx{padding:34px}.feat h2{font-size:31px;font-weight:800;letter-spacing:-1px;line-height:1.12;margin:0 0 20px}.feat h2 a:hover,.row:hover h3{color:var(--blauT)}
+.feat ul{list-style:none;display:grid;gap:11px}.feat li{font:400 16.5px/1.45 'Source Serif 4',Georgia,serif;padding-left:22px;position:relative}.feat li:before{content:'';position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:2px;background:var(--gold)}
+.fside{background:var(--tint);padding:34px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}.q1{font:400 19px/1.45 'Source Serif 4',Georgia,serif}.who1{font-size:13px;line-height:1.4;color:var(--mute);margin-top:10px;font-weight:600}
+.read{background:#111418;color:#fff;text-align:center;padding:15px;border-radius:10px;font-weight:700;font-size:15px}.read:hover{background:var(--blau)}
+.rows{display:grid;gap:12px}.row{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:200px 1fr 124px;min-height:136px}.row:hover{border-color:var(--blau)}
+.im{position:relative;background:var(--ph)}.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.tx{padding:20px 30px;align-self:center}.tx h3{font-size:20px;font-weight:700;letter-spacing:-.3px;line-height:1.25;margin-bottom:6px}.tx p{font:400 15px/1.45 Inter,sans-serif;color:var(--mute)}
+.dt{background:var(--tint);border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center}.dt b,.dt i{font-style:normal;font-size:13px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--blauT)}.dt i{color:var(--granaT)}.dt strong{font-size:36px;font-weight:900;letter-spacing:-1.5px;line-height:1.05}
+.seeall{text-align:center;margin:28px 0 72px;font-weight:700;color:var(--blauT)}
+.cta{background:var(--blau);color:#fff;border-radius:20px;padding:48px 56px;display:flex;justify-content:space-between;align-items:center;gap:28px}.cta h4{font-size:32px;font-weight:800;letter-spacing:-.8px;line-height:1.15}.cta p{font:400 17px/1.4 Inter,sans-serif;color:#DCE8F4;margin-top:8px}
+.cta form{display:flex;gap:10px}.cta input{background:var(--card);border:0;border-radius:10px;padding:16px 18px;width:230px}.cta .btn{background:var(--gold);color:#111418;padding:17px 24px;border-radius:10px}
+:root{--tint:#F4F5F7}:root[data-theme=dark]{--tint:#212832}[data-theme=dark] .read{background:var(--grana)}
+@media(max-width:1080px){.feat{grid-template-columns:8px 300px 1fr}.fside{grid-column:1/-1;flex-direction:row;align-items:center;padding:22px 34px}.read{padding:15px 24px;white-space:nowrap}.cta{flex-direction:column;align-items:flex-start}}
+@media(max-width:700px){.hero.home h1{font-size:42px;letter-spacing:-1.4px}.hm{padding:32px 0 48px}.feat{grid-template-columns:1fr;margin-bottom:44px}.bar1{height:6px;background:linear-gradient(90deg,var(--grana) 0 50%,var(--blau) 50% 100%)}.fi{min-height:0;aspect-ratio:8/5}.fx{padding:24px 20px}.feat h2{font-size:25px}.fside{flex-direction:column;align-items:stretch;padding:22px 20px}
+.row{grid-template-columns:96px 1fr 62px;min-height:112px}.tx{padding:14px}.tx h3{font-size:16px;margin:0}.tx p{display:none}.dt strong{font-size:25px;letter-spacing:-1px}.dt b,.dt i{font-size:11px}.seeall{margin-bottom:44px}.cta{padding:30px 22px}.cta h4{font-size:26px}.cta form{flex-direction:column;width:100%}.cta input{width:100%}}

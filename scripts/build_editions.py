@@ -8,6 +8,7 @@ so a new morning edition never breaks the site.
 content/editions/DATE.md, one block per "## " line:
 
   title: Headline of the edition, with *the last part* in colour
+  brief: One or two plain sentences for its row on the homepage   (optional, the first two headlines are used without it)
   ## lead | BarcaFutbol slug | Headline | Short name | image | image caption   (image and caption optional)
   ## story | Tag | Short name | Headline | Italic line | source url            (its title and outlet are looked up)
   ## quick
@@ -44,6 +45,38 @@ OUTLET = {'mundodeportivo.com': 'Mundo Deportivo', 'sport.es': 'SPORT', 'barcabl
           'estadiodeportivo.com': 'Estadio Deportivo', 'futbolfantasy.com': 'FútbolFantasy', 'elespanol.com': 'El Español', 'elconfidencial.com': 'El Confidencial', 'gazzetta.it': 'La Gazzetta dello Sport',
           'elcorreo.com': 'El Correo', 'sportaragon.com': 'SportAragón', 'cbssports.com': 'CBS Sports', 'sportstar.thehindu.com': 'Sportstar', 'fcbarcelonanoticias.com': 'FCBarcelonaNoticias', 'nbcsports.com': 'NBC Sports',
           'planetfootball.com': 'Planet Football', 'worldsoccertalk.com': 'World Soccer Talk', 'dpa-international.com': 'dpa', 'en.atleticodemadrid.com': 'Atlético de Madrid', 'barcafutbol.com': 'BarcaFutbol'}
+
+
+# The menu, the icons beside it, the "More from BarcaFutbol" block and the footer are the same on every page.
+ICON = {'substack': 'M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z', 'x': 'M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z', 'youtube': 'M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z', 'spotify': 'M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z'}
+svg = lambda k: f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{ICON[k]}"/></svg>'
+LOGO = '<img src="barcafutbol-logo.png" width="122" height="106" alt="">'
+ELSEWHERE = [('BarcaFutbol', BF, LOGO, 'The long reads, match reviews and charts'),
+             ('Substack', 'https://barcafutbol.substack.com/', svg('substack'), 'BarcaFutbol in your inbox'),
+             ('X', 'https://x.com/BarcaFutbolLive', svg('x'), '@BarcaFutbolLive'),
+             ('YouTube', 'https://www.youtube.com/@BarcaFutbolLive', svg('youtube'), '@BarcaFutbolLive'),
+             ('Podcast', 'https://open.spotify.com/show/6tmqdQBlKJP5Nl9NDin6Sf', svg('spotify'), 'Listen on Spotify')]
+MENU = [('Home', './'), ('About', 'about.html'), ('Today', 'today.html'), ('Previous editions', 'previous-editions.html')]
+NEW = 'target="_blank" rel="noopener"'
+MODE = '<button class="mode" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button>'
+FOOTER = '<footer><div class="fg"><div class="fb"><a class="logo" href="./"><b>daily</b><span>barca</span></a><p>Every Barça story that matters, five minutes, every morning.</p></div>\n<div><h4>Read</h4><a href="about.html">About dailybarca</a><a href="today.html">Today</a><a href="previous-editions.html">Previous editions</a><a target="_blank" rel="noopener" href="https://www.barcafutbol.com/">BarcaFutbol</a><a target="_blank" rel="noopener" href="https://barcafutbol.substack.com/">Substack</a></div>\n<div><h4>Watch and listen</h4><a target="_blank" rel="noopener" href="https://www.youtube.com/@BarcaFutbolLive">YouTube</a><a target="_blank" rel="noopener" href="https://open.spotify.com/show/6tmqdQBlKJP5Nl9NDin6Sf">Podcast on Spotify</a><a target="_blank" rel="noopener" href="https://podcasts.apple.com/gb/podcast/fullback/id1717616011">Podcast on Apple</a><a target="_blank" rel="noopener" href="https://x.com/BarcaFutbolLive">X</a><a target="_blank" rel="noopener" href="https://www.instagram.com/barcafutbolsocial/">Instagram</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@barcafutbollive">TikTok</a></div>\n<div><h4>Apps</h4><p>Coming soon</p></div>\n<div><h4>Data analytics</h4><a target="_blank" rel="noopener" href="https://www.barcafutbol.com/analytics-course/">Free Analytics Course</a><a target="_blank" rel="noopener" href="https://github.com/HackrLife/FootBall-Analytics-Course">Course notebooks on GitHub</a></div></div><div class="fl">Photos: FC Barcelona. Charts: BarcaFutbol</div></footer>'
+MORE = ('<section class="more5"><h4>More from BarcaFutbol</h4><div class="m5">'
+        + ''.join(f'<a {NEW} href="{u}"><span class="mi">{s}</span><b>{n} ↗</b><small>{t}</small></a>' for n, u, s, t in ELSEWHERE) + '</div></section>\n')
+
+
+def nav(on):
+    return ('<nav><a class="logo" href="./" aria-label="dailybarca home"><b>daily</b><span>barca</span></a><div class="navr">'
+            + ''.join(f'<a href="{u}"{" aria-current=page" if n == on else ""}>{n}</a>' for n, u in MENU) + '</div><div class="ics">'
+            + ''.join(f'<a {NEW} href="{u}" title="{n}" aria-label="{n}, opens in a new tab">{s}</a>' for n, u, s, _ in ELSEWHERE)
+            + f'</div><a class="btn" href="{"./" if on == "Previous editions" else ""}#subscribe">Subscribe free</a>' + MODE + '</nav>')
+
+
+def frame(page, on):
+    """Put the shared menu, block and footer into a page."""
+    page = re.sub(r'<nav>.*?</nav>', lambda m: nav(on), page, count=1, flags=re.S)
+    page = re.sub(r'<footer>.*?</footer>', lambda m: FOOTER, page, count=1, flags=re.S)
+    page = re.sub(r'<section class="more5">.*?</section>\n', '', page, flags=re.S)
+    return page.replace('<div class="pn">', MORE + '<div class="pn">', 1)
 
 
 def outlet(u):
@@ -116,6 +149,8 @@ def parse(d):
         elif cur is None:
             if l.startswith('title: '):
                 ed['title'] = l[7:].strip()
+            elif l.startswith('brief: '):
+                ed['brief'] = l[7:].strip()
         else:
             cur['b'].append(l)
     return ed
@@ -214,11 +249,11 @@ def render(ed):
 
 
 strip = lambda s: E(s.replace('*', ''))
-T = open(os.path.join(OUT, 'edition-352.html')).read()
+T = frame(open(os.path.join(OUT, 'edition-352.html')).read(), 'Previous editions')
 rel = lambda s: re.sub(r'(href|src)="(?!https?:|/|#|\.\./)(\./)?([^"]*)"', r'\1="../\3"', s)
 HEAD = rel(T[:T.index('<header class="hero">')])
 HERO = T[T.index('<p class="lead">'):T.index('<div class="wrap">')]
-END = T[T.index('<div class="end" id="subscribe">'):T.index('<div class="pn">')]
+END = rel(T[T.index('<div class="end" id="subscribe">'):T.index('<div class="pn">')])
 FOOT = rel(T[T.index('<footer>'):])
 
 DATES, EDS = [], {}
@@ -229,7 +264,10 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/2026-??-??.json')) + glob.glo
     if os.path.exists(os.path.join(ROOT, f'content/editions/{d}.md')):
         EDS[d] = parse(d)
     elif d == '2026-12-30':
-        EDS[d] = {'date': d, 'title': re.sub('<.*?>', '', re.search('<h1>(.*?)</h1>', T, re.S)[1]), 'blocks': [], 'own': 1}
+        EDS[d] = {'date': d, 'title': re.sub('<.*?>', '', re.search('<h1>(.*?)</h1>', T, re.S)[1]), 'own': 1, 'count': 7,
+                  'img': '/design/preview/img/fcb/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg?width=1600&height=1000',
+                  'blocks': [{'k': 'story', 'f': ['', '', h], 'b': []} for h in ("Yamal is fit again, and I'd still start him on the bench.", "Joan García's mask needs more than four days.",
+                             'Flick has fixed the defence with the players he had.')] + [{'k': 'quote', 'f': [], 'b': ['> Barcelona will never sell him. | Jorge Mendes on Lamine Yamal · via ESPN', 'img: /design/preview/img/fcb/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg?width=640&height=400 |']}]}
     elif '--legacy' in sys.argv or d > '2026-12-30':
         old = legacy(d)
         if not old:
@@ -270,6 +308,33 @@ def card(d):
             f'<h3>{strip(ed["title"])}</h3><ul>{lis}</ul><div class="go">Read all {c} stories →</div></div></a>')
 
 
+def rows():
+    out = []
+    for d in DATES[-5:-1][::-1]:
+        ed, y = EDS[d], date.fromisoformat(d)
+        im = thumb(ed)
+        st = [b['f'][2].rstrip('.?!') + '.' for b in ed['blocks'] if b['k'] == 'story'][:2]
+        u = 'edition-352.html' if ed.get('own') else f'editions/{d}.html'
+        im = f'<img src="{E(im)}" alt="">' if im else ''
+        out.append(f'<a class="row" href="{u}"><div class="im">{im}</div><div class="tx"><h3>{strip(ed["title"])}</h3><p>{inline(ed.get("brief") or " ".join(st))}</p></div>'
+                   f'<div class="dt"><b>{y:%a}</b><strong>{y.day}</strong><i>{y:%b}</i></div></a>')
+    return '\n'.join(out)
+
+
+def feature():
+    d = DATES[-1]
+    ed, y = EDS[d], date.fromisoformat(d)
+    st = [b['f'][2] for b in ed['blocks'] if b['k'] == 'story']
+    c = ed.get('count') or len(st) + any(b['k'] == 'lead' for b in ed['blocks'])
+    q = next((l[2:].rsplit('|', 1) for b in ed['blocks'] for l in b['b'] if l.startswith('> ')), None)
+    q = f'<div class="q1">"{inline(q[0].strip())}"</div><div class="who1">{inline(q[1].strip())}</div>' if q else ''
+    im = ed.get('img') or thumb(ed).replace('w600', 'w1000')
+    im = f'<img src="{E(im)}" alt="">' if im else ''
+    return (f'<div class="feat"><div class="bar1"></div><a class="fi" href="today.html" aria-label="Read today\'s edition">{im}</a><div class="fx"><div class="meta"><b>{y:%a} {y.day} {y:%b}</b> · Edition #{number(d)} · {c} stories</div>'
+            f'<h2><a href="today.html">{strip(ed["title"])}</a></h2><ul>' + ''.join(f'<li>{inline(s)}</li>' for s in st[:3])
+            + f'</ul></div><div class="fside"><div>{q}</div><a class="read" href="today.html">Read today\'s edition →</a></div></div>')
+
+
 ARCH = open(os.path.join(OUT, 'previous-editions.html')).read()
 
 if __name__ == '__main__':
@@ -277,22 +342,29 @@ if __name__ == '__main__':
     for d in DATES:
         if not EDS[d].get('own'):
             open(os.path.join(OUT, f'editions/{d}.html'), 'w').write(render(EDS[d]))
-    rows, months = '', []
+    cards, months = '', []
     for d in reversed(DATES):
         m = f'{date.fromisoformat(d):%B %Y}'
         if m not in months:
-            rows += ('</div>' if months else '') + f'<div class="mon">{m}</div><div class="cards four">\n'
+            cards += ('</div>' if months else '') + f'<div class="mon">{m}</div><div class="cards four">\n'
             months.append(m)
-        rows += card(d) + '\n'
-    a = ARCH[:ARCH.index('<div class="mon">')] + rows + '</div></main>\n' + ARCH[ARCH.index('<footer>'):]
-    open(os.path.join(OUT, 'previous-editions.html'), 'w').write(a)
-    ix = open(os.path.join(OUT, 'index.html')).read()
-    i, j = ix.index('<div class="cards three">'), ix.index('</div></section>', ix.index('<div class="cards three">'))
-    last = [d for d in reversed(DATES) if d < '2026-12-30'][:6]
-    open(os.path.join(OUT, 'index.html'), 'w').write(ix[:i] + '<div class="cards three">\n' + '\n'.join(card(d) for d in last) + '\n' + ix[j:])
-    p = os.path.join(OUT, 'edition-352.html')
-    t = open(p).read()
-    if '2026-12-29' in EDS:
-        t = re.sub(r'<div class="pn"><a href="[^"]*"[^>]*><small>← Previous</small><b>.*?</b></a>', lambda m: f'<div class="pn"><a href="editions/2026-12-29.html"><small>← Previous</small><b>{strip(EDS["2026-12-29"]["title"])}</b></a>', t, flags=re.S)
-        open(p, 'w').write(t)
+        cards += card(d) + '\n'
+    save = lambda f, t: open(os.path.join(OUT, f), 'w').write(t)
+    load = lambda f: open(os.path.join(OUT, f)).read()
+    save('previous-editions.html', frame(ARCH[:ARCH.index('<div class="mon">')] + cards + '</div></main>\n' + ARCH[ARCH.index('<footer>'):], 'Previous editions'))
+    save('about.html', frame(load('about.html'), 'About'))
+    i = DATES.index('2026-12-30')
+    ed352 = re.sub(r'(<div class="pn"><a href=")[^"]*("[^>]*><small>← Previous</small><b>).*?</b>', lambda m: f'{m[1]}editions/{DATES[i-1]}.html{m[2]}{strip(EDS[DATES[i-1]]["title"])}</b>', T, flags=re.S)
+    if i + 1 < len(DATES):
+        ed352 = re.sub(r'<(div|a) style="text-align:right"[^>]*><small>Next →</small><b>.*?</b></\1>', lambda m: f'<a style="text-align:right" href="editions/{DATES[i+1]}.html"><small>Next →</small><b>{strip(EDS[DATES[i+1]]["title"])}</b></a>', ed352, flags=re.S)
+    save('edition-352.html', ed352)
+    # Today is the newest edition, at an address that never changes.
+    if DATES[-1] == '2026-12-30':
+        today = ed352
+    else:
+        today = re.sub(r'href="(\d{4}-\d\d-\d\d\.html)"', r'href="editions/\1"', load(f'editions/{DATES[-1]}.html')).replace('="../', '="')
+    save('today.html', frame(today, 'Today'))
+    home = re.sub(r'(<!-- today -->).*?(<!-- /today -->)', lambda m: m[1] + feature() + m[2], load('index.html'), flags=re.S)
+    home = re.sub(r'(<!-- rows -->).*?(<!-- /rows -->)', lambda m: m[1] + rows() + m[2], home, flags=re.S)
+    save('index.html', frame(home, 'Home'))
     print(len(DATES), 'editions built')
