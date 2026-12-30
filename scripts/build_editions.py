@@ -205,7 +205,7 @@ def render(ed):
     pv = f'<a href="{link(i-1)}"><small>← Previous</small><b>{strip(EDS[DATES[i-1]]["title"])}</b></a>' if i else '<span></span>'
     nx = f'<a style="text-align:right" href="{link(i+1)}"><small>Next →</small><b>{strip(EDS[DATES[i+1]]["title"])}</b></a>' if i + 1 < len(DATES) else '<span></span>'
     cnt = n + any(b['k'] == 'lead' for b in ed['blocks'])
-    page = (HEAD.replace('dailybarca newsletter mockup, 30 December 2026', f'{strip(ed["title"])} | dailybarca, {y.day} {y:%B %Y}')
+    page = (HEAD.replace("Today's edition | dailybarca, 30 December 2026", f'{strip(ed["title"])} | dailybarca, {y.day} {y:%B %Y}')
             + f'''<header class="hero"><div><a class="back" href="../previous-editions.html">← Previous editions</a><div class="kick">Free · Every morning</div><div class="meta"><b>{y:%a} {y.day} {y:%b %Y}</b> · Edition #{number(d)} · {cnt} stories</div>
 <h1>{inline(ed["title"])}</h1>
 ''' + HERO + '\n<div class="wrap"><div class="toc">' + ''.join(f'<a href="#{a}">{E(z)}</a>' for a, z in toc) + '</div>\n\n' + '\n\n'.join(out)
