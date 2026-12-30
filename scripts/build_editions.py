@@ -10,6 +10,7 @@ content/editions/DATE.md, one block per "## " line:
   title: Headline of the edition, with *the last part* in colour
   brief: One or two plain sentences for its row on the homepage   (optional, the first two headlines are used without it)
   ## lead | BarcaFutbol slug | Headline | Short name | image | image caption   (image and caption optional)
+  ## match | BarcaFutbol review slug | Headline | Short name                    (a match review when the lead is about something else)
   ## story | Tag | Short name | Headline | Italic line | source url            (its title and outlet are looked up)
   ## quick
   - La Masia watch: text with [links](https://...)
@@ -20,6 +21,12 @@ content/editions/DATE.md, one block per "## " line:
 
 Paragraphs follow each block. "x: ID" embeds a post, "img: path | caption" a
 photo, "> quote | who" a pull quote, "yt: ID | title" a video.
+
+The edition after a match carries a brief match review linked to the full one on
+barcafutbol.com. Put this line first under its ## lead or ## match (og = own goal):
+  score: LaLiga, 8 Nov | Home | 1-2 | Away | Scorer 10; Scorer 45, 66 (pen) | Scorer 80
+When the edition is already out, or is only a data/DATE.json, put the ## match block
+alone in content/matches/DATE.md (DATE = the edition's day) and it is added on top.
 """
 import glob, html, json, os, re, sys
 from datetime import date, datetime
@@ -138,10 +145,10 @@ def number(d):
     return NUM[d]
 
 
-def parse(d):
+def parse(d, folder='editions'):
     ed = {'date': d, 'blocks': []}
     cur = None
-    for l in open(os.path.join(ROOT, f'content/editions/{d}.md')).read().split('\n'):
+    for l in open(os.path.join(ROOT, f'content/{folder}/{d}.md')).read().split('\n'):
         if l.startswith('## '):
             f = [x.strip() for x in l[3:].split('|')]
             cur = {'k': f[0], 'f': f[1:], 'b': []}
@@ -183,6 +190,19 @@ def full(slug, small):
     return (f'<a class="full" href="{BF}{slug}/"><span><small>{small}, by Dev Das</small>{E(p["t"])}</span><b>Read it on BarcaFutbol →</b></a>')
 
 
+def split_score(lines):
+    s = next((l for l in lines if l.startswith('score: ')), None)
+    return s, [l for l in lines if l is not s]
+
+
+def scoreboard(s):
+    comp, home, res, away, hs, as_ = [x.strip() for x in s[7:].split('|')]
+    x, y = res.split('-')
+    li = lambda z: ''.join(f'<li>{E(re.sub(r"([0-9]+(?:[+][0-9]+)?)", r"\1" + chr(8242), g.strip()))}</li>' for g in z.split(';') if g.strip())
+    return (f'<div class="score"><div class="sc">{E(comp)}</div><div class="sh"><b>{E(home)}</b><ul>{li(hs)}</ul></div>'
+            f'<div class="sr2" aria-label="{E(home)} {x}, {E(away)} {y}">{x}<i>-</i>{y}</div><div class="sa"><b>{E(away)}</b><ul>{li(as_)}</ul></div></div>')
+
+
 FORM = lambda n, t='Subscribe': f'<form><label class="sr" for="e{n}">Email address</label><input id="e{n}" type="email" placeholder="you@email.com"><button class="btn">{t}</button></form>'
 SUB = '<div class="sub"><div><h4>Like this? Get it every morning.</h4><p>One email. Five minutes. Free.</p></div>' + FORM(1) + '</div>'
 TAGC = {'lead': '', 'chart': ' g', 'tweet': ' k', 'story': ' b', 'next': ' b'}
@@ -194,14 +214,15 @@ def render(ed):
         ed['blocks'].append(next_match(d))
     toc, out, n = [], [], 0
     for b in ed['blocks']:
-        k, f, t = b['k'], b['f'], body(b['b'])
-        if k == 'lead':
+        score, lines = split_score(b['b'])
+        k, f, t = b['k'], b['f'], body(lines)
+        if k in ('lead', 'match'):
             slug, h, short, im, cap = (f + [''] * 5)[:5]
             im = im or PIECES[slug]['img']
             cap = cap or PIECES[slug]['t']
-            toc.append(('lead', short))
+            toc.append((k, 'Match review' if score else short))
             fig = f'<figure><img src="{E(photo(im))}" alt="{E(cap)}"><figcaption>{inline(cap)}. Image: BarcaFutbol</figcaption></figure>' if im else ''
-            out.append(f'<section class="sec" id="lead"><span class="tag">From BarcaFutbol</span><h2>{inline(h)}</h2>\n{fig}\n{t}\n{full(slug, "The full piece")}</section>\n\n{SUB}')
+            out.append(f'<section class="sec" id="{k}"><span class="tag">{"Match review" if score else "From BarcaFutbol"}</span><h2>{inline(h)}</h2>\n{scoreboard(score) if score else ""}{fig}\n{t}\n{full(slug, "The full match review" if score else "The full piece")}</section>' + (f'\n\n{SUB}' if k == 'lead' else ''))
         elif k == 'story':
             n += 1
             tag, short, h, dek, url, st, out_ = (f + [''] * 7)[:7]
@@ -239,7 +260,7 @@ def render(ed):
     link = lambda j: ('../edition-352' if DATES[j] == '2026-12-30' else DATES[j]) + '.html'
     pv = f'<a href="{link(i-1)}"><small>← Previous</small><b>{strip(EDS[DATES[i-1]]["title"])}</b></a>' if i else '<span></span>'
     nx = f'<a style="text-align:right" href="{link(i+1)}"><small>Next →</small><b>{strip(EDS[DATES[i+1]]["title"])}</b></a>' if i + 1 < len(DATES) else '<span></span>'
-    cnt = n + any(b['k'] == 'lead' for b in ed['blocks'])
+    cnt = n + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
     page = (HEAD.replace("Today's edition | dailybarca, 30 December 2026", f'{strip(ed["title"])} | dailybarca, {y.day} {y:%B %Y}')
             + f'''<header class="hero"><div><a class="back" href="../previous-editions.html">← Previous editions</a><div class="kick">Free · Every morning</div><div class="meta"><b>{y:%a} {y.day} {y:%b %Y}</b> · Edition #{number(d)} · {cnt} stories</div>
 <h1>{inline(ed["title"])}</h1>
@@ -276,6 +297,14 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/2026-??-??.json')) + glob.glo
         EDS[d] = old
     else:
         continue
+# content/matches/DATE.md: a match review written after that day's edition. It goes at the top, unless the edition already has one.
+for p in glob.glob(os.path.join(ROOT, 'content/matches/*.md')):
+    d = os.path.basename(p)[:10]
+    if d not in EDS or EDS[d].get('own'):
+        print('match review waiting for an edition:', d)
+    elif not any(l.startswith('score: ') for b in EDS[d]['blocks'] for l in b['b']):
+        at = 1 if EDS[d]['blocks'][0]['k'] == 'lead' else 0
+        EDS[d]['blocks'][at:at] = parse(d, 'matches')['blocks']
 DATES = sorted(EDS)
 # The first edition in the archive, 28 August, is number 240 and every edition day after it adds one.
 ALL = sorted({os.path.basename(p)[:10] for p in glob.glob(os.path.join(ROOT, 'data/2026-*.json'))} | set(DATES))
@@ -286,7 +315,7 @@ NUM = {d: n - (d >= '2026-11-30') for d, n in NUM.items()}
 
 def thumb(ed):
     for b in ed['blocks']:
-        if b.get('k') == 'lead':
+        if b.get('k') in ('lead', 'match'):
             return photo((b['f'] + [''] * 4)[3] or PIECES[b['f'][0]]['img']).replace('w1000', 'w600')
         for l in b['b']:
             if l.startswith('img: '):
@@ -301,7 +330,7 @@ def card(d):
         return re.search(r'<a class="card" href="edition-352.html">.*?</div></div></a>', ARCH, re.S)[0]
     st = [b for b in ed['blocks'] if b['k'] == 'story']
     lis = ''.join(f'<li>{inline(b["f"][2])}</li>' for b in st[:2])
-    c = len(st) + any(b['k'] == 'lead' for b in ed['blocks'])
+    c = len(st) + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
     im = thumb(ed)
     im = f'<img loading="lazy" src="{E(im)}" alt="">' if im else ''
     return (f'<a class="card" href="editions/{d}.html">{im}<div class="cb"><div class="cd"><b>{y:%a} {y.day} {y:%b}</b><span>#{number(d)}</span></div>'
@@ -325,7 +354,7 @@ def feature():
     d = DATES[-1]
     ed, y = EDS[d], date.fromisoformat(d)
     st = [b['f'][2] for b in ed['blocks'] if b['k'] == 'story']
-    c = ed.get('count') or len(st) + any(b['k'] == 'lead' for b in ed['blocks'])
+    c = ed.get('count') or len(st) + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
     q = next((l[2:].rsplit('|', 1) for b in ed['blocks'] for l in b['b'] if l.startswith('> ')), None)
     q = f'<div class="q1">"{inline(q[0].strip())}"</div><div class="who1">{inline(q[1].strip())}</div>' if q else ''
     im = ed.get('img') or thumb(ed).replace('w600', 'w1000')

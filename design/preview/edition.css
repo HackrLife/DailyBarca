@@ -76,3 +76,9 @@ figcaption{font-size:13px;color:var(--mute);margin-top:8px;line-height:1.45}
 .jump a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 13px;margin-bottom:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:13px;color:var(--mute);line-height:1.4}.jump b{display:block;font-size:15px;color:var(--ink)}.jump i{font-style:normal;font-weight:700;color:var(--blauT)}.jump a:hover{border-color:var(--blau)}
 @media(min-width:861px){.abs{position:sticky;top:24px;align-self:start}}
 @media(max-width:860px){.abg{grid-template-columns:1fr;gap:28px;padding:32px 0 48px}.abt{grid-column:1;border-left:0;padding-left:0}.abs{display:flex;gap:18px;align-items:center}.who{padding:0;margin:0;border:0}.jump{display:none}.abs img{width:80px;height:80px;flex:none}}
+
+/* Match review scoreboard */
+.score{display:grid;grid-template-columns:1fr auto 1fr;gap:6px 24px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--grana);border-radius:14px;padding:18px 24px 20px;margin:0 0 22px}
+.sc{grid-column:1/-1;text-align:center;font-size:13px;font-weight:700;color:var(--mute)}.sh{text-align:right}.sh b,.sa b{font-size:20px;font-weight:800;line-height:1.25}.sh b,.sa b{display:flex;align-items:center;min-height:48px}.sh b{justify-content:flex-end}
+.sr2{font-size:44px;font-weight:900;letter-spacing:-2px;line-height:48px;white-space:nowrap}.sr2 i{font-style:normal;color:var(--mute);font-weight:500;margin:0 6px}.score ul{list-style:none;padding:0;margin:4px 0 0}.score li{font-size:14px;line-height:1.6;color:var(--mute);margin:0;padding:0}.score li:before{content:none}
+@media(max-width:600px){.score{gap:4px 12px;padding:16px 14px}.sh b,.sa b{font-size:16px;min-height:40px}.sr2{font-size:32px;line-height:40px}.sr2 i{margin:0 3px}.score li{font-size:13px;line-height:1.5}}
