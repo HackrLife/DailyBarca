@@ -175,12 +175,108 @@
 "elche-0-5-barcelona-match-review": {
 "t": "Elche 0-5 Barcelona: how Flick's press turned Elche's possession into Barcelona's chances",
 "d": "2026-08-24T19:30",
-"img": "2026/12/Screenshot-2026-12-06-at-7.06.45---AM.png"
+"img": "2026/12/Screenshot-2026-12-06-at-7.06.45---AM.png",
+"figs": [
+[
+"2026/12/elche-barca-match-stats.jpg",
+"Match statistics comparison, Elche 0-5 Barcelona"
+],
+[
+"2026/12/elche-barca-positions-v2.jpg",
+"Average positions of the starting XIs"
+],
+[
+"2026/12/elche-barca-shot-map-both.jpg",
+"Where the chances came from, both teams"
+],
+[
+"2026/12/elche-barca-heatmaps.jpg",
+"Touch heatmaps of Bernal, Espart, Raphinha and Pedri"
+],
+[
+"2026/12/elche-barca-goal-sequences.jpg",
+"Barcelona's five goal sequences"
+],
+[
+"2026/12/elche-barca-xg-race.jpg",
+"Expected goals, shot by shot"
+],
+[
+"2026/12/elche-barca-goal-cards.jpg",
+"Barcelona's five goals, xG against xGOT"
+],
+[
+"2026/12/elche-barca-creator-finisher-v2.jpg",
+"Creator against finisher, Barcelona"
+],
+[
+"2026/12/elche-barca-potm-v2.jpg",
+"Raphinha, player of the match"
+],
+[
+"2026/12/elche-barca-team-radar.jpg",
+"Team performance radar, Elche 0-5 Barcelona"
+]
+]
 },
 "barcelona-2-0-athletic-match-review": {
 "t": "Barça vs Athletic Club: Unai Simón Saved 1.85 Goals and Still Lost 2-0",
 "d": "2026-08-28T19:30",
-"img": ""
+"img": "2026/12/barca-athletic-scoreboard.jpg",
+"figs": [
+[
+"2026/12/barca-athletic-keeper.jpg",
+"Unai Simón: every shot on target he faced"
+],
+[
+"2026/12/barca-athletic-shot-map.jpg",
+"Barcelona shot map against Athletic Club"
+],
+[
+"2026/12/barca-athletic-xg-race.jpg",
+"The xG race, Barcelona 2-0 Athletic Club"
+],
+[
+"2026/12/barca-athletic-positions.jpg",
+"Average positions of both starting XIs"
+],
+[
+"2026/12/barca-athletic-team-radar.jpg",
+"Team performance radar"
+],
+[
+"2026/12/barca-athletic-match-stats.jpg",
+"Match statistics comparison"
+],
+[
+"2026/12/barca-athletic-momentum.jpg",
+"Attack momentum"
+],
+[
+"2026/12/barca-athletic-potm.jpg",
+"Lamine Yamal: seven shots, five key passes"
+],
+[
+"2026/12/barca-athletic-two-ways.jpg",
+"Two ways to win: Pedri and Lamine Yamal"
+],
+[
+"2026/12/barca-athletic-midfield.jpg",
+"Barcelona midfield per 90"
+],
+[
+"2026/12/barca-athletic-goal-sequences.jpg",
+"Barcelona goal sequences"
+],
+[
+"2026/12/barca-athletic-pizza.jpg",
+"Fermín López percentile pizza"
+],
+[
+"2026/12/barca-athletic-creator-finisher.jpg",
+"Creator against finisher, Barcelona"
+]
+]
 },
 "alvarez-or-nothing-is-not-such-a-disaster": {
 "t": "Álvarez or nothing is not such a disaster",
@@ -270,7 +366,32 @@
 "t": "Barcelona’s Billion-Euro Paradox: Stronger, Richer and failing in a chase called Julian",
 "d": "2026-09-06T08:49",
 "img": "2026/09/Screenshot-2026-09-06-at-5.54.38---PM.png",
-"figs": []
+"figs": [
+[
+"https://substackcdn.com/image/fetch/$s_!T6rY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe344b803-c06f-434d-8e15-ebaa304ea555_1054x600.png",
+"Barcelona's new striker posing in the home shirt against a red background"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!EoHO!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6f6fb2a5-b547-4dff-904b-ab7c2af46ecd_2162x1100.png",
+"The Camp Nou under reconstruction with a crane above the new stands"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!-QW0!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F447b003f-e793-4d7e-90d1-0502ffc35c9a_2142x924.png",
+"La Masia residence building at Barcelona's training complex"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!-b9e!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F311de273-b5ce-4d61-987e-f0b34e24cdc2_1522x886.png",
+"Marc Casadó kissing the badge on his Barcelona shirt"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!MV9J!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe0aaa4fe-44cb-4154-9a07-d34a97ad15ab_1338x784.png",
+"Héctor Fort applauding the fans in a Barcelona shirt"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!xS_T!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F37f80723-b6c6-4c17-aa76-9bf90b65e627_1290x926.png",
+"Hamza Abdelkarim waiting on the touchline to come on for Barcelona"
+]
+]
 },
 "barca-put-five-past-valencia-rodri-and-pedri-click-raphinha-becomes-la-ligas-most-in-form-hitman": {
 "t": "Barça Put Five Past Valencia: Rodri and Pedri Click, Raphinha Becomes La Liga’s Most In-Form Hitman",
@@ -358,7 +479,64 @@
 "t": "Barcelona’s Financial Recovery: A Balanced Projection",
 "d": "2026-09-12T13:20",
 "img": "2026/09/Screenshot-2026-09-12-at-11.17.01---PM.png",
-"figs": []
+"figs": [
+[
+"https://substackcdn.com/image/fetch/$s_!_WOv!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3342ec54-a25b-46b9-b3e0-ce69d98815ae_1870x986.png",
+"Bar chart of Barcelona's falling revenue from 2018/19 to 2020/21"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!mZgn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1c45d945-3c9a-4074-bb62-5d896fc0c686_1870x986.png",
+"Bar chart of Barcelona's sporting costs and personnel expense by season"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!LOMe!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6c5a69d7-0ff3-4f2f-ab04-44e32c5b08eb_1870x986.png",
+"Bar chart of the ages of Barcelona's young core at the end of 2024/25"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!GlZG!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1abb2a40-dcbb-4b9a-9961-10bea4a3cb2b_1870x986.png",
+"Bar chart of Barcelona's transfer payments and receipts by season"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!8_8n!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F01c9d06f-8efb-4b67-88f7-b6fc70b00cdb_1870x986.png",
+"Bar chart of Barcelona's La Liga approved spending limit over time"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!ayB2!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F167c97c4-e6e1-4ede-b0f4-989ea3a1ef57_1870x986.png",
+"Bar chart of Barcelona's reported revenue over ten seasons"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!Phmp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F036e0627-0d5b-454b-863b-733a2abeb896_1870x1700.png",
+"Bar charts of Barcelona revenue scenarios to 2050 at 3%, 4% and 5% growth"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!hY7j!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91a9db5e-8c8e-45b8-be95-3d84b7cbce0a_1870x986.png",
+"Line chart of Barcelona's modelled sporting budget to 2050 at three growth rates"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!vKzQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda94d3c7-bd94-4a1e-9e33-eb06cd90d176_1870x986.png",
+"Line chart of Barcelona's modelled EBITDA to 2050 at three growth rates"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!Ldv7!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc303e8e4-3792-457d-afea-2afa0070a32f_1860x960.png",
+"Line chart of Barcelona's modelled EBITDA to 2050 at 3% growth"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!a0nC!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F42f3f18e-4dd4-4bf1-af90-edc857a92fbf_1870x986.png",
+"Line chart of fixed interest as a falling share of Barcelona's earnings to 2050"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!4B1h!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd491759-b33f-42d7-aec2-9aec6de1dfa5_1860x960.png",
+"Line chart of Barcelona's total debt service against modelled EBITDA to 2050"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!X1d1!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa8d1add9-bd7b-40eb-9fec-3a4717adae2b_2024x626.png",
+"Table of modelled Barcelona revenue, EBITDA, debt service and coverage by season"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!wKR3!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F074e75a4-272b-49c1-9ae9-6f16fbadc3e3_1870x986.png",
+"Bar chart of yearly interest cost at three levels of remaining Barcelona debt"
+]
+]
 },
 "deco-explains-barcas-transfer-choices-raphinhas-new-deal-takes-shape-and-hamzas-future-is-secured": {
 "t": "Deco Explains Barça’s Transfer Choices, Raphinha’s New Deal Takes Shape and Hamza’s Future Is Secured",
@@ -501,7 +679,68 @@
 "t": "Barça Raise €510m More in Debt, Raphinha Extends to 2030 and Daniel Freire joins the youth setup",
 "d": "2026-09-20T12:22",
 "img": "2026/09/barca_design.jpg",
-"figs": []
+"figs": [
+[
+"https://substackcdn.com/image/fetch/$s_!-lCn!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F53d99323-4c4c-48b7-b386-5c81ab30a6f2_2262x864.png",
+"Table of the reasons Barça needed over €500M more: structural changes, inflation, acceleration premiums and expanded infrastructure"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!QiYQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F05734205-cfe8-46da-b373-eaf4b160ea9e_2260x966.png",
+"Table comparing the two new debt tranches, the Espai Barça facility and the senior notes"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!fVid!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F518cb512-aac4-46af-bfc0-f48abb1ed0d1_2504x1104.png",
+"Table of Barcelona's full capital stack by instrument, amount and collateral"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!RJat!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe6aa8c9c-4c8c-452d-98e9-ef2fe4e9dc21_2266x1146.png",
+"Table comparing the Ohana Real Estate and Babylon Park Spain deals"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!eipf!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1cad67f4-2502-4802-881b-0b76556c9379_2048x1120.png",
+"Table of extra venue cash flow against annual debt service"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!kRlD!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc6547f8-030f-4fa8-ab96-5487e6874c82_2312x824.png",
+"Table of debt service on the extra €510M by tranche"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!ym1k!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6e91196f-2643-4872-8b3b-fb42d4c714ed_2268x942.png",
+"Table of Barcelona's financial performance and projections by season"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!B9cp!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb3d00f29-5c47-472d-b169-7bfd88a5ed84_1914x764.png",
+"Table of the sporting safeguards attached to the new Barcelona debt"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!ENPQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa348a32e-9f86-4e56-9ebb-74a0d16f29e0_1960x876.png",
+"Table of the approved financing, liabilities, enterprise value and execution risk"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!wlyQ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffc1ed036-d5bd-4976-8e1c-5e0b742140a0_1424x774.png",
+"Raphinha celebrating in a Barcelona shirt"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!FQnZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd38b2924-331d-4812-b185-731e2991de37_1920x1280.webp",
+"View of the pitch from a VIP hospitality box at the Camp Nou"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!AesA!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ca585b9-81b9-4dea-9345-5b50bf688ab2_2044x870.png",
+"Table of the VIP hospitality components and named assets at the stadium"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!uIhm!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F60444fc7-438d-44fa-bb77-43d0ffd02844_2026x850.png",
+"Table of Barcelona's commercial pillars: Spotify, Nike, stadium partners, matchday and VIP"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!yDrP!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc7b79d2d-33ac-4144-94cf-3f6817df3bea_1246x694.png",
+"Daniel Freire in Barcelona colours after joining the club"
+],
+[
+"https://substackcdn.com/image/fetch/$s_!CkOa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F21d9fdcb-8dba-4d70-ad90-7136967ffb28_2006x720.png",
+"Table comparing Daniel Freire's instincts with the La Masia positional baseline"
+]
+]
 },
 "sevilla-1-3-barcelona-match-review": {
 "t": "Sevilla vs Barca: Raphinha's Second Straight Hat-Trick",

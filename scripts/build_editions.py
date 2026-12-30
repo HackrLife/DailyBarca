@@ -187,7 +187,7 @@ def render(ed):
             slug, num, h, how = f[:4]
             im, alt = PIECES[slug]['figs'][int(num) - 1]
             toc.append(('chart', 'Chart of the day'))
-            out.append(f'<section class="sec" id="chart"><span class="tag g">Chart of the day</span><h2>{inline(h)}</h2>\n<figure class="ch"><a href="{BF}{slug}/"><img loading="lazy" src="{E(IMG + im)}" alt="{E(alt)}"></a><figcaption>{E(alt)}. Chart: Dev Das, BarcaFutbol. Data: Sofascore</figcaption></figure>\n<div class="how"><b>How to read it</b><p>{inline(how)}</p></div>\n{t}\n{full(slug, "More charts")}</section>')
+            out.append(f'<section class="sec" id="chart"><span class="tag g">Chart of the day</span><h2>{inline(h)}</h2>\n<figure class="ch"><a href="{BF}{slug}/"><img loading="lazy" src="{E(im if im.startswith("http") else IMG + im)}" alt="{E(alt)}"></a><figcaption>{E(alt)}. Chart: Dev Das, BarcaFutbol{"" if im.startswith("http") else ". Data: Sofascore"}</figcaption></figure>\n<div class="how"><b>How to read it</b><p>{inline(how)}</p></div>\n{t}\n{full(slug, "More charts")}</section>')
         elif k == 'tweet':
             toc.append(('tweet', 'Tweet of the day'))
             out.append(f'<section class="sec" id="tweet"><span class="tag k">Tweet of the day</span><h2>{inline(f[1])}</h2>\n{post(f[0])}\n{t}</section>')
@@ -228,14 +228,14 @@ for p in sorted(glob.glob(os.path.join(ROOT, 'data/2026-??-??.json')) + glob.glo
         continue
     if os.path.exists(os.path.join(ROOT, f'content/editions/{d}.md')):
         EDS[d] = parse(d)
+    elif d == '2026-12-30':
+        EDS[d] = {'date': d, 'title': re.sub('<.*?>', '', re.search('<h1>(.*?)</h1>', T, re.S)[1]), 'blocks': [], 'own': 1}
     elif '--legacy' in sys.argv or d > '2026-12-30':
         old = legacy(d)
         if not old:
             print('skipped, no readable stories:', d)
             continue
         EDS[d] = old
-    elif d == '2026-12-30':
-        EDS[d] = {'date': d, 'title': re.sub('<.*?>', '', re.search('<h1>(.*?)</h1>', T, re.S)[1]), 'blocks': [], 'own': 1}
     else:
         continue
 DATES = sorted(EDS)
