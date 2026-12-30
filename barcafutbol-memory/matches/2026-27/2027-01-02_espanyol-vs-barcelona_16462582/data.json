@@ -2422,6 +2422,19 @@
    ]
   }
  },
+ "sarabiaSixMatches": {
+  "note": "Eder Sarabia's five match pages plus Deportivo (16421108), where the page names Jon Lopez but La Grada, 28 Dec, gives Sarabia's debut",
+  "matches": 6,
+  "W": 2,
+  "D": 4,
+  "L": 0,
+  "points": 10,
+  "GF": 6,
+  "GA": 3,
+  "cleanSheets": 4,
+  "xG": 7.61,
+  "xGA": 6.78
+ },
  "checks": {
   "log_matches==table": true,
   "log_points==table": true,

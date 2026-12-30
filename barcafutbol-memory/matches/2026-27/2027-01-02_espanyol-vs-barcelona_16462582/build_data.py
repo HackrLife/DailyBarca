@@ -59,6 +59,9 @@ for c in dict.fromkeys(m['coach'] for m in log):
       'cleanSheets':sum(m['ga']==0 for m in ms),'xG':round(s('expectedGoals',0),2),'xGA':round(s('expectedGoals',1),2),'xG_pm':round(s('expectedGoals',0)/n,2),'xGA_pm':round(s('expectedGoals',1)/n,2),
       'shots_pm':round(s('totalShotsOnGoal',0)/n,1),'shotsAgainst_pm':round(s('totalShotsOnGoal',1)/n,1),'possession_avg':round(s('ballPossession',0)/n,1),
       'formula':'sums over the LaLiga match pages; per match = sum / matches; points = 3W + D','eventIds':[m['eventId'] for m in ms]}
+_six=[m for m in log if m['comp']=='LaLiga' and m['coach'] in('Eder Sarabia','Jon Lopez')]; _x=lambda j: round(sum(m['stats_espanyol_opponent']['expectedGoals'][j] for m in _six),2)
+six={'note':"Eder Sarabia's five match pages plus Deportivo (16421108), where the page names Jon Lopez but La Grada, 28 Dec, gives Sarabia's debut",'matches':len(_six),**{r:sum(m['result']==r for m in _six) for r in 'WDL'},
+ 'points':sum({'W':3,'D':1,'L':0}[m['result']] for m in _six),'GF':sum(m['gf'] for m in _six),'GA':sum(m['ga'] for m in _six),'cleanSheets':sum(m['ga']==0 for m in _six),'xG':_x(0),'xGA':_x(1)}
 E_row=next(r for r in rows if r['id']==ESP)
 checks={'log_matches==table':len([m for m in log if m['comp']=='LaLiga'])==E_row['P'],'log_points==table':sum(v['points'] for v in split.values())==E_row['pts'],
  'log_GF==table':sum(v['GF'] for v in split.values())==E_row['GF'],'log_GA==table':sum(v['GA'] for v in split.values())==E_row['GA'],
@@ -111,10 +114,10 @@ h2h=[{'eventId':h['id'],'date':h['startTime'][:10],'comp':h['uniqueTournament'],
 recent=[h for h in h2h if h['comp']=='LaLiga'][:10]
 gaps+=['predicted line-ups are Sofascore predictions, not confirmed; refresh on build day','no player pass maps pulled (playerDetails not run for finished Espanyol matches)',
  'season heatmaps saved for Roberto Fernández, Gordon, Lamine Yamal, Javi Hernández, El Hilali and Raphinha only','no lineups or shot maps for the ten Espanyol matches pulled as statistics only','Copa match at Sestao River has no xG']
-json.dump({'identity':ident,'match':meta,'standings':rows,'seasonStats':season,'espanyolLog':log,'coachSplit':split,'checks':checks,'sampledMatches':sample,'players':players,'lineups':lineups,
+json.dump({'identity':ident,'match':meta,'standings':rows,'seasonStats':season,'espanyolLog':log,'coachSplit':split,'sarabiaSixMatches':six,'checks':checks,'sampledMatches':sample,'players':players,'lineups':lineups,
  'headToHead':{'recentLaLiga10':recent,'all':h2h,'sofascoreTeamDuel':x['headToHead'].get('teamDuel')},'teamStreaks':x.get('teamStreaks'),'pregameForm':x.get('pregameForm'),'transcription_gaps':gaps},
  open(R+'/data.json','w'),ensure_ascii=False,indent=1)
-print(json.dumps(checks,indent=1)); print(json.dumps(split,indent=1,ensure_ascii=False))
+print(six); print(json.dumps(checks,indent=1)); print(json.dumps(split,indent=1,ensure_ascii=False))
 for r in players['espanyol'][:18]: print(r['name'],r['group'],r['laliga']['minutesPlayed'],r.get('percentile_set','')[:60],{m:r['percentile'][m] for m in('expectedGoals','keyPasses','expectedAssists','tackles','aerialDuelsWon','successfulDribbles') if m in r['percentile']} if 'percentile' in r else '')
 for r in recent: print(r)
 print({k:len(v['shots']) for k,v in sample.items()})
