@@ -69,11 +69,13 @@ def make_x(post, path):
     try:
         with urllib.request.urlopen(f'https://cdn.syndication.twimg.com/tweet-result?id={post}&token=a', timeout=20) as r:
             media = json.load(r).get('mediaDetails') or []
-    except Exception:
+    except Exception as e:
+        print(f'x-{post}: X could not be read ({type(e).__name__}: {e})')
         return False
     cover = next((m['media_url_https'] for m in media if m.get('type') in ('video', 'animated_gif')), None)
     im = fetch(cover) if cover else None
     if not im:
+        print(f'x-{post}: read, {"cover picture could not be fetched" if cover else "no video, media: " + (", ".join(m.get("type", "?") for m in media) or "none")}')
         return False
     save([play(fit(im), k) for k in (1, 1.08, 1.16, 1.08)], path, 300)
     return True
@@ -82,7 +84,8 @@ def make_x(post, path):
 def save(frames, path, ms):
     os.makedirs(os.path.dirname(path), exist_ok=True)
     frames = [f.quantize(96, dither=Image.Dither.FLOYDSTEINBERG) for f in frames]
-    frames[0].save(path, save_all=True, append_images=frames[1:], duration=ms, loop=0, optimize=True)
+    frames[0].save(path + '.part', format='GIF', save_all=True, append_images=frames[1:], duration=ms, loop=0, optimize=True)
+    os.replace(path + '.part', path)
 
 
 if __name__ == '__main__':
@@ -95,5 +98,13 @@ if __name__ == '__main__':
             todo['x-' + post] = (make_x, post)
     for name, (how, key) in todo.items():
         path = os.path.join(OUT, 'img', 'video', name + '.gif')
-        if not os.path.exists(path):
-            print(name, f'made, {os.path.getsize(path) // 1024} KB' if how(key, path) else 'no video or no picture, skipped')
+        if os.path.exists(path):
+            continue
+        try:
+            made = how(key, path)
+        except Exception as e:
+            print(f'{name}: {type(e).__name__}: {e}')
+            made = False
+        if os.path.exists(path + '.part'):
+            os.remove(path + '.part')
+        print(name, f'made, {os.path.getsize(path) // 1024} KB' if made else 'skipped')
