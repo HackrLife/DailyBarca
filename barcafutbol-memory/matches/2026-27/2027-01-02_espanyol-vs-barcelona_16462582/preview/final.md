@@ -9,7 +9,7 @@ tags: [Preview, LaLiga, Espanyol vs Barca, Lamine Yamal, Joan García, Roberto F
 
 ---
 
-A year ago this weekend, with 85 minutes gone in Cornellà, Espanyol were level with Barça and giving as good as they got. Joan García, back at his old ground to a chorus of whistles, was on his way to six saves and the best rating on the pitch. Then Fermín López picked out Dani Olmo in the 86th minute, found Robert Lewandowski in the 90th, and Barça drove back across the city with a 2-0 win that had looked a long way off.
+A year ago this weekend, with 85 minutes gone in Cornellà, Espanyol were level with Barça and giving as good as they got. Joan García, back at his old ground, was on his way to six saves and the best rating on the pitch. Then Fermín López picked out Dani Olmo in the 86th minute, found Robert Lewandowski in the 90th, and Barça drove back across the city with a 2-0 win that had looked a long way off.
 
 It was hardly the first time. [La Grada](https://lagrada.org/espanyol-barca-ultima-victoria-derbi-casa-liga-montjuic-2007/) spent Boxing Day reminding its readers of February 2022, when Espanyol led 2-1 until Luuk de Jong headed home in the 96th minute. The same piece notes that Espanyol have never beaten Barça in the league at Cornellà, and that their last home league win over us was a 3-1 at Montjuïc in January 2007. Alejandro Santiago, who may start on Saturday, had not even been born.
 
