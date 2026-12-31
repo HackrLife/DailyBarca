@@ -37,6 +37,13 @@ ORG = {'@type': 'NewsMediaOrganization', '@id': f'{SITE}/#org', 'name': 'dailyba
 WEB = {'@type': 'WebSite', '@id': f'{SITE}/#site', 'name': 'dailybarca', 'alternateName': 'Daily Barça', 'url': f'{SITE}/', 'inLanguage': 'en', 'publisher': {'@id': ORG['@id']}}
 CLUB = {'@type': 'SportsTeam', 'name': 'FC Barcelona', 'sport': 'Football', 'sameAs': 'https://en.wikipedia.org/wiki/FC_Barcelona'}
 
+# The link in the sign-up email opens /confirm?u=ADDRESS. Only this list's own confirmation addresses at INBOX are followed.
+CONFIRM = r"""<script>
+(()=>{let u=location.search.startsWith('?u=')?location.search.slice(3):'';if(/^https?%3a/i.test(u))try{u=decodeURIComponent(u)}catch(e){u=''}
+const ok=/^https:\/\/joinbox\.today\/form\/confirm\/601b99d75f36e300011d0421\/6b360d855177fb2d30b18d7e\/[0-9a-f-]{20,60}\/?$/i.test(u);
+document.getElementById(ok?'go':'bad').hidden=false;if(ok){document.getElementById('link').href=u;location.replace(u)}})();
+</script>"""
+
 
 def clean(page, folder=''):
     """Preview addresses become live ones: /about, /today, /editions/2026-12-29."""
@@ -173,6 +180,18 @@ def build(out):
     lost = re.sub(r'<main.*?</main>', lambda m: '<main class="wrap"><div class="sec"><h1>That page isn\'t here</h1><p>Try <a href="/today">today\'s edition</a> or look through the <a href="/previous-editions">previous editions</a>.</p></div></main>',
                   clean(read(SRC + '/about.html')), flags=re.S).replace(' aria-current=page', '').replace('href="#subscribe"', 'href="/#subscribe"')
     save('404.html', re.sub(r'<title>.*?</title>', '<title>Page not found | dailybarca</title>', lost))
+    # Two pages for the email sign-up. They stay out of the menu, the sitemap and search engines.
+    signup = re.search(r'<div class="end" id="subscribe">.*?</form></div>', read(SRC + '/about.html'), re.S)[0]
+
+    def plain(name, title, body, script=''):
+        page = re.sub(r'<main.*?</main>', lambda m: f'<main class="wrap">{body}</main>', lost, flags=re.S)
+        page = re.sub(r'<title>.*?</title>', f'<title>{title} | dailybarca</title>', page)
+        save(name, page.replace('</body>', script + '</body>'))
+    plain('confirm.html', 'Confirm your email', f'''<div class="sec" id="go" hidden><h1>Confirming your email</h1><p>If nothing happens in a few seconds, use this link: <a id="link" rel="noreferrer">Confirm my email</a>.</p></div>
+<div id="bad" hidden><div class="sec"><h1>This link isn't complete</h1><p>Please sign up again and use the newest email from dailybarca.</p></div>{signup}</div>
+<noscript><div class="sec"><h1>Confirm your email</h1><p>This page needs JavaScript. Please turn it on and open the link in your email again.</p></div></noscript>''', CONFIRM)
+    plain('confirmed.html', "You're in", '''<div class="sec"><h1>You're in</h1><p>Your email is confirmed. The next dailybarca will come to your inbox. Until then, <a href="/today">read today's edition</a>.</p>
+<p>If it lands in spam, open it and choose "Not spam", so the next ones reach your inbox.</p></div>''')
 
     url = lambda p, m: f'<url><loc>{SITE}{p}</loc><lastmod>{m}</lastmod></url>'
     save('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(
@@ -223,7 +242,7 @@ def check(out):
     titles, descs = {}, {}
     for f in files:
         s, n = read(f), os.path.relpath(f, out)
-        if n in ('404.html', 'archive.html'):
+        if n in ('404.html', 'archive.html', 'confirm.html', 'confirmed.html'):
             continue
         t, d = text(re.search('<title>(.*?)</title>', s, re.S)[1]), re.findall('<meta name="description" content="([^"]*)"', s)
         c = re.findall('<link rel="canonical" href="([^"]*)"', s)
