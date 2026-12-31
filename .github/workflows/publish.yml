@@ -1,13 +1,12 @@
 name: publish-site
 
 # Rebuilds the pages, sitemaps and feed whenever an edition reaches main.
-# It does nothing until the new design is merged to main.
+# The morning push to data/ does not start it: the full edition in content/editions does.
 
 on:
   push:
     branches: [main]
     paths:
-      - "data/20??-??-??.json"
       - "content/**"
       - "design/preview/**"
       - "scripts/build_editions.py"
