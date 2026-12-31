@@ -83,7 +83,8 @@ def make_x(post, path):
 
 def save(frames, path, ms):
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    frames = [f.quantize(96, dither=Image.Dither.FLOYDSTEINBERG) for f in frames]
+    # Pillow only blends colours when it is handed a palette, so each frame is matched to its own.
+    frames = [f.quantize(palette=f.quantize(200), dither=Image.Dither.FLOYDSTEINBERG) for f in frames]
     frames[0].save(path + '.part', format='GIF', save_all=True, append_images=frames[1:], duration=ms, loop=0, optimize=True)
     os.replace(path + '.part', path)
 
