@@ -1,0 +1,12 @@
+# Pages opened on build day (31 Dec 23:36 to 1 Jan 00:00 UTC) with apify web-fetch, in addition to sweep.md F1-F6
+- F7 La Grada 26 Dec (espanyol-barca-ultima-victoria...): last home league win 3-1, 13 Jan 2007, Montjuïc; never won a league derby in Cornellà; 13 Feb 2022, 2-1 up until Luuk de Jong, minute 96, 2-2; Santiago born over four months after that 2007 night.
+- F8 La Grada 7 Nov (analisis Deportivo): Sarabia picked the team v Deportivo while suspended; Jon López ran the touchline. So SIX matches under Sarabia. Changed five starters, back three.
+- F9 Pericos 29 Oct: «Yo soy del Athletic, pero de pequeño he sido muy del Barça. Era el Dream Team, he mamado mucho el Barça y he llorado por el Barça».
+- F10 Barça Hoy 31 Dec: Setién's assistant Jan-Aug 2020, on the bench for the 2-8 in Lisbon v Flick's Bayern; two meetings with Flick as Elche coach (3-1, 1-3), lost both; appointed 28 Oct 2026.
+- F11 AS 31 Dec 14:59 (Javier Miguel): Joan García finished Thursday's session, in a mask, some breathing problems; wants to play; Flick in favour; doctors more reluctant; decision after Friday's session.
+- F12 Pericos 31 Dec: Unai Simón on Fortuño: «Me gustó mucho el portero del Espanyol, va a ser un chaval con mucho recorrido».
+- F13 Barca Blaugranes 29 Dec: Yamal back training, expected to be available; De Jong and Christensen apart from the group.
+- F14 FútbolFantasy 158723, 30 Dec: MD puts Espart and Balde first at left-back, Cancelo and Pesquer behind.
+- F15 FútbolFantasy 158672 (updated 31 Dec): Cancelo slightly ahead of Balde and Espart; Koundé, Cubarsí, Eric García; Rodri-Pedri; Fermín ahead of Olmo; Livaković if García is out; De Jong, Christensen, Bardghji out, Abdelkarim doubtful; Espanyol: Fortuño; El Hilali, Riedel, Drkušić, Hartman, Santiago; Lozano, Bauzà; Javi Hernández; Zaragoza, Roberto. Expósito dislocated shoulder at Mestalla; Moscardo and Calatrava ACL.
+- F16 La Grada 28 Dec: the Hartman/Fermín question; Hartman, a left-back, now in the back three.
+- F17 COPE 31 Dec: Flick press conference Fri 14:00 CET, after the 12:00 session. Not held at writing time.

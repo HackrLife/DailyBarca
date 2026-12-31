@@ -1,0 +1,143 @@
+{
+  "games": [
+    {
+      "eventId": 8280869,
+      "date": "4 Jan 2020",
+      "home": "Espanyol",
+      "away": "Barça",
+      "score": "2-2",
+      "res": "Draw",
+      "comp": "LaLiga",
+      "b": 2,
+      "e": 2,
+      "cornella": true
+    },
+    {
+      "eventId": 8678457,
+      "date": "8 Jul 2020",
+      "home": "Barça",
+      "away": "Espanyol",
+      "score": "1-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 1,
+      "e": 0,
+      "cornella": false
+    },
+    {
+      "eventId": 9602959,
+      "date": "20 Nov 2021",
+      "home": "Barça",
+      "away": "Espanyol",
+      "score": "1-0",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 1,
+      "e": 0,
+      "cornella": false
+    },
+    {
+      "eventId": 9602970,
+      "date": "13 Feb 2022",
+      "home": "Espanyol",
+      "away": "Barça",
+      "score": "2-2",
+      "res": "Draw",
+      "comp": "LaLiga",
+      "b": 2,
+      "e": 2,
+      "cornella": true
+    },
+    {
+      "eventId": 10408316,
+      "date": "31 Dec 2022",
+      "home": "Barça",
+      "away": "Espanyol",
+      "score": "1-1",
+      "res": "Draw",
+      "comp": "LaLiga",
+      "b": 1,
+      "e": 1,
+      "cornella": false
+    },
+    {
+      "eventId": 10408466,
+      "date": "14 May 2023",
+      "home": "Espanyol",
+      "away": "Barça",
+      "score": "2-4",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 4,
+      "e": 2,
+      "cornella": true
+    },
+    {
+      "eventId": 12437658,
+      "date": "3 Nov 2024",
+      "home": "Barça",
+      "away": "Espanyol",
+      "score": "3-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 3,
+      "e": 1,
+      "cornella": false
+    },
+    {
+      "eventId": 12437654,
+      "date": "15 May 2025",
+      "home": "Espanyol",
+      "away": "Barça",
+      "score": "0-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 2,
+      "e": 0,
+      "cornella": true
+    },
+    {
+      "eventId": 14083203,
+      "date": "3 Jan 2026",
+      "home": "Espanyol",
+      "away": "Barça",
+      "score": "0-2",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 2,
+      "e": 0,
+      "cornella": true
+    },
+    {
+      "eventId": 14083113,
+      "date": "11 Apr 2026",
+      "home": "Barça",
+      "away": "Espanyol",
+      "score": "4-1",
+      "res": "Barça",
+      "comp": "LaLiga",
+      "b": 4,
+      "e": 1,
+      "cornella": false
+    }
+  ],
+  "derived": {
+    "w": 7,
+    "d": 3,
+    "l": 0,
+    "bg": 22,
+    "eg": 9,
+    "cornella": {
+      "n": 5,
+      "w": 3,
+      "d": 2,
+      "bg": 12,
+      "eg": 6
+    },
+    "duel": [
+      0,
+      3,
+      7
+    ]
+  }
+}

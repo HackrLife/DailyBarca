@@ -1,0 +1,60 @@
+{
+  "rows": [
+    [
+      "Save %",
+      86.274509803922,
+      70.37037037037,
+      "{:.1f}"
+    ],
+    [
+      "Saves",
+      4.4,
+      2.345679012345679,
+      "{:.2f}"
+    ],
+    [
+      "Goals conceded",
+      0.7,
+      0.9876543209876543,
+      "{:.2f}"
+    ],
+    [
+      "xG on target faced",
+      1.11204,
+      1.0079938271604938,
+      "{:.2f}"
+    ],
+    [
+      "Goals prevented",
+      0.41204,
+      0.020339506172839507,
+      "{:.2f}"
+    ],
+    [
+      "Runs out",
+      2.4,
+      2.4691358024691357,
+      "{:.2f}"
+    ]
+  ],
+  "raw": {
+    "Ángel Fortuño": {
+      "minutesPlayed": 900,
+      "saves": 44,
+      "goalsConceded": 7,
+      "goalsPrevented": 4.1204,
+      "expectedGoalsOnTargetConceded": 11.1204,
+      "savesPercentage": 86.274509803922,
+      "runsOut": 24
+    },
+    "Joan García": {
+      "minutesPlayed": 1458,
+      "saves": 38,
+      "goalsConceded": 16,
+      "goalsPrevented": 0.3295,
+      "expectedGoalsOnTargetConceded": 16.3295,
+      "savesPercentage": 70.37037037037,
+      "runsOut": 40
+    }
+  }
+}

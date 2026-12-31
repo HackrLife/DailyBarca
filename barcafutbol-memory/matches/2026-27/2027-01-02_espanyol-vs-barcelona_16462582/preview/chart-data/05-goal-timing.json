@@ -1,0 +1,73 @@
+{
+  "espanyol": [
+    {
+      "minutes": "1-15",
+      "scored": 4,
+      "conceded": 4
+    },
+    {
+      "minutes": "16-30",
+      "scored": 3,
+      "conceded": 3
+    },
+    {
+      "minutes": "31-45",
+      "scored": 4,
+      "conceded": 0
+    },
+    {
+      "minutes": "46-60",
+      "scored": 2,
+      "conceded": 0
+    },
+    {
+      "minutes": "61-75",
+      "scored": 3,
+      "conceded": 2
+    },
+    {
+      "minutes": "76-90",
+      "scored": 3,
+      "conceded": 8
+    }
+  ],
+  "barca": [
+    {
+      "minutes": "1-15",
+      "scored": 11,
+      "conceded": 5
+    },
+    {
+      "minutes": "16-30",
+      "scored": 10,
+      "conceded": 3
+    },
+    {
+      "minutes": "31-45",
+      "scored": 11,
+      "conceded": 1
+    },
+    {
+      "minutes": "46-60",
+      "scored": 10,
+      "conceded": 2
+    },
+    {
+      "minutes": "61-75",
+      "scored": 13,
+      "conceded": 1
+    },
+    {
+      "minutes": "76-90",
+      "scored": 16,
+      "conceded": 6
+    }
+  ],
+  "derived": {
+    "esp_conc_76": 8,
+    "esp_conc": 17,
+    "barca_sc_76": 16,
+    "barca_sc": 71,
+    "barca_conc_76": 6
+  }
+}

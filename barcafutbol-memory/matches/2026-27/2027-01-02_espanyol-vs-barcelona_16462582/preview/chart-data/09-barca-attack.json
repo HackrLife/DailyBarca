@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "player": "Raphinha",
+      "minutes": 1263,
+      "values": {
+        "goals": 1.7102137767220902,
+        "assists": 5,
+        "expectedGoals": 1.2689429928741094,
+        "totalShots": 4.061757719714964,
+        "keyPasses": 2.351543942992874,
+        "expectedAssists": 0.2008861047505938,
+        "successfulDribbles": 1.5676959619952493
+      },
+      "raw": {
+        "goals": 24,
+        "assists": 5,
+        "expectedGoals": 17.8075,
+        "totalShots": 57,
+        "keyPasses": 33,
+        "expectedAssists": 2.81910167,
+        "successfulDribbles": 22
+      }
+    },
+    {
+      "player": "Lamine Yamal",
+      "minutes": 1237,
+      "values": {
+        "goals": 0.8730800323362975,
+        "assists": 11,
+        "expectedGoals": 0.7165367825383994,
+        "totalShots": 5.893290218270008,
+        "keyPasses": 3.419563459983832,
+        "expectedAssists": 0.4381686669361358,
+        "successfulDribbles": 4.583670169765562
+      },
+      "raw": {
+        "goals": 12,
+        "assists": 11,
+        "expectedGoals": 9.8484,
+        "totalShots": 81,
+        "keyPasses": 47,
+        "expectedAssists": 6.0223849,
+        "successfulDribbles": 63
+      }
+    },
+    {
+      "player": "Fermín López",
+      "minutes": 1074,
+      "values": {
+        "goals": 0.8379888268156425,
+        "assists": 6,
+        "expectedGoals": 0.4944553072625698,
+        "totalShots": 3.184357541899441,
+        "keyPasses": 2.2625698324022347,
+        "expectedAssists": 0.22648462290502797,
+        "successfulDribbles": 1.5921787709497206
+      },
+      "raw": {
+        "goals": 10,
+        "assists": 6,
+        "expectedGoals": 5.9005,
+        "totalShots": 38,
+        "keyPasses": 27,
+        "expectedAssists": 2.7027165,
+        "successfulDribbles": 19
+      }
+    },
+    {
+      "player": "Karim Adeyemi",
+      "minutes": 765,
+      "values": {
+        "goals": 0.35294117647058826,
+        "assists": 4,
+        "expectedGoals": 0.9659058823529412,
+        "totalShots": 3.764705882352941,
+        "keyPasses": 2.9411764705882355,
+        "expectedAssists": 0.28886353058823533,
+        "successfulDribbles": 3.5294117647058822
+      },
+      "raw": {
+        "goals": 3,
+        "assists": 4,
+        "expectedGoals": 8.2102,
+        "totalShots": 32,
+        "keyPasses": 25,
+        "expectedAssists": 2.45534001,
+        "successfulDribbles": 30
+      }
+    },
+    {
+      "player": "Anthony Gordon",
+      "minutes": 1094,
+      "values": {
+        "goals": 0.24680073126142596,
+        "assists": 5,
+        "expectedGoals": 0.36536380255941503,
+        "totalShots": 3.2084095063985374,
+        "keyPasses": 1.8921389396709323,
+        "expectedAssists": 0.1817080009140768,
+        "successfulDribbles": 2.2212065813528334
+      },
+      "raw": {
+        "goals": 3,
+        "assists": 5,
+        "expectedGoals": 4.4412,
+        "totalShots": 39,
+        "keyPasses": 23,
+        "expectedAssists": 2.2087617,
+        "successfulDribbles": 27
+      }
+    },
+    {
+      "player": "Dani Olmo",
+      "minutes": 687,
+      "values": {
+        "goals": 0.26200873362445415,
+        "assists": 4,
+        "expectedGoals": 0.3018602620087336,
+        "totalShots": 3.537117903930131,
+        "keyPasses": 3.1441048034934496,
+        "expectedAssists": 0.350814296069869,
+        "successfulDribbles": 1.3100436681222707
+      },
+      "raw": {
+        "goals": 2,
+        "assists": 4,
+        "expectedGoals": 2.3042,
+        "totalShots": 27,
+        "keyPasses": 24,
+        "expectedAssists": 2.67788246,
+        "successfulDribbles": 10
+      }
+    }
+  ],
+  "source": "raw/team-2814|2817-playerStatistics.json:items[0].playerStatistics[player.name].statistics"
+}

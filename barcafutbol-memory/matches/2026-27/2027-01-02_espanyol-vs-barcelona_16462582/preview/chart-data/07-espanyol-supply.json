@@ -1,0 +1,93 @@
+{
+  "rows": [
+    {
+      "player": "Javier Hernández",
+      "minutes": 1188,
+      "values": {
+        "assists": 7,
+        "keyPasses": 2.121212121212121,
+        "expectedAssists": 0.13934122196969698,
+        "bigChancesCreated": 0.6060606060606061,
+        "successfulDribbles": 1.5909090909090908,
+        "wasFouled": 2.121212121212121,
+        "tackles": 1.5151515151515151
+      },
+      "raw": {
+        "assists": 7,
+        "keyPasses": 28,
+        "expectedAssists": 1.83930413,
+        "bigChancesCreated": 8,
+        "successfulDribbles": 21,
+        "wasFouled": 28,
+        "tackles": 20
+      }
+    },
+    {
+      "player": "Bryan Zaragoza",
+      "minutes": 687,
+      "values": {
+        "assists": 2,
+        "keyPasses": 1.703056768558952,
+        "expectedAssists": 0.2449597336244541,
+        "bigChancesCreated": 0.3930131004366812,
+        "successfulDribbles": 1.703056768558952,
+        "wasFouled": 2.489082969432314,
+        "tackles": 1.0480349344978166
+      },
+      "raw": {
+        "assists": 2,
+        "keyPasses": 13,
+        "expectedAssists": 1.8698593,
+        "bigChancesCreated": 3,
+        "successfulDribbles": 13,
+        "wasFouled": 19,
+        "tackles": 8
+      }
+    },
+    {
+      "player": "Edu Expósito",
+      "minutes": 1240,
+      "values": {
+        "assists": 0,
+        "keyPasses": 2.1048387096774195,
+        "expectedAssists": 0.19981841008064516,
+        "bigChancesCreated": 0.21774193548387097,
+        "successfulDribbles": 1.1612903225806452,
+        "wasFouled": 1.4516129032258065,
+        "tackles": 1.9596774193548387
+      },
+      "raw": {
+        "assists": 0,
+        "keyPasses": 29,
+        "expectedAssists": 2.75305365,
+        "bigChancesCreated": 3,
+        "successfulDribbles": 16,
+        "wasFouled": 20,
+        "tackles": 27
+      }
+    },
+    {
+      "player": "Pere Milla",
+      "minutes": 298,
+      "values": {
+        "assists": 1,
+        "keyPasses": 1.5100671140939597,
+        "expectedAssists": 0.34606915067114097,
+        "bigChancesCreated": 0.30201342281879195,
+        "successfulDribbles": 0.6040268456375839,
+        "wasFouled": 1.5100671140939597,
+        "tackles": 2.1140939597315436
+      },
+      "raw": {
+        "assists": 1,
+        "keyPasses": 5,
+        "expectedAssists": 1.14587341,
+        "bigChancesCreated": 1,
+        "successfulDribbles": 2,
+        "wasFouled": 5,
+        "tackles": 7
+      }
+    }
+  ],
+  "source": "raw/team-2814|2817-playerStatistics.json:items[0].playerStatistics[player.name].statistics"
+}

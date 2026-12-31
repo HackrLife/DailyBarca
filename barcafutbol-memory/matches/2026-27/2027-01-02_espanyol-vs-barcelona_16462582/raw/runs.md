@@ -14,3 +14,4 @@ Actor zen-studio/sofascore-scraper, maxTotalChargeUsd 1.00 per call. Pulled 2026
 File names carry the match or player ids and the fields read. All files are the tool's reply text, byte for byte. seasonTopPlayers (run 3) was not read.
 Heatmaps saved: Roberto Fernández, Gordon, Lamine Yamal, Javi Hernández, El Hilali, Raphinha. The other 14 are in dataset QVbKrIFdtIOMevGhe (read one or two per page).
 Percentile pool: ../../../../longform/2026-12-30-pedri-vs-vitinha/raw/teamstats (28 Dec); data.json checks that every Espanyol and Barça player still has the same minutes.
+- Build day (1 Jan 2027 Sydney): match 16462582 + team 2817: run xe0fUjCQuN8QKQThY, dataset WUD2LiOGQgsW0B6oH -> build-day-*.json

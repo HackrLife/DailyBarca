@@ -1,0 +1,79 @@
+{
+  "a": {
+    "player": "Lamine Yamal",
+    "rows": [
+      [
+        "Dribbles",
+        4.583670169765562,
+        "{:.2f}"
+      ],
+      [
+        "Shots",
+        5.893290218270008,
+        "{:.2f}"
+      ],
+      [
+        "Key passes",
+        3.419563459983832,
+        "{:.2f}"
+      ],
+      [
+        "Fouls won",
+        1.9644300727566693,
+        "{:.2f}"
+      ],
+      [
+        "Ground duels won",
+        7.712206952303961,
+        "{:.2f}"
+      ]
+    ],
+    "text": "Ground duels won: 52.7%",
+    "raw": {
+      "successfulDribbles": 63,
+      "totalShots": 81,
+      "keyPasses": 47,
+      "wasFouled": 27,
+      "groundDuelsWon": 106
+    }
+  },
+  "b": {
+    "player": "Quilindschy Hartman",
+    "rows": [
+      [
+        "Tackles",
+        2.0377358490566038,
+        "{:.2f}"
+      ],
+      [
+        "Interceptions",
+        1.3584905660377358,
+        "{:.2f}"
+      ],
+      [
+        "Dribbled past",
+        0.7924528301886793,
+        "{:.2f}"
+      ],
+      [
+        "Fouls made",
+        1.3584905660377358,
+        "{:.2f}"
+      ],
+      [
+        "Ground duels won",
+        2.2641509433962264,
+        "{:.2f}"
+      ]
+    ],
+    "text": "Ground duels won: 43.5%",
+    "raw": {
+      "tackles": 18,
+      "interceptions": 12,
+      "dribbledPast": 7,
+      "fouls": 12,
+      "groundDuelsWon": 20
+    }
+  },
+  "source": "raw/team-2814|2817-playerStatistics.json:items[0].playerStatistics[player.name].statistics"
+}

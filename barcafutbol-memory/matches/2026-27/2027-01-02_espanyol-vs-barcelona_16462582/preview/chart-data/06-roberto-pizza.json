@@ -1,0 +1,59 @@
+{
+  "rows": [
+    {
+      "metric": "goals",
+      "p90": 0.5472972972972973,
+      "total": 9,
+      "percentile": 69
+    },
+    {
+      "metric": "expectedGoals",
+      "p90": 0.38871486486486484,
+      "total": 6.3922,
+      "percentile": 47
+    },
+    {
+      "metric": "totalShots",
+      "p90": 2.4324324324324325,
+      "total": 40,
+      "percentile": 25
+    },
+    {
+      "metric": "shotsOnTarget",
+      "p90": 1.0945945945945945,
+      "total": 18,
+      "percentile": 47
+    },
+    {
+      "metric": "aerialDuelsWon",
+      "p90": 2.3716216216216215,
+      "total": 39,
+      "percentile": 78
+    },
+    {
+      "metric": "clearances",
+      "p90": 1.277027027027027,
+      "total": 21,
+      "percentile": 78
+    },
+    {
+      "metric": "tackles",
+      "p90": 0.668918918918919,
+      "total": 11,
+      "percentile": 50
+    },
+    {
+      "metric": "successfulDribbles",
+      "p90": 0.5472972972972973,
+      "total": 9,
+      "percentile": 38
+    },
+    {
+      "metric": "keyPasses",
+      "p90": 0.42567567567567566,
+      "total": 7,
+      "percentile": 16
+    }
+  ],
+  "set": "LaLiga 26/27 ST, 600+ minutes, n=32; share of the group strictly below the player"
+}

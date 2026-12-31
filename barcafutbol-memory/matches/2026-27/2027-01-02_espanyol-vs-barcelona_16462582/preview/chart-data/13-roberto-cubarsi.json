@@ -1,0 +1,79 @@
+{
+  "a": {
+    "player": "Roberto Fernández",
+    "rows": [
+      [
+        "Goals",
+        0.5472972972972973,
+        "{:.2f}"
+      ],
+      [
+        "xG",
+        0.38871486486486484,
+        "{:.2f}"
+      ],
+      [
+        "Shots",
+        2.4324324324324325,
+        "{:.2f}"
+      ],
+      [
+        "Offsides",
+        0.7905405405405406,
+        "{:.2f}"
+      ],
+      [
+        "Aerials won",
+        2.3716216216216215,
+        "{:.2f}"
+      ]
+    ],
+    "text": "Aerial duels won: 39 of 99 (39.4%)",
+    "raw": {
+      "goals": 9,
+      "expectedGoals": 6.3922,
+      "totalShots": 40,
+      "offsides": 13,
+      "aerialDuelsWon": 39
+    }
+  },
+  "b": {
+    "player": "Pau Cubarsí",
+    "rows": [
+      [
+        "Interceptions",
+        1.4610389610389611,
+        "{:.2f}"
+      ],
+      [
+        "Tackles",
+        1.0957792207792207,
+        "{:.2f}"
+      ],
+      [
+        "Clearances",
+        4.090909090909091,
+        "{:.2f}"
+      ],
+      [
+        "Dribbled past",
+        0.5844155844155844,
+        "{:.2f}"
+      ],
+      [
+        "Aerials won",
+        2.6298701298701297,
+        "{:.2f}"
+      ]
+    ],
+    "text": "Aerial duels won: 36 of 48 (75.0%)",
+    "raw": {
+      "interceptions": 20,
+      "tackles": 15,
+      "clearances": 56,
+      "dribbledPast": 8,
+      "aerialDuelsWon": 36
+    }
+  },
+  "source": "raw/team-2814|2817-playerStatistics.json:items[0].playerStatistics[player.name].statistics"
+}

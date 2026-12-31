@@ -1,0 +1,254 @@
+{
+  "panels": [
+    {
+      "eventId": 16462485,
+      "formation": "3-5-2",
+      "players": [
+        {
+          "label": "Milla",
+          "x": 69.541666666667,
+          "y": 46.975,
+          "shirt": 11,
+          "starter": true
+        },
+        {
+          "label": "J. Hernández",
+          "x": 63.2,
+          "y": 37.542465753425,
+          "shirt": 28,
+          "starter": true
+        },
+        {
+          "label": "Expósito",
+          "x": 56.634,
+          "y": 61.754,
+          "shirt": 8,
+          "starter": true
+        },
+        {
+          "label": "El Hilali",
+          "x": 37.582142857143,
+          "y": 74.07380952381,
+          "shirt": 23,
+          "starter": true
+        },
+        {
+          "label": "Dolan",
+          "x": 58.218604651163,
+          "y": 57.088372093023,
+          "shirt": 24,
+          "starter": true
+        },
+        {
+          "label": "Moscardo",
+          "x": 48.257142857143,
+          "y": 47.062857142857,
+          "shirt": 20,
+          "starter": true
+        },
+        {
+          "label": "Fortuño",
+          "x": 11.898666666667,
+          "y": 49.606666666667,
+          "shirt": 1,
+          "starter": true
+        },
+        {
+          "label": "Riedel",
+          "x": 37.685714285714,
+          "y": 31.519480519481,
+          "shirt": 5,
+          "starter": true
+        },
+        {
+          "label": "Roberto",
+          "x": 59.439473684211,
+          "y": 54.536842105263,
+          "shirt": 9,
+          "starter": true
+        },
+        {
+          "label": "Santiago",
+          "x": 59.128125,
+          "y": 56.9671875,
+          "shirt": 36,
+          "starter": true
+        },
+        {
+          "label": "Drkušić",
+          "x": 26.639189189189,
+          "y": 53.244594594595,
+          "shirt": 16,
+          "starter": true
+        }
+      ]
+    },
+    {
+      "eventId": 16462529,
+      "formation": "3-4-2-1",
+      "players": [
+        {
+          "label": "Marcos",
+          "x": 57.181081081081,
+          "y": 54.859459459459,
+          "shirt": 18,
+          "starter": true
+        },
+        {
+          "label": "Roberto",
+          "x": 59.339534883721,
+          "y": 42.895348837209,
+          "shirt": 9,
+          "starter": true
+        },
+        {
+          "label": "Santiago",
+          "x": 54.661363636364,
+          "y": 15.843181818182,
+          "shirt": 36,
+          "starter": true
+        },
+        {
+          "label": "J. Hernández",
+          "x": 52.708771929825,
+          "y": 44.143859649123,
+          "shirt": 28,
+          "starter": true
+        },
+        {
+          "label": "Zaragoza",
+          "x": 68.546511627907,
+          "y": 75.681395348837,
+          "shirt": 15,
+          "starter": true
+        },
+        {
+          "label": "Riedel",
+          "x": 42.154545454545,
+          "y": 27.024545454545,
+          "shirt": 5,
+          "starter": true
+        },
+        {
+          "label": "Expósito",
+          "x": 54.124590163934,
+          "y": 49.065573770492,
+          "shirt": 8,
+          "starter": true
+        },
+        {
+          "label": "Drkušić",
+          "x": 35.235514018692,
+          "y": 46.989719626168,
+          "shirt": 16,
+          "starter": true
+        },
+        {
+          "label": "Hartman",
+          "x": 39.435353535354,
+          "y": 69.023232323232,
+          "shirt": 3,
+          "starter": true
+        },
+        {
+          "label": "Fortuño",
+          "x": 13.288571428571,
+          "y": 49.482857142857,
+          "shirt": 1,
+          "starter": true
+        },
+        {
+          "label": "Hinojo",
+          "x": 44.887142857143,
+          "y": 81.172857142857,
+          "shirt": 21,
+          "starter": true
+        }
+      ]
+    },
+    {
+      "eventId": 16462573,
+      "formation": "3-4-2-1",
+      "players": [
+        {
+          "label": "El Hilali",
+          "x": 53.793181818182,
+          "y": 19.538636363636,
+          "shirt": 23,
+          "starter": true
+        },
+        {
+          "label": "Roberto",
+          "x": 61.002857142857,
+          "y": 55.854285714286,
+          "shirt": 9,
+          "starter": true
+        },
+        {
+          "label": "Fortuño",
+          "x": 11.6671875,
+          "y": 50.6125,
+          "shirt": 1,
+          "starter": true
+        },
+        {
+          "label": "Hartman",
+          "x": 33.855223880597,
+          "y": 71.213432835821,
+          "shirt": 3,
+          "starter": true
+        },
+        {
+          "label": "Zaragoza",
+          "x": 60.951724137931,
+          "y": 80.91724137931,
+          "shirt": 15,
+          "starter": true
+        },
+        {
+          "label": "Riedel",
+          "x": 39.670175438596,
+          "y": 23.171929824561,
+          "shirt": 5,
+          "starter": true
+        },
+        {
+          "label": "J. Hernández",
+          "x": 55.522727272727,
+          "y": 53.719696969697,
+          "shirt": 28,
+          "starter": true
+        },
+        {
+          "label": "Expósito",
+          "x": 56.092647058824,
+          "y": 65.244117647059,
+          "shirt": 8,
+          "starter": true
+        },
+        {
+          "label": "Drkušić",
+          "x": 28.034693877551,
+          "y": 55.379591836735,
+          "shirt": 16,
+          "starter": true
+        },
+        {
+          "label": "Hinojo",
+          "x": 43.752112676056,
+          "y": 81.395774647887,
+          "shirt": 21,
+          "starter": true
+        },
+        {
+          "label": "Lozano",
+          "x": 47.420731707317,
+          "y": 45.865853658537,
+          "shirt": 10,
+          "starter": true
+        }
+      ]
+    }
+  ],
+  "transform": "across=(100-averageY)*.68; along=averageX*1.05"
+}

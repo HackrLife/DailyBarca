@@ -1,0 +1,67 @@
+{
+  "games": [
+    {
+      "eventId": 16421099,
+      "esp_xg": 0.22,
+      "opp_xg": 0.88,
+      "gf": 1,
+      "ga": 0,
+      "label": "at Villarreal\n30 Oct\n1-0"
+    },
+    {
+      "eventId": 16421108,
+      "esp_xg": 0.7,
+      "opp_xg": 0.23,
+      "gf": 0,
+      "ga": 0,
+      "label": "v Deportivo\n7 Nov\n0-0"
+    },
+    {
+      "eventId": 16421112,
+      "esp_xg": 0.53,
+      "opp_xg": 1.45,
+      "gf": 1,
+      "ga": 0,
+      "label": "at Athletic\n20 Nov\n1-0"
+    },
+    {
+      "eventId": 16421122,
+      "esp_xg": 1.46,
+      "opp_xg": 0.39,
+      "gf": 0,
+      "ga": 0,
+      "label": "v Getafe\n30 Nov\n0-0"
+    },
+    {
+      "eventId": 16462485,
+      "esp_xg": 1.44,
+      "opp_xg": 2.61,
+      "gf": 2,
+      "ga": 2,
+      "label": "at Alavés\n4 Dec\n2-2"
+    },
+    {
+      "eventId": 16462529,
+      "esp_xg": 2.59,
+      "opp_xg": 1.23,
+      "gf": 1,
+      "ga": 1,
+      "label": "v Celta Vigo\n14 Dec\n1-1"
+    },
+    {
+      "eventId": 16462573,
+      "esp_xg": 0.89,
+      "opp_xg": 0.87,
+      "gf": 2,
+      "ga": 0,
+      "label": "at Valencia\n19 Dec\n2-0"
+    }
+  ],
+  "totals": {
+    "xg": 7.83,
+    "xga": 7.66,
+    "gf": 7,
+    "ga": 3,
+    "clean": 5
+  }
+}

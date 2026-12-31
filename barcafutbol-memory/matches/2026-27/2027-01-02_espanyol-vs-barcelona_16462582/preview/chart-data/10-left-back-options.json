@@ -1,0 +1,101 @@
+{
+  "rows": [
+    {
+      "player": "João Cancelo",
+      "minutes": 747,
+      "values": {
+        "tackles": 1.4457831325301205,
+        "interceptions": 0.6024096385542169,
+        "groundDuelsWon": 3.1325301204819276,
+        "dribbledPast": 1.4457831325301205,
+        "keyPasses": 1.927710843373494,
+        "expectedAssists": 0.13325220963855422,
+        "accurateFinalThirdPasses": 17.349397590361445,
+        "possessionLost": 13.493975903614459
+      },
+      "raw": {
+        "tackles": 12,
+        "interceptions": 5,
+        "groundDuelsWon": 26,
+        "dribbledPast": 12,
+        "keyPasses": 16,
+        "expectedAssists": 1.10599334,
+        "accurateFinalThirdPasses": 144,
+        "possessionLost": 112
+      }
+    },
+    {
+      "player": "Xavi Espart",
+      "minutes": 668,
+      "values": {
+        "tackles": 3.502994011976048,
+        "interceptions": 1.347305389221557,
+        "groundDuelsWon": 5.119760479041916,
+        "dribbledPast": 0.5389221556886228,
+        "keyPasses": 0.8083832335329342,
+        "expectedAssists": 0.08862999116766467,
+        "accurateFinalThirdPasses": 10.778443113772456,
+        "possessionLost": 9.970059880239521
+      },
+      "raw": {
+        "tackles": 26,
+        "interceptions": 10,
+        "groundDuelsWon": 38,
+        "dribbledPast": 4,
+        "keyPasses": 6,
+        "expectedAssists": 0.65783149,
+        "accurateFinalThirdPasses": 80,
+        "possessionLost": 74
+      }
+    },
+    {
+      "player": "Alejandro Balde",
+      "minutes": 132,
+      "values": {
+        "tackles": 2.727272727272727,
+        "interceptions": 1.3636363636363635,
+        "groundDuelsWon": 10.227272727272727,
+        "dribbledPast": 0.0,
+        "keyPasses": 2.0454545454545454,
+        "expectedAssists": 0.26743247727272723,
+        "accurateFinalThirdPasses": 16.363636363636363,
+        "possessionLost": 10.909090909090908
+      },
+      "raw": {
+        "tackles": 4,
+        "interceptions": 2,
+        "groundDuelsWon": 15,
+        "dribbledPast": 0,
+        "keyPasses": 3,
+        "expectedAssists": 0.3922343,
+        "accurateFinalThirdPasses": 24,
+        "possessionLost": 16
+      }
+    },
+    {
+      "player": "Gerard Martín",
+      "minutes": 1175,
+      "values": {
+        "tackles": 1.225531914893617,
+        "interceptions": 0.9191489361702128,
+        "groundDuelsWon": 1.9914893617021276,
+        "dribbledPast": 0.3829787234042553,
+        "keyPasses": 0.9957446808510638,
+        "expectedAssists": 0.09640036263829786,
+        "accurateFinalThirdPasses": 12.025531914893618,
+        "possessionLost": 7.659574468085107
+      },
+      "raw": {
+        "tackles": 16,
+        "interceptions": 12,
+        "groundDuelsWon": 26,
+        "dribbledPast": 5,
+        "keyPasses": 13,
+        "expectedAssists": 1.25856029,
+        "accurateFinalThirdPasses": 157,
+        "possessionLost": 100
+      }
+    }
+  ],
+  "source": "raw/team-2814|2817-playerStatistics.json:items[0].playerStatistics[player.name].statistics"
+}
