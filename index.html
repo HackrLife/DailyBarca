@@ -1,41 +1,38 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>dailybarca</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/css/app.css" />
-</head>
-<body data-page="home">
-  <header class="top">
-    <div class="wrap top-inner">
-      <a class="brand" href="/">daily<span>barca</span></a>
-      <div class="edition-chip" id="editionChip">Edition</div>
-      <nav class="nav">
-        <a href="/" data-i18n="today">Today</a>
-        <a href="/archive.html" data-i18n="archive">Archive</a>
-        <div class="langs" id="langs"></div>
-      </nav>
-    </div>
-  </header>
-  <main class="wrap">
-    <section class="hero">
-      <div>
-        <h1 id="heroTitle">Today's brief</h1>
-        <p id="heroDeck"></p>
-      </div>
-      <div class="meta" id="heroMeta"></div>
-    </section>
-    <section class="grid" id="grid"></section>
-  </main>
-  <div class="reader" id="reader" hidden>
-    <button class="reader-backdrop" id="readerClose" aria-label="Close"></button>
-    <article class="reader-panel" id="readerPanel"></article>
-  </div>
-  <footer><div class="wrap" id="footerCopy"></div></footer>
-  <script src="/js/app.js"></script>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="index,follow,max-image-preview:large"><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>dailybarca: Barça news every morning, in five minutes</title>
+<meta name="description" content="dailybarca is a free daily FC Barcelona newsletter by Dev Das. It picks the top Barça stories each morning, links the original reports and adds a short opinion on each.">
+<link rel="canonical" href="https://dailybarca.com/">
+<meta property="og:site_name" content="dailybarca"><meta property="og:locale" content="en_GB"><meta property="og:type" content="website">
+<meta property="og:title" content="dailybarca: Barça news every morning, in five minutes"><meta property="og:description" content="dailybarca is a free daily FC Barcelona newsletter by Dev Das. It picks the top Barça stories each morning, links the original reports and adds a short opinion on each."><meta property="og:url" content="https://dailybarca.com/"><meta property="og:image" content="https://dailybarca.com/share.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@BarcaFutbolLive">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="dailybarca" href="/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://dailybarca.com/#site", "name": "dailybarca", "alternateName": "Daily Barça", "url": "https://dailybarca.com/", "inLanguage": "en", "publisher": {"@id": "https://dailybarca.com/#org"}}, {"@type": "NewsMediaOrganization", "@id": "https://dailybarca.com/#org", "name": "dailybarca", "url": "https://dailybarca.com/", "description": "dailybarca is a free daily FC Barcelona newsletter by Dev Das. It picks the top Barça stories each morning, links the original reports and adds a short opinion on each.", "logo": {"@type": "ImageObject", "url": "https://dailybarca.com/icon-512.png", "width": 512, "height": 512}, "founder": {"@id": "https://dailybarca.com/about#dev"}, "sameAs": ["https://www.barcafutbol.com/", "https://barcafutbol.substack.com/", "https://x.com/BarcaFutbolLive", "https://www.youtube.com/@BarcaFutbolLive", "https://www.instagram.com/barcafutbolsocial/", "https://www.tiktok.com/@barcafutbollive"]}, {"@type": "Person", "@id": "https://dailybarca.com/about#dev", "name": "Dev Das", "url": "https://dailybarca.com/about", "sameAs": ["https://www.barcafutbol.com/about-me/", "https://x.com/BarcaFutbolLive"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||'light'}catch(e){}</script>
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/edition.css"></head><body><div class="stripe"></div>
+<nav><a class="logo" href="/" aria-label="dailybarca home"><b>daily</b><span>barca</span></a><div class="navr"><a href="/" aria-current=page>Home</a><a href="/about">About</a><a href="/today">Today</a><a href="/previous-editions">Previous editions</a></div><div class="ics"><a target="_blank" rel="noopener" href="https://www.barcafutbol.com/" title="BarcaFutbol" aria-label="BarcaFutbol, opens in a new tab"><img src="/assets/barcafutbol-logo.png" width="122" height="106" alt=""></a><a target="_blank" rel="noopener" href="https://barcafutbol.substack.com/" title="Substack" aria-label="Substack, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg></a><a target="_blank" rel="noopener" href="https://x.com/BarcaFutbolLive" title="X" aria-label="X, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a><a target="_blank" rel="noopener" href="https://www.youtube.com/@BarcaFutbolLive" title="YouTube" aria-label="YouTube, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a><a target="_blank" rel="noopener" href="https://open.spotify.com/show/6tmqdQBlKJP5Nl9NDin6Sf" title="Podcast" aria-label="Podcast, opens in a new tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg></a></div><a class="btn" href="#subscribe">Subscribe free</a><button class="mode" type="button" aria-label="Switch to dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></button></nav>
+<header class="hero home"><div><div class="kick">Free · Every morning</div>
+<h1>Every Barça story that matters. <em>Five minutes.</em></h1>
+<p class="lead">The day's news, the quotes worth reading and one sharp take, in a briefing you can finish before your coffee cools.</p>
+<form class="form"><label class="sr" for="e0">Email address</label><input id="e0" type="email" placeholder="you@email.com"><button class="btn">Subscribe</button></form><p class="proof">No spam. One email a day. Unsubscribe in one click.</p></div>
+<div class="schem"><div class="tile t1"><div class="n">50</div><div class="l">news sources read every day</div></div><div class="tile t2"><div class="n">101</div><div class="l">reporters and accounts tracked on X</div></div><div class="tile t3"><div class="n">1</div><div class="l">email, five minutes, every morning</div></div><div class="tile t4"><div class="l"><b>→</b>&nbsp; We read everything so you don't have to.</div></div></div></header>
+<main class="hm"><div class="today"><span class="live"></span>Today's edition</div>
+<!-- today --><div class="feat"><div class="bar1"></div><a class="fi" href="/today" aria-label="Read today's edition"><img src="/img/bf/size/w1200/2026/12/Screenshot-2026-12-31-at-12.39.07---AM.png" alt=""></a><div class="fx"><div class="meta"><b>Thu 31 Dec</b> · Edition #353 · 7 stories</div><h2><a href="/today">Halfway With 51 Points, and De Jong Has to Wait Another Week</a></h2><ul><li>De Jong Is Out of the Derby, and There Is No Reason to Rush Him</li><li>Espanyol Have Lost Their Midfield, and They Are Still Dangerous</li><li>García Is Still Struggling in the Mask, So I'd Start Livaković</li></ul></div><div class="fside"><div><div class="q1">"January will be quiet, but with many matches to play."</div><div class="who1">Rafa Yuste, to SPORT, via Barca Blaugranes</div></div><a class="read" href="/today">Read today's edition →</a></div></div><!-- /today -->
+<div class="today">Previous editions</div><div class="rows">
+<!-- rows --><a class="row" href="/editions/2026-12-30"><div class="im"><img src="/img/fcb/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg?width=640&amp;height=400" alt=""></div><div class="tx"><h3>Yamal trains with the group again, Joan García tries his mask and Gerard Martín misses the derby</h3><p>Yamal is fit again, and I'd still start him on the bench. Joan García's mask needs more than four days.</p></div><div class="dt"><b>Wed</b><strong>30</strong><i>Dec</i></div></a>
+<a class="row" href="/editions/2026-12-29"><div class="im"><img src="/img/bf/size/w600/2026/12/Screenshot-2026-12-11-at-6.39.22---PM.png" alt=""></div><div class="tx"><h3>Back to Work, With a Few More Trophies in the Luggage</h3><p>Lamine won two and Mbappé won the big one. Jorge Mendes says it too: Balde stays.</p></div><div class="dt"><b>Tue</b><strong>29</strong><i>Dec</i></div></a>
+<a class="row" href="/editions/2026-12-28"><div class="im"><img src="/img/bf/size/w600/2026/12/Screenshot-2026-12-10-at-12.21.46---AM.png" alt=""></div><div class="tx"><h3>Flick&#x27;s January Signings Are All in the Treatment Room</h3><p>Flick doesn't want anybody new. De Jong could be back for Osasuna.</p></div><div class="dt"><b>Mon</b><strong>28</strong><i>Dec</i></div></a>
+<a class="row" href="/editions/2026-12-27"><div class="im"><img src="/img/bf/size/w600/2026/12/Screenshot-2026-12-18-at-3.16.56---PM.png" alt=""></div><div class="tx"><h3>Flick Says No, so Balde Is Staying</h3><p>Hansi Flick has stopped Balde from leaving. Joan García's mask weighs eighty grams.</p></div><div class="dt"><b>Sun</b><strong>27</strong><i>Dec</i></div></a><!-- /rows -->
+</div><div class="seeall"><a href="/previous-editions">See all editions →</a></div>
+<section class="cta" id="subscribe"><div><h4>Get tomorrow's edition in your inbox.</h4><p>Join the Culers who start the day with dailybarca.</p></div><form><label class="sr" for="e2">Email address</label><input id="e2" type="email" placeholder="you@email.com"><button class="btn">Subscribe free</button></form></section></main>
+<footer><div class="fg"><div class="fb"><a class="logo" href="/"><b>daily</b><span>barca</span></a><p>Every Barça story that matters, five minutes, every morning.</p></div>
+<div><h4>Read</h4><a href="/about">About dailybarca</a><a href="/today">Today</a><a href="/previous-editions">Previous editions</a><a target="_blank" rel="noopener" href="https://www.barcafutbol.com/">BarcaFutbol</a><a target="_blank" rel="noopener" href="https://barcafutbol.substack.com/">Substack</a></div>
+<div><h4>Watch and listen</h4><a target="_blank" rel="noopener" href="https://www.youtube.com/@BarcaFutbolLive">YouTube</a><a target="_blank" rel="noopener" href="https://open.spotify.com/show/6tmqdQBlKJP5Nl9NDin6Sf">Podcast on Spotify</a><a target="_blank" rel="noopener" href="https://podcasts.apple.com/gb/podcast/fullback/id1717616011">Podcast on Apple</a><a target="_blank" rel="noopener" href="https://x.com/BarcaFutbolLive">X</a><a target="_blank" rel="noopener" href="https://www.instagram.com/barcafutbolsocial/">Instagram</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/@barcafutbollive">TikTok</a></div>
+<div><h4>Apps</h4><p>Coming soon</p></div>
+<div><h4>Data analytics</h4><a target="_blank" rel="noopener" href="https://www.barcafutbol.com/analytics-course/">Free Analytics Course</a><a target="_blank" rel="noopener" href="https://github.com/HackrLife/FootBall-Analytics-Course">Course notebooks on GitHub</a></div></div><div class="fl">Photos: FC Barcelona. Charts: BarcaFutbol</div></footer>
+<div class="toast" role="status"></div>
+<script src="/assets/mock.js"></script>
+</body></html>

@@ -1,0 +1,7 @@
+# Everyone is welcome, including search engines and AI assistants
+# (Googlebot, Bingbot, OAI-SearchBot, GPTBot, Claude-SearchBot, ClaudeBot, PerplexityBot, Applebot).
+User-agent: *
+Allow: /
+
+Sitemap: https://dailybarca.com/sitemap.xml
+Sitemap: https://dailybarca.com/news-sitemap.xml
