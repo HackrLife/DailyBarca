@@ -11,6 +11,7 @@ on:
       - "design/preview/**"
       - "scripts/build_editions.py"
       - "scripts/seo.py"
+      - "scripts/video_gifs.py"
   workflow_dispatch:
 
 concurrency: publish-site
@@ -26,6 +27,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Moving pictures of the videos, for the email
+        continue-on-error: true
+        run: |
+          pip install --quiet pillow
+          python scripts/video_gifs.py
       - name: Build and check
         run: |
           python scripts/build_editions.py
