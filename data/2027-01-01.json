@@ -1,1 +1,107 @@
-PLACEHOLDER
+{
+  "date": "2027-01-01",
+  "number": 354,
+  "label": "1 January 2027",
+  "title": "Squad trains at midday for Espanyol; Laporta sets 2027 wishes",
+  "deck": "Hansi Flick delays the first session of 2027 by an hour so the side can mark New Year. Lamine Yamal continues his return. Ronald Koeman watched the final work of 2026. Derby at Espanyol is Saturday at 21:00.",
+  "stories": [
+    {
+      "kicker": "Squad",
+      "headline": "Flick moves the first session of 2027 to midday before the derby",
+      "summary": "Barcelona train at 12:00 today at the Tito Vilanova pitch. The hour delay is a New Year concession. Flick faces the media at 14:00 then meets Eder Sarabia for the traditional pre-match photo at 15:30 at RCDE Stadium.",
+      "body": "The club confirmed the later start so players could mark the arrival of the new year. The session is the first of 2027 and the last before Saturday's Catalan derby. Kick-off is 21:00 at RCDE Stadium.\n\nAll available first-team players are expected. Lamine Yamal has completed two consecutive group sessions. Frenkie de Jong and Andreas Christensen remain separate and will miss the match. Joan Garc\u00eda continues testing the protective mask after his nasal fracture against Real Sociedad.\n\nFlick's press conference is the first of the year. The photo with Sarabia is the traditional one before the derby.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026"},
+        {"label": "AS", "url": "https://as.com/futbol/visita-sorpresa-de-koeman-f202612-n/"}
+      ],
+      "tweets": [
+        {"id": "2138618045665059042", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "Today, at our final training session of the year, we had a special visit from Ronald Koeman."}
+      ]
+    },
+    {
+      "kicker": "Club",
+      "headline": "Laporta lists three wishes for 2027 in his annual Sport interview",
+      "summary": "The president wants the side to keep playing the football that captures fans, success for the women's team, and continued progress on Spotify Camp Nou. He also hopes for health so he can celebrate more titles.",
+      "body": "Joan Laporta gave his traditional end-of-year interview to SPORT. He asked the new year that Bar\u00e7a continue the style that makes supporters proud and that has produced the eight-point lead. He named another Liga title and the Champions League as the clear targets.\n\nHe wished the same sporting success for the Femen\u00ed, who won every trophy in 2026. On the stadium he said he hopes Camp Nou keeps growing with the pride of the membership so it becomes the best stadium in the world and a legacy for future generations. The roof work is due to begin after the side move back to Montju\u00efc at the end of the season.\n\nHis third wish was personal: health and energy for himself and those around him so he can still celebrate the titles he expects in 2027.",
+      "sources": [
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/tres-deseos-joan-laporta-2027-137877287"},
+        {"label": "Goal", "url": "https://www.goal.com/en-za/news/laporta-sets-out-three-fiery-wishes-for-barcelona-in-2027/blt14ec4af627507c14"}
+      ],
+      "tweets": [
+        {"id": "2138726899744419844", "handle": "BarcaUniversal", "name": "Bar\u00e7a Universal", "text": "Joan Laporta: \"My wish for 2027 is to continue playing football that captivates our fans and makes us proud to be Barcelona supporters. I want to win La Liga again, and the Champions League too.\""}
+      ]
+    },
+    {
+      "kicker": "Squad",
+      "headline": "Koeman watches the final session of 2026 and greets Flick, Pedri and Gavi",
+      "summary": "Ronald Koeman visited the Ciutat Esportiva on 31 December. He watched the work and spent time with Hansi Flick and players he gave debuts to, including Pedri, Gavi and Balde.",
+      "body": "The club posted photographs of the visit. Koeman, the Wembley 92 hero and former first-team coach, stood with the squad at the Tito Vilanova pitch. Mundo Deportivo and the official site both noted he greeted Flick and several of the players who broke through under him.\n\nThe session included all available first-team players plus \u00c1lex Campos, Ebrima Tunkara and Jordi Pesquer from the Atl\u00e8tic. Yamal completed another full group session. Garc\u00eda trained in the mask.\n\nThe visit closed 2026. The next competitive match is Saturday.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026"},
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268641/ultima-sesion-ano-visita-koeman-tres-filial.html"}
+      ],
+      "tweets": [
+        {"id": "2138619097093201991", "handle": "FCBarcelona_es", "name": "FC Barcelona", "text": "El \u00faltimo entrenamiento del a\u00f1o ha contado con la visita especial de Ronald Koeman."}
+      ]
+    },
+    {
+      "kicker": "Squad",
+      "headline": "Yamal available for the derby; De Jong and Christensen will miss it",
+      "summary": "Lamine Yamal has trained with the group for consecutive days and is expected in the squad. Frenkie de Jong and Andreas Christensen stay out. Joan Garc\u00eda is still testing the mask.",
+      "body": "SPORT and Mundo Deportivo both reported De Jong and Christensen unavailable for Saturday. The Dutchman's soleus issue keeps him aimed at Osasuna on 10 January. Christensen continues muscular work away from the group.\n\nYamal has not played since leaving the Atl\u00e9tico match on 2 December with a mild right biceps femoris problem. Flick has managed his return carefully. No official start confirmation has been given.\n\nGarc\u00eda fractured his nose against Real Sociedad on 19 December. He has trained in the custom transparent mask. Dominik Livakovi\u0107 remains the alternative if he is not cleared.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268312/jong-christensen-no-llegan-derbi.html"},
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/lamine-repite-sesion-ausencias-destacadas-137932172"}
+      ],
+      "tweets": [
+        {"id": "2138334314320585097", "handle": "FCBarcelona", "name": "FC Barcelona", "text": "Let the show begin. He's back."}
+      ]
+    },
+    {
+      "kicker": "Fixture",
+      "headline": "Bar\u00e7a open 2027 with up to nine matches, five of them away",
+      "summary": "The side face eight confirmed fixtures in January across Liga, Copa and Champions League. Only three are at Spotify Camp Nou. The derby at Espanyol on 2 January is the first.",
+      "body": "Mundo Deportivo outlined the calendar. After Espanyol on Saturday the side travel to Sporting de Gij\u00f3n in the Copa last 16 on 7 January and to Osasuna on 10 January. A quarter-final could add another away game mid-month.\n\nHome dates are Elche around 17 January, Como in the Champions League on 27 January and Valencia on 30 January. Sporting CP away in Europe falls on 20 January and Alav\u00e9s the following weekend.\n\nThe Spanish Super Cup has moved to February in Istanbul. Bar\u00e7a meet Atl\u00e9tico on 2 February.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261227/1004267000/barca-afronta-enero-hasta-nueve-partidos-solo-tres-casa.html"},
+        {"label": "OneFootball", "url": "https://onefootball.com/en/news/barcelona-face-a-frantic-january-2027-up-to-nine-matches-await-44033154"}
+      ],
+      "tweets": [
+        {"id": "2138696695680582130", "handle": "FCBarcelona_es", "name": "FC Barcelona", "text": "La cuenta atr\u00e1s para el derbi."}
+      ]
+    },
+    {
+      "kicker": "Derby",
+      "headline": "Espanyol-Bar\u00e7a declared high risk; kick-off Saturday 21:00",
+      "summary": "The Permanent Commission on Violence declared the derby high risk. Extra security measures will apply at RCDE Stadium. Bar\u00e7a have not lost a league derby to Espanyol in their last 30 meetings.",
+      "body": "The declaration was made in December. It requires additional controls on ticket sales, separation of supporters and access. Police deployments will be reinforced.\n\nKick-off is 21:00 on 2 January. Gerard Mart\u00edn is suspended after his red card against Real Sociedad. Balde, Cancelo and Espart are the left-side options. Espanyol are unbeaten in their last seven under Eder Sarabia.\n\nBar\u00e7a lead the table by eight points on 51. They have won 12 consecutive matches.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/rcd-espanyol/20261209/1004261017/declarado-alto-riesgo-derbi-espanyol-barca.html"},
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Transfers",
+      "headline": "Window opens tomorrow with January expected to stay quiet",
+      "summary": "Rafa Yuste said the market will be calm. Flick has blocked any Balde exit. Deco has previously stated the club must sell before it can buy.",
+      "body": "Vice-president Rafa Yuste told reporters at the Gala de les Estrelles that January will be quiet despite the heavy fixture list. He said the club is happy with Alejandro Balde after Jorge Mendes confirmed the left-back is staying.\n\nEarlier reports indicated Deco would only consider signings after permanent sales. No major winter arrivals are planned. The returns of injured players are being treated as the internal reinforcements.\n\nThe window opens on 2 January.",
+      "sources": [
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268200/yuste-explica-detalles-mercado-invierno-desvela-gran-objetivo-2027.html"},
+        {"label": "SPORT", "url": "https://www.sport.es/es/noticias/barca/yuste-enero-sera-tranquilo-137920000"}
+      ],
+      "tweets": []
+    },
+    {
+      "kicker": "Squad",
+      "headline": "Five Atl\u00e8tic players continue with the first team",
+      "summary": "\u00c1lex Campos, Ebrima Tunkara, Jordi Pesquer, Jesse Bisiwu and Orian Goren have trained with the group. Flick is monitoring options for the congested calendar.",
+      "body": "The club noted the young players in the final sessions of 2026 and the open training. They remain available as the side face up to nine matches in January.\n\nNo official call-up list for the derby has been published yet. The final session today will give Flick the last look before naming the squad.\n\nThe first competitive game of the year is Saturday.",
+      "sources": [
+        {"label": "FC Barcelona", "url": "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026"},
+        {"label": "Mundo Deportivo", "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268641/ultima-sesion-ano-visita-koeman-tres-filial.html"}
+      ],
+      "tweets": []
+    }
+  ]
+}
