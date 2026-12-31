@@ -146,7 +146,7 @@ Cost target: GitHub + Vercel hobby. No paid X API.
 
 ## Email (later)
 
-Free subscribe on the site. Mailercloud sends a short digest (about 15 stories). Plan is to add those addresses as free members on barcafutbol.com (Ghost) as well. Do not build the send until the edition copy is stable.
+Free subscribe on the site. INBOX sends a short digest (about 15 stories). Plan is to add those addresses as free members on barcafutbol.com (Ghost) as well. Do not build the send until the edition copy is stable.
 
 ## Agents
 
