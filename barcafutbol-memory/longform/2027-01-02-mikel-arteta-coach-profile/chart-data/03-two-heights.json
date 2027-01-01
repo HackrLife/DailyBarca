@@ -1,0 +1,188 @@
+{
+  "At Anfield, holding a lead": [
+    {
+      "id": 966547,
+      "name": "Noni Madueke",
+      "shirt": "20",
+      "x": 49.908196721311,
+      "y": 23.183606557377,
+      "gk": false
+    },
+    {
+      "id": 1031259,
+      "name": "Christos Tzolis",
+      "shirt": "17",
+      "x": 64.834426229508,
+      "y": 78.286885245902,
+      "gk": false
+    },
+    {
+      "id": 866469,
+      "name": "Bruno Guimarães",
+      "shirt": "39",
+      "x": 43.425,
+      "y": 46.133333333333,
+      "gk": false
+    },
+    {
+      "id": 836705,
+      "name": "Kai Havertz",
+      "shirt": "29",
+      "x": 53.691489361702,
+      "y": 52.014893617021,
+      "gk": false
+    },
+    {
+      "id": 547410,
+      "name": "Martin Ødegaard",
+      "shirt": "8",
+      "x": 52.573770491803,
+      "y": 51.555737704918,
+      "gk": false
+    },
+    {
+      "id": 869792,
+      "name": "Gabriel Magalhães",
+      "shirt": "6",
+      "x": 30.106666666667,
+      "y": 68.22,
+      "gk": false
+    },
+    {
+      "id": 581310,
+      "name": "David Raya",
+      "shirt": "1",
+      "x": 11.951898734177,
+      "y": 49.886075949367,
+      "gk": true
+    },
+    {
+      "id": 827679,
+      "name": "Ezri Konsa",
+      "shirt": "15",
+      "x": 23.416393442623,
+      "y": 38.032786885246,
+      "gk": false
+    },
+    {
+      "id": 856714,
+      "name": "Declan Rice",
+      "shirt": "41",
+      "x": 45.518055555556,
+      "y": 39.376388888889,
+      "gk": false
+    },
+    {
+      "id": 957602,
+      "name": "Riccardo Calafiori",
+      "shirt": "33",
+      "x": 44.208333333333,
+      "y": 78.313888888889,
+      "gk": false
+    },
+    {
+      "id": 958959,
+      "name": "Jurriën Timber",
+      "shirt": "12",
+      "x": 44.236486486486,
+      "y": 21.783783783784,
+      "gk": false
+    },
+    {
+      "mean_x": 45.1918818288989
+    }
+  ],
+  "Real Madrid at home, pressing": [
+    {
+      "id": 1002837,
+      "name": "Piero Hincapié",
+      "shirt": "5",
+      "x": 59.702702702703,
+      "y": 80.624324324324,
+      "gk": false
+    },
+    {
+      "id": 804508,
+      "name": "Viktor Gyökeres",
+      "shirt": "14",
+      "x": 74.8,
+      "y": 54.047368421053,
+      "gk": false
+    },
+    {
+      "id": 966547,
+      "name": "Noni Madueke",
+      "shirt": "20",
+      "x": 68.867272727273,
+      "y": 20.421818181818,
+      "gk": false
+    },
+    {
+      "id": 1423711,
+      "name": "Myles Lewis-Skelly",
+      "shirt": "49",
+      "x": 56.290625,
+      "y": 57.434375,
+      "gk": false
+    },
+    {
+      "id": 547410,
+      "name": "Martin Ødegaard",
+      "shirt": "8",
+      "x": 65.646153846154,
+      "y": 42.953846153846,
+      "gk": false
+    },
+    {
+      "id": 958959,
+      "name": "Jurriën Timber",
+      "shirt": "12",
+      "x": 59.463888888889,
+      "y": 16.009722222222,
+      "gk": false
+    },
+    {
+      "id": 581310,
+      "name": "David Raya",
+      "shirt": "1",
+      "x": 11.869230769231,
+      "y": 52.711538461538,
+      "gk": true
+    },
+    {
+      "id": 856714,
+      "name": "Declan Rice",
+      "shirt": "41",
+      "x": 57.320192307692,
+      "y": 53.432692307692,
+      "gk": false
+    },
+    {
+      "id": 827679,
+      "name": "Ezri Konsa",
+      "shirt": "15",
+      "x": 30.151428571429,
+      "y": 39.022857142857,
+      "gk": false
+    },
+    {
+      "id": 1031259,
+      "name": "Christos Tzolis",
+      "shirt": "17",
+      "x": 77.620547945205,
+      "y": 74.801369863014,
+      "gk": false
+    },
+    {
+      "id": 869792,
+      "name": "Gabriel Magalhães",
+      "shirt": "6",
+      "x": 51.481395348837,
+      "y": 67.98023255814,
+      "gk": false
+    },
+    {
+      "mean_x": 60.134420733818196
+    }
+  ]
+}

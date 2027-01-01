@@ -184,3 +184,10 @@
 - **Rest defence in 2026/27:** no reliable dedicated analysis. FootballPress.net has one but gives numbers with no source, so it was left out.
 - **Football Manager pages** came up often for "Arteta tactics" and were left out.
 - **All numbers** must come from Sofascore: league and Champions League record, goals for and against, set-piece goals, clean sheets, possession, player minutes.
+
+## 14. Addendum, 2 Jan 2027 (Sydney): pages opened with apify--web-fetch
+- Luis Enrique, item 90: now FETCHED. "Off the ball, they're the best team in the world, no doubt about it." Said on Wed 20 May 2026 (beIN, 21 May 2026).
+- Items 28, 44, 97, 98 (ESPN, 29 Dec), 65, 66, 47 (arsenal.com, 9 Dec) and 75 (ANI, 28 Nov) re-opened; wording confirmed.
+- Item 53 now FETCHED. Flick, 27 Jan 2026: "I agree. It's the same in every team. So any given day, you have eleven players who can start and five more who can finish." https://www.football-espana.net/2026/01/27/flick-arteta-barcelona-arsenal
+- Arteta on Rice, pre-Ipswich transcript, 1 Jan 2027: "There are two kind of players - the thermometer, okay, 38 degrees, or somebody that has the ability to change the temperature in the room you know it's a thermostat, and he's a thermostat." Saka "very close" to a return. https://www.arsenal.com/news/every-word-of-mikel-artetas-pre-ipswich-town-presser-aNEk17z1geMp
+- Brentford 1-1 Arsenal (2 Dec): Arteta served a touchline ban and watched from the directors' box; Stuivenberg, his assistant since December 2019, led the side. https://www.arsenal.com/news/report-brentford-1-1-arsenal-a3KXX6b5woiR (snippet)

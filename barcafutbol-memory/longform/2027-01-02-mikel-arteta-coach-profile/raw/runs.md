@@ -88,3 +88,12 @@ Each file is one complete `get-dataset-items` reply, unedited. "harness file (cp
 | cb7xTEGDEdVSr9Tc8 | etdeujwnsE3CfMYbp | id,name,seasonHeatmap; offset 3, limit 3 | over the 262144-byte limit, refused |
 | cb7xTEGDEdVSr9Tc8 | etdeujwnsE3CfMYbp | id,name,seasonRatings; offset 0, limit 20 | over the 262144-byte limit, refused |
 | ChCE9pixwBGdDuKoe | bx5gRiaCDAQ6m3hmm | id,name,seasonTopPlayers.topPlayers; offset 0, limit 20 | returned no seasonTopPlayers fields |
+
+## 2 Jan 2027 (Sydney) re-pull, files r0201-*
+| Run | Dataset | Input | Files |
+|---|---|---|---|
+| Jka1Rs8PeelXEurbA | VL3BCBmHHUKtH0mfh | teams 2817, 42: matches, standings, seasonStatistics, squad | r0201-matchlists, r0201-standings-fcb-ars, r0201-arsenal-seasonstats, r0201-fcb-seasonstats |
+| qCwBFqAUUmZ1XN0HJ | vqdOe3011vD11w6ST | 8 sampled matches: details, statistics, incidents, shotmap, averagePositions, managers | r0201-match-stats-1/2, r0201-match-shots-1/2, r0201-match-avgpos |
+| b9XSKSkl2cQjVUVh0 | DVvPtvnQvmLGb4FBt | teams 42, 2817, season 96518 | r0201-ucl-seasonstats-ars-fcb |
+| qIAKHknlhI4C4imuA | bSBl6i0p0f7jYSeGA | team 42 playerStatistics | r0201-arsenal-playerStatistics |
+Changes since 30 Dec: Fulham v Arsenal xG 1.14 v 3.04 (was 1.17 v 2.88); league totals moved slightly. The other seven matches are unchanged.
