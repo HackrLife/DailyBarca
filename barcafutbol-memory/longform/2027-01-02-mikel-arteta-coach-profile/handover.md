@@ -1,0 +1,15 @@
+# Handover: Mikel Arteta coach profile (Sat 2 Jan 2027 Sydney)
+- Ghost draft: https://www.barcafutbol.com/ghost/#/editor/post/6b383cef83730a00017daa06 (slug mikel-arteta-coach-profile, primary tag Tactics, dated 2 Jan 12:00 Sydney). Feature image empty: Dev adds a public photo.
+- 2,720 body words, 14 charts. Argument: Arsenal allow more chances than last season (1.08 xG a match, was 0.74) and no extra goals have come yet, but the change is right and is made from the top.
+- All figures stop at 30 Dec (table 1 Jan), before Arsenal v Ipswich (2 Jan 15:00 UTC).
+- Matches:
+  - Arsenal 4-1 Bournemouth: https://www.sofascore.com/football/match/bournemouth-arsenal/Rkb#id:16363709
+  - Arsenal 3-0 LOSC Lille: https://www.sofascore.com/football/match/lille-arsenal/RsTH#id:16938807
+  - Brighton & Hove Albion 3-0 Arsenal: https://www.sofascore.com/football/match/arsenal-brighton-and-hove-albion/FsR#id:16363650
+  - Arsenal 2-4 Real Madrid: https://www.sofascore.com/football/match/real-madrid-arsenal/RsEgb#id:16938805
+  - FC Bayern München 2-2 Arsenal: https://www.sofascore.com/football/match/fc-bayern-munchen-arsenal/Rsxdb#id:16938859
+  - Arsenal 2-2 Manchester City: https://www.sofascore.com/football/match/arsenal-manchester-city/rsR#id:16363664
+  - Liverpool FC 0-1 Arsenal: https://www.sofascore.com/football/match/liverpool-fc-arsenal/HQfh#id:16363907
+  - Fulham 1-2 Arsenal: https://www.sofascore.com/football/match/fulham-arsenal/RsT#id:16363749
+- Checks: Checker A 3 passes (994 chart values each time, no wrong number; 6 wording errors fixed), Checker B 3 passes (own re-pull yw7JT3Wse0uqQSEOU and jAP0Jml40t7XAiUMy matched; 9 then 8 must-fix items, all closed). Both 0 open. After that one sentence was reworded so the Ipswich line does not go stale. Gemini in 4 parts, numbers, quotes and links identical.
+- Gaps: no season set-piece total for Arsenal (headers used as a clue); no season pressing figure; eight matches studied in detail, chosen as extremes. The June 2030 contract has no link in the text.
