@@ -83,7 +83,7 @@ Yet the player who has done most for the run is 25 and wears gloves.
 
 ## Which Barça Turns Up After The Break?
 
-Start with the good news: Lamine Yamal is back. He trained with the group on 29 December after a hamstring injury and [is expected to be available](https://www.barcablaugranes.com/barcelona-team-news/142080/lamine-yamal-joan-garcia-open-training).
+Start with the good news: Lamine Yamal is back. He trained with the group on 29 December after a hamstring injury, and on Friday Flick [confirmed](https://penyes.fcbarcelona.com/en/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby) that he is available.
 
 ![Per-90 matrix for six Barça attackers: Raphinha leads goals and expected goals; Lamine Yamal leads shots, key passes, expected assists and dribbles](charts/09-barca-attack.png)
 *Six Barça attackers, LaLiga 26/27, per 90 unless marked. Minutes in brackets.*
@@ -92,9 +92,9 @@ Barça kept winning without him, with Raphinha standing as LaLiga's top scorer o
 
 The real doubts lie at the back. Gerard Martín is banned after his red card against Real Sociedad. Meanwhile, Frenkie de Jong, Andreas Christensen and Roony Bardghji [are out](https://www.futbolfantasy.com/laliga/noticias/158672-posibles-alineaciones-y-previa-fantasy-del-espanyol-barcelona), and Hamza Abdelkarim is not expected to make it.
 
-Then there is Joan García and his broken nose. "I'm optimistic that he'll be able to play," Flick [said](https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team) on the night it happened. According to [AS](https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n/), he completed Thursday's entire session in a mask despite some trouble breathing; he wants to be there no matter what, though the doctors remain warier than the coach, with the decision coming after Friday's training. Should he miss out, Dominik Livaković plays. Lozano, for one, wants García out there: "For me, the first-choice players should always play against us, because it always gives you extra merit. Then they can't make excuses or whatever."
+Then there is Joan García and his broken nose. "I'm optimistic that he'll be able to play," Flick [said](https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team) on the night it happened, and on Friday he cleared him to play, along with Eric García. According to [AS](https://as.com/futbol/joan-garcia-apuesta-fuerte-f202612-n/), he completed Thursday's entire session in a mask despite some trouble breathing. Dominik Livaković is the alternative if anything changes. Lozano, for one, wants García out there: "For me, the first-choice players should always play against us, because it always gives you extra merit. Then they can't make excuses or whatever."
 
-Left-back is the other open place, and three men have a case.
+Left-back is the open place, and three men have a case.
 
 ![Per-90 figures for the left-back options: Xavi Espart leads the regulars for tackles, João Cancelo for key passes and final-third passes but is dribbled past most; Alejandro Balde has only 132 minutes](charts/10-left-back-options.png)
 *Barça's left-back options and the man they replace, LaLiga 26/27, per 90. Minutes in brackets.*
@@ -127,9 +127,9 @@ If Espanyol go long to escape the press, we should cope comfortably: Pau Cubars�
 ## How Might They Line Up?
 
 ![Predicted line-ups, not confirmed: Barça 4-3-3 with Joan García, Koundé, Cubarsí, Eric García, Cancelo, Rodri, Pedri, Fermín, Lamine Yamal, Raphinha and Gordon; Espanyol 5-3-2 with Fortuño, El Hilali, Riedel, Drkušić, Hartman, Santiago, Bauzà, Lozano, Javi Hernández, Roberto Fernández and Zaragoza](charts/14-predicted-xis.png)
-*Predicted, not confirmed. Barça's goalkeeper and left-back are still open.*
+*Predicted, not confirmed. Barça's left-back is still open.*
 
-The most likely elevens according to [FútbolFantasy](https://www.futbolfantasy.com/laliga/noticias/158672-posibles-alineaciones-y-previa-fantasy-del-espanyol-barcelona) place Cancelo narrowly ahead at left-back and Fermín ahead of Olmo. Neither coach had held his pre-derby press conference when this was written, and the referee had not yet been named.
+The most likely elevens according to [FútbolFantasy](https://www.futbolfantasy.com/laliga/noticias/158672-posibles-alineaciones-y-previa-fantasy-del-espanyol-barcelona) place Cancelo narrowly ahead at left-back and Fermín ahead of Olmo. The referee is [Javier Alberola Rojas](https://www.sport.es/es/noticias/barca/alberola-rojas-arbitro-prestigio-espanyol-137972788), who also had Barça's 2-1 win at Atlético earlier this season.
 
 ## What Must Barça Do To Win?
 

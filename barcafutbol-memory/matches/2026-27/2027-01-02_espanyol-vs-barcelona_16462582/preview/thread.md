@@ -48,7 +48,7 @@ Barça team news:
 
 → Gerard Martín suspended
 → De Jong, Christensen and Bardghji out
-→ Joan García (broken nose) trained in a mask on Thursday; AS report the decision comes after Friday's session
+→ Joan García (broken nose), Lamine Yamal and Eric García available, Flick confirmed on Friday
 → Left-back open between Cancelo, Espart and Balde
 
 Predicted line-ups via FútbolFantasy, not confirmed.

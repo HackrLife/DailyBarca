@@ -168,5 +168,5 @@ if run("14"):
     assert b == set(BX) and e == set(EX), (b ^ set(BX), e ^ set(EX)); png, dj = P("14", "predicted-xis")
     for path, sz in ((png, None), (OUTX + "/x-14-predicted-xis.png", X169)):
         pc.predicted_xis([(n,) + c for n, c in BX.items()], [(n,) + c for n, c in EX.items()], path, "PREDICTED LINE-UPS", "Not confirmed · Barça 4-3-3, Espanyol 5-3-2", "Espanyol v FC Barcelona · LaLiga 26/27 · round 18 · 2 Jan 2027", size=sz, home_label="Barça  →", away_label="←  Espanyol",
-            note="Predicted, not official. Left-back and goalkeeper are open for Barça; exact positions are approximate.", data=dict(barca=sorted(b), espanyol=sorted(e), confirmed=False) if not sz else None, data_path=dj if not sz else None)
+            note="Predicted, not official. Left-back is open for Barça; exact positions are approximate.", data=dict(barca=sorted(b), espanyol=sorted(e), confirmed=False) if not sz else None, data_path=dj if not sz else None)
 print("done")
