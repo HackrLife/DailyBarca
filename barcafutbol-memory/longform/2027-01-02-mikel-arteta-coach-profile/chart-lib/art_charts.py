@@ -12,7 +12,7 @@ D=json.load(open(os.path.join(ROOT,'derived.json')))
 A='#4a7fb5';AT='#7fb2e5';B='#a50044';BT='#e0457b';G='#6b7787';GO='#e8b000'
 c=lambda n:os.path.join(ROOT,'charts',n+'.png')
 j=lambda n:os.path.join(ROOT,'chart-data',n+'.json')
-PL='Arsenal · Premier League 26/27 · 18 matches, to 30 Dec 2026'
+PL='Arsenal · Premier League 2026/27 · 18 matches, to 30 Dec 2026'
 def note(f,t,y=.045): f.text(.5,y,t,ha='center',fontsize=8.8,color=DIM)
 SH={'Manchester City':'Man City','Coventry City':'Coventry','SSC Napoli':'Napoli','Ipswich Town':'Ipswich','Brighton & Hove Albion':'Brighton','Leeds United':'Leeds','LOSC Lille':'Lille','Nottingham Forest':'Forest','FC Bayern München':'Bayern','Fleetwood Town':'Fleetwood','Liverpool FC':'Liverpool','SK Slavia Praha':'Slavia Prague','Hull City':'Hull','Newcastle United':'Newcastle','Borussia Dortmund':'Dortmund','Tottenham Hotspur':'Tottenham','Manchester United':'Man United'}
 def c01():
@@ -23,7 +23,7 @@ def c01():
         if m['gf']: ax.text(i,m['gf']+.1,str(m['gf']),ha='center',va='bottom',fontsize=10,fontweight='bold',color=AT)
         if m['ga']: ax.text(i,-m['ga']-.1,str(m['ga']),ha='center',va='top',fontsize=10,fontweight='bold',color='#b8c0ca')
         else: ax.scatter([i],[-.35],s=75,color=GO,zorder=4)
-        ax.text(i,-5.05,f"{SH.get(m['opponent'],m['opponent'])} ({m['venue']})",rotation=90,ha='center',va='top',fontsize=8.8,color=TEXT if m['competition']=='Premier League' else AT)
+        ax.text(i,-5.05,f"{SH.get(m['opponent'],m['opponent'])} ({'N' if 'Shield' in m['competition'] else m['venue']})",rotation=90,ha='center',va='top',fontsize=8.8,color=TEXT if m['competition']=='Premier League' else AT)
     ax.axhline(0,color='#9aa5b1',lw=1);ax.axvline(16.5,color=GO,ls='--',lw=1.2,ymin=.02,ymax=.93)
     ax.text(16.3,4.75,'To 7 November: 10 clean sheets in 17',ha='right',fontsize=11,fontweight='bold',color=GO);ax.text(16.7,4.75,'Since 21 November: 0 in 10',ha='left',fontsize=11,fontweight='bold',color=GO)
     ax.set_xlim(-.7,26.7);ax.set_ylim(-4.8,5.3);ax.set_xticks([]);ax.set_yticks([])
@@ -34,7 +34,7 @@ def c02():
     ax=f.add_axes([.06,.17,.91,t-.23]);style_ax(ax,'y');x=range(8)
     ax.plot(x,[s['gfpm'] for s in S],'o-',color=A,lw=2.6,ms=9);ax.plot(x,[s['gapm'] for s in S],'o-',color=G,lw=2.6,ms=9)
     for i,s in enumerate(S):
-        ax.text(i,s['gfpm']+.09,hu('{:.2f}',s['gfpm']),ha='center',fontsize=11,fontweight='bold',color=AT);ax.text(i,s['gapm']-.17,hu('{:.2f}',s['gapm']),ha='center',fontsize=11,fontweight='bold',color='#b8c0ca')
+        ax.text(i-(.12 if i==2 else 0),s['gfpm']+.09,hu('{:.2f}',s['gfpm']),ha='center',fontsize=11,fontweight='bold',color=AT);ax.text(i,s['gapm']-.17,hu('{:.2f}',s['gapm']),ha='center',fontsize=11,fontweight='bold',color='#b8c0ca')
         p={1:'1st',2:'2nd',5:'5th',8:'8th'}[s['pos']];ax.text(i,2.86,p,ha='center',fontsize=13,fontweight='bold',color=GO if s['pos']==1 else TEXT)
     ax.set_xticks(list(x));ax.set_xticklabels([s['season'] for s in S],fontsize=10.5,color=TEXT);ax.set_xlim(-.5,7.5);ax.set_ylim(.3,3.1);ax.set_yticks([.5,1,1.5,2,2.5])
     l=f.add_axes([.1,.075,.8,.03]);l.axis('off');legend(l,[('Scored per match',A),('Conceded per match',G)],loc='center',ncol=2)
@@ -50,11 +50,13 @@ def c03():
                 if abs(X-qx)<5 and abs(Y-qy)<4: X=qx+(5.2 if X>=qx else -5.2)
             pl_.append((X,Y));ax.scatter([X],[Y],s=430,color=A,edgecolor='white',lw=1.3,zorder=8);ax.text(X,Y,p['shirt'],ha='center',va='center',fontsize=8.5,fontweight='bold',color=TEXT,zorder=9);it.append((X,Y,p['name'].split()[-1].replace('Magalhães','Gabriel')))
         h=m['mean_x']*L/100;ax.plot([0,W],[h,h],color=GO,lw=1.6,ls='--',zorder=3)
+        if k==1:
+            q=next(i for i in it if i[2]=='Lewis-Skelly');it.remove(q);ax.text(q[0]+1.2,q[1]+3.9,'Lewis-Skelly',ha='right',va='center',fontsize=8.8,fontweight='bold',color=TEXT,zorder=12,bbox=dict(boxstyle='round,pad=.12',fc=BG_A,ec='none'))
         place_labels(ax,it,fontsize=8.8,avoid_pts=[(a,b) for a,b,_ in it],r_px=f.dpi*.14,bg=BG_A)
         ax.text(W/2,L+5,ti,ha='center',fontsize=12.5,fontweight='bold',color=AT);ax.set_ylim(-4,L+10);out[ti]=m['xi']+[{'mean_x':m['mean_x']}]
-    note(f,'Gold line: average height of the ten outfield starters. Positions come from actions on the ball; overlapping markers are nudged sideways. Against Madrid, Konsa and Lewis-Skelly played the first half only');footer(f);save(f,c('03-two-heights'),out,j('03-two-heights'))
+    note(f,'Gold line: average height of the ten outfield starters. Positions come from actions on the ball; overlapping markers are nudged sideways',.055);note(f,'Against Madrid, Konsa and Lewis-Skelly played the first half only',.035);footer(f);save(f,c('03-two-heights'),out,j('03-two-heights'))
 def c04():
-    f=new_fig(13,9.4);t=header(f,'THE LEFT-BACK PLAYS HIGHER THAN THE MIDFIELDER','Where Calafiori and Rice are on the ball',sub='Premier League 2026/27 · to 30 Dec 2026')
+    f=new_fig(13,9.4);t=header(f,'MORE OF CALAFIORI\'S WORK IS IN THE FINAL THIRD','Where Calafiori and Rice are on the ball',sub='Premier League 2026/27 · to 30 Dec 2026')
     for k,n in enumerate(('Calafiori','Rice')):
         h=D['heat'][n];x0=.03+.5*k;ax=f.add_axes([x0,.1,.3,t-.16]);ax.set_facecolor(BG_A);gx,gy=np.mgrid[0:W:120j,0:L:186j];z=0
         for p in h['pts']: z=z+p['count']*np.exp(-((gx-(100-p['y'])*W/100)**2+(gy-p['x']*L/100)**2)/50)
@@ -74,21 +76,21 @@ def c05():
     ax.set_xlim(.4,20.6);ax.set_ylim(.3,n+.7);ax.set_yticks([]);ax.set_xticks([1,5,10,15,20]);ax.set_xlabel('Rank among 20 clubs (1 = most)',fontsize=10,color=DIM)
     note(f,'Season totals; Leeds and Everton have played 19 matches, the rest 18. Blue: top six. Few tackles and interceptions also follow from having the ball',.035);footer(f);save(f,c('05-league-ranks'),out,j('05-league-ranks'))
 def c06():
-    P=D['players'];f=new_fig(11.5,9);t=header(f,'WHO MAKES THE CHANCES','Key passes and expected assists per 90 minutes',sub='Arsenal outfield players with 450+ minutes · Premier League 26/27, to 30 Dec 2026');ax=f.add_axes([.09,.12,.87,t-.17]);style_ax(ax,'both');ax.spines['left'].set_visible(True);ax.spines['left'].set_color(BORDER);top={'Ødegaard','Madueke','Rice','White','Tzolis'};it=[]
+    P=D['players'];f=new_fig(11.5,9);t=header(f,'WHO MAKES THE CHANCES','Key passes and expected assists per 90 minutes',sub='Arsenal outfield players with 450+ minutes · Premier League 2026/27, to 30 Dec 2026');ax=f.add_axes([.09,.12,.87,t-.17]);style_ax(ax,'both');ax.spines['left'].set_visible(True);ax.spines['left'].set_color(BORDER);top={'Ødegaard','Madueke','Rice','White','Tzolis','Saka'};it=[]
     for p in P:
         n=p['name'].split()[-1];n='Gabriel' if n=='Magalhães' else n;on=n in top;ax.scatter([p['kp90']],[p['xa90']],s=190 if on else 80,color=A if on else G,edgecolor='white' if on else 'none',zorder=5);it.append((p['kp90'],p['xa90'],n,TEXT if on else DIM))
     ax.set_xlim(-.05,2.75);ax.set_ylim(-.015,.31)
-    for n_,dx,dy,ha in(('Guimarães',.05,0,'left'),('Hincapié',-.01,-.008,'center')):
+    for n_,dx,dy,ha in(('Guimarães',.05,0,'left'),('Hincapié',.05,-.007,'left'),('Timber',-.05,0,'right')):
         q=next(i for i in it if i[2]==n_);it.remove(q);ax.text(q[0]+dx,q[1]+dy,n_,ha=ha,va='center' if dy==0 else 'top',fontsize=9.5,fontweight='bold',color=DIM)
     place_labels(ax,it,fontsize=9.5,avoid_pts=[(a,b) for a,b,*_ in it],r_px=f.dpi*.07,offsets=[(0,.008),(0,-.008),(.05,0),(-.05,0),(.05,.01),(-.05,.01),(.05,-.01),(-.05,-.01)])
-    ax.set_xlabel('Key passes per 90',fontsize=11,color=DIM);ax.set_ylabel('Expected assists per 90',fontsize=11,color=DIM);footer(f);save(f,c('06-creators'),P,j('06-creators'))
+    ax.set_xlabel('Key passes per 90',fontsize=11,color=DIM);ax.set_ylabel('Expected assists per 90',fontsize=11,color=DIM);note(f,'Blue: the six highest for expected assists per 90. Saka has played 598 minutes',.035);footer(f);save(f,c('06-creators'),P,j('06-creators'))
 def c07():
-    S=D['seasons'];f=new_fig(12.5,7.8);t=header(f,'THE HEADER HAS GONE MISSING','Share of league goals scored with the head',sub='Arsenal · Premier League 2019/20 to 2026/27 · 2026/27 after 18 matches');ax=f.add_axes([.05,.15,.92,t-.21]);style_ax(ax,None)
+    S=D['seasons'];f=new_fig(12.5,7.8);t=header(f,'FEWER GOALS WITH THE HEAD','Share of league goals scored with the head',sub='Arsenal · Premier League 2019/20 to 2026/27 · 2026/27 after 18 matches');ax=f.add_axes([.05,.15,.92,t-.21]);style_ax(ax,None)
     for i,s in enumerate(S):
         ax.bar(i,s['headed_pct'],width=.66,color=GO if i==7 else A);ax.text(i,s['headed_pct']+.5,hu('{:.1f}',s['headed_pct'])+'%',ha='center',fontsize=12.5,fontweight='bold',color=GO if i==7 else AT);ax.text(i,1,f"{s['headed']} of {s['GF']}",ha='center',fontsize=10,fontweight='bold',color='#111111' if i==7 else TEXT)
     ax.set_xticks(range(8));ax.set_xticklabels([s['season'] for s in S],fontsize=10.5,color=TEXT);ax.set_yticks([]);ax.set_ylim(0,26);note(f,'A header is a clue to set pieces, not a count of them: some come from open play');footer(f);save(f,c('07-headers'),S,j('07-headers'))
 def c08():
-    T=D['table'];f=new_fig(11.5,9.4);t=header(f,'THE BEST BALANCE IN ENGLAND','Expected goals for and against, per match',sub='Premier League 26/27 · 20 clubs, table of 1 Jan 2027');ax=f.add_axes([.09,.12,.87,t-.17]);style_ax(ax,'both');ax.spines['left'].set_visible(True);ax.spines['left'].set_color(BORDER);it=[]
+    T=D['table'];f=new_fig(11.5,9.4);t=header(f,'THE BEST BALANCE IN ENGLAND','Expected goals for and against, per match',sub='Premier League 2026/27 · 20 clubs, table of 1 Jan 2027');ax=f.add_axes([.09,.12,.87,t-.17]);style_ax(ax,'both');ax.spines['left'].set_visible(True);ax.spines['left'].set_color(BORDER);it=[]
     N={**SH,'Newcastle United':'Newcastle','Crystal Palace':'Palace','Aston Villa':'Villa'}
     for r in T:
         a=r['team']=='Arsenal';ax.scatter([r['xGpm']],[r['xGApm']],s=230 if a else 90,color=A if a else G,edgecolor='white' if a else 'none',zorder=5);it.append((r['xGpm'],r['xGApm'],N.get(r['team'],r['team']),AT if a else '#c2c9d2'))
@@ -100,7 +102,7 @@ def c09():
     for i,m in enumerate(M):
         y=n-i;a,b=m['stats']['ALL']['expectedGoals'];ax.barh(y+.19,a,height=.35,color=A);ax.barh(y-.19,b,height=.35,color=G);ax.text(a+.04,y+.19,hu('{:.2f}',a),va='center',fontsize=11,fontweight='bold',color=AT);ax.text(b+.04,y-.19,hu('{:.2f}',b),va='center',fontsize=11,fontweight='bold',color='#b8c0ca')
         l=m['match'].replace('Brighton & Hove Albion','Brighton').replace('LOSC ','').replace('FC Bayern München','Bayern').replace('Liverpool FC','Liverpool').replace('Manchester City','Man City');ax.text(-.06,y+.12,l,ha='right',va='center',fontsize=11,fontweight='bold',color=TEXT);d=m['date'][8:10].lstrip('0')+' '+{'09':'Sep','10':'Oct','11':'Nov','12':'Dec'}[m['date'][5:7]];ax.text(-.06,y-.22,d+(' · UCL' if 'UEFA' in m['comp'] else ' · PL'),ha='right',va='center',fontsize=8.8,color=DIM);out.append([l,a,b])
-    ax.set_xlim(0,4.1);ax.set_ylim(.4,8.7);ax.set_yticks([]);ax.set_xticks([]);legend(ax,[('Arsenal',A),('Opponent',G)],loc='upper right');note(f,'Two biggest wins, two heaviest defeats, three more elite opponents and the latest match. Not a season average');footer(f);save(f,c('09-eight-matches'),out,j('09-eight-matches'))
+    ax.set_xlim(0,4.1);ax.set_ylim(.4,8.7);ax.set_yticks([]);ax.set_xticks([]);legend(ax,[('Arsenal',A),('Opponent',G)],loc='upper right');note(f,'Two of the biggest wins, both defeats, three more elite opponents and the latest match. Not a season average');footer(f);save(f,c('09-eight-matches'),out,j('09-eight-matches'))
 def c10():
     f=new_fig(14,10.6);t=header(f,'FOUR GOALS IN ONE HALF',"The build-up to each Real Madrid goal",sub='Arsenal 2-4 Real Madrid · Champions League · 9 Dec 2026')
     pos=[(.02,.5),(.51,.5),(.02,.065),(.51,.065)];hh=(t-.075)/2-.045
@@ -116,8 +118,10 @@ def c10():
                 ax.annotate('',(L,(100-a['goalShotCoordinates']['y'])*W/100),s,arrowprops=dict(arrowstyle='->',color=GO,lw=2.4))
             else: last=s
             ax.scatter([s[0]],[s[1]],s=60,color=GO if ty=='goal' else '#d9dee5',zorder=6);nm=a['player']['name'].split()[-1] if isinstance(a['player'],dict) else a['player'].split()[-1]
-            if nm not in [i[2] for i in it]: it.append((s[0],s[1],nm,GO if ty=='goal' else TEXT))
-        place_labels(ax,it,fontsize=8.8,avoid_pts=[(a_,b_) for a_,b_,*_ in it],r_px=f.dpi*.05,bg=BG_A,offsets=[(0,2),(0,-2),(2,0),(-2,0),(2,3),(-2,3),(2,-3),(-2,-3),(0,6),(0,-6)])
+            if nm not in [i[2] for i in it] or (nm=='Güler'): it.append((s[0],s[1],nm,GO if ty=='goal' else TEXT))
+        OFF={2:[(-2,0,'right','center'),(-2,0,'right','center'),(-1.5,1.2,'right','bottom'),(1.5,1.5,'center','bottom'),(-1,-2.2,'right','top')],4:[(0,2,'center','bottom'),(0,2,'center','bottom'),(-2,0,'right','center'),(2,-1,'left','top'),(0,2,'center','bottom')],19:[(0,-2,'center','top'),(0,-2,'center','top')],45:[(-2.5,0,'right','center')]}[g['minute']]
+        assert len(OFF)==len(it),(g['minute'],[q[2] for q in it])
+        for (x_,y_,n_,c_),(dx,dy,ha,va) in zip(it,OFF): ax.text(x_+dx,y_+dy,n_,ha=ha,va=va,fontsize=8.8,fontweight='bold',color=c_,zorder=12)
         mn=f"{g['minute']}'" if not g['added'] else f"{g['minute']}+{g['added']}'";ax.set_title(f"{mn}  {g['scorer']}  {g['score'][0]}-{g['score'][1]}   xG {hu('{:.2f}',seq[-1]['xg'])}",fontsize=12,fontweight='bold',color=TEXT,pad=3)
     note(f,'Real Madrid attack to the right. White: pass. Blue: assist. Dotted: run or carry. Gold: shot. The fourth came from a corner with no build-up recorded',.035);footer(f);save(f,c('10-madrid-goals'),D['madrid'],j('10-madrid-goals'))
 def c11():
@@ -134,7 +138,7 @@ def c12():
     ax.plot([65,65],[0,-.75],color=GO,lw=1.6);ax.scatter([65],[0],s=90,marker='D',color=GO,zorder=6);ax.text(65,-.8,"65'  Saka, Havertz and Ødegaard\non for Madueke, Gyökeres and Merino",ha='center',va='top',fontsize=11.5,fontweight='bold',color=GO,bbox=dict(boxstyle='round,pad=.4',fc=CARD_BG,ec=GO))
     ax.set_xlim(-2,97);ax.set_ylim(-1.7,1.9);note(f,'Blue: Arsenal goals. Gold: the triple substitution');footer(f);save(f,c('12-lille-finishers'),{'goals':m['goals'],'subs':m['subs']},j('12-lille-finishers'))
 def pair(n,l1,l2,rows,nt):
-    f=new_fig(13,9);t=header(f,l1,l2,sub='2026/27 · Arsenal and Barcelona · league after 18 matches, Champions League after 6');a_,b_=D['cmp'],None;out=[]
+    f=new_fig(13,9);t=header(f,l1,l2,sub='2026/27 · league after 18 matches, Champions League after 6');a_,b_=D['cmp'],None;out=[]
     for k,(ti,x,y_) in enumerate((('Champions League','ars_ucl','fcb_ucl'),('Own league','ars_pl','fcb_ll'))):
         ax=f.add_axes([.21+.4*k,.14,.34,t-.23]);style_ax(ax,None);ax.spines['bottom'].set_visible(False);ax.set_title(ti,fontsize=13,fontweight='bold',color=TEXT,pad=8)
         for i,(l,key,fm) in enumerate(rows):
