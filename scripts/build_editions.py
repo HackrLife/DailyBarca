@@ -351,7 +351,7 @@ for p in glob.glob(os.path.join(ROOT, 'content/matches/*.md')):
     if d not in EDS or EDS[d].get('own'):
         print('match review waiting for an edition:', d)
     elif not any(l.startswith('score: ') for b in EDS[d]['blocks'] for l in b['b']):
-        at = 1 if EDS[d]['blocks'][0]['k'] == 'lead' else 0
+        at = 1 if EDS[d]['blocks'][0]['k'] in ('lead', 'main') else 0
         EDS[d]['blocks'][at:at] = parse(d, 'matches')['blocks']
 DATES = sorted(EDS)
 # The first edition in the archive, 28 August, is number 240 and every edition day after it adds one.
