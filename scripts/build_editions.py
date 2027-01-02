@@ -19,6 +19,15 @@ content/editions/DATE.md, one block per "## " line:
   ## poll | Question | option | option | option
   ## next is filled in from content/fixtures.json
 
+Since 2 January 2027 an edition has "format: 2" and "source: URL" under its brief. Its
+headline is the headline story and links to that source. The blocks, in this order:
+  ## main | Short name            (the headline story; on match days a 300-word preview with two charts)
+  ## story | | Short name | Headline | | source url      (2 or 3 of these make The Buzz; the headline is the link)
+  ## know | Headline              (Did you know?, with its chart as an "img:" line)
+  ## quick, ## tweet | post id |, ## poll       (as below)
+  ## more | BarcaFutbol slug | Title             (the block with "Read the full article", last)
+Charts drawn for an edition go in img/charts/DATE-1.png and are shown with "img: /img/charts/DATE-1.png | caption".
+
 Paragraphs follow each block. "x: ID" embeds a post, "img: path | caption" a
 photo, "> quote | who" a pull quote, "yt: ID | title" a video.
 
@@ -129,7 +138,7 @@ def body(lines):
             out.append(post(l[3:].strip()))
         elif l.startswith('img: '):
             p, c = [x.strip() for x in l[5:].split('|', 1)]
-            out.append(f'<figure><img loading="lazy" src="{E(photo(p))}" alt="{E(c)}"><figcaption>{inline(c)}</figcaption></figure>')
+            out.append(f'<figure{" class=ch" if p.startswith("/img/charts/") else ""}><img loading="lazy" src="{E(photo(p))}" alt="{E(c)}"><figcaption>{inline(c)}</figcaption></figure>')
         elif l.startswith('yt: '):
             v, t = [x.strip() for x in l[4:].split('|', 1)]
             out.append(f'<div class="em vid"><iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{v}" title="{E(t)}" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="cap">{inline(t)}</div></div>')
@@ -158,6 +167,8 @@ def parse(d, folder='editions'):
                 ed['title'] = l[7:].strip()
             elif l.startswith('brief: '):
                 ed['brief'] = l[7:].strip()
+            elif l.startswith(('format: ', 'source: ')):
+                ed[l[:6]] = l[8:].strip()
         else:
             cur['b'].append(l)
     return ed
@@ -208,12 +219,49 @@ SUB = '<div class="sub"><div><h4>Like this? Get it every morning.</h4><p>One ema
 TAGC = {'lead': '', 'chart': ' g', 'tweet': ' k', 'story': ' b', 'next': ' b'}
 
 
+def parts2(ed):
+    """The sections of a "format: 2" edition."""
+    out, n = [], 0
+    sect = lambda t: f'<h3 class="sect">{t}</h3>\n'
+    for b in ed['blocks']:
+        k, f, t = b['k'], b['f'], body(b['b'])
+        if k == 'main':
+            out.append(f'<section class="sec v2" id="main">{t}</section>')
+        elif k == 'match':
+            score, lines = split_score(b['b'])
+            slug, h = f[:2]
+            out.append(f'<section class="sec v2" id="match"><h2><a href="{BF}{slug}/">{inline(h)}</a></h2>\n{scoreboard(score) if score else ""}\n{body(lines)}</section>')
+        elif k == 'story':
+            n += 1
+            _, short, h, _, url = (f + [''] * 5)[:5]
+            out.append(f'<section class="sec v2" id="s{n}">{sect("The Buzz") if n == 1 else ""}<h2><a href="{E(url)}">{inline(h)}</a></h2>\n{t}</section>')
+        elif k == 'know':
+            out.append(f'<section class="sec v2" id="chart">{sect("Did you know?")}<h2>{inline(f[0])}</h2>\n{t}</section>')
+        elif k == 'quick':
+            li = [l[2:].split(': ', 1) for l in b['b'] if l.startswith('- ')]
+            out.append('<section class="sec v2" id="quick"><div class="qd"><h3>Quick Hits</h3>\n' + '\n'.join(f'<p><b>{E(a)}.</b> {inline(z)}</p>' for a, z in li) + '</div></section>')
+        elif k == 'tweet':
+            out.append(f'<section class="sec v2" id="tweet">{sect("Tweet of the day")}{post(f[0])}\n{t}</section>')
+        elif k == 'poll':
+            op = ''.join(f'<button type="button">{inline(o)}</button>' for o in f[1:])
+            out.append(f'<section class="sec v2" id="poll">{sect("Your call")}<div class="poll" data-poll="closed"><h2>{inline(f[0])}</h2>\n<div class="opts">{op}</div>\n<p class="pnote" aria-live="polite">Pick the one you agree with.</p></div></section>')
+        elif k == 'more':
+            slug, h = f[:2]
+            out.append(f'<section class="sec v2" id="more"><div class="fa"><img loading="lazy" src="{E(photo(PIECES[slug]["img"]))}" alt=""><div><p>{inline(h)}</p><a class="fb2" href="{BF}{slug}/">Read the full article</a></div></div></section>')
+        else:
+            raise SystemExit(f'{ed["date"]}: a format 2 edition has no "{k}" block')
+    return out, n
+
+
 def render(ed):
     d = ed['date']
-    if not any(b['k'] == 'next' for b in ed['blocks']) and next_match(d):
+    v2 = ed.get('format') == '2'
+    if not v2 and not any(b['k'] == 'next' for b in ed['blocks']) and next_match(d):
         ed['blocks'].append(next_match(d))
     toc, out, n = [], [], 0
-    for b in ed['blocks']:
+    if v2:
+        out, n = parts2(ed)
+    for b in [] if v2 else ed['blocks']:
         score, lines = split_score(b['b'])
         k, f, t = b['k'], b['f'], body(lines)
         if k in ('lead', 'match'):
@@ -260,11 +308,11 @@ def render(ed):
     link = lambda j: ('../edition-352' if DATES[j] == '2026-12-30' else DATES[j]) + '.html'
     pv = f'<a href="{link(i-1)}"><small>← Previous</small><b>{strip(EDS[DATES[i-1]]["title"])}</b></a>' if i else '<span></span>'
     nx = f'<a style="text-align:right" href="{link(i+1)}"><small>Next →</small><b>{strip(EDS[DATES[i+1]]["title"])}</b></a>' if i + 1 < len(DATES) else '<span></span>'
-    cnt = n + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
+    cnt = n + sum(b['k'] in ('lead', 'main', 'match') for b in ed['blocks'])
     page = (HEAD.replace("Today's edition | dailybarca, 30 December 2026", f'{strip(ed["title"])} | dailybarca, {y.day} {y:%B %Y}')
             + f'''<header class="hero"><div><a class="back" href="../previous-editions.html">← Previous editions</a><div class="kick">Free · Every morning</div><div class="meta"><b>{y:%a} {y.day} {y:%b %Y}</b> · Edition #{number(d)} · {cnt} stories</div>
-<h1>{inline(ed["title"])}</h1>
-''' + HERO + '\n<div class="wrap"><div class="toc">' + ''.join(f'<a href="#{a}">{E(z)}</a>' for a, z in toc) + '</div>\n\n' + '\n\n'.join(out)
+<h1>{f'<a href="{E(ed["source"])}">{inline(ed["title"])}</a>' if ed.get("source") else inline(ed["title"])}</h1>
+''' + HERO + '\n<div class="wrap">' + ('<div class="toc">' + ''.join(f'<a href="#{a}">{E(z)}</a>' for a, z in toc) + '</div>' if toc else '') + '\n\n' + '\n\n'.join(out)
             + '\n\n' + END + f'<div class="pn">{pv}{nx}</div></div>\n' + FOOT)
     return page
 
@@ -330,7 +378,7 @@ def card(d):
         return re.search(r'<a class="card" href="edition-352.html">.*?</div></div></a>', ARCH, re.S)[0]
     st = [b for b in ed['blocks'] if b['k'] == 'story']
     lis = ''.join(f'<li>{inline(b["f"][2])}</li>' for b in st[:2])
-    c = len(st) + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
+    c = len(st) + sum(b['k'] in ('lead', 'main', 'match') for b in ed['blocks'])
     im = thumb(ed)
     im = f'<img loading="lazy" src="{E(im)}" alt="">' if im else ''
     return (f'<a class="card" href="editions/{d}.html">{im}<div class="cb"><div class="cd"><b>{y:%a} {y.day} {y:%b}</b><span>#{number(d)}</span></div>'
@@ -354,7 +402,7 @@ def feature():
     d = DATES[-1]
     ed, y = EDS[d], date.fromisoformat(d)
     st = [b['f'][2] for b in ed['blocks'] if b['k'] == 'story']
-    c = ed.get('count') or len(st) + sum(b['k'] in ('lead', 'match') for b in ed['blocks'])
+    c = ed.get('count') or len(st) + sum(b['k'] in ('lead', 'main', 'match') for b in ed['blocks'])
     q = next((l[2:].rsplit('|', 1) for b in ed['blocks'] for l in b['b'] if l.startswith('> ')), None)
     q = f'<div class="q1">"{inline(q[0].strip())}"</div><div class="who1">{inline(q[1].strip())}</div>' if q else ''
     im = ed.get('img') or thumb(ed).replace('w600', 'w1000')

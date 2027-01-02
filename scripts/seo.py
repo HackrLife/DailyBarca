@@ -102,6 +102,10 @@ def edition(d, page, brief):
         if u not in seen:
             seen.add(u)
             src.append({'@type': 'CreativeWork', 'name': text(t), 'url': html.unescape(u), 'publisher': {'@type': 'Organization', 'name': text(o)}})
+    for u, t in re.findall(r'<h[12]><a href="(https?:[^"]+)">(.*?)</a></h[12]>', page, re.S):      # format 2: the headline is the link
+        if u not in seen:
+            seen.add(u)
+            src.append({'@type': 'CreativeWork', 'url': html.unescape(u)})
     lines = [h if h[-1] in '.?!' else h + '.' for h in heads[1:] or heads]
     say = brief or ' '.join(lines[:2])
     long = f'{y:%A} {y.day} {y:%B %Y}'
